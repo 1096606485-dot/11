@@ -1,0 +1,17 @@
+{
+  "doc_id": "2015-margolin-world-history-design-ch04",
+  "source_file": "02-sources/2015-margolin-world-history-design-ch04/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-history-design-ch04/original.md",
+      "sha256": "sha256:66c48819f7f7e5e225bc2934ae3491d629175bb2e9c41b9c8f9eb8388d3573b8",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:bea4ee69d07e800c1d95b16642eab1fb0af015539b86b73f815f025933891bb1",
+  "chapter": "第4章 中世纪欧洲和伊斯兰世界",
+  "pages": "075–094",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

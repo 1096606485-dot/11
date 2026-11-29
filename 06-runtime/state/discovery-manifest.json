@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.1",
+  "generator": "scripts/build_discovery_index.py",
+  "parameters": [],
+  "baseline_input_fingerprint": "sha256:756767658b569468f38c40109b0494a4b7faf9c2243258ed535b5648fdf769dd",
+  "input_state": {
+    "03-processing/2015-margolin-world-history-design-ch01/candidate-ledger.jsonl": "sha256:2129a3fbb240b80fc2598a9318a53b3d8ec20db7c8fef97c487bf35a92812d01",
+    "03-processing/2015-margolin-world-history-design-ch02/candidate-ledger.jsonl": "sha256:c1c0a580daa5c5454f98b0f3856d653f562b3c8a0402d72cc8f0265240da2ec2",
+    "03-processing/2015-margolin-world-history-design-ch03/candidate-ledger.jsonl": "sha256:62d7f7cf854ab70ab790a4cc14abbaf8375f916cce6732a114c2fb61c06021ea",
+    "03-processing/2015-margolin-world-history-design-ch04/candidate-ledger.jsonl": "sha256:b2e7a68be19a5beec7e736af73dd7ae027e1d92bdb076c02899fcbac89fd7bb6",
+    "03-processing/2015-margolin-world-history-design-ch05/candidate-ledger.jsonl": "sha256:1bddd4e1cad36e92b1b30cf1d2022405d5ef90efb151c51107a255fc106fac57",
+    "03-processing/2015-margolin-world-history-design-ch06/candidate-ledger.jsonl": "sha256:dfd3d273d5b267c018ca5b2fe0e0275c7525a6f66a2a4c05a2958d4b9973e0ca",
+    "03-processing/2015-margolin-world-history-design-ch07/candidate-ledger.jsonl": "sha256:0aaba1eea00a0ee44b7b898ff61e6b8e9ae66de7947c00abd0cba4489daf8cdc",
+    "03-processing/2015-margolin-world-history-design-ch08/candidate-ledger.jsonl": "sha256:b50627032b1cee4e46781bda26d0a04a0110a1896d99be502ec22f9e93857f6b",
+    "03-processing/2015-margolin-world-history-design-ch09/candidate-ledger.jsonl": "sha256:023b93a992eb8a36058bdb05290bc7f10d8ca04ec17cf25add91eaab5d9c5fd9",
+    "03-processing/2015-margolin-world-history-design-ch10/candidate-ledger.jsonl": "sha256:15d3a73316c948f009d47a5b1877600f0013dbada6c42c7536b9df35f71dfcdc",
+    "03-processing/2015-margolin-world-history-design-ch11/candidate-ledger.jsonl": "sha256:b4f31e16ae0185a2327f12be61d0f6fc8e5f5d8ea6a0838d8a6eb18fb7781379",
+    "03-processing/2015-margolin-world-history-design-ch12/candidate-ledger.jsonl": "sha256:acfbca93c8bea46afbd76c64e35a277bebaeabb2a0fe2e20379c424374f5d221",
+    "03-processing/2015-margolin-world-history-design-ch13/candidate-ledger.jsonl": "sha256:6c28f3576ce7c3fb66e5564a0217689c4ae688f799f12540bf6ec9f4e4ffe9ad",
+    "03-processing/2015-margolin-world-history-design-ch14/candidate-ledger.jsonl": "sha256:232a4aaf5c22c49d4647b66c4dec7da645126f4dcb58019b8adea4eb09400cd1",
+    "03-processing/2015-margolin-world-history-design-ch15/candidate-ledger.jsonl": "sha256:c0de39d0222bb833a788ea1586469c67cfce8d720fd8d58d74ed364a209e5901",
+    "03-processing/2015-margolin-world-history-design-ch16/candidate-ledger.jsonl": "sha256:01ad0a731dd2bcc4d861e1f8ebce2b9bcf72167095f1be4ab138b7d52ce10fff",
+    "03-processing/2015-margolin-world-history-design-ch17/candidate-ledger.jsonl": "sha256:c8636880a8ddf153d3d92c6a5c0be49d60459d9785b87e5457e6068a22506b14",
+    "03-processing/2015-margolin-world-history-design-ch18/candidate-ledger.jsonl": "sha256:bb2351e9134edf40e4570714b4310873cdabc8a581327f5bd6e60502f6636046",
+    "03-processing/2015-margolin-world-history-design-ch19/candidate-ledger.jsonl": "sha256:9a0b9254517a6250faa8dfa7a17d2454a0f58fc6e020f2e29d5847ba6b78f018",
+    "03-processing/2017-margolin-world-history-design-ch20/candidate-ledger.jsonl": "sha256:9c92af6cc49db0bc7c1b9f2c7298a7b8817eca161ffb32ab0d2b9cfa29d34f57",
+    "03-processing/2017-margolin-world-history-design-ch21/candidate-ledger.jsonl": "sha256:1b2e560972770097cbfffcd0b2315c48b9f4b8c0527ff4afd8dfa2e8e2ccf14d",
+    "03-processing/2017-margolin-world-history-design-ch22/candidate-ledger.jsonl": "sha256:45732f55f86fdd3b5ba02a251e91293e368efac4ec2bc5a1bb53b40b11f9f585",
+    "03-processing/2017-margolin-world-history-design-ch23/candidate-ledger.jsonl": "sha256:07f6d91f6e18472f9b309c8e361f913e1a95a864a017f84340e1cb0c363415c0",
+    "03-processing/2017-margolin-world-history-design-ch24/candidate-ledger.jsonl": "sha256:138c462385575507baa8ac66721f1116f11a4077a109d55e1ad3f43fbbee136f",
+    "03-processing/2017-margolin-world-history-design-ch25/candidate-ledger.jsonl": "sha256:cc726f130352d0a7c5c1981afcc93137d125ec97fcd5ef9cfdf3319c893e3a69",
+    "03-processing/2017-margolin-world-history-design-ch26/candidate-ledger.jsonl": "sha256:1dfd0ba72694c4dede1c93719372a82db2f8a33c6fe0384219a2cceafca83854",
+    "03-processing/2017-margolin-world-history-design-ch27/candidate-ledger.jsonl": "sha256:003d9a876195cc400d309f75c58a672ed72d87dec551a814e10a36b3f43106dd",
+    "03-processing/2017-margolin-world-history-design-ch28/candidate-ledger.jsonl": "sha256:d2b37f40ead6d6c16413f385749f1dfd40c6dceb3ec48bb0e91d37458d974817",
+    "03-processing/2017-margolin-world-history-design-ch29/candidate-ledger.jsonl": "sha256:d792103eccd035bb4b0f37b7d8832f2517b7064d8ffe0c04fe9eec0972858c1e",
+    "03-processing/2017-margolin-world-history-design-ch30/candidate-ledger.jsonl": "sha256:08ae9b0cb6dfbf49c9f727f4a13c7266a943d2a5683455f3c958270d766bd5a6",
+    "03-processing/2017-margolin-world-history-design-ch31/candidate-ledger.jsonl": "sha256:88c8e579970c4a50e4b34a2bc8d4efd8f06287c61b80ac90fbcb179d8baab38d",
+    "03-processing/2017-margolin-world-history-design-ch32/candidate-ledger.jsonl": "sha256:adbd5dacfa285a621ba9b48e18792ae58053cd577c8a11a34067a04e79285e18",
+    "03-processing/2017-margolin-world-history-design-ch33/candidate-ledger.jsonl": "sha256:34590bf433cba34f286028b1fc4febc797eac9fba72966928c93ee0c1980ba1d",
+    "03-processing/2017-margolin-world-history-design-ch34/candidate-ledger.jsonl": "sha256:4aa1967498ec80e1a7f84e08a615e7c74b2d74ab008288d92e3ac45bf9fa6ad2",
+    "03-processing/2017-margolin-world-history-design-ch35/candidate-ledger.jsonl": "sha256:c8aa471a4364952406a413a8a33fdbe55b62298c6bd3d3c5f14c27c0d6293daa",
+    "03-processing/2017-margolin-world-history-design-ch36/candidate-ledger.jsonl": "sha256:3b81bc79d53d6098dff7418fed298b2af2668d98c8b7d37111875b149a648420",
+    "03-processing/2017-margolin-world-history-design-ch37/candidate-ledger.jsonl": "sha256:20a27448b4028a589506b1121c962180f4f0c5d224cbf80adb3f0504acdc7271",
+    "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88",
+    "06-runtime/automation/2026-11-29-margolin-ch07-distill/candidate-decision-ledger.jsonl": "sha256:c34369655cdb558cab1e4286760870c8c910c40af42b00aa23eb1d81fd0276e6",
+    "06-runtime/automation/2026-11-29-margolin-fullbook-pilot/candidate-decision-ledger.jsonl": "sha256:5850aa9290d95f3032d7a1f3ec9e7442543be796a559b2d4222073361cef4d37"
+  },
+  "source_counts": {
+    "03-processing/2015-margolin-world-history-design-ch01/candidate-ledger.jsonl": 174,
+    "03-processing/2015-margolin-world-history-design-ch02/candidate-ledger.jsonl": 229,
+    "03-processing/2015-margolin-world-history-design-ch03/candidate-ledger.jsonl": 198,
+    "03-processing/2015-margolin-world-history-design-ch04/candidate-ledger.jsonl": 194,
+    "03-processing/2015-margolin-world-history-design-ch05/candidate-ledger.jsonl": 223,
+    "03-processing/2015-margolin-world-history-design-ch06/candidate-ledger.jsonl": 489,
+    "03-processing/2015-margolin-world-history-design-ch07/candidate-ledger.jsonl": 217,
+    "03-processing/2015-margolin-world-history-design-ch08/candidate-ledger.jsonl": 202,
+    "03-processing/2015-margolin-world-history-design-ch09/candidate-ledger.jsonl": 199,
+    "03-processing/2015-margolin-world-history-design-ch10/candidate-ledger.jsonl": 217,
+    "03-processing/2015-margolin-world-history-design-ch11/candidate-ledger.jsonl": 212,
+    "03-processing/2015-margolin-world-history-design-ch12/candidate-ledger.jsonl": 219,
+    "03-processing/2015-margolin-world-history-design-ch13/candidate-ledger.jsonl": 187,
+    "03-processing/2015-margolin-world-history-design-ch14/candidate-ledger.jsonl": 211,
+    "03-processing/2015-margolin-world-history-design-ch15/candidate-ledger.jsonl": 197,
+    "03-processing/2015-margolin-world-history-design-ch16/candidate-ledger.jsonl": 215,
+    "03-processing/2015-margolin-world-history-design-ch17/candidate-ledger.jsonl": 199,
+    "03-processing/2015-margolin-world-history-design-ch18/candidate-ledger.jsonl": 228,
+    "03-processing/2015-margolin-world-history-design-ch19/candidate-ledger.jsonl": 191,
+    "03-processing/2017-margolin-world-history-design-ch20/candidate-ledger.jsonl": 359,
+    "03-processing/2017-margolin-world-history-design-ch21/candidate-ledger.jsonl": 241,
+    "03-processing/2017-margolin-world-history-design-ch22/candidate-ledger.jsonl": 196,
+    "03-processing/2017-margolin-world-history-design-ch23/candidate-ledger.jsonl": 209,
+    "03-processing/2017-margolin-world-history-design-ch24/candidate-ledger.jsonl": 62,
+    "03-processing/2017-margolin-world-history-design-ch25/candidate-ledger.jsonl": 201,
+    "03-processing/2017-margolin-world-history-design-ch26/candidate-ledger.jsonl": 199,
+    "03-processing/2017-margolin-world-history-design-ch27/candidate-ledger.jsonl": 71,
+    "03-processing/2017-margolin-world-history-design-ch28/candidate-ledger.jsonl": 211,
+    "03-processing/2017-margolin-world-history-design-ch29/candidate-ledger.jsonl": 217,
+    "03-processing/2017-margolin-world-history-design-ch30/candidate-ledger.jsonl": 221,
+    "03-processing/2017-margolin-world-history-design-ch31/candidate-ledger.jsonl": 220,
+    "03-processing/2017-margolin-world-history-design-ch32/candidate-ledger.jsonl": 219,
+    "03-processing/2017-margolin-world-history-design-ch33/candidate-ledger.jsonl": 199,
+    "03-processing/2017-margolin-world-history-design-ch34/candidate-ledger.jsonl": 231,
+    "03-processing/2017-margolin-world-history-design-ch35/candidate-ledger.jsonl": 226,
+    "03-processing/2017-margolin-world-history-design-ch36/candidate-ledger.jsonl": 238,
+    "03-processing/2017-margolin-world-history-design-ch37/candidate-ledger.jsonl": 193,
+    "04-knowledge/quality/relation-candidates.yml": 0
+  },
+  "candidate_transition_source_counts": {
+    "06-runtime/automation/2026-11-29-margolin-ch07-distill/candidate-decision-ledger.jsonl": 217,
+    "06-runtime/automation/2026-11-29-margolin-fullbook-pilot/candidate-decision-ledger.jsonl": 1022
+  },
+  "applied_candidate_transition_counts": {
+    "approved->applied": 1239
+  },
+  "candidate_counts": {
+    "total": 7914,
+    "by_origin_type": {
+      "source": 7914
+    },
+    "by_candidate_type": {
+      "claim": 538,
+      "relation": 3933,
+      "unit": 3443
+    },
+    "by_state": {
+      "applied": 1239,
+      "approved": 6675
+    },
+    "by_lifecycle_class": {
+      "active": 6675,
+      "terminal": 1239
+    }
+  },
+  "actionable_candidate_counts": {
+    "total": 6675,
+    "by_origin_type": {
+      "source": 6675
+    },
+    "by_candidate_type": {
+      "claim": 447,
+      "relation": 3421,
+      "unit": 2807
+    },
+    "by_state": {
+      "approved": 6675
+    }
+  },
+  "legacy_projection_normalizations": {
+    "decision_applied_to_approved": 1239
+  },
+  "issues": [],
+  "output_hashes": {
+    "06-runtime/state/candidate-index.jsonl": "sha256:d8a0e5d4275ff5aea70bf18c24a5a921bf1589fa59716972cca0bf0f543050f3"
+  }
+}

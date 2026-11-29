@@ -1,0 +1,55 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2015-margolin-world-history-design-ch07",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-history-design-ch07/original.md",
+      "sha256": "sha256:82fd029c0e5be0a62df0bc98c926e9a03aa9d2073a6d79f7bda11e617ea3d7f1",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:22261b5c633d1591448770bff10852eaafa9ca94588add0bd676f106bf0d99fb",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-history-design-ch07/original.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 41,
+    "source_blocks_reviewed": 41,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 640,
+    "scope_lines_reviewed": 640
+  },
+  "candidate_counts": {
+    "unit": 114,
+    "claim": 14,
+    "relation": 89,
+    "total": 217,
+    "by_state": {
+      "approved": 217
+    }
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-11-29T00:00:00+08:00",
+    "source_version": "sha256:22261b5c633d1591448770bff10852eaafa9ca94588add0bd676f106bf0d99fb",
+    "omission_count": 19,
+    "acceptance_boundary": "全文 640 行文本、标题、图注文本与参考文献已复读；19 处图片资产缺失未视觉核验；4 段 OCR 影印噪声区按 excluded_with_reason/merged 处理（实际 5 个排除或合并块）；不包含外部事实核验、层级挂载与知识写回验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:68712298ff9b92e7936bb4ea32ed488a5a184c87badb7534e8991c6b6e9b34de",
+    "semantic-units.jsonl": "sha256:32e344c916f7bd9e4d10868b86883c0103dbd590b980048ad626486e71f6be4c",
+    "candidate-ledger.jsonl": "sha256:0aaba1eea00a0ee44b7b898ff61e6b8e9ae66de7947c00abd0cba4489daf8cdc",
+    "summary.md": "sha256:dff5f2e7f9987bea393b1e5d283cd7ff521a92eb67ef5b9e4f8a169df3f3852c"
+  }
+}

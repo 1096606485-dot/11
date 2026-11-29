@@ -1,0 +1,190 @@
+== validate_processing_package ==
+{
+  "package": "D:/刘道静c盘/COPYS/knowledge-distillation-workflow/03-processing/2015-margolin-world-history-design-ch07",
+  "issues": [],
+  "valid": true
+}
+
+== audit_repo --summary ==
+{
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 125,
+    "rule_authority": 20,
+    "frontmatter": 20,
+    "verification_semantics": 20,
+    "traceability": 15,
+    "dataflow": 8,
+    "report_freshness": 10,
+    "engineering_safety": 2,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 114,
+    "source_count_distribution": {
+      "single_source": 114
+    },
+    "confidence_distribution": {
+      "medium": 114
+    },
+    "consensus_distribution": {
+      "tentative": 114
+    },
+    "evidence_status_distribution": {
+      "source_backed": 114
+    },
+    "isolated_units": {
+      "count": 19,
+      "sample": [
+        "events/1472-portuguese-arrive-congo.md",
+        "institutions/british-east-india-company.md",
+        "persons/antonio-ricardo.md",
+        "persons/hokusai.md",
+        "places/benin-city.md",
+        "places/havana.md",
+        "places/lima.md",
+        "places/seto.md",
+        "places/surat.md",
+        "terms/calico.md",
+        "terms/jamdani.md",
+        "terms/mon.md",
+        "terms/nastaliq.md",
+        "terms/oba.md",
+        "works/headrest.md",
+        "works/official-hat-chair.md",
+        "works/red-seal-ship.md",
+        "works/william-and-mary-table-1674.md",
+        "works/windsor-chair-1700-1750.md"
+      ]
+    },
+    "candidate_debt": {
+      "total": 0,
+      "by_origin_type": {},
+      "by_candidate_type": {},
+      "by_state": {}
+    },
+    "candidate_inventory": {
+      "total": 217,
+      "by_origin_type": {
+        "source": 217
+      },
+      "by_candidate_type": {
+        "claim": 14,
+        "relation": 89,
+        "unit": 114
+      },
+      "by_state": {
+        "applied": 217
+      },
+      "by_lifecycle_class": {
+        "terminal": 217
+      }
+    },
+    "research_debt": {
+      "single_source_units": 114,
+      "tentative_units": 114,
+      "low_confidence_units": 0,
+      "candidates_needing_evidence": 0,
+      "units_missing_hierarchy_assignment": 114
+    }
+  },
+  "summary": {
+    "total_units": 114,
+    "type_coverage": "8/8",
+    "base_type_coverage": "8/8",
+    "structure_node_coverage": "0/4",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "missing"
+  },
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [],
+    "legacy_references": 0
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  }
+}
+
+== audit_content_quality --summary ==
+审查范围: 114 个知识元
+{
+  "content_quality": {
+    "metric_kind": "deterministic_content_integrity",
+    "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
+    "empty_body": 0,
+    "empty_frontmatter_values": 0,
+    "missing_sections": 0,
+    "text_corruption": 0,
+    "title_format_issues": 0,
+    "duplicate_titles": 0,
+    "cross_type_same_name": 0,
+    "body_verify_vs_fm": 0,
+    "local_file_broken": 0,
+    "body_type_residue": 0,
+    "h1_in_body": 0,
+    "english_headings": 0,
+    "placeholder_content": 0,
+    "fm_body_verify_conflict": 0,
+    "total_files": 114,
+    "total_findings": 0
+  }
+}
+
+== audit_relation_consistency ==
+audit_relation_consistency.py
+  broken target: 0
+  invalid relation_type: 0
+  missing inverse: 0
+  weak evidence: 0
+  unbaselined generic evidence-backed: 0
+  isolated units (0 relations): 19
+  isolated preview rows: 19
+  over-connected (>50): 0
+
+== audit_rule_drift ==
+规则漂移: 31 个问题
+  [verification_log_scope_unclear] 04-knowledge/quality/verification-log.md
+  [active_reference_target_missing] 04-knowledge/structure/dimension-candidates.md
+  [active_reference_target_missing] 04-knowledge/structure/taxonomy/type-candidates.md
+  [active_reference_target_missing] 04-knowledge/structure/dimension-candidates.md
+  [active_reference_target_missing] 04-knowledge/structure/hierarchy/index.md
+  [active_reference_target_missing] 05-outputs/index/index.md
+  [active_reference_target_missing] 05-outputs/index/persons.md
+  [active_reference_target_missing] 05-outputs/index/places.md
+  [active_reference_target_missing] 05-outputs/index/publications.md
+  [active_reference_target_missing] 05-outputs/index/works.md
+  [active_reference_target_missing] 06-runtime/state/generated-projections-manifest.json
+  [active_reference_target_missing] 05-outputs/knowledge-graph-2d-manifest.json
+  [output_artifact_unregistered] 05-outputs/assets/cover-brinton-1914.png
+  [output_artifact_unregistered] 05-outputs/assets/cover-lima-circles-2017.png
+  [output_artifact_unregistered] 05-outputs/assets/cover-rendgen-history-2019.png
+  [output_artifact_unregistered] 05-outputs/assets/ikd-mark.png
+  [output_artifact_unregistered] 05-outputs/exports/.gitkeep
+  [output_artifact_unregistered] 05-outputs/index/.gitkeep
+  [output_artifact_unregistered] 05-outputs/knowledge-graph-2d-data.js
+  [output_artifact_unregistered] 05-outputs/knowledge-graph-2d-data.json
+  [output_artifact_unregistered] 05-outputs/knowledge-graph-2d.html
+  [output_artifact_unregistered] 05-outputs/knowledge-graph-data.js
+  [output_artifact_unregistered] 05-outputs/knowledge-graph-data.json
+  [output_artifact_unregistered] 05-outputs/knowledge-graph-v2.css
+  [output_artifact_unregistered] 05-outputs/knowledge-graph.html
+  [output_artifact_unregistered] 05-outputs/vendor/README.md
+  [output_artifact_unregistered] 05-outputs/vendor/d3.LICENSE.txt
+  [output_artifact_unregistered] 05-outputs/vendor/d3.v7.9.0.min.js
+  [output_gallery_stale] 05-outputs/index/output-gallery.md
+  [knowledge_graph_version_artifact_missing] 05-outputs/knowledge-graph-2d-manifest.json
+  [output_navigation_snapshot_input_missing] 05-outputs/index/index.md

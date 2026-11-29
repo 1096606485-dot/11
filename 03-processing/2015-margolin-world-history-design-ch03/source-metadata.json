@@ -1,0 +1,17 @@
+{
+  "doc_id": "2015-margolin-world-history-design-ch03",
+  "source_file": "02-sources/2015-margolin-world-history-design-ch03/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-history-design-ch03/original.md",
+      "sha256": "sha256:41f3fa75ec4a9a20f1d8f756fbedcc9881cfe09ca3bf8d467fcdfd5a0649640c",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:c03b14ad946b89a17e54281edfaf0076a5751687143641150bbe91b0c6e276e7",
+  "chapter": "第3章 古典时期和早期拜占庭",
+  "pages": "061–074",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

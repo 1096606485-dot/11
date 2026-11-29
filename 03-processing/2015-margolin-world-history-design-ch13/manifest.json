@@ -1,0 +1,55 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2015-margolin-world-history-design-ch13",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-history-design-ch13/original.md",
+      "sha256": "sha256:77e1f687176e4f9db7c7d0765853466b8f6d05f40371b6c3ff8e0dcf198fc7b6",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:1fc3a020ddfbe2229f1b5d95220d1d8be0ba3a1caf2d9b6b66fd193c4a28a165",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-history-design-ch13/original.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 97,
+    "source_blocks_reviewed": 97,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1061,
+    "scope_lines_reviewed": 1061
+  },
+  "candidate_counts": {
+    "unit": 88,
+    "claim": 14,
+    "relation": 85,
+    "total": 187,
+    "by_state": {
+      "approved": 187
+    }
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-11-29T00:00:00+08:00",
+    "source_version": "sha256:1fc3a020ddfbe2229f1b5d95220d1d8be0ba3a1caf2d9b6b66fd193c4a28a165",
+    "omission_count": 40,
+    "acceptance_boundary": "正文、标题、图注、参考文献已读；图片已复制但未逐张视觉核验；不含外部核验、层级挂载与跨来源合并。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:333d1ff4c7bc98b7bc2057aadee616d98dba5d02ef09adf7172fd211bd1428c1",
+    "semantic-units.jsonl": "sha256:f04dc567a63b8e6c1161ff7d45eee74868c73e729e1c1b06b35e1d06fc856cba",
+    "candidate-ledger.jsonl": "sha256:6c28f3576ce7c3fb66e5564a0217689c4ae688f799f12540bf6ec9f4e4ffe9ad",
+    "summary.md": "sha256:815ab72cb8b5e7f7b820b507b9ae49d9ecceeeea9e3c0f7272b8f80cd6fde818"
+  }
+}

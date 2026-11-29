@@ -1,0 +1,73 @@
+---
+title: 艾德蒙·伊文斯（Edmund Evans）
+name_en: Edmund Evans
+name_original: Edmund Evans
+language_original: en
+type: person
+doc_id: 2015-margolin-world-history-design-ch10
+sub_type: printer
+tags:
+- vol1-ch10
+- world-design-history
+- britain
+- color-printing
+- toy-books
+- publishing
+name_zh: 艾德蒙·伊文斯
+translation_status: source_provided
+sources:
+- citation: '维克多·马格林：《世界设计史》第一卷，王树良等译，南京：江苏凤凰美术出版社，出版年未载，第10章，页码来源未载；原文 Victor Margolin, *World History of Design*, vol. 1 (London: Bloomsbury Academic, 2015).'
+  location: 第10章, pp. 来源未载; source L162–L162
+  evidence_ref:
+    doc_id: 2015-margolin-world-history-design-ch10
+    source_file: 02-sources/2015-margolin-world-history-design-ch10/original.md
+    chapter_id: ch10
+    chunk_id: null
+hierarchy_scope_note: 章节标签 vol1-ch10；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+created: '2026-11-29'
+updated: '2026-11-29'
+confidence: medium
+consensus: tentative
+evidence_status: source_backed
+source_count: 1
+last_verified: '2026-11-29'
+review_due: '2027-05-28'
+version: 1
+---
+
+## 描述
+
+英国彩色印刷商，以木版彩印技术生产克兰、格林纳威与凯迪克等插画家的玩具书，是维多利亚儿童书籍彩色印刷的关键人物。
+
+## 核心内容
+
+- **birth_death**: 来源未载
+- **occupation**: 印刷商
+- **nationality**: 英国
+- **contribution_scope**: 木版彩印与玩具书生产
+- **representative_works**: 克兰《仙船》等玩具书
+
+## 在层级体系中的位置
+
+- primary_domain: 未挂载（hierarchy deferred）
+- primary_dimension: 未挂载
+- primary_theme: 未挂载
+- topic_memberships: 未挂载
+- role_in_theme: 未挂载
+- scope_note: 本书第10章 手工艺理想与艺术运动：英国及其他地区；层级未挂载，归属列入研究债。
+
+## 相关知识元
+
+暂无已建立的正式关系。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level: 未设定（consensus=tentative，未做外部核验）
+- last_verified: 2026-11-29
+- no-data / external_lookup: 未执行外部核验；单一 OCR 来源。
+- limits: OCR 可能存在字符误差；16 张图片未逐张视觉核验；层级未挂载。
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，王树良等译，南京：江苏凤凰美术出版社，出版年未载，第10章，页码来源未载；原文 Victor Margolin, *World History of Design*, vol. 1 (London: Bloomsbury Academic, 2015).（第 第10章 手工艺理想与艺术运动：英国及其他地区，L162–L162）

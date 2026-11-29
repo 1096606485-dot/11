@@ -1,0 +1,17 @@
+{
+  "doc_id": "2017-margolin-world-history-design-ch28",
+  "source_file": "02-sources/2017-margolin-world-history-design-ch28/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-margolin-world-history-design-ch28/original.md",
+      "sha256": "sha256:c5b049766dfab924685e2443c3149d000e929b376f3167b1cd6f696458abf00b",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:33cb46826f7098a62d0501b016b8edaa342db5e323901953e6e82dfa2f94c069",
+  "chapter": "第28章 美国",
+  "pages": "415–512",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

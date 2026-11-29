@@ -1,0 +1,17 @@
+{
+  "doc_id": "2017-margolin-world-history-design-ch36",
+  "source_file": "02-sources/2017-margolin-world-history-design-ch36/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-margolin-world-history-design-ch36/original.md",
+      "sha256": "sha256:8b64be49cb38abc3816185d2531ff80315d3733ad31a503ed14f0e66d64db6e9",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:7b1061f992fb6508e4d7247c8bfe26d1e697dbcf7513dba666a23728b1145b22",
+  "chapter": "第36章 亚洲：日本",
+  "pages": "881–930",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

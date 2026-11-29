@@ -1,0 +1,32 @@
+{
+  "work_package": "2026-11-29-margolin-ch07-distill",
+  "doc_id": "2015-margolin-world-history-design-ch07",
+  "status": "completed",
+  "processing_status": "completed",
+  "writeback_status": "applied",
+  "counts": {
+    "units": 114,
+    "by_type": {
+      "events": 14,
+      "institutions": 8,
+      "persons": 27,
+      "places": 18,
+      "procedures": 7,
+      "publications": 12,
+      "terms": 12,
+      "works": 16
+    },
+    "claims": 14,
+    "explicit_relation_candidates": 89,
+    "candidate_total": 217
+  },
+  "artifacts": [
+    "candidate-decision-ledger.jsonl",
+    "apply-plan.jsonl",
+    "writeback-log.jsonl",
+    "runner-state.json",
+    "validation-report.txt",
+    "summary.md"
+  ],
+  "updated_at": "2026-11-29T00:00:00+08:00"
+}

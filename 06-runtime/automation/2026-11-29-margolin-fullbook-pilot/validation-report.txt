@@ -1,0 +1,172 @@
+== validate ch01 ==
+{
+  "package": "D:/刘道静c盘/COPYS/knowledge-distillation-workflow/03-processing/2015-margolin-world-history-design-ch01",
+  "issues": [],
+  "valid": true
+}
+
+== audit_repo --summary ==
+{
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 125,
+    "rule_authority": 20,
+    "frontmatter": 20,
+    "verification_semantics": 20,
+    "traceability": 15,
+    "dataflow": 8,
+    "report_freshness": 10,
+    "engineering_safety": 2,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 199,
+    "source_count_distribution": {
+      "single_source": 199
+    },
+    "confidence_distribution": {
+      "medium": 199
+    },
+    "consensus_distribution": {
+      "tentative": 199
+    },
+    "evidence_status_distribution": {
+      "source_backed": 199
+    },
+    "isolated_units": {
+      "count": 26,
+      "sample": [
+        "events/1472-portuguese-arrive-congo.md",
+        "institutions/british-east-india-company.md",
+        "persons/antonio-ricardo.md",
+        "persons/hokusai.md",
+        "persons/louis-leakey.md",
+        "persons/milford-wolpoff.md",
+        "places/benin-city.md",
+        "places/havana.md",
+        "places/lima.md",
+        "places/scotland.md",
+        "places/seto.md",
+        "places/surat.md",
+        "procedures/dugout-canoe-making.md",
+        "terms/adze.md",
+        "terms/biface.md",
+        "terms/calico.md",
+        "terms/jamdani.md",
+        "terms/mon.md",
+        "terms/nastaliq.md",
+        "terms/oba.md",
+        "terms/sickle.md",
+        "works/headrest.md",
+        "works/official-hat-chair.md",
+        "works/red-seal-ship.md",
+        "works/william-and-mary-table-1674.md"
+      ]
+    },
+    "candidate_debt": {
+      "total": 174,
+      "by_origin_type": {
+        "source": 174
+      },
+      "by_candidate_type": {
+        "claim": 12,
+        "relation": 77,
+        "unit": 85
+      },
+      "by_state": {
+        "approved": 174
+      }
+    },
+    "candidate_inventory": {
+      "total": 391,
+      "by_origin_type": {
+        "source": 391
+      },
+      "by_candidate_type": {
+        "claim": 26,
+        "relation": 166,
+        "unit": 199
+      },
+      "by_state": {
+        "applied": 217,
+        "approved": 174
+      },
+      "by_lifecycle_class": {
+        "active": 174,
+        "terminal": 217
+      }
+    },
+    "research_debt": {
+      "single_source_units": 199,
+      "tentative_units": 199,
+      "low_confidence_units": 0,
+      "candidates_needing_evidence": 0,
+      "units_missing_hierarchy_assignment": 199
+    }
+  },
+  "summary": {
+    "total_units": 199,
+    "type_coverage": "8/8",
+    "base_type_coverage": "8/8",
+    "structure_node_coverage": "0/4",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "missing"
+  },
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [],
+    "legacy_references": 0
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  }
+}
+
+== audit_content_quality --summary ==
+审查范围: 199 个知识元
+{
+  "content_quality": {
+    "metric_kind": "deterministic_content_integrity",
+    "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
+    "empty_body": 0,
+    "empty_frontmatter_values": 0,
+    "missing_sections": 0,
+    "text_corruption": 0,
+    "title_format_issues": 0,
+    "duplicate_titles": 0,
+    "cross_type_same_name": 0,
+    "body_verify_vs_fm": 0,
+    "local_file_broken": 0,
+    "body_type_residue": 0,
+    "h1_in_body": 0,
+    "english_headings": 0,
+    "placeholder_content": 0,
+    "fm_body_verify_conflict": 0,
+    "total_files": 199,
+    "total_findings": 0
+  }
+}
+
+== audit_relation_consistency ==
+audit_relation_consistency.py
+  broken target: 0
+  invalid relation_type: 0
+  missing inverse: 0
+  weak evidence: 0
+  unbaselined generic evidence-backed: 0
+  isolated units (0 relations): 26
+  isolated preview rows: 26
+  over-connected (>50): 0

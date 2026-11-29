@@ -1,0 +1,46 @@
+{
+  "work_package": "2026-11-29-margolin-fullbook-pilot",
+  "status": "processing",
+  "chapters": {
+    "ch01": {
+      "doc_id": "2015-margolin-world-history-design-ch01",
+      "status": "completed",
+      "candidates": 174,
+      "candidate_types": {
+        "unit": 85,
+        "claim": 12,
+        "relation": 77
+      },
+      "units": 85
+    },
+    "ch06": {
+      "doc_id": "2015-margolin-world-history-design-ch06",
+      "status": "completed",
+      "candidates": 489,
+      "candidate_types": {
+        "unit": 250,
+        "claim": 39,
+        "relation": 200
+      },
+      "units": 250
+    },
+    "ch20": {
+      "doc_id": "2017-margolin-world-history-design-ch20",
+      "status": "completed",
+      "candidates": 359,
+      "candidate_types": {
+        "unit": 187,
+        "claim": 26,
+        "relation": 146
+      },
+      "units": 187
+    }
+  },
+  "knowledge_base": {
+    "units": 636,
+    "claims": 91,
+    "relations": 1543
+  },
+  "hierarchy": "deferred",
+  "updated_at": "2026-11-29T00:00:00+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "doc_id": "2017-margolin-world-history-design-ch33",
+  "source_file": "02-sources/2017-margolin-world-history-design-ch33/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-margolin-world-history-design-ch33/original.md",
+      "sha256": "sha256:e3967bb3104fb5ee3aeff7b7a0695a0206a848d6d37ab94f623a81af58f78de9",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:9ce79507bb6d3af27049e89ea6c9774b509e1ed6b7d268d01763142a7d917254",
+  "chapter": "第33章 非洲",
+  "pages": "773–818",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

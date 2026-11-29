@@ -1,0 +1,17 @@
+{
+  "doc_id": "2017-margolin-world-history-design-ch26",
+  "source_file": "02-sources/2017-margolin-world-history-design-ch26/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-margolin-world-history-design-ch26/original.md",
+      "sha256": "sha256:e438716a23e143474729727504c7beb721dfe9fc4b9d9120983edc8dda22e758",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:783edf815242dafc7fb44a5600a998a9b095ff5afa8d0522361e29a9d91d4d16",
+  "chapter": "第26章 斯堪的纳维亚",
+  "pages": "313–344",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

@@ -1,0 +1,17 @@
+{
+  "doc_id": "2017-margolin-world-history-design-ch35",
+  "source_file": "02-sources/2017-margolin-world-history-design-ch35/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-margolin-world-history-design-ch35/original.md",
+      "sha256": "sha256:5924684a22d4c7944aa74c8397dcf53c0946cfdfe0324340706a15ca33f5b32d",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:8fc99bc9f2aeab033a5610c755df742adacc499ec17f581de54aedf81d4603d2",
+  "chapter": "第35章 亚洲：中国和暹罗",
+  "pages": "849–880",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

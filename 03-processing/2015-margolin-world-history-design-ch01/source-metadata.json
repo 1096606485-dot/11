@@ -1,0 +1,17 @@
+{
+  "doc_id": "2015-margolin-world-history-design-ch01",
+  "source_file": "02-sources/2015-margolin-world-history-design-ch01/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-history-design-ch01/original.md",
+      "sha256": "sha256:f4bd3957728e25e5283d8c8a1c43deec171c21e89a80fdb233acc40ee1424ad4",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:fa55cbca97b0c074afecea0bf9dc4f70aeff95c25b44912fb5dc96a84b567540",
+  "chapter": "第1章 史前时代",
+  "pages": "031–040",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

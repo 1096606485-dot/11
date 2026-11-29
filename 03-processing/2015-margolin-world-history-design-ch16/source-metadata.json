@@ -1,0 +1,17 @@
+{
+  "doc_id": "2015-margolin-world-history-design-ch16",
+  "source_file": "02-sources/2015-margolin-world-history-design-ch16/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-history-design-ch16/original.md",
+      "sha256": "sha256:ce13a494aadb501c4bcc9130c81f3b46a58085765f52e6cca1548ca4fae081bb",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:60aafeef0395b7c412a7f45057318ff599bda8e82d1604662dd33ff565e79c4e",
+  "chapter": "第16章 亚非地区及前工业化国家",
+  "pages": "501–526",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

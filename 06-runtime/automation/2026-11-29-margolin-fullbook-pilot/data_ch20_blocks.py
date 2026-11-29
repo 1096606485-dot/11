@@ -1,0 +1,32 @@
+# -*- coding: utf-8 -*-
+"""Chapter 20 source blocks (contiguous 1–429)."""
+
+BLOCKS = [
+    dict(id="b001", start=1, end=4, type="title", summary="章题：第20章 苏联（1905—1928）；首行题图。", no_reason="标题与题图。"),
+    dict(id="b002", start=5, end=12, type="body_argument", summary="1905 年革命、血腥周日与反沙皇讽刺期刊。", no_reason="背景叙述。"),
+    dict(id="b003", start=13, end=20, type="body_argument", summary="讽刺期刊的漫画家、艺术世界团体与政治风险。", no_reason="背景叙述。"),
+    dict(id="b004", start=21, end=34, type="body_argument", summary="1917 年二月/十月革命、内战、列宁与布尔什维克政权。", no_reason="背景叙述。"),
+    dict(id="b005", start=35, end=50, type="body_argument", summary="宣传海报、罗斯塔之窗、马雅科夫斯基与宣传列车/船只。", no_reason="背景叙述。"),
+    dict(id="b006", start=51, end=64, type="body_argument", summary="罗斯塔之窗第132号、宣传列车、红星号与流动电影院。", no_reason="背景叙述。"),
+    dict(id="b007", start=65, end=79, type="body_argument", summary="宣传瓷器、鼓动宣传（agitprop）与政治教育机构。", no_reason="背景叙述。"),
+    dict(id="b008", start=80, end=90, type="body_argument", summary="维特伯斯克艺术学院、马列维奇、至上主义与《黑方块》。", no_reason="背景叙述。"),
+    dict(id="b009", start=91, end=96, type="body_argument", summary="利西茨基的 Proun、《红色的楔子打击白色》与《两个正方形的故事》。", no_reason="背景叙述。"),
+    dict(id="b010", start=97, end=110, type="body_argument", summary="人民教育委员会艺术部、生产艺术争论与艺术文化学院（INKhUK）。", no_reason="背景叙述。"),
+    dict(id="b011", start=111, end=126, type="body_argument", summary="构成主义第一小组、塔特林《第三国际纪念塔》与建筑/纪念碑小组。", no_reason="背景叙述。"),
+    dict(id="b012", start=127, end=136, type="body_argument", summary="新经济政策（NEP）、耐普曼、GOELRO 与格拉奇/托拉斯。", no_reason="背景叙述。"),
+    dict(id="b013", start=137, end=150, type="body_argument", summary="莫斯科高等艺术暨技术学院（Vkhutemas）的建立、课程与校长。", no_reason="背景叙述。"),
+    dict(id="b014", start=151, end=166, type="body_argument", summary="Vkhutemas 金工/木工系、罗德琴科工人俱乐部与首批设计学位。", no_reason="背景叙述。"),
+    dict(id="b015", start=167, end=182, type="body_argument", summary="斯捷潘诺娃/波波娃的纺织与服装设计；家具业与建筑师。", no_reason="背景叙述。"),
+    dict(id="b016", start=183, end=190, type="body_argument", summary="罗蒙诺索夫瓷器厂、苏丁/查什尼克与至上主义茶具；伊娃·斯特里克。", no_reason="背景叙述。"),
+    dict(id="b017", start=191, end=200, type="body_argument", summary="维尔托夫、电影真理、电影之眼与梅耶赫德的生物力学。", no_reason="背景叙述。"),
+    dict(id="b018", start=201, end=215, type="body_argument", summary="波波娃/斯捷潘诺娃舞台设计、泰罗夫剧院与 1923/1927 展览设计。", no_reason="背景叙述。"),
+    dict(id="b019", start=216, end=227, type="body_argument", summary="西科斯基、图波列夫、ANT 系列、AMO 卡车与破冰船。", no_reason="背景叙述。"),
+    dict(id="b020", start=228, end=245, type="body_argument", summary="新经济政策广告、马雅科夫斯基/罗德琴科广告代理与莫塞普罗姆。", no_reason="背景叙述。"),
+    dict(id="b021", start=246, end=267, type="body_argument", summary="糖果包装、戈斯达特海报、电影机构与斯坦伯格兄弟电影海报。", no_reason="背景叙述。"),
+    dict(id="b022", start=268, end=290, type="body_argument", summary="戈斯达特出版社、罗德琴科《左派艺术》《电影》封面与蒙太奇照片。", no_reason="背景叙述。"),
+    dict(id="b023", start=291, end=321, type="ocr_facsimile", summary="《关于它》封面/蒙太奇影印页与儿童书籍设计。", no_reason="影印页与书籍设计段落，仅保留书目/作品信息。", status="merged", notes="L291–L302 为《关于它》封面/蒙太奇影印；L303–L321 中文正文。"),
+    dict(id="b024", start=322, end=340, type="bibliography", summary="参考文献综述（苏联通史、先锋派、构成主义）。", no_reason="参考文献为引用材料。"),
+    dict(id="b025", start=341, end=360, type="bibliography", summary="参考文献综述续（平面设计、海报、犹太书籍）。", no_reason="参考文献为引用材料。"),
+    dict(id="b026", start=361, end=390, type="bibliography", summary="著作书目。", no_reason="参考文献为引用材料。"),
+    dict(id="b027", start=391, end=429, type="bibliography", summary="著作章节、论文与网络资料。", no_reason="参考文献为引用材料。"),
+]

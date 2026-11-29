@@ -1,0 +1,17 @@
+{
+  "doc_id": "2017-margolin-world-history-design-ch23",
+  "source_file": "02-sources/2017-margolin-world-history-design-ch23/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-margolin-world-history-design-ch23/original.md",
+      "sha256": "sha256:22f411ed20b604e35cfb0c107d17a7e150ce2eb33708f4e7b6d9102c5a228207",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:b1bf1387cb320ffffaea9daacc04ede7d325bfe6c9fcc653b08d91b20498f391",
+  "chapter": "第23章 英国",
+  "pages": "131–170",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

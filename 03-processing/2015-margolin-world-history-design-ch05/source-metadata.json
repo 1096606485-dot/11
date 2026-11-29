@@ -1,0 +1,17 @@
+{
+  "doc_id": "2015-margolin-world-history-design-ch05",
+  "source_file": "02-sources/2015-margolin-world-history-design-ch05/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-history-design-ch05/original.md",
+      "sha256": "sha256:cef280c0b0a3c052e5acf2f1ec59b305e13cdb0568b211cc42c8c31242e43b0d",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:70d43308e5f208543bab36059fe6986c97053eacc3d618d9968034aa236c6434",
+  "chapter": "第5章 亚洲、非洲和美洲",
+  "pages": "095–114",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

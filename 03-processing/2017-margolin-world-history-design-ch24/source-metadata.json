@@ -1,0 +1,17 @@
+{
+  "doc_id": "2017-margolin-world-history-design-ch24",
+  "source_file": "02-sources/2017-margolin-world-history-design-ch24/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-margolin-world-history-design-ch24/original.md",
+      "sha256": "sha256:c0099b4396164d8651dad67144fab65cdc723d9429a4d9f3cbf93482fecc79b2",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:6c3be4e93f908648eb6b9ac068de302319594a6f01cf0fb8bc66cd784c88ef88",
+  "chapter": "第24章 西欧与南欧",
+  "pages": "171–242",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

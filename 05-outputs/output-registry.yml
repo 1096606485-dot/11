@@ -1,0 +1,20 @@
+# 新项目输出登记；仅登记本次章索引，既有输出保持原状。
+records:
+  - output_id: chapter-index
+    output_type: navigation_index
+    used_units: []
+    used_claims: []
+    used_relations: []
+    source_refs:
+      - 02-sources/2015-margolin-world-history-design-ch01/original.md
+      - 02-sources/2015-margolin-world-history-design-ch06/original.md
+      - 02-sources/2015-margolin-world-history-design-ch07/original.md
+      - 02-sources/2017-margolin-world-history-design-ch20/original.md
+    uncertain_points:
+      - hierarchy deferred; chapter tags only
+      - remaining chapters added incrementally
+    candidate_refs: []
+    file_back_status: reviewed_no_candidates
+    artifact_patterns:
+      - 05-outputs/index/chapter-index.md
+      - 05-outputs/index/chapters/*.md

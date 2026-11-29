@@ -1,0 +1,17 @@
+{
+  "doc_id": "2017-margolin-world-history-design-ch20",
+  "source_file": "02-sources/2017-margolin-world-history-design-ch20/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-margolin-world-history-design-ch20/original.md",
+      "sha256": "sha256:f2de84aeecc497cb649da29086a4c6a0f5dd3671a7c80fec516de2187157d608",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:6dfca9ae9500013666b4abfb256585fde6e76a43d375dad321874f336075cdbe",
+  "chapter": "第20章 苏联",
+  "pages": "019–052",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

@@ -1,0 +1,17 @@
+{
+  "doc_id": "2015-margolin-world-history-design-ch10",
+  "source_file": "02-sources/2015-margolin-world-history-design-ch10/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-history-design-ch10/original.md",
+      "sha256": "sha256:9641d10e0c867aaeb9b1f2acd4ae03f6848ed329e480bb9758d77b20e8c4dc37",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:86f7c9cb2fdd53235c334093c4b4d6619a7b34d6b3e9d851f816d95be5a96b8d",
+  "chapter": "第10章 手工艺理想与艺术运动：英国及其他地区",
+  "pages": "来源未载",
+  "registered_at": "2026-11-29",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}
