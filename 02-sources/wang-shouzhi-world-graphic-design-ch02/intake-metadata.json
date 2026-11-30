@@ -1,0 +1,20 @@
+{
+  "doc_id": "wang-shouzhi-world-graphic-design-ch02",
+  "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch02/original.md",
+  "original_path": [
+    "D:\\刘道静c盘\\COPYS\\世界平面设计史\\世界平面设计史_分卷\\第02章_工业时代的平面设计.md"
+  ],
+  "source_sha256": "sha256:0e133c971cb80c3bbd78841d1cf26704a8f46aa0a450503c2b436098251474fa",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "language": "zh",
+  "volume": "1",
+  "chapter": "第2章 工业时代的平面设计",
+  "pages": "未载",
+  "registered_at": "2026-11-30",
+  "image_refs": 50,
+  "images_copied": 50,
+  "images_missing": [],
+  "line_count": 535,
+  "link_normalization": "../images/世界平面设计史/ -> images/世界平面设计史/ (same-file copy of OCR text; only image link prefix rewritten)",
+  "asset_note": "Text is fingerprinted; referenced JPGs are copied as supporting assets and are not part of the text fingerprint."
+}

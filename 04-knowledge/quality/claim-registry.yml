@@ -1,5 +1,5 @@
 # 世界设计史多章来源断言（ch01、ch07）；2026-11-29 摄入。
-# total: 538
+# total: 609
 - claim_id: claim-cromberger-first-press-mexico
   statement_zh: 1538年，塞维利亚印刷商胡安·克伦伯格在墨西哥城建立新大陆第一家印刷企业；1540年印出第一部书《成人手艺指南》。
   statement_en: In 1538 Juan Cromberger established the first printing enterprise in Mexico City and the New World; the first book, Manual de Adultos, appeared in 1540.
@@ -11771,3 +11771,1505 @@
   created: '2026-11-29'
   updated: '2026-11-29'
   discussion_notes: 单一 OCR 来源（2017-margolin-world-history-design-ch27）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-industrial-energy-shift-printing
+  statement_zh: 工业革命以能源革新为中心，蒸汽机取代畜力与水力，成为19世纪印刷机械化和大规模生产的动力前提。
+  statement_en: 'The Industrial Revolution centered on an energy shift: the steam engine replaced animal and water power and became the motive precondition for nineteenth-century printing mechanization
+    and mass production.'
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L5–L12
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/rotary-printing-press.md
+  - 04-knowledge/units/works/four-cylinder-press.md
+  - 04-knowledge/units/publications/the-annual-register.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-middle-class-print-demand
+  statement_zh: 中产阶级的阅读需求与商业广告需求共同扩大了印刷出版物市场，使平面设计从书籍排版扩展为独立的商业行业。
+  statement_en: The reading needs of the middle class and the demand for commercial advertising together expanded the market for printed matter, turning graphic design from book typography into an independent
+    commercial profession.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L13–L23
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/kodak-camera.md
+  - 04-knowledge/units/publications/the-times.md
+  - 04-knowledge/units/publications/new-york-tribune.md
+  - 04-knowledge/units/publications/the-pencil-of-nature.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-typeface-commercialization-explosion
+  statement_zh: 19世纪字母从单纯阅读工具转为具有商业象征性的宣传形式，铸字公司因此成为字体创新中心，形成新字体大量涌现的“字体大爆炸”。
+  statement_en: In the nineteenth century letters shifted from mere reading tools into commercially symbolic promotional forms, making type foundries centers of typographic innovation and producing an explosion
+    of new typefaces.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L27–L35
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/caslon-old-style.md
+  - 04-knowledge/units/works/two-lines-english-egyptian.md
+  - 04-knowledge/units/terms/tuscan-style.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-three-type-breakthroughs
+  statement_zh: 19世纪上半叶字体设计有三大突破：在卡斯隆旧体基础上创制简明典雅的新字体、埃及体/古典体、以及无饰线体；肥胖体与爱奥尼亚体是埃及体系统的中间形态。
+  statement_en: 'Early nineteenth-century type design saw three breakthroughs: a new elegant series derived from Caslon Old Style, the Egyptian or antique face, and the sans-serif; fat faces and Ionic were
+    intermediate forms within the Egyptian system.'
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L70–L164
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/caslon-old-style.md
+  - 04-knowledge/units/works/twelve-line-pica.md
+  - 04-knowledge/units/works/two-lines-english-egyptian.md
+  - 04-knowledge/units/terms/ionic-typeface.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-wood-type-solved-large-letter-cost
+  statement_zh: 大号金属字模昂贵笨重，威尔斯1827年的木刻活字试验与莱文沃斯1834年的机械刻字方法解决了商业海报用大字的成本与精度难题。
+  statement_en: Large metal type was expensive and heavy; Darius Wells's 1827 wood-type experiments and Leavenworth's 1834 mechanical cutting method solved the cost and precision problems of large letters
+    for commercial posters.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L194–L202
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/william-leavenworth.md
+  - 04-knowledge/units/works/an-afficheur-at-work.md
+  - 04-knowledge/units/terms/pantograph.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-poster-design-pre-professional
+  statement_zh: 19世纪海报设计尚未职业化，多由印刷公司与客户协商完成；版面受技术条件限制，被纵横挤压成方正布局，形成早期版面设计的基本原则。
+  statement_en: Nineteenth-century poster design was not yet professionalized and was usually negotiated between printer and client; constrained by technology, the layout was compressed into a rectangular
+    grid, establishing a basic principle of early layout design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L218–L232
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/paul-gavarni.md
+  - 04-knowledge/units/works/an-afficheur-at-work.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-steam-press-speed-revolution
+  statement_zh: 从凯尼格蒸汽机、库珀与阿普加斯四滚筒机到霍伊与布洛克的转轮印刷机，印刷速度由每小时数百页提升到数万张，并实现双面与自动入纸。
+  statement_en: From Koenig's steam press and the Cowper–Applegath four-cylinder press to Hoe's and Bullock's rotary presses, printing speed rose from hundreds of sheets per hour to tens of thousands, with
+    double-sided printing and automatic feeding.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L252–L270
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/rotary-printing-press.md
+  - 04-knowledge/units/works/four-cylinder-press.md
+  - 04-knowledge/units/works/bullock-rotary-press.md
+  - 04-knowledge/units/publications/the-annual-register.md
+  - 04-knowledge/units/publications/the-times.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-papermaking-lowered-print-cost
+  statement_zh: 罗伯特、冈布尔与弗德利奈兄弟的连续造纸机降低了纸张价格，使蒸汽动力印刷品真正能够服务大众和社会。
+  statement_en: The continuous papermaking machines of Robert, Gamble, and the Fourdrinier brothers lowered paper prices, enabling steam-powered printed matter to genuinely serve the public and society.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L272–L274
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/henry-fourdrinier.md
+  - 04-knowledge/units/works/fourdrinier-machine.md
+  - 04-knowledge/units/publications/the-annual-register.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-linotype-mechanized-composition
+  statement_zh: 默根特勒1886年的莱诺行式排版机以键盘带动黄铜字型片并铸铅成行，突破了手工排版对出版速度的瓶颈。
+  statement_en: Mergenthaler's 1886 Linotype machine used a keyboard to assemble brass matrices and cast lead into whole lines, breaking the bottleneck that manual typesetting imposed on publishing speed.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L278–L286
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/linotype-machine.md
+  - 04-knowledge/units/publications/new-york-tribune.md
+  - 04-knowledge/units/procedures/linotype-composition.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-photography-chemical-image-birth
+  statement_zh: 尼埃普斯的阳光腐蚀、达盖尔的银版法与塔尔博特的负片—正片法，分别从感光化学与复制流程上把摄影推向实用，摄影由此诞生。
+  statement_en: Niepce's sun engraving, Daguerre's silver-plate process, and Talbot's negative-positive method each advanced photography toward practical use through photosensitive chemistry and reproduction,
+    bringing photography into being.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L319–L337
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/joseph-niepce.md
+  - 04-knowledge/units/persons/louis-daguerre.md
+  - 04-knowledge/units/persons/william-henry-fox-talbot.md
+  - 04-knowledge/units/procedures/sun-engraving.md
+  - 04-knowledge/units/procedures/daguerreotype.md
+  - 04-knowledge/units/procedures/calotype.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-photomechanical-reproduction-displaces-engravers
+  statement_zh: 莫斯的摄影制版、霍根半色调与艾夫斯的网格制版使照片进入印刷，逐渐取代手工木刻插图，并造成依附印刷厂的手工插图工人失业。
+  statement_en: Moss's photoengraving, Horgan's halftone, and Ives's crossline screen brought photographs into print, gradually displacing hand wood engraving and throwing print-shop illustrators out of
+    work.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L402–L432
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/john-calvin-moss.md
+  - 04-knowledge/units/persons/stephen-h-horgan.md
+  - 04-knowledge/units/publications/new-york-daily-graphic.md
+  - 04-knowledge/units/procedures/photoengraving.md
+  - 04-knowledge/units/procedures/gillotage.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-photography-new-art-medium
+  statement_zh: 希尔与亚当森、卡梅隆与纳达把摄影从技术试验提升为肖像与记录的艺术媒介，使摄影在19世纪下半叶获得独立的艺术地位。
+  statement_en: Hill and Adamson, Cameron, and Nadar raised photography from technical experiment to an artistic medium of portraiture and documentation, giving photography independent artistic standing
+    in the later nineteenth century.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L442–L457
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/david-octavius-hill.md
+  - 04-knowledge/units/persons/robert-adamson.md
+  - 04-knowledge/units/persons/julia-margaret-cameron.md
+  - 04-knowledge/units/persons/nadar.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch02-muybridge-motion-photography-cinema
+  statement_zh: 奥苏利文的西部地理摄影与迈布里奇的连续动作摄影拓展了摄影的记录能力；迈布里奇以多机连续拍摄马奔跑，为电影摄影奠定基础。
+  statement_en: O'Sullivan's western survey photography and Muybridge's motion studies expanded photography's documentary capacity; Muybridge's multi-camera sequences of a running horse laid the foundation
+    for cinematography.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch02
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch02/original.md
+    source_span: L485–L511
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第2章 工业时代的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/mathew-brady.md
+  - 04-knowledge/units/persons/timothy-osullivan.md
+  - 04-knowledge/units/persons/eadweard-muybridge.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch02）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-lithography-oil-water-principle
+  statement_zh: 石版印刷建立在油水不容的简单原理上：油性笔作画、淋水、上墨、压印，能获得极细腻的印刷效果。
+  statement_en: 'Lithography rests on the simple principle that oil and water do not mix: drawing with an oily crayon, wetting the stone, inking and pressing yields extremely fine printing.'
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L98–L100
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/godefroy-engelmann.md
+  - 04-knowledge/units/terms/chromolithography.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-boston-as-american-chromolithography-core
+  statement_zh: 美国彩色石印源起波士顿，夏普1840年印制美国第一张彩色石版肖像，波士顿因此成为美国彩色石印的核心。
+  statement_en: American chromolithography began in Boston, where William Sharp produced the first American chromolithographic portrait in 1840, making Boston the core of the trade.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L104–L106
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/william-sharp.md
+  - 04-knowledge/units/terms/boston-school-of-chromolithography.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-prang-christmas-card-foundation
+  statement_zh: 普朗1873年在英国、1874年在美国发行首张可邮寄圣诞卡，其公司成为美国最重要的贺卡印刷公司，他被称为“圣诞卡之父”。
+  statement_en: Prang issued the first mailable Christmas card in Britain in 1873 and in the United States in 1874; his firm became America's leading card printer and he was called the father of the Christmas
+    card.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L146–L147
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/louis-prang.md
+  - 04-knowledge/units/institutions/prang-and-company.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-chromolithography-decline-photography
+  statement_zh: 彩色石印在1890年达高峰后因大众口味改变与摄影制版兴起而衰退，1897年普朗公司转向摄影制版标志商业石印时代结束。
+  statement_en: After peaking around 1890, chromolithography declined as public taste changed and photomechanical reproduction rose; Prang's 1897 shift to photomechanical work marked the end of the commercial
+    lithography era.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L219–L231
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/louis-prang.md
+  - 04-knowledge/units/terms/chromolithography.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-france-lead-in-nineteenth-century-poster
+  statement_zh: 19世纪法国是海报设计与印刷最重要的国家，英国仍处初级阶段，美国则以路牌广告为主。
+  statement_en: In the nineteenth century France was the leading country for poster design and printing, while Britain remained at an early stage and America relied mainly on billboards.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L288–L289
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/jean-alexis-rouchon.md
+  - 04-knowledge/units/persons/emile-levy.md
+  - 04-knowledge/units/institutions/morris-pereet-fils.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-childrens-books-become-independent-genre
+  statement_zh: 维多利亚时期儿童读物从成人读物的改编转为专为儿童设计出版的独立门类，英国出版业在此达到西方最高水平。
+  statement_en: In the Victorian period children's literature shifted from adaptations of adult books to an independent category designed and published for children, and British publishing reached the highest
+    Western standard in this field.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L292–L322
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/randolph-caldecott.md
+  - 04-knowledge/units/works/railroad-alphabet.md
+  - 04-knowledge/units/terms/toy-books.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-crane-ukiyo-e-line-and-ornament
+  statement_zh: 克兰受日本浮世绘影响，强调线描与装饰性单线平涂，并把这种技法扩展到壁纸、毛毯与纺织品图案。
+  statement_en: Influenced by Japanese ukiyo-e, Crane emphasized line and decorative flat color, extending the technique to wallpaper, blankets and textile patterns.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L328–L329
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/railroad-alphabet.md
+  - 04-knowledge/units/terms/toy-books.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-harper-illustration-golden-age
+  statement_zh: 哈珀公司经帕森斯选用阿比、弗罗斯特、派尔、吉布森等插图家，形成强大创作团体，促成1890年代至1940年代的美国插图黄金时代。
+  statement_en: Through Parsons's recruitment of Abbey, Frost, Pyle and Gibson, Harper formed a powerful illustration group that helped bring about the American Golden Age of Illustration from the 1890s
+    to the 1940s.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L433–L442
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/charles-parsons.md
+  - 04-knowledge/units/persons/howard-pyle.md
+  - 04-knowledge/units/publications/harper-illuminated-bible.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-nast-tammany-tiger-cartoon
+  statement_zh: 纳斯特把坦慕尼协会画成吞噬自由女神的老虎，1871年11月《哈珀周刊》刊出后震动纽约，使特威德首次在选举中落败。
+  statement_en: Nast depicted Tammany Hall as a tiger devouring Liberty; published in Harper's Weekly in November 1871, the cartoon shocked New York and caused Tweed's first election defeat.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L427–L429
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/william-tweed.md
+  - 04-knowledge/units/institutions/tammany-hall.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-display-type-as-victorian-ornament
+  statement_zh: 展示字体是维多利亚繁琐装饰风格在字体设计上的直接表现，铸字新技术与印刷创新推动了字体的多元化。
+  statement_en: Display type was the direct typographic expression of Victorian ornamental excess, while new foundry and printing technologies promoted typographic diversification.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L564–L566
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/hermann-ihlenburg.md
+  - 04-knowledge/units/terms/display-type.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-ad-agency-modern-functions-by-1880
+  statement_zh: 从1841年帕尔默的广告事务所到1875年艾耶的发行量合同与全套服务，美国广告代理在1880年前后已具备现代广告公司的基本职能。
+  statement_en: From Palmer's 1841 advertising office to Ayer's 1875 circulation contracts and full service, American advertising agencies had acquired the basic functions of modern agencies by around 1880.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L492
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/volney-palmer.md
+  - 04-knowledge/units/persons/francis-wayland-ayer.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-victorian-design-contradiction-and-ornament
+  statement_zh: 维多利亚设计一方面表现出复杂的矛盾与折中，另一方面因物质丰裕而走向矫饰、繁琐的装饰化，这两面共同定义了该时期风格。
+  statement_en: Victorian design displayed both complex contradiction and compromise and, driven by material abundance, an ornate and over-decorated tendency; together these defined the period style.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L25–L27
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/gingerbread-woodwork.md
+  - 04-knowledge/units/terms/victorian-era.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch03-dime-library-format-innovation
+  statement_zh: 1877年《一角钱图书馆》以20.3×30.5厘米的特殊版式、整版插图与封面大字标题，从尺寸、比例、篇幅、字体、插图各方面改革大众期刊设计。
+  statement_en: In 1877 The Dime Library used a distinctive 20.3 x 30.5 cm format, full-page illustrations and large cover headlines, reforming popular periodical design in size, proportion, length, type
+    and illustration.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch03
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch03/original.md
+    source_span: L516
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第3章 维多利亚时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/publications/the-dime-library.md
+  - 04-knowledge/units/terms/persuasive-selling.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch03）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-arts-and-crafts-anti-industrial
+  statement_zh: 工艺美术运动试图以复兴中世纪手工艺和借鉴自然、日本装饰来扭转工业化导致的设计颓败，但方式上是复旧运动，因而既退步又无法成为现代设计的开拓性起点。
+  statement_en: The Arts and Crafts Movement tried to reverse the decline of design under industrialization by reviving medieval handicraft and drawing on nature and Japanese ornament, but its method was
+    revivalist, so it was both regressive and unable to become a pioneering foundation for modern design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L5–L7
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/arts-and-crafts-style.md
+  - 04-knowledge/units/terms/handicraft-revival.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-ruskin-theory-morris-practice
+  statement_zh: 拉斯金提供了工艺美术运动的理论：否认大艺术与小艺术之别、主张观察自然、设计为大众服务；莫里斯则通过红屋与设计事务所把这些主张付诸实践。
+  statement_en: Ruskin supplied the theory of the Arts and Crafts Movement—denying the split between greater and lesser arts, urging the study of nature and design for the people—while Morris put these
+    ideas into practice through the Red House and his design firm.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L67–L82
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/learn-from-nature.md
+  - 04-knowledge/units/terms/greater-and-lesser-arts.md
+  - 04-knowledge/units/terms/design-for-the-masses.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-red-house-total-design-prototype
+  statement_zh: 红屋从建筑结构到室内用品由莫里斯与韦伯统一设计，红砖既是材料也是装饰，这种整体设计为1860年前后英国工艺美术运动风格奠定了基础。
+  statement_en: The Red House was designed as a whole by Morris and Webb, from structure to interior fittings, with red brick serving as both material and ornament; this total design laid the foundation
+    for the British Arts and Crafts style around 1860.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L91–L97
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/sussex-chairs.md
+  - 04-knowledge/units/terms/arts-and-crafts-style.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-kelmscott-exclusivity-contradiction
+  statement_zh: 凯尔姆斯科特出版社书籍数量少、价格高昂，只有极少数权贵能接受，这与其设计大众化的主张相矛盾，也使莫里斯的复古路线无法创造新的平面设计时代。
+  statement_en: Kelmscott Press books were few and expensive, affordable only to a tiny elite, contradicting the claim of design for the masses and preventing Morris's revivalist route from opening a new
+    era of graphic design.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L306–L310
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/publications/the-story-of-the-glittering-plain.md
+  - 04-knowledge/units/publications/the-golden-legend.md
+  - 04-knowledge/units/publications/art-in-needlework.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-guilds-institutionalize-morris-model
+  statement_zh: 19世纪80年代成立的世纪行会、艺术工作者行会与手工艺行会都以莫里斯为榜样，把设计与制作一体化，使工艺美术从个人实践变成有组织的设计运动。
+  statement_en: The Century Guild, Art Workers Guild and Guild of Handicraft, all founded in the 1880s on Morris's model, integrated design with making and turned the Arts and Crafts from individual practice
+    into an organized design movement.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L144–L149
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/herbert-horne.md
+  - 04-knowledge/units/institutions/combined-arts-society.md
+  - 04-knowledge/units/publications/the-hobby-horse.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-century-guild-paves-art-nouveau
+  statement_zh: 世纪行会较早广泛采用弯曲流畅的植物纹样，其抽象曲线图案成为新艺术运动的动机来源，因此该行会为“新艺术”风格奠定了基础。
+  statement_en: The Century Guild was among the first to adopt flowing plant motifs on a broad scale; its abstract curvilinear patterns became a source of Art Nouveau motifs, so the guild laid a foundation
+    for the new style.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L182–L184
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/herbert-horne.md
+  - 04-knowledge/units/publications/the-hobby-horse.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-kelmscott-revives-incunabula
+  statement_zh: 凯尔姆斯科特出版社有意以15世纪“因库纳布拉”风格为蓝本，用金体、整版植物底纹与对称扉页重建早期印刷的典雅，这既是创新也是复古。
+  statement_en: Kelmscott Press deliberately modeled itself on fifteenth-century incunabula, using the Golden type, full-page plant grounds and symmetrical title pages to recreate the dignity of early printing—both
+    an innovation and a revival.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L261–L266
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/publications/the-golden-legend.md
+  - 04-knowledge/units/terms/incunabula.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-private-presses-shared-aims-divergent-styles
+  statement_zh: 私营出版运动各社共享以精心设计复兴印刷水平的宗旨，但多弗出版社重传达功能、阿辛顿出版社重哥特风格、伊拉格尼出版社则转向新艺术，显示同一运动内部的分化。
+  statement_en: The private presses shared the aim of reviving printing through careful design, yet Doves Press stressed communication, Ashendene Press Gothic style, and Eragny Press moved toward Art Nouveau,
+    revealing divergence within one movement.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L314–L335
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/eragny-press.md
+  - 04-knowledge/units/works/brook-type.md
+  - 04-knowledge/units/publications/the-psalm.md
+  - 04-knowledge/units/publications/the-song-of-songs.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-roycroft-mass-markets-elite-model
+  statement_zh: 罗克洛夫特公司是唯一把强调少量、精英化的英国工艺美术设计以大批量生产方式推广的团体，梅·莫里斯因此认为父亲的思想被粗暴模仿。
+  statement_en: Roycrofters was the only group to promote the small-scale, elite British Arts and Crafts design through mass production, which led May Morris to regard her father's ideas as crudely imitated.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L368
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/roycrofters.md
+  - 04-knowledge/units/places/east-aurora.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-us-arts-and-crafts-ornamental-not-anti-industrial
+  statement_zh: 美国没有英国那样的中世纪传统，美国人对工业化亦无敌意，因此美国的工艺美术运动只是形式上的模仿，其实质是为工业化设计锦上添花而非取代工业化。
+  statement_en: The United States lacked Britain's medieval past and harbored no hostility to industrialization, so its Arts and Crafts was a formal imitation that embellished industrial design rather than
+    replacing industry.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L447
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/roycrofters.md
+  - 04-knowledge/units/works/gamble-house.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-german-book-renaissance-parallels-britain
+  statement_zh: 德国“书籍设计的文艺复兴”在方式上与英国工艺美术运动高度相似，都以中世纪特别是哥特风格为借鉴、以反工业化为核心，科赫与纽兰体是其中的代表。
+  statement_en: The German “renaissance of book design” closely paralleled the British Arts and Crafts Movement, drawing on medieval and especially Gothic models and remaining anti-industrial; Koch and
+    Neuland are representative.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L411–L413
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/klingspor-type-foundry.md
+  - 04-knowledge/units/works/neuland.md
+  - 04-knowledge/units/terms/book-design-renaissance.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-dwiggins-names-graphic-design
+  statement_zh: 德威金斯1922年正式采用英语“平面设计”一词，为字体、版面、插图与印刷结合的特殊行业提供了准确名称与职业定位。
+  statement_en: In 1922 Dwiggins formally adopted the English term “graphic design,” giving an accurate name and professional identity to the field combining type, layout, illustration and printing.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L532–L534
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/metro-typeface.md
+  - 04-knowledge/units/terms/graphic-design.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch04-rogers-riverside-bridge
+  statement_zh: 罗杰斯与河边出版公司把英国工艺美术运动的书籍设计引入美国出版界，其森特体与牛津版《圣经》使古典雅致与现代清晰结合，成为英美设计之间的桥梁。
+  statement_en: Rogers and the Riverside Press brought British Arts and Crafts book design into American publishing; his Centaur type and Oxford Bible joined classical elegance with modern clarity, making
+    him a bridge between British and American design.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch04
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch04/original.md
+    source_span: L536–L540
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第4章 “工艺美术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/houghton-mifflin-company.md
+  - 04-knowledge/units/institutions/university-of-oxford.md
+  - 04-knowledge/units/works/centaur.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch04）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-writing-begins-with-images
+  statement_zh: 平面设计史始于文字的创造；史前岩画与符号先于文字，孕育了布局与编排意识。
+  statement_en: The history of graphic design begins with the invention of writing; prehistoric cave paintings and signs preceded writing and fostered a sense of layout and composition.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L5–L11
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/hammurabi.md
+  - 04-knowledge/units/places/nile-delta.md
+  - 04-knowledge/units/works/rosetta-stone.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-three-primal-writing-systems
+  statement_zh: 苏美尔楔形文字、埃及象形文字与中国汉字构成三大早期文字体系，均以单字为单位、结构复杂而难学。
+  statement_en: Sumerian cuneiform, Egyptian hieroglyphs and Chinese characters formed the three early writing systems, all built on individual signs that were complex and hard to master.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L193
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/hammurabi.md
+  - 04-knowledge/units/persons/xu-shen.md
+  - 04-knowledge/units/persons/cangjie.md
+  - 04-knowledge/units/terms/six-scripts.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-alphabet-democratizes-writing
+  statement_zh: 字母体系的发明大幅降低读写门槛，使文字能为多数人掌握，并催生西方独立的平面设计传统。
+  statement_en: The invention of the alphabet sharply lowered the barrier to literacy, made writing accessible to most people and gave rise to an independent Western graphic design tradition.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L211–L215
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/homer.md
+  - 04-knowledge/units/persons/virgil.md
+  - 04-knowledge/units/persons/spurius-carvilius-ruga.md
+  - 04-knowledge/units/terms/serif.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-roman-serif-system
+  statement_zh: 罗马建筑铭刻体把每个字母当作独立形式设计，形成笔画疏密与饰线的完整体系。
+  statement_en: Roman architectural inscriptions treated each letter as an independent form, producing a complete system of stroke spacing and serifs.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L251
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/works/arch-of-constantine.md
+  - 04-knowledge/units/works/trajan-column.md
+  - 04-knowledge/units/terms/serif.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-codex-transforms-layout
+  statement_zh: 羊皮纸册页取代纸草卷轴，使书页平放装订，根本改变书籍版面布局与插图安排。
+  statement_en: The parchment codex replaced the papyrus scroll; flat, bound pages fundamentally changed book layout and the placement of illustrations.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L300
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/works/vatican-virgil.md
+  - 04-knowledge/units/procedures/codex-binding.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-celtic-insular-achievement
+  statement_zh: 凯尔特抄本以繁复首字母、图案式插图和宽阔装饰边框形成英苏拉风格，是早期平面设计典范。
+  statement_en: Celtic manuscripts formed the Insular style through elaborate initial letters, patterned illustrations and broad ornamental borders, exemplifying early graphic design.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L329
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/saint-patrick.md
+  - 04-knowledge/units/places/dublin.md
+  - 04-knowledge/units/works/book-of-durrow.md
+  - 04-knowledge/units/terms/insular-style.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-carolingian-standardization
+  statement_zh: 查理曼以皇家标准文书统一字体、版面与装饰，是欧洲出版标准化的开端。
+  statement_en: Charlemagne's royal standard model unified script, layout and ornament, marking the beginning of standardised publishing in Europe.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L350
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/alcuin.md
+  - 04-knowledge/units/persons/pope-leo-iii.md
+  - 04-knowledge/units/places/aachen.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-spanish-pictorial-turn
+  statement_zh: 西班牙图画表现主义以插图解释经文，突破此前宗教抄本只重图案装饰的传统。
+  statement_en: Spanish pictorial expressionism used illustrations to explain scripture, breaking with earlier religious manuscripts that valued ornamental pattern above explanatory images.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L376
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/beatus-of-liebana.md
+  - 04-knowledge/units/places/burgos.md
+  - 04-knowledge/units/terms/spanish-pictorial-expressionism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-gothic-book-layout
+  statement_zh: 哥特时期城市与大学兴起扩大书籍需求，特克斯体与每页插图形成清晰、简明的版面。
+  statement_en: The rise of cities and universities in the Gothic period expanded demand for books, while Textura and full-page illustrations produced clear, concise layouts.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L448–L452
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/works/douce-apocalypse.md
+  - 04-knowledge/units/works/ormesby-psalter.md
+  - 04-knowledge/units/terms/gothic-period.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-gutenberg-printing-system
+  statement_zh: 古腾堡以金属活字、油性油墨与压印机实现完整书籍印刷，奠定欧洲活字印刷基础。
+  statement_en: Gutenberg achieved complete book printing with metal type, oil-based ink and a press, laying the foundation of European movable-type printing.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L599–L601
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/publications/thirty-one-line-indulgence.md
+  - 04-knowledge/units/terms/oil-ink.md
+  - 04-knowledge/units/procedures/typesetting.md
+  - 04-knowledge/units/procedures/printing-ink-making.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-venice-print-capital
+  statement_zh: 印刷术传入威尼斯后迅速商业化，威尼斯成为15世纪欧洲印刷业中心。
+  statement_en: After printing reached Venice it was rapidly commercialised, and Venice became the centre of the European printing industry in the fifteenth century.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L651
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/johann-speyer.md
+  - 04-knowledge/units/persons/wendelin-speyer.md
+  - 04-knowledge/units/terms/typography.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-renaissance-typography
+  statement_zh: 文艺复兴科学书籍以木刻插图与活字版面拼合，使排版成为独立的设计领域。
+  statement_en: Renaissance scientific books combined woodcut illustrations with movable-type pages, making typography an independent field of design.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L676–L680
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/works/euclid-elements.md
+  - 04-knowledge/units/works/de-humani-corporis-fabrica.md
+  - 04-knowledge/units/terms/typography.md
+  - 04-knowledge/units/procedures/typesetting.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-aldine-pocket-revolution
+  statement_zh: 曼尼修斯1501年袖珍斜体《歌剧》开创口袋本，使书籍从奢侈品变为日常读物。
+  statement_en: Manutius's 1501 pocket-sized italic Opera pioneered the pocketbook and turned books from luxury objects into everyday reading.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L813
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/publications/opera-virgil-1501.md
+  - 04-knowledge/units/terms/pocketbook.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-french-golden-age
+  statement_zh: 16世纪法国版面设计被视为黄金时期，托利与加拉蒙奠定法文字体与版面典范。
+  statement_en: Sixteenth-century French typography is regarded as a golden age, with Tory and Garamond establishing models for French letters and layout.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L866–L871
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/jean-de-tournes.md
+  - 04-knowledge/units/publications/champfleury.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-didot-modern-type
+  statement_zh: 波多尼与迪铎家族把现代字体体系推向成熟，完成从古典罗马体到现代体的过渡。
+  statement_en: Bodoni and the Didot family brought the modern type system to maturity, completing the transition from classical Roman to modern faces.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L1110–L1112
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/francois-didot.md
+  - 04-knowledge/units/persons/pierre-francois-didot.md
+  - 04-knowledge/units/persons/firmin-didot.md
+  - 04-knowledge/units/persons/jules-didot.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch01-chinese-movable-type-limits
+  statement_zh: 中国活字印刷因汉字数量庞大与书法审美而长期未普及，雕版印刷始终占据主导。
+  statement_en: Movable-type printing did not spread widely in China because of the huge number of characters and the aesthetic value of calligraphy; woodblock printing remained dominant.
+  claim_type: contested_claim
+  claim_scope: contested_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: L189–L191
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第1章 现代设计之前的平面设计状况。
+  supported_by:
+  - 04-knowledge/units/persons/marc-aurel-stein.md
+  - 04-knowledge/units/publications/bencao-gangmu.md
+  - 04-knowledge/units/publications/zhoubi-suanjing.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch01）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-art-nouveau-dates-and-scope
+  statement_zh: 新艺术运动约自1890年延续至1910年前后，波及欧美十来个国家与几乎所有设计门类，是一场国际性设计运动。
+  statement_en: Art Nouveau ran from about 1890 to around 1910, spread across roughly ten European and American countries, and touched nearly every field of design, making it an international movement.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L5–L9
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/historicism.md
+  - 04-knowledge/units/terms/symbolism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-art-nouveau-versus-arts-and-crafts
+  statement_zh: 新艺术与工艺美术运动同样反维多利亚、重手工艺并取自然动机，但新艺术拒斥历史风格，因而更具断裂性。
+  statement_en: Art Nouveau shared with the Arts and Crafts movement a rejection of Victorian taste, a return to craft, and natural motifs, yet it rejected historical styles outright and was therefore more
+    break-oriented.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L7–L9
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/japonisme.md
+  - 04-knowledge/units/terms/historicism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-national-names-of-the-movement
+  statement_zh: 同一运动在法国等地称“新艺术”，在德国称“青年风格”，在维也纳称“分离派”，在意大利称“自由风格”，在西班牙称“现代主义”。
+  statement_en: The same movement was called Art Nouveau in France and elsewhere, Jugendstil in Germany, Secessionist in Vienna, Stile Liberty in Italy, and Modernismo in Spain.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L32–L32
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/le-style-mucha.md
+  - 04-knowledge/units/terms/stile-liberty.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-bracquemond-introduces-hokusai-manga
+  statement_zh: 1865年布拉克蒙把陶器包装上的“北斋漫画”介绍给梅索尼埃、莫罗、马奈等法国画家，推动浮世绘进入印象派视野。
+  statement_en: In 1865 Bracquemond introduced Hokusai's manga, found on pottery packing, to Meissonier, Moreau, Manet and other French painters, bringing ukiyo-e into Impressionist circles.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L85–L85
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/japonisme.md
+  - 04-knowledge/units/persons/felix-bracquemond.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-ukiyo-e-as-direct-model
+  statement_zh: 浮世绘以单线平涂、套色木刻和强烈平面性为欧美新艺术提供了可直接借用的形式语汇，其影响比印象派所受更为直接。
+  statement_en: With its flat single-line colouring, colour woodblock printing and strong planarity, ukiyo-e supplied a directly usable formal vocabulary to European and American Art Nouveau, affecting
+    it more directly than Impressionism.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L55–L98
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/nishiki-e.md
+  - 04-knowledge/units/terms/japonisme.md
+  - 04-knowledge/units/persons/vincent-van-gogh.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-french-1881-poster-liberalisation
+  statement_zh: 1881年前后法国放宽海报张贴限制，直接引发海报设计高潮，使巴黎街头成为海报画廊并催生一批平面设计师。
+  statement_en: Around 1881 France relaxed restrictions on poster display, directly triggering a poster boom that turned Paris streets into a poster gallery and produced a generation of graphic designers.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L131–L131
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/le-chat-noir.md
+  - 04-knowledge/units/institutions/ecole-nationale-de-dessin.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-cheret-mass-poster-art
+  statement_zh: 谢雷特以彩色石版、三原色加黑线与真人尺寸女性形象，把商业海报提升为巴黎街头的大众艺术。
+  statement_en: Chelet used colour lithography, three primaries plus black line, and life-size female figures to elevate the commercial poster into a mass art form on Paris streets.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L139–L163
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/jean-antoine-watteau.md
+  - 04-knowledge/units/persons/j-m-w-turner.md
+  - 04-knowledge/units/persons/eugene-rimmel.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-mucha-gismonda-breakthrough
+  statement_zh: 穆夏在1894年圣诞夜仓促完成《吉斯蒙达》海报，以拜占庭镶嵌边框和单线平涂获得巴黎瞩目，并由此形成“穆夏风格”。
+  statement_en: Mucha hastily completed the Gismonda poster on Christmas Eve 1894, winning Parisian attention with Byzantine mosaic borders and flat colour, and from this emerged the 'Style Mucha'.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L266–L268
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/le-style-mucha.md
+  - 04-knowledge/units/works/gismonda-poster.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-british-art-nouveau-confined-to-graphic
+  statement_zh: 与欧洲大陆不同，英国新艺术基本局限于平面设计与书籍插图，比亚兹莱的黑白线描是其最高代表。
+  statement_en: Unlike continental Europe, British Art Nouveau was largely confined to graphic design and book illustration, with Beardsley's black-and-white line work as its highest expression.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L333–L337
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/publications/the-yellow-book.md
+  - 04-knowledge/units/works/le-morte-darthur-illustrations.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-jugendstil-name-origin
+  statement_zh: 德国把新艺术称为“青年风格”，名称出自1896年在慕尼黑出版的《青年》杂志。
+  statement_en: Germany called Art Nouveau Jugendstil, a name derived from the magazine Jugend published in Munich in 1896.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L402–L402
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/hans-christiansen.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-german-jugendstil-academic-character
+  statement_zh: 德国青年风格与学院和学术界关系更密切，因而比法英运动更具知识分子气息与书卷气。
+  statement_en: German Jugendstil was more closely tied to academe than its French and British counterparts, giving it a more intellectual and bookish character.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L420–L420
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/eckmannschrift.md
+  - 04-knowledge/units/persons/hans-christiansen.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-les-vingt-to-libre-esthetique
+  statement_zh: 比利时二十人小组由毛斯组织，1894年改名为自由美学社，成为比利时新艺术运动的中心。
+  statement_en: Belgium's Les Vingt, organised by Maus, was renamed La Libre Esthétique in 1894 and became the centre of Belgian Art Nouveau.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L491–L491
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/la-maison-japonaise.md
+  - 04-knowledge/units/persons/jules-destree.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-van-de-velde-function-first
+  statement_zh: 威尔德肯定机械并主张“功能第一”，其思想已超出新艺术的装饰立场，成为现代主义设计的重要源头。
+  statement_en: Van de Velde affirmed machinery and argued for 'function first', moving beyond Art Nouveau's decorative stance and becoming an important source of modernist design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L499–L512
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/weimar-school-of-arts-and-crafts.md
+  - 04-knowledge/units/persons/jules-destree.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-american-art-nouveau-imported
+  statement_zh: 美国新艺术由英法输入：格拉谢特为《哈珀周刊》设计封面，里德引入欧洲海报，布莱德利与埃塞尔·里德加以发展。
+  statement_en: 'American Art Nouveau was imported from Britain and France: Grasset designed Harper''s Weekly covers, Rhead brought European posters, and Bradley and Ethel Reed developed the style.'
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L528–L539
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/publications/the-chap-book.md
+  - 04-knowledge/units/persons/louis-rhead.md
+  - 04-knowledge/units/persons/ethel-reed.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-art-nouveau-superficial-decoration
+  statement_zh: 新艺术虽以自然装饰与东方元素引人注目，但其手法仍是装饰性与手工艺的，思想上较工艺美术运动退步。
+  statement_en: Though striking for its natural ornament and Oriental elements, Art Nouveau remained decorative and craft-based in method and was intellectually a step back from the Arts and Crafts movement.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L602–L604
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/le-style-mucha.md
+  - 04-knowledge/units/terms/feminine-art.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch05-art-nouveau-transitional-period
+  statement_zh: 新艺术处于手工业时代结束与工业化现代主义兴起之间，是传统设计与现代设计之间承上启下的过渡阶段。
+  statement_en: Art Nouveau stood between the end of the craft era and the rise of industrial modernism, functioning as a transitional stage between traditional and modern design.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L632–L632
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第5章 “新艺术”运动的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/historicism.md
+  - 04-knowledge/units/terms/stile-liberty.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。

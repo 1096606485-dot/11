@@ -30,6 +30,11 @@ def chapter_key(fm: dict) -> str | None:
         if match:
             return f"{match.group(1)}-ch{match.group(2)}"
     doc_id = str(fm.get("doc_id") or "")
+    # Only the year-prefixed Margolin doc-ids use the doc-id fallback. Other
+    # collections (e.g. 王受之《世界平面设计史》 wgd-chNN tags) must not be
+    # folded into vol1/vol2 chapter groups.
+    if not re.match(r"^\d{4}-", doc_id):
+        return None
     match = re.search(r"-ch(\d+)$", doc_id)
     if match:
         number = int(match.group(1))

@@ -1,0 +1,17 @@
+{
+  "doc_id": "wang-shouzhi-world-graphic-design-ch05",
+  "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch05/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/wang-shouzhi-world-graphic-design-ch05/original.md",
+      "sha256": "sha256:48cf3f0d73982cae4d82932e65f1f80e89250cde6fcc9ce0e8ff838a3d9671f7",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:a230fb448ab8feb433dc830c9af5f2c94e10f1c90ec74ad25a29ccf818856083",
+  "chapter": "第5章 “新艺术”运动的平面设计",
+  "pages": "未载",
+  "registered_at": "2026-11-30",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

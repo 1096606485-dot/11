@@ -300,3 +300,43 @@
 - SHA-256 (`text_crlf_to_lf_v1`): `sha256:f1af392233bf8cdc79558fa48d94793706bebeff0ec8ba802d9ed4221728afb3`
 - 图片: 引用 42 张，复制 42 张，缺失 0 张；仅文本参与指纹
 - 登记日期: 2026-11-29
+
+## wang-shouzhi-world-graphic-design-ch01
+
+- 来源文件: `02-sources/wang-shouzhi-world-graphic-design-ch01/original.md`（由 `世界平面设计史_分卷` 复制；第 1 章为两个分文件按序拼接；仅图片链接前缀归一）
+- 书目: 王受之《世界平面设计史》，北京：中国青年出版社，出版年未载；第1章 现代设计之前的平面设计状况
+- SHA-256 (`text_crlf_to_lf_v1`): `sha256:d692243d589777c831c41a85e4616db239fc955f642076712450710c4727b2a9`
+- 图片: 引用 155 张，复制 155 张，缺失 0 张；仅文本参与指纹
+- 登记日期: 2026-11-30
+
+## wang-shouzhi-world-graphic-design-ch02
+
+- 来源文件: `02-sources/wang-shouzhi-world-graphic-design-ch02/original.md`（由 `世界平面设计史_分卷` 复制；第 1 章为两个分文件按序拼接；仅图片链接前缀归一）
+- 书目: 王受之《世界平面设计史》，北京：中国青年出版社，出版年未载；第2章 工业时代的平面设计
+- SHA-256 (`text_crlf_to_lf_v1`): `sha256:0e133c971cb80c3bbd78841d1cf26704a8f46aa0a450503c2b436098251474fa`
+- 图片: 引用 50 张，复制 50 张，缺失 0 张；仅文本参与指纹
+- 登记日期: 2026-11-30
+
+## wang-shouzhi-world-graphic-design-ch03
+
+- 来源文件: `02-sources/wang-shouzhi-world-graphic-design-ch03/original.md`（由 `世界平面设计史_分卷` 复制；第 1 章为两个分文件按序拼接；仅图片链接前缀归一）
+- 书目: 王受之《世界平面设计史》，北京：中国青年出版社，出版年未载；第3章 维多利亚时期的平面设计
+- SHA-256 (`text_crlf_to_lf_v1`): `sha256:0ac6276146c313007eeed089ab2615467c361a79a98902d8a27c12ec902d012a`
+- 图片: 引用 80 张，复制 80 张，缺失 0 张；仅文本参与指纹
+- 登记日期: 2026-11-30
+
+## wang-shouzhi-world-graphic-design-ch04
+
+- 来源文件: `02-sources/wang-shouzhi-world-graphic-design-ch04/original.md`（由 `世界平面设计史_分卷` 复制；第 1 章为两个分文件按序拼接；仅图片链接前缀归一）
+- 书目: 王受之《世界平面设计史》，北京：中国青年出版社，出版年未载；第4章 “工艺美术”运动的平面设计
+- SHA-256 (`text_crlf_to_lf_v1`): `sha256:ef488924f39598af1c1c46244a7c4126df2768e00331c01ba85960be7dd37ba8`
+- 图片: 引用 49 张，复制 49 张，缺失 0 张；仅文本参与指纹
+- 登记日期: 2026-11-30
+
+## wang-shouzhi-world-graphic-design-ch05
+
+- 来源文件: `02-sources/wang-shouzhi-world-graphic-design-ch05/original.md`（由 `世界平面设计史_分卷` 复制；第 1 章为两个分文件按序拼接；仅图片链接前缀归一）
+- 书目: 王受之《世界平面设计史》，北京：中国青年出版社，出版年未载；第5章 “新艺术”运动的平面设计
+- SHA-256 (`text_crlf_to_lf_v1`): `sha256:48cf3f0d73982cae4d82932e65f1f80e89250cde6fcc9ce0e8ff838a3d9671f7`
+- 图片: 引用 79 张，复制 79 张，缺失 0 张；仅文本参与指纹
+- 登记日期: 2026-11-30

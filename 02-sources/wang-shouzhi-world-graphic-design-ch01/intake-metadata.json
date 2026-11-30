@@ -1,0 +1,21 @@
+{
+  "doc_id": "wang-shouzhi-world-graphic-design-ch01",
+  "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch01/original.md",
+  "original_path": [
+    "D:\\刘道静c盘\\COPYS\\世界平面设计史\\世界平面设计史_分卷\\第01章_01_现代设计之前的平面设计状况.md",
+    "D:\\刘道静c盘\\COPYS\\世界平面设计史\\世界平面设计史_分卷\\第01章_02_现代设计之前的平面设计状况.md"
+  ],
+  "source_sha256": "sha256:d692243d589777c831c41a85e4616db239fc955f642076712450710c4727b2a9",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "language": "zh",
+  "volume": "1",
+  "chapter": "第1章 现代设计之前的平面设计状况",
+  "pages": "未载",
+  "registered_at": "2026-11-30",
+  "image_refs": 155,
+  "images_copied": 155,
+  "images_missing": [],
+  "line_count": 1126,
+  "link_normalization": "../images/世界平面设计史/ -> images/世界平面设计史/ (same-file copy of OCR text; only image link prefix rewritten)",
+  "asset_note": "Text is fingerprinted; referenced JPGs are copied as supporting assets and are not part of the text fingerprint."
+}

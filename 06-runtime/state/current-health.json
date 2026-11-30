@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T16:02:31",
+  "timestamp": "2026-11-30T20:50:11",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 3401,
+    "total_units": 3839,
     "type_coverage": "8/8",
     "base_type_coverage": "8/8",
     "structure_node_coverage": "0/4",
@@ -28,25 +28,25 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 3401,
+    "total_units": 3839,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 3401,
+    "units_missing_any_assignment": 3839,
     "field_coverage": {
-      "primary_domain": "0/3401",
-      "primary_dimension": "0/3401",
-      "primary_theme": "0/3401",
-      "topic_memberships": "0/3401"
+      "primary_domain": "0/3839",
+      "primary_dimension": "0/3839",
+      "primary_theme": "0/3839",
+      "topic_memberships": "0/3839"
     }
   },
   "counts_by_type": {
-    "persons": 1275,
-    "institutions": 558,
-    "places": 204,
-    "works": 513,
-    "publications": 242,
-    "terms": 381,
-    "procedures": 74,
-    "events": 154
+    "persons": 1488,
+    "institutions": 597,
+    "places": 224,
+    "works": 571,
+    "publications": 287,
+    "terms": 427,
+    "procedures": 89,
+    "events": 156
   },
   "required_field_missing": {
     "title": [],
@@ -188,31 +188,31 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 3401,
+    "sources_with_evidence_ref": 3839,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 3401,
+    "evidence_ref_resolvable": 3839,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 538,
-    "claims_with_source": 538,
-    "claims_with_source_span": 538,
+    "total_claims": 609,
+    "claims_with_source": 609,
+    "claims_with_source_span": 609,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 538,
-    "claims_with_statement_en": 538
+    "claims_with_supported_by": 609,
+    "claims_with_statement_en": 609
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 7551,
-    "explicit_relations_with_evidence": 7551
+    "explicit_relations": 8479,
+    "explicit_relations_with_evidence": 8479
   },
   "source_hash": {
-    "total_sources": 37,
+    "total_sources": 42,
     "source_hash_missing": 0,
     "source_hash_drift": 0,
-    "declared_source_assets": 36,
-    "metadata_files": 37,
+    "declared_source_assets": 41,
+    "metadata_files": 42,
     "reopened_packages": [],
     "missing_sample": [],
     "drift_sample": []
@@ -228,7 +228,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 37,
+    "total_chapters": 42,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -238,7 +238,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 37,
+    "total_chapters": 42,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -247,11 +247,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 37,
+    "total_packages": 42,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 37,
+    "accepted_with_findings": 42,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -550,11 +550,51 @@
         "source_version": "sha256:a357708c19e7b4b32b8fcdf9c705098dcbc8618a8d324fbaf4482ff5feb6b860",
         "omission_count": 34,
         "acceptance_boundary": "正文、标题、图注、参考文献已读；图片已复制但未逐张视觉核验；不含外部核验、层级挂载与跨来源合并。"
+      },
+      {
+        "package": "03-processing/wang-shouzhi-world-graphic-design-ch01",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:68dc202ddd728a53b46f60aae21d0dab17a79f381ca3a90a2c66b7755726e2e3",
+        "omission_count": 155,
+        "acceptance_boundary": "正文、标题、图注、参考文献已读；图片已复制但未逐张视觉核验；不含外部核验、层级挂载与跨来源合并。"
+      },
+      {
+        "package": "03-processing/wang-shouzhi-world-graphic-design-ch02",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:fd0c2b6a1bf859914cbbf4e341d05053635210e7a39241de7f1603c2315c0957",
+        "omission_count": 50,
+        "acceptance_boundary": "正文、标题、图注、参考文献已读；图片已复制但未逐张视觉核验；不含外部核验、层级挂载与跨来源合并。"
+      },
+      {
+        "package": "03-processing/wang-shouzhi-world-graphic-design-ch03",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:4ac513df9f84558bb7547bfa3ac87685e26d5a166326e2a30ca3b7caf22f3ec4",
+        "omission_count": 80,
+        "acceptance_boundary": "正文、标题、图注、参考文献已读；图片已复制但未逐张视觉核验；不含外部核验、层级挂载与跨来源合并。"
+      },
+      {
+        "package": "03-processing/wang-shouzhi-world-graphic-design-ch04",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:06303c837044ba693ed81bf144b1c58bc8a031fb592bd6eb783cea620e60fdac",
+        "omission_count": 49,
+        "acceptance_boundary": "正文、标题、图注、参考文献已读；图片已复制但未逐张视觉核验；不含外部核验、层级挂载与跨来源合并。"
+      },
+      {
+        "package": "03-processing/wang-shouzhi-world-graphic-design-ch05",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:a230fb448ab8feb433dc830c9af5f2c94e10f1c90ec74ad25a29ccf818856083",
+        "omission_count": 79,
+        "acceptance_boundary": "正文、标题、图注、参考文献已读；图片已复制但未逐张视觉核验；不含外部核验、层级挂载与跨来源合并。"
       }
     ]
   },
   "rule_drift": {
-    "findings": 32,
+    "findings": 40,
     "details": [
       {
         "issue": "script_not_in_settings",
@@ -645,6 +685,30 @@
       },
       {
         "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/wgd/chapter-index.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/wgd/chapters/ch01.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/wgd/chapters/ch02.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/wgd/chapters/ch03.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/wgd/chapters/ch04.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/wgd/chapters/ch05.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
         "path": "05-outputs/knowledge-graph-2d-data.js"
       },
       {
@@ -694,6 +758,16 @@
       {
         "issue": "output_navigation_snapshot_input_missing",
         "file": "05-outputs/index/index.md"
+      },
+      {
+        "issue": "origin_fetch_not_main_only",
+        "refspecs": [
+          "+refs/heads/*:refs/remotes/origin/*"
+        ]
+      },
+      {
+        "issue": "origin_url_mismatch",
+        "url": "https://github.com/1096606485-dot/11.git"
       }
     ]
   },
@@ -706,53 +780,53 @@
   },
   "translation_health": {
     "persons": {
-      "total": 1275,
+      "total": 1488,
       "coverage": {
-        "name_original": "1275/1275",
-        "language_original": "1275/1275",
-        "name_zh": "1275/1275",
-        "translation_status": "1275/1275"
+        "name_original": "1488/1488",
+        "language_original": "1488/1488",
+        "name_zh": "1488/1488",
+        "translation_status": "1488/1488"
       }
     },
     "institutions": {
-      "total": 558,
+      "total": 597,
       "coverage": {
-        "name_original": "558/558",
-        "name_original_language": "558/558",
-        "name_zh": "558/558",
-        "translation_status": "558/558"
+        "name_original": "597/597",
+        "name_original_language": "597/597",
+        "name_zh": "597/597",
+        "translation_status": "597/597"
       }
     },
     "works": {
-      "total": 513,
+      "total": 571,
       "coverage": {
-        "title_original": "513/513",
-        "title_original_language": "513/513",
-        "title_zh": "513/513"
+        "title_original": "571/571",
+        "title_original_language": "571/571",
+        "title_zh": "571/571"
       }
     },
     "publications": {
-      "total": 242,
+      "total": 287,
       "coverage": {
-        "title_original": "242/242",
-        "title_original_language": "242/242",
-        "title_zh": "242/242"
+        "title_original": "287/287",
+        "title_original_language": "287/287",
+        "title_zh": "287/287"
       }
     },
     "terms": {
-      "total": 381,
+      "total": 427,
       "coverage": {
-        "term_original": "381/381",
-        "term_zh": "381/381",
-        "academic_translation_status": "381/381"
+        "term_original": "427/427",
+        "term_zh": "427/427",
+        "academic_translation_status": "427/427"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 2969,
-    "indexed": 2969,
-    "declared_total": 2969,
+    "expected": 3370,
+    "indexed": 3370,
+    "declared_total": 3370,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -760,14 +834,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 10110,
-    "explicit_relation_count": 7551,
-    "inferred_relation_count": 2559,
+    "relation_index_total": 11292,
+    "explicit_relation_count": 8479,
+    "inferred_relation_count": 2813,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
-    "weak_evidence_count": 6446,
+    "weak_evidence_count": 7238,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "47/67"
+    "relation_type_coverage": "49/67"
   },
   "output_file_back": {
     "total_outputs": 1,
@@ -777,11 +851,11 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 120,
-    "r1_provenance": 77,
+    "files": 145,
+    "r1_provenance": 95,
     "r2_validated": 0,
     "review_required": 0,
-    "ephemeral_residue": 43,
+    "ephemeral_residue": 50,
     "duplicate_capacity_signal": 0,
     "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
   },
@@ -821,21 +895,21 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 3401,
+    "total_units": 3839,
     "source_count_distribution": {
-      "single_source": 3401
+      "single_source": 3839
     },
     "confidence_distribution": {
-      "medium": 3401
+      "medium": 3839
     },
     "consensus_distribution": {
-      "tentative": 3401
+      "tentative": 3839
     },
     "evidence_status_distribution": {
-      "source_backed": 3401
+      "source_backed": 3839
     },
     "isolated_units": {
-      "count": 259,
+      "count": 276,
       "sample": [
         "events/1388-anti-pollution-act.md",
         "events/1472-portuguese-arrive-congo.md",
@@ -844,7 +918,6 @@
         "events/dawes-plan-1924.md",
         "events/select-committee-1835-1836.md",
         "institutions/air-france.md",
-        "institutions/ashendene-press.md",
         "institutions/bki.md",
         "institutions/buchergilde-gutenberg.md",
         "institutions/bucherkreis.md",
@@ -861,48 +934,49 @@
         "institutions/rezinotrest.md",
         "institutions/sintskulptarkh.md",
         "institutions/svomas.md",
-        "institutions/vkhutein.md"
+        "institutions/vkhutein.md",
+        "institutions/wmf.md"
       ]
     },
     "candidate_debt": {
-      "total": 6675,
+      "total": 7722,
       "by_origin_type": {
-        "source": 6675
+        "source": 7722
       },
       "by_candidate_type": {
-        "claim": 447,
-        "relation": 3421,
-        "unit": 2807
+        "claim": 518,
+        "relation": 3959,
+        "unit": 3245
       },
       "by_state": {
-        "approved": 6675
+        "approved": 7722
       }
     },
     "candidate_inventory": {
-      "total": 7914,
+      "total": 8961,
       "by_origin_type": {
-        "source": 7914
+        "source": 8961
       },
       "by_candidate_type": {
-        "claim": 538,
-        "relation": 3933,
-        "unit": 3443
+        "claim": 609,
+        "relation": 4471,
+        "unit": 3881
       },
       "by_state": {
         "applied": 1239,
-        "approved": 6675
+        "approved": 7722
       },
       "by_lifecycle_class": {
-        "active": 6675,
+        "active": 7722,
         "terminal": 1239
       }
     },
     "research_debt": {
-      "single_source_units": 3401,
-      "tentative_units": 3401,
+      "single_source_units": 3839,
+      "tentative_units": 3839,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 3401
+      "units_missing_hierarchy_assignment": 3839
     }
   },
   "content_quality": {
@@ -922,7 +996,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 3401,
+    "total_files": 3839,
     "total_findings": 0
   }
 }

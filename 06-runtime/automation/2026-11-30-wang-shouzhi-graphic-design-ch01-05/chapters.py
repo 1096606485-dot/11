@@ -1,0 +1,68 @@
+# -*- coding: utf-8 -*-
+"""《世界平面设计史》(王受之) 第 1–5 章来源登记规格。
+
+第 1 章在原 OCR 分卷中拆成两个文件，登记时按原顺序直接拼接为一个
+original.md；不做任何文本改写，只把图片相对路径从 ``../images/`` 归一
+为文档内的 ``images/``（见 register_sources.py）。
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+SOURCE_DIR = Path(r"D:\刘道静c盘\COPYS\世界平面设计史\世界平面设计史_分卷")
+IMAGE_ROOT = Path(r"D:\刘道静c盘\COPYS\世界平面设计史\images\世界平面设计史")
+
+# key: doc_id, parts, title, pages, tag, series
+CHAPTERS = {
+    "ch01": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch01",
+        parts=[
+            "第01章_01_现代设计之前的平面设计状况.md",
+            "第01章_02_现代设计之前的平面设计状况.md",
+        ],
+        title="第1章 现代设计之前的平面设计状况",
+        pages="未载",
+        tag="wgd-ch01",
+        series="world-graphic-design",
+    ),
+    "ch02": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch02",
+        parts=["第02章_工业时代的平面设计.md"],
+        title="第2章 工业时代的平面设计",
+        pages="未载",
+        tag="wgd-ch02",
+        series="world-graphic-design",
+    ),
+    "ch03": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch03",
+        parts=["第03章_维多利亚时期的平面设计.md"],
+        title="第3章 维多利亚时期的平面设计",
+        pages="未载",
+        tag="wgd-ch03",
+        series="world-graphic-design",
+    ),
+    "ch04": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch04",
+        parts=["第04章_“工艺美术”运动的平面设计.md"],
+        title="第4章 “工艺美术”运动的平面设计",
+        pages="未载",
+        tag="wgd-ch04",
+        series="world-graphic-design",
+    ),
+    "ch05": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch05",
+        parts=["第05章_“新艺术”运动的平面设计.md"],
+        title="第5章 “新艺术”运动的平面设计",
+        pages="未载",
+        tag="wgd-ch05",
+        series="world-graphic-design",
+    ),
+}
+
+
+def spec(key: str) -> dict:
+    item = dict(CHAPTERS[key])
+    item["key"] = key
+    item["source_paths"] = [SOURCE_DIR / name for name in item["parts"]]
+    return item

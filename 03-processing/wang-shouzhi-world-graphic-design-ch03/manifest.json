@@ -1,0 +1,55 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "wang-shouzhi-world-graphic-design-ch03",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/wang-shouzhi-world-graphic-design-ch03/original.md",
+      "sha256": "sha256:0ac6276146c313007eeed089ab2615467c361a79a98902d8a27c12ec902d012a",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:4ac513df9f84558bb7547bfa3ac87685e26d5a166326e2a30ca3b7caf22f3ec4",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/wang-shouzhi-world-graphic-design-ch03/original.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 184,
+    "source_blocks_reviewed": 184,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 624,
+    "scope_lines_reviewed": 624
+  },
+  "candidate_counts": {
+    "unit": 87,
+    "claim": 13,
+    "relation": 117,
+    "total": 217,
+    "by_state": {
+      "approved": 217
+    }
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-11-30T00:00:00+08:00",
+    "source_version": "sha256:4ac513df9f84558bb7547bfa3ac87685e26d5a166326e2a30ca3b7caf22f3ec4",
+    "omission_count": 80,
+    "acceptance_boundary": "正文、标题、图注、参考文献已读；图片已复制但未逐张视觉核验；不含外部核验、层级挂载与跨来源合并。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:377bf126abccdedd1ce2af61898101422b6ec452bdfc5598f32af55e8204e34b",
+    "semantic-units.jsonl": "sha256:f534cb7de10e85b0090f06bb2ca53ab7cb5a6af9947dac8914ffc05d05814677",
+    "candidate-ledger.jsonl": "sha256:f0f39725cc128414a166ddd2aaa0869f0cfd6dfe06042e7a0ffc2c73c1f6e751",
+    "summary.md": "sha256:99c7a891cf300f1e0255d6cc15fbf7e7ee835495f1fb3044cbd727213b4f82f9"
+  }
+}

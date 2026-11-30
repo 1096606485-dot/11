@@ -5,9 +5,9 @@
 
 ## Snapshot
 
-- Batch directories: `2`
-- Files: `120`
-- Size: `6771923` bytes
+- Batch directories: `3`
+- Files: `145`
+- Size: `7915500` bytes
 
 ## Retention Signals
 
@@ -15,11 +15,11 @@
 - Exact duplicate groups: `0`
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
-- Ephemeral residue: `43`
-- R1 provenance: `77` files
+- Ephemeral residue: `50`
+- R1 provenance: `95` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
-- R3 ephemeral residue: `43` files
+- R3 ephemeral residue: `50` files
 - These are capacity signals only; they do not authorize deletion or historical rewrite.
 - [Runtime artifact retention policy](../../.agents/skills/00-coordination/system-upgrade/references/runtime-artifact-retention.md)
 
@@ -32,7 +32,7 @@
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 0 | - |
-| `other` | 2 | [summary](2026-11-29-margolin-fullbook-pilot/summary.md) |
+| `other` | 3 | [summary](2026-11-29-margolin-fullbook-pilot/summary.md) |
 
 ## Recent Batches (15)
 

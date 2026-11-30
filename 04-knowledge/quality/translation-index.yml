@@ -1,5 +1,5 @@
-generated: '2026-11-29'
-total: 2969
+generated: '2026-11-30'
+total: 3370
 index:
 - slug: persons/a-m-cassandre
   type: persons
@@ -31,6 +31,12 @@ index:
   title: 亚伯·古铁雷斯（Abel Gutiérrez）
   name_original: Abel Gutiérrez
   language_original: es
+- slug: persons/abel-niepce-de-saint-victor
+  type: persons
+  name_en: Abel Niepce de Saint Victor
+  title: 亚伯·尼埃普斯·圣·维克托（Abel Niepce de Saint Victor）
+  name_original: Abel Niepce de Saint Victor
+  language_original: fr
 - slug: persons/abraham-darby
   type: persons
   name_en: Abraham Darby
@@ -43,6 +49,12 @@ index:
   title: 亚伯拉罕·嘉顿（Abraham Garton）
   name_original: Abraham Garton
   language_original: he
+- slug: persons/abraham-lincoln
+  type: persons
+  name_en: Abraham Lincoln
+  title: 亚伯拉罕·林肯（Abraham Lincoln）
+  name_original: Abraham Lincoln
+  language_original: en
 - slug: persons/abram-games
   type: persons
   name_en: Abram Games
@@ -199,6 +211,12 @@ index:
   title: 阿尔布雷特·丢勒（Albrecht Dürer）
   name_original: Albrecht Dürer
   language_original: de
+- slug: persons/alcuin
+  type: persons
+  name_en: Alcuin
+  title: 阿尔昆（Alcuin）
+  name_original: Alcuin of York
+  language_original: la
 - slug: persons/aldo-manutius
   type: persons
   name_en: Aldus Manutius
@@ -229,6 +247,12 @@ index:
   title: 亚历山大·泽尔（Alexander Ezer）
   name_original: Alexander Ezer
   language_original: he
+- slug: persons/alexander-gardner
+  type: persons
+  name_en: Alexander Gardner
+  title: 亚历山大·加德纳（Alexander Gardner）
+  name_original: Alexander Gardner
+  language_original: en
 - slug: persons/alexander-graham-bell
   type: persons
   name_en: Alexander Graham Bell
@@ -343,6 +367,18 @@ index:
   title: 阿尔弗雷德·查特顿（Alfred Chatterton, 1866–1958）
   name_original: Alfred Chatterton
   language_original: en
+- slug: persons/alfred-de-musset
+  type: persons
+  name_en: Alfred de Musset
+  title: 阿尔弗雷德·德·缪塞（Alfred de Musset）
+  name_original: Alfred de Musset
+  language_original: fr
+- slug: persons/alfred-knopf
+  type: persons
+  name_en: Alfred A. Knopf
+  title: 阿尔弗雷德·克诺夫（Alfred A. Knopf）
+  name_original: Alfred A. Knopf
+  language_original: en
 - slug: persons/alfred-krupp
   type: persons
   name_en: Alfred Krupp
@@ -366,6 +402,12 @@ index:
   name_en: Alfred Stieglitz
   title: 阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz）
   name_original: Alfred Stieglitz
+  language_original: en
+- slug: persons/alfred-tennyson
+  type: persons
+  name_en: Alfred Tennyson
+  title: 阿尔弗雷德·丁尼生（Alfred Tennyson）
+  name_original: Alfred Tennyson
   language_original: en
 - slug: persons/alfredo-mario-ferreiro
   type: persons
@@ -403,6 +445,12 @@ index:
   title: 阿尔瓦·阿尔托（Alvar Aalto）
   name_original: Alvar Aalto
   language_original: fi
+- slug: persons/alvise-brothers
+  type: persons
+  name_en: Alvise Brothers
+  title: 阿尔维斯兄弟（Alvise Brothers）
+  name_original: Giovanni e Alberto Alvise
+  language_original: it
 - slug: persons/amasis
   type: persons
   name_en: Amasis
@@ -415,6 +463,12 @@ index:
   title: 阿姆布罗伊斯·费曼·迪多特（Ambroise Firmin Didot）
   name_original: Ambroise Firmin Didot
   language_original: fr
+- slug: persons/ambrose-applegath
+  type: persons
+  name_en: Ambrose Applegath
+  title: 安布罗斯·阿普加斯（Ambrose Applegath）
+  name_original: Ambrose Applegath
+  language_original: en
 - slug: persons/ambrose-heal
   type: persons
   name_en: Ambrose Heal
@@ -475,12 +529,24 @@ index:
   title: 安德烈亚·韦罗基奥（Andrea del Verrocchio）
   name_original: Andrea del Verrocchio
   language_original: it
+- slug: persons/andreas-bauer
+  type: persons
+  name_en: Andreas Bauer
+  title: 安德雷斯·鲍尔（Andreas Bauer）
+  name_original: Andreas Bauer
+  language_original: en
 - slug: persons/andreas-gron-olufsen
   type: persons
   name_en: Andreas Grøn Olufsen
   title: 安德烈亚斯·格林·奥拉夫森（Andreas Grøn Olufsen）
   name_original: Andreas Grøn Olufsen
   language_original: da
+- slug: persons/andreas-vesalius
+  type: persons
+  name_en: Andreas Vesalius
+  title: 安德烈·维萨里（Andreas Vesalius）
+  name_original: Andreas Vesalius
+  language_original: la
 - slug: persons/andrei-tupolev
   type: persons
   name_en: Andrei Tupolev
@@ -637,6 +703,18 @@ index:
   title: 有坂成章（Arisaka Nariakira）
   name_original: 有坂成章
   language_original: ja
+- slug: persons/aristide-bruant
+  type: persons
+  name_en: Aristide Bruant
+  title: 阿里斯提德·布莱恩特（Aristide Bruant）
+  name_original: Aristide Bruant
+  language_original: fr
+- slug: persons/aristotle
+  type: persons
+  name_en: Aristotle
+  title: 亚里士多德（Aristotle）
+  name_original: Aristoteles
+  language_original: grc
 - slug: persons/armand-peugeot
   type: persons
   name_en: Armand Peugeot
@@ -667,6 +745,12 @@ index:
   title: 亚森·亚历山大（Arsène Alexandre）
   name_original: Arsène Alexandre
   language_original: fr
+- slug: persons/arthur-b-frost
+  type: persons
+  name_en: Arthur B. Frost
+  title: 亚瑟·弗罗斯特（Arthur B. Frost）
+  name_original: Arthur Burdett Frost
+  language_original: en
 - slug: persons/arthur-conan-doyle
   type: persons
   name_en: Arthur Conan Doyle
@@ -823,6 +907,12 @@ index:
   title: 比阿特莉斯·沃德（Beatrice Warde）
   name_original: Beatrice Warde
   language_original: en
+- slug: persons/beatus-of-liebana
+  type: persons
+  name_en: Beatus of Liébana
+  title: 贝亚图斯（Beatus of Liébana）
+  name_original: Beatus Liebanensis
+  language_original: la
 - slug: persons/bela-uitz
   type: persons
   name_en: Béla Uitz
@@ -834,6 +924,18 @@ index:
   name_en: Belle Kogan
   title: 贝尔·科根（Belle Kogan）
   name_original: Belle Kogan
+  language_original: en
+- slug: persons/benjamin-champney
+  type: persons
+  name_en: Benjamin Champney
+  title: 本杰明·查普尼（Benjamin Champney）
+  name_original: Benjamin Champney
+  language_original: en
+- slug: persons/benjamin-disraeli
+  type: persons
+  name_en: Benjamin Disraeli
+  title: 本杰明·迪斯雷利（Benjamin Disraeli）
+  name_original: Benjamin Disraeli, 1st Earl of Beaconsfield
   language_original: en
 - slug: persons/benjamin-franklin
   type: persons
@@ -858,6 +960,12 @@ index:
   name_en: Bernard Leach
   title: 伯纳德·里奇（Bernard Leach）
   name_original: Bernard Leach
+  language_original: en
+- slug: persons/bernard-maybeck
+  type: persons
+  name_en: Bernard Ralph Maybeck
+  title: 伯纳德·梅贝克（Bernard Ralph Maybeck）
+  name_original: Bernard Ralph Maybeck
   language_original: en
 - slug: persons/bernardino-de-sahagun
   type: persons
@@ -991,6 +1099,12 @@ index:
   title: 蔡元培（Cai Yuanpei）
   name_original: 蔡元培
   language_original: zh
+- slug: persons/camille-pissarro
+  type: persons
+  name_en: Camille Pissarro
+  title: 卡米耶·毕沙罗（Camille Pissarro）
+  name_original: Camille Pissarro
+  language_original: fr
 - slug: persons/camillo-olivetti
   type: persons
   name_en: Camillo Olivetti
@@ -1009,6 +1123,18 @@ index:
   title: 坎迪斯·惠勒（Candace Wheeler）
   name_original: Candace Wheeler
   language_original: en
+- slug: persons/cangjie
+  type: persons
+  name_en: Cangjie
+  title: 仓颉（Cangjie）
+  name_original: 仓颉
+  language_original: zh
+- slug: persons/cardinal-richelieu
+  type: persons
+  name_en: Cardinal Richelieu
+  title: 黎塞留（Cardinal Richelieu）
+  name_original: Armand Jean du Plessis
+  language_original: fr
 - slug: persons/cardinal-torquemada
   type: persons
   name_en: Cardinal Torquemada
@@ -1117,6 +1243,18 @@ index:
   title: 查尔斯·达纳·吉布森（Charles Dana Gibson）
   name_original: Charles Dana Gibson
   language_original: en
+- slug: persons/charles-dickens
+  type: persons
+  name_en: Charles Dickens
+  title: 查尔斯·狄更斯（Charles Dickens）
+  name_original: Charles Dickens
+  language_original: en
+- slug: persons/charles-dilke
+  type: persons
+  name_en: Sir Charles Wentworth Dilke
+  title: 查尔斯·迪尔克（Sir Charles Wentworth Dilke）
+  name_original: Sir Charles Wentworth Dilke
+  language_original: en
 - slug: persons/charles-eames
   type: persons
   name_en: Charles Eames
@@ -1135,11 +1273,23 @@ index:
   title: 查尔斯·F.G. 马斯特曼（Charles F.G. Masterman）
   name_original: Charles F.G. Masterman
   language_original: en
+- slug: persons/charles-gillot
+  type: persons
+  name_en: Charles Gillot
+  title: 查尔斯·吉洛特（Charles Gillot）
+  name_original: Charles Gillot
+  language_original: fr
 - slug: persons/charles-holden
   type: persons
   name_en: Charles Holden
   title: 查尔斯·霍顿（Charles Holden）
   name_original: Charles Holden
+  language_original: en
+- slug: persons/charles-ii
+  type: persons
+  name_en: Charles II
+  title: 查理二世（Charles II）
+  name_original: Charles II
   language_original: en
 - slug: persons/charles-le-brun
   type: persons
@@ -1153,6 +1303,12 @@ index:
   title: 查尔斯·卢波（Charles Loupot）
   name_original: Charles Loupot
   language_original: fr
+- slug: persons/charles-parsons
+  type: persons
+  name_en: Charles Parsons
+  title: 查尔斯·帕森斯（Charles Parsons）
+  name_original: Charles Parsons
+  language_original: en
 - slug: persons/charles-peignot
   type: persons
   name_en: Charles Peignot
@@ -1171,6 +1327,12 @@ index:
   title: 查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh）
   name_original: Charles Rennie Mackintosh
   language_original: en
+- slug: persons/charles-ricketts
+  type: persons
+  name_en: Charles Ricketts
+  title: 查尔斯·里基茨（Charles Ricketts）
+  name_original: Charles de Sousy Ricketts
+  language_original: en
 - slug: persons/charles-robert-ashbee
   type: persons
   name_en: Charles Robert Ashbee
@@ -1182,6 +1344,12 @@ index:
   name_en: Charles Stanhope
   title: 查尔斯·斯坦霍普勋爵（Lord Charles Stanhope）
   name_original: Charles Stanhope
+  language_original: en
+- slug: persons/charles-sumner-greene
+  type: persons
+  name_en: Charles Sumner Greene
+  title: 查尔斯·萨姆纳·格林（Charles Sumner Greene）
+  name_original: Charles Sumner Greene
   language_original: en
 - slug: persons/charles-t-coiner
   type: persons
@@ -1195,6 +1363,30 @@ index:
   title: 查尔斯·绰德尔（Charles Troedel）
   name_original: Charles Troedel
   language_original: de
+- slug: persons/charles-v-of-france
+  type: persons
+  name_en: Charles V
+  title: 查理五世（Charles V）
+  name_original: Charles V de France
+  language_original: fr
+- slug: persons/charles-verneau
+  type: persons
+  name_en: Charles Verneau
+  title: 夏尔·维努尔（Charles Verneau）
+  name_original: Charles Verneau
+  language_original: fr
+- slug: persons/charles-viii
+  type: persons
+  name_en: Charles VIII
+  title: 查理八世（Charles VIII）
+  name_original: Charles VIII
+  language_original: fr
+- slug: persons/charles-whittingham
+  type: persons
+  name_en: Charles Whittingham
+  title: 查尔斯·惠廷汉姆（Charles Whittingham）
+  name_original: Charles Whittingham
+  language_original: en
 - slug: persons/charles-wilkins
   type: persons
   name_en: Charles Wilkins
@@ -1303,11 +1495,23 @@ index:
   title: 克拉里斯·克利夫（Clarice Cliff）
   name_original: Clarice Cliff
   language_original: en
+- slug: persons/claude-debussy
+  type: persons
+  name_en: Claude Debussy
+  title: 克劳德·德彪西（Claude Debussy）
+  name_original: Claude-Achille Debussy
+  language_original: fr
 - slug: persons/claude-garamond
   type: persons
   name_en: Claude Garamond
   title: 克劳德·加拉蒙蒂（Claude Garamond）
   name_original: Claude Garamond
+  language_original: fr
+- slug: persons/claude-joseph-drioux
+  type: persons
+  name_en: Claude-Joseph Drioux
+  title: 德里奥克斯（Claude-Joseph Drioux）
+  name_original: Abbé Claude-Joseph Drioux
   language_original: fr
 - slug: persons/clementine-helene-dufau
   type: persons
@@ -1477,6 +1681,12 @@ index:
   title: 大卫·波里克（David Burliuk）
   name_original: Давид Бурлюк
   language_original: ru
+- slug: persons/david-octavius-hill
+  type: persons
+  name_en: David Octavius Hill
+  title: 大卫·希尔（David Octavius Hill）
+  name_original: David Octavius Hill
+  language_original: en
 - slug: persons/david-ohannessian
   type: persons
   name_en: David Ohannessian
@@ -1489,6 +1699,12 @@ index:
   title: 丹尼斯·格洛弗（Denis Glover）
   name_original: Denis Glover
   language_original: en
+- slug: persons/desiderius-erasmus
+  type: persons
+  name_en: Desiderius Erasmus
+  title: 伊拉斯谟（Desiderius Erasmus）
+  name_original: Desiderius Erasmus
+  language_original: la
 - slug: persons/diego-rivera
   type: persons
   name_en: Diego Rivera
@@ -1519,6 +1735,12 @@ index:
   title: 道格拉斯·安南德（Douglas Annand）
   name_original: Douglas Annand
   language_original: en
+- slug: persons/doyen-camillo
+  type: persons
+  name_en: Doyen Camillo
+  title: 多茵·卡米洛（Doyen Camillo）
+  name_original: Doyen Camillo
+  language_original: it
 - slug: persons/duc-de-berry
   type: persons
   name_en: Duc de Berry
@@ -1530,6 +1752,12 @@ index:
   name_en: Dudley Hardy
   title: 达德利·哈迪（Dudley Hardy）
   name_original: Dudley Hardy
+  language_original: en
+- slug: persons/duke-of-kent
+  type: persons
+  name_en: Duke of Kent
+  title: 肯特公爵（Duke of Kent）
+  name_original: Prince Edward, Duke of Kent
   language_original: en
 - slug: persons/duryea-brothers
   type: persons
@@ -1567,6 +1795,12 @@ index:
   title: E.V. 凯利（E.V. Kealy）
   name_original: E.V. Kealy
   language_original: en
+- slug: persons/eadweard-muybridge
+  type: persons
+  name_en: Eadweard Muybridge
+  title: 埃德沃德·迈布里奇（Eadweard Muybridge）
+  name_original: Eadweard Muybridge
+  language_original: en
 - slug: persons/earnest-elmo-calkins
   type: persons
   name_en: Earnest Elmo Calkins
@@ -1585,6 +1819,12 @@ index:
   title: 埃德加·安斯沃思（Edgar Ainsworth）
   name_original: Edgar Ainsworth
   language_original: en
+- slug: persons/edgar-degas
+  type: persons
+  name_en: Edgar Degas
+  title: 埃德加·德加（Edgar Degas）
+  name_original: Edgar Degas
+  language_original: fr
 - slug: persons/edmund-anscombe
   type: persons
   name_en: Edmund Anscombe
@@ -1608,6 +1848,12 @@ index:
   name_en: Édouard Charton
   title: 艾多德·查顿（Édouard Charton）
   name_original: Édouard Charton
+  language_original: fr
+- slug: persons/edouard-manet
+  type: persons
+  name_en: Édouard Manet
+  title: 爱德华·马奈（Édouard Manet）
+  name_original: Édouard Manet
   language_original: fr
 - slug: persons/edsel-ford
   type: persons
@@ -1668,6 +1914,12 @@ index:
   name_en: Edward Wormley
   title: 爱德华·沃姆利（Edward Wormley）
   name_original: Edward Wormley
+  language_original: en
+- slug: persons/edwin-austin-abbey
+  type: persons
+  name_en: Edwin Austin Abbey
+  title: 埃德温·奥斯丁·阿比（Edwin Austin Abbey）
+  name_original: Edwin Austin Abbey
   language_original: en
 - slug: persons/eero-saarinen
   type: persons
@@ -1735,6 +1987,12 @@ index:
   title: 埃利尔·沙里宁（Eliel Saarinen）
   name_original: Eliel Saarinen
   language_original: fi
+- slug: persons/elini-vedder
+  type: persons
+  name_en: Elini Vedder
+  title: 埃利尼·维德（Elini Vedder）
+  name_original: Elini Vedder
+  language_original: en
 - slug: persons/eliot-noyes
   type: persons
   name_en: Eliot Noyes
@@ -1789,6 +2047,12 @@ index:
   title: 艾米勒·葛莱（Emile Gallé）
   name_original: Émile Gallé
   language_original: fr
+- slug: persons/emile-levy
+  type: persons
+  name_en: Emile Levy
+  title: 埃米尔·利维（Emile Levy）
+  name_original: Emile Levy
+  language_original: fr
 - slug: persons/emiliano-di-cavalcanti
   type: persons
   name_en: Emiliano Di Cavalcanti
@@ -1807,6 +2071,12 @@ index:
   title: 艾米利·特乌斯（Emilio Treves）
   name_original: Emilio Treves
   language_original: it
+- slug: persons/emmanuel-orazi
+  type: persons
+  name_en: Emmanuel Orazi
+  title: 伊曼努尔·奥拉兹（Emmanuel Orazi）
+  name_original: Emmanuel Orazi
+  language_original: fr
 - slug: persons/emmy-hennings
   type: persons
   name_en: Emmy Hennings
@@ -1885,6 +2155,12 @@ index:
   title: 欧内斯特·戈德沃德（Ernest Godward）
   name_original: Ernest Godward
   language_original: en
+- slug: persons/ernest-meissonier
+  type: persons
+  name_en: Ernest Meissonier
+  title: 梅索尼埃（Ernest Meissonier）
+  name_original: Jean-Louis Ernest Meissonier
+  language_original: fr
 - slug: persons/ernesto-garcia-cabral
   type: persons
   name_en: Ernesto García Cabral
@@ -1915,6 +2191,12 @@ index:
   title: 艾斯特里德·埃里克森（Estrid Ericson）
   name_original: Estrid Ericson
   language_original: sv
+- slug: persons/ethel-reed
+  type: persons
+  name_en: Ethel Reed
+  title: 埃塞尔·里德（Ethel Reed）
+  name_original: Ethel Reed
+  language_original: en
 - slug: persons/ettore-bugatti
   type: persons
   name_en: Ettore Bugatti
@@ -1926,6 +2208,12 @@ index:
   name_en: Eugène Grasset
   title: 尤金·格拉谢特（Eugène Grasset）
   name_original: Eugène Grasset
+  language_original: fr
+- slug: persons/eugene-rimmel
+  type: persons
+  name_en: Eugène Rimmel
+  title: 尤金·芮谜（Eugène Rimmel）
+  name_original: Eugène Rimmel
   language_original: fr
 - slug: persons/eugenio-cassina
   type: persons
@@ -1963,6 +2251,12 @@ index:
   title: 埃兹拉·庞德（Ezra Pound）
   name_original: Ezra Pound
   language_original: en
+- slug: persons/f-w-p-greenwood
+  type: persons
+  name_en: F. W. P. Greenwood
+  title: 格林伍德神父（F. W. P. Greenwood）
+  name_original: F. W. P. Greenwood
+  language_original: en
 - slug: persons/fanny-mcian
   type: persons
   name_en: Fanny McIan
@@ -1975,6 +2269,12 @@ index:
   title: 菲利佩·古阿曼·波马·德·阿亚拉（Felipe Guaman Poma de Ayala）
   name_original: Felipe Guamán Poma de Ayala
   language_original: es
+- slug: persons/felix-bracquemond
+  type: persons
+  name_en: Félix Bracquemond
+  title: 菲利克斯·布拉克蒙（Félix Bracquemond）
+  name_original: Félix Henri Bracquemond
+  language_original: fr
 - slug: persons/feng-zikai
   type: persons
   name_en: Feng Zikai
@@ -1987,6 +2287,12 @@ index:
   title: 费迪南德二世（Ferdinand II of Aragon）
   name_original: Fernando II de Aragón
   language_original: es
+- slug: persons/ferdinand-magellan
+  type: persons
+  name_en: Ferdinand Magellan
+  title: 费迪南·麦哲伦（Ferdinand Magellan）
+  name_original: Fernão de Magalhães
+  language_original: pt
 - slug: persons/ferdinand-von-zeppelin
   type: persons
   name_en: Count Ferdinand von Zeppelin
@@ -2005,18 +2311,48 @@ index:
   title: 菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）
   name_original: Filippo Tommaso Marinetti
   language_original: it
+- slug: persons/firmin-didot
+  type: persons
+  name_en: Firmin Didot
+  title: 费明·迪铎（Firmin Didot）
+  name_original: Firmin Didot
+  language_original: fr
+- slug: persons/firmin-gillot
+  type: persons
+  name_en: Firmin Gillot
+  title: 费尔曼·吉洛特（Firmin Gillot）
+  name_original: Firmin Gillot
+  language_original: fr
 - slug: persons/flaminio-bertoni
   type: persons
   name_en: Flaminio Bertoni
   title: 弗拉米尼奥·贝托尼（Flaminio Bertoni）
   name_original: Flaminio Bertoni
   language_original: it
+- slug: persons/fletcher-harper
+  type: persons
+  name_en: Fletcher Harper
+  title: 弗莱彻·哈珀（Fletcher Harper）
+  name_original: Fletcher Harper
+  language_original: en
+- slug: persons/florence-lundborg
+  type: persons
+  name_en: Florence Lundborg
+  title: 弗罗伦斯·伦德伯格（Florence Lundborg）
+  name_original: Florence Lundborg
+  language_original: en
 - slug: persons/folke-mannerstedt
   type: persons
   name_en: Folke Mannerstedt
   title: 福克·曼纳斯特（Folke Mannerstedt）
   name_original: Folke Mannerstedt
   language_original: sv
+- slug: persons/ford-madox-brown
+  type: persons
+  name_en: Ford Madox Brown
+  title: 福特·马多克斯·布朗（Ford Madox Brown）
+  name_original: Ford Madox Brown
+  language_original: en
 - slug: persons/frances-macdonald
   type: persons
   name_en: Frances Macdonald
@@ -2077,6 +2413,12 @@ index:
   title: 弗朗西斯·皮比亚（Francis Picabia）
   name_original: Francis Picabia
   language_original: fr
+- slug: persons/francis-wayland-ayer
+  type: persons
+  name_en: Francis Wayland Ayer
+  title: 弗朗西斯·韦兰·艾耶（Francis Wayland Ayer）
+  name_original: Francis Wayland Ayer
+  language_original: en
 - slug: persons/francisco-de-paula-brito
   type: persons
   name_en: Francisco de Paula Brito
@@ -2119,6 +2461,12 @@ index:
   title: 弗朗西斯·安布鲁瓦兹·迪多（François-Ambroise Didot）
   name_original: François-Ambroise Didot
   language_original: fr
+- slug: persons/francois-didot
+  type: persons
+  name_en: François Didot
+  title: 弗朗索瓦·迪铎（François Didot）
+  name_original: François Didot
+  language_original: fr
 - slug: persons/francoise-gaudet-smet
   type: persons
   name_en: Françoise Gaudet-Smet
@@ -2155,6 +2503,12 @@ index:
   title: 弗兰克·皮克（Frank Pick）
   name_original: Frank Pick
   language_original: en
+- slug: persons/frank-tousey
+  type: persons
+  name_en: Frank Tousey
+  title: 弗兰克·图西（Frank Tousey）
+  name_original: Frank Tousey
+  language_original: en
 - slug: persons/franz-krausz
   type: persons
   name_en: Franz Krausz
@@ -2167,11 +2521,23 @@ index:
   title: 弗朗茨·施耐德（Franz Schneider）
   name_original: Franz Schneider
   language_original: de
+- slug: persons/frederic-eugene-ives
+  type: persons
+  name_en: Frederic Eugene Ives
+  title: 弗雷德里克·尤金·艾夫斯（Frederic Eugene Ives）
+  name_original: Frederic Eugene Ives
+  language_original: en
 - slug: persons/frederic-goudy
   type: persons
   name_en: Frederic W. Goudy
   title: 弗雷德里克·W. 高迪（Frederic W. Goudy）
   name_original: Frederic W. Goudy
+  language_original: en
+- slug: persons/frederick-archer
+  type: persons
+  name_en: Frederick Archer
+  title: 弗雷德里克·阿切尔（Frederick Archer）
+  name_original: Frederick Archer
   language_original: en
 - slug: persons/frederick-brigden
   type: persons
@@ -2232,6 +2598,12 @@ index:
   name_en: Friedrich Naumann
   title: 弗里德里希·瑙曼（Friedrich Naumann）
   name_original: Friedrich Naumann
+  language_original: de
+- slug: persons/friedrich-nietzsche
+  type: persons
+  name_en: Friedrich Nietzsche
+  title: 弗里德里希·尼采（Friedrich Nietzsche）
+  name_original: Friedrich Nietzsche
   language_original: de
 - slug: persons/fritz-hellmuth-ehmcke
   type: persons
@@ -2317,6 +2689,12 @@ index:
   title: 加勒特·摩根（Garrett Morgan）
   name_original: Garrett Morgan
   language_original: en
+- slug: persons/geoffrey-chaucer
+  type: persons
+  name_en: Geoffrey Chaucer
+  title: 杰弗雷·乔叟（Geoffrey Chaucer）
+  name_original: Geoffrey Chaucer
+  language_original: en
 - slug: persons/geoffrey-de-havilland
   type: persons
   name_en: Geoffrey De Havilland
@@ -2389,6 +2767,12 @@ index:
   title: 乔治·伊士曼（George Eastman）
   name_original: George Eastman
   language_original: en
+- slug: persons/george-edmund-street
+  type: persons
+  name_en: George Edmund Street
+  title: 乔治·埃德蒙·斯特里特（George Edmund Street）
+  name_original: George Edmund Street
+  language_original: en
 - slug: persons/george-foote-foss
   type: persons
   name_en: George Foote Foss
@@ -2407,6 +2791,12 @@ index:
   title: 乔治·格罗兹（George Grosz）
   name_original: George Grosz
   language_original: de
+- slug: persons/george-iii
+  type: persons
+  name_en: George III
+  title: 乔治三世（George III）
+  name_original: George III
+  language_original: en
 - slug: persons/george-pullman
   type: persons
   name_en: George Pullman
@@ -2436,6 +2826,12 @@ index:
   name_en: Georges Braque
   title: 乔治·布拉克（Georges Braque）
   name_original: Georges Braque
+  language_original: fr
+- slug: persons/georges-de-feure
+  type: persons
+  name_en: Georges de Feure
+  title: 乔治·德·弗尔（Georges de Feure）
+  name_original: Georges De Feure
   language_original: fr
 - slug: persons/georges-desbarats
   type: persons
@@ -2557,6 +2953,12 @@ index:
   title: 朱塞佩·沃尔皮（Giuseppe Volpi）
   name_original: Giuseppe Volpi
   language_original: it
+- slug: persons/godefroy-engelmann
+  type: persons
+  name_en: Godefroy Engelmann
+  title: 戈德弗罗伊·恩格尔曼（Godefroy Engelmann）
+  name_original: Godefroy Engelmann
+  language_original: fr
 - slug: persons/goran-hongell
   type: persons
   name_en: Göran Hongell
@@ -2605,12 +3007,24 @@ index:
   title: 格雷戈里奥·德·格里高利（Gregorio de Gregori）
   name_original: Gregorio de Gregori
   language_original: it
+- slug: persons/gregory-the-great
+  type: persons
+  name_en: Gregory the Great
+  title: 教皇贵格利一世（Gregory the Great）
+  name_original: Gregorius Magnus
+  language_original: la
 - slug: persons/grete-schutte-lihotzky
   type: persons
   name_en: Grete Schutte-Lihotzky
   title: 玛格丽特·许特·利霍茨基（Grete Schutte-Lihotzky）
   name_original: Grete Schütte-Lihotzky
   language_original: de
+- slug: persons/grover-cleveland
+  type: persons
+  name_en: Grover Cleveland
+  title: 格罗弗·克利夫兰（Grover Cleveland）
+  name_original: Stephen Grover Cleveland
+  language_original: en
 - slug: persons/guillaume-apollinaire
   type: persons
   name_en: Guillaume Apollinaire
@@ -2670,6 +3084,12 @@ index:
   name_en: Gustave Eiffel
   title: 古斯塔夫·埃菲尔（Gustave Eiffel）
   name_original: Gustave Eiffel
+  language_original: fr
+- slug: persons/gustave-moreau
+  type: persons
+  name_en: Gustave Moreau
+  title: 古斯塔夫·莫罗（Gustave Moreau）
+  name_original: Gustave Moreau
   language_original: fr
 - slug: persons/gustave-serrurier-bovy
   type: persons
@@ -2737,6 +3157,12 @@ index:
   title: 哈米德·伊尔布（Hamid Irbouh）
   name_original: Hamid Irbouh
   language_original: en
+- slug: persons/hammurabi
+  type: persons
+  name_en: Hammurabi
+  title: 汉谟拉比（Hammurabi）
+  name_original: Ḫammurabi
+  language_original: akk
 - slug: persons/hang-zhiying
   type: persons
   name_en: Hang Zhiying
@@ -2767,6 +3193,18 @@ index:
   title: 汉斯·爱坡（Hans Arp）
   name_original: Hans Arp
   language_original: de
+- slug: persons/hans-burgkmair
+  type: persons
+  name_en: Hans Burgkmair
+  title: 汉斯·布克迈尔（Hans Burgkmair）
+  name_original: Hans Burgkmair
+  language_original: de
+- slug: persons/hans-christiansen
+  type: persons
+  name_en: Hans Christiansen
+  title: 汉斯·克里斯蒂安森（Hans Christiansen）
+  name_original: Hans Christiansen
+  language_original: de
 - slug: persons/hans-holbein-the-younger
   type: persons
   name_en: Hans Holbein the Younger
@@ -2790,6 +3228,12 @@ index:
   name_en: Hans Rudi Erdt
   title: 汉斯·鲁迪·尔特（Hans Rudi Erdt）
   name_original: Hans Rudi Erdt
+  language_original: de
+- slug: persons/hans-sachs
+  type: persons
+  name_en: Hans Sachs
+  title: 汉斯·萨克斯（Hans Sachs）
+  name_original: Hans Sachs
   language_original: de
 - slug: persons/hans-schleger
   type: persons
@@ -2839,6 +3283,12 @@ index:
   title: 哈特曼·斯科德（Hartmann Schedel）
   name_original: Hartmann Schedel
   language_original: de
+- slug: persons/harvey-ellis
+  type: persons
+  name_en: Harvey Ellis
+  title: 哈维·艾利斯（Harvey Ellis）
+  name_original: Harvey Ellis
+  language_original: en
 - slug: persons/hashiguchi-goyo
   type: persons
   name_en: Hashiguchi Goyo
@@ -2923,6 +3373,12 @@ index:
   title: 亨利·贝克（Henry Beck）
   name_original: Henry Beck
   language_original: en
+- slug: persons/henry-caslon
+  type: persons
+  name_en: Henry Caslon
+  title: 亨利·卡斯隆（Henry Caslon）
+  name_original: Henry Caslon
+  language_original: en
 - slug: persons/henry-cole
   type: persons
   name_en: Henry Cole
@@ -2941,6 +3397,12 @@ index:
   title: 亨利·福特（Henry Ford）
   name_original: Henry Ford
   language_original: en
+- slug: persons/henry-fourdrinier
+  type: persons
+  name_en: Henry Fourdrinier
+  title: 亨利·弗德利奈（Henry Fourdrinier）
+  name_original: Henry Fourdrinier
+  language_original: en
 - slug: persons/henry-kaiser
   type: persons
   name_en: Henry Kaiser
@@ -2952,6 +3414,12 @@ index:
   name_en: Henry Leland
   title: 亨利·利兰（Henry Leland）
   name_original: Henry Leland
+  language_original: en
+- slug: persons/henry-mather-greene
+  type: persons
+  name_en: Henry Mather Greene
+  title: 亨利·马瑟·格林（Henry Mather Greene）
+  name_original: Henry Mather Greene
   language_original: en
 - slug: persons/henry-raleigh
   type: persons
@@ -2977,6 +3445,12 @@ index:
   title: 亨利·凡·德·维尔德（Henry van de Velde）
   name_original: Henry van de Velde
   language_original: fr
+- slug: persons/henry-viii
+  type: persons
+  name_en: Henry VIII
+  title: 亨利八世（Henry VIII）
+  name_original: Henry VIII
+  language_original: en
 - slug: persons/henryk-berlewi
   type: persons
   name_en: Henryk Berlewi
@@ -3001,6 +3475,12 @@ index:
   title: 赫伯特·胡佛（Herbert Hoover）
   name_original: Herbert Hoover
   language_original: en
+- slug: persons/herbert-horne
+  type: persons
+  name_en: Herbert P. Horne
+  title: 赫伯特·霍恩（Herbert P. Horne）
+  name_original: Herbert P. Horne
+  language_original: en
 - slug: persons/herbert-read
   type: persons
   name_en: Herbert Read
@@ -3019,6 +3499,12 @@ index:
   title: 赫曼·蒙西-卡斯（Herman Munthe-Kaas）
   name_original: Herman Munthe-Kaas
   language_original: nb
+- slug: persons/hermann-ihlenburg
+  type: persons
+  name_en: Hermann Ihlenburg
+  title: 赫尔曼·伊廉伯格（Hermann Ihlenburg）
+  name_original: Hermann Ihlenburg
+  language_original: de
 - slug: persons/hermann-muthesius
   type: persons
   name_en: Hermann Muthesius
@@ -3055,6 +3541,12 @@ index:
   title: 海勒姆·马克沁（Hiram Maxim）
   name_original: Hiram Maxim
   language_original: en
+- slug: persons/hishikawa-moronobu
+  type: persons
+  name_en: Hishikawa Moronobu
+  title: 菱川师宣（Hishikawa Moronobu）
+  name_original: 菱川師宣
+  language_original: ja
 - slug: persons/hjalmar-olson
   type: persons
   name_en: Hjalmar Olson
@@ -3067,6 +3559,12 @@ index:
   title: 葛饰北斋（Hokusai）
   name_original: 葛飾北斎
   language_original: ja
+- slug: persons/homer
+  type: persons
+  name_en: Homer
+  title: 荷马（Homer）
+  name_original: Ὅμηρος
+  language_original: grc
 - slug: persons/honami-koetsu
   type: persons
   name_en: Hon'ami Koetsu
@@ -3096,6 +3594,12 @@ index:
   name_en: Howard Chandler Christy
   title: 霍华德·钱德勒·克里斯蒂（Howard Chandler Christy）
   name_original: Howard Chandler Christy
+  language_original: en
+- slug: persons/howard-pyle
+  type: persons
+  name_en: Howard Pyle
+  title: 霍华德·派尔（Howard Pyle）
+  name_original: Howard Pyle
   language_original: en
 - slug: persons/huang-chiuju
   type: persons
@@ -3181,6 +3685,12 @@ index:
   title: 伊哈珀·胡鲁斯·戈里（İhap Hulusi Görey）
   name_original: İhap Hulusi Görey
   language_original: tr
+- slug: persons/ihara-saikaku
+  type: persons
+  name_en: Ihara Saikaku
+  title: 井原西鹤（Ihara Saikaku）
+  name_original: 井原西鶴
+  language_original: ja
 - slug: persons/ilmari-tapiovaara
   type: persons
   name_en: Ilmari Tapiovaara
@@ -3277,6 +3787,12 @@ index:
   title: J. J. P. 奥德（J. J. P. Oud）
   name_original: Jacobus Johannes Pieter Oud
   language_original: nl
+- slug: persons/j-m-w-turner
+  type: persons
+  name_en: J. M. W. Turner
+  title: 透纳（J. M. W. Turner）
+  name_original: Joseph Mallord William Turner
+  language_original: en
 - slug: persons/jack-beddington
   type: persons
   name_en: Jack Beddington
@@ -3301,6 +3817,12 @@ index:
   title: 雅各布·塞邦（Jacob Sabon）
   name_original: Jacob Sabon
   language_original: fr
+- slug: persons/jacobus-de-varagine
+  type: persons
+  name_en: Jacobus de Varagine
+  title: 雅各布·德·沃拉金（Jacobus de Varagine）
+  name_original: Jacobus de Varagine
+  language_original: la
 - slug: persons/jacques-doucet
   type: persons
   name_en: Jacques Doucet
@@ -3313,11 +3835,23 @@ index:
   title: 雅克-埃米尔·鲁尔曼（Jacques-Émile Ruhlmann）
   name_original: Jacques-Émile Ruhlmann
   language_original: fr
+- slug: persons/jacques-kervor
+  type: persons
+  name_en: Jacques Kervor
+  title: 雅克·克维（Jacques Kervor）
+  name_original: Jacques Kervor
+  language_original: fr
 - slug: persons/jacques-majorelle
   type: persons
   name_en: Jacques Majorelle
   title: 雅屈埃·马若雷勒（Jacques Majorelle）
   name_original: Jacques Majorelle
+  language_original: fr
+- slug: persons/jacques-offenbach
+  type: persons
+  name_en: Jacques Offenbach
+  title: 雅克·奥芬巴赫（Jacques Offenbach）
+  name_original: Jacques Offenbach
   language_original: fr
 - slug: persons/jacques-valentin-fontaine
   type: persons
@@ -3360,6 +3894,12 @@ index:
   name_en: James Hargreaves
   title: 詹姆斯·哈格里夫斯（James Hargreaves）
   name_original: James Hargreaves
+  language_original: en
+- slug: persons/james-harper
+  type: persons
+  name_en: James Harper
+  title: 詹姆斯·哈珀（James Harper）
+  name_original: James Harper
   language_original: en
 - slug: persons/james-harrison
   type: persons
@@ -3481,6 +4021,24 @@ index:
   title: J. C. 雷恩德克（J. C. Leyendecker）
   name_original: Joseph Christian Leyendecker
   language_original: en
+- slug: persons/jean-alexis-rouchon
+  type: persons
+  name_en: Jean Alexis Rouchon
+  title: 让·亚历克西斯·罗尚（Jean Alexis Rouchon）
+  name_original: Jean Alexis Rouchon
+  language_original: fr
+- slug: persons/jean-antoine-watteau
+  type: persons
+  name_en: Jean-Antoine Watteau
+  title: 让-安东尼·华托（Jean-Antoine Watteau）
+  name_original: Jean-Antoine Watteau
+  language_original: fr
+- slug: persons/jean-baptiste-camille-corot
+  type: persons
+  name_en: Jean-Baptiste Camille Corot
+  title: 柯罗（Jean-Baptiste Camille Corot）
+  name_original: Jean-Baptiste Camille Corot
+  language_original: fr
 - slug: persons/jean-baptiste-colbert
   type: persons
   name_en: Jean-Baptiste Colbert
@@ -3492,6 +4050,12 @@ index:
   name_en: Jean Carlu
   title: 让·卡吕（Jean Carlu）
   name_original: Jean Carlu
+  language_original: fr
+- slug: persons/jean-de-tournes
+  type: persons
+  name_en: Jean de Tournes
+  title: 让·德·图涅斯（Jean de Tournes）
+  name_original: Jean de Tournes
   language_original: fr
 - slug: persons/jean-dunand
   type: persons
@@ -3511,6 +4075,12 @@ index:
   title: 让·海博格（Jean Heiberg）
   name_original: Jean Heiberg
   language_original: nb
+- slug: persons/jean-honore-fragonard
+  type: persons
+  name_en: Jean-Honoré Fragonard
+  title: 让-奥诺雷·弗拉戈纳尔（Jean-Honoré Fragonard）
+  name_original: Jean-Honoré Fragonard
+  language_original: fr
 - slug: persons/jean-marie-gauvreau
   type: persons
   name_en: Jean-Marie Gauvreau
@@ -3535,6 +4105,18 @@ index:
   title: 让·泰龙（Jean Talon）
   name_original: Jean Talon
   language_original: fr
+- slug: persons/jesse-glover
+  type: persons
+  name_en: Jesse Glover
+  title: 杰西·格洛弗（Jesse Glover）
+  name_original: Jesse Glover
+  language_original: en
+- slug: persons/jessie-king
+  type: persons
+  name_en: Jessie Marion King
+  title: 杰茜·金（Jessie Marion King）
+  name_original: Jessie Marion King
+  language_original: en
 - slug: persons/jesus-de-la-helguera
   type: persons
   name_en: Jesús de la Helguera
@@ -3595,6 +4177,12 @@ index:
   title: 约翰·波佩（Johann Poppe）
   name_original: Johann Poppe
   language_original: de
+- slug: persons/johann-speyer
+  type: persons
+  name_en: Johann Speyer
+  title: 约翰·斯皮耶（Johann Speyer）
+  name_original: Johann Speyer
+  language_original: de
 - slug: persons/johannes-itten
   type: persons
   name_en: Johannes Itten
@@ -3625,6 +4213,30 @@ index:
   title: 约翰·本戈（John Bengough）
   name_original: John Bengough
   language_original: en
+- slug: persons/john-brown
+  type: persons
+  name_en: John Brown
+  title: 约翰·布朗（John Brown）
+  name_original: John Brown
+  language_original: en
+- slug: persons/john-bufford
+  type: persons
+  name_en: John Bufford
+  title: 约翰·布福德（John Bufford）
+  name_original: John H. Bufford
+  language_original: en
+- slug: persons/john-calvin-moss
+  type: persons
+  name_en: John Calvin Moss
+  title: 约翰·莫斯（John Calvin Moss）
+  name_original: John Calvin Moss
+  language_original: en
+- slug: persons/john-calvin
+  type: persons
+  name_en: John Calvin
+  title: 约翰·加尔文（John Calvin）
+  name_original: Jean Calvin
+  language_original: fr
 - slug: persons/john-campbell
   type: persons
   name_en: John Campbell
@@ -3649,6 +4261,12 @@ index:
   title: 约翰·埃弗雷特·米莱斯爵士（Sir John Everett Millais）
   name_original: John Everett Millais
   language_original: en
+- slug: persons/john-f-cumming
+  type: persons
+  name_en: John F. Cumming
+  title: 约翰·卡明（John F. Cumming）
+  name_original: John F. Cumming
+  language_original: en
 - slug: persons/john-fell
   type: persons
   name_en: John Fell
@@ -3666,6 +4284,12 @@ index:
   name_en: John Forbes Royle
   title: 约翰·福布斯·罗耶尔（John Forbes Royle）
   name_original: John Forbes Royle
+  language_original: en
+- slug: persons/john-gamble
+  type: persons
+  name_en: John Gamble
+  title: 约翰·冈布尔（John Gamble）
+  name_original: John Gamble
   language_original: en
 - slug: persons/john-gilroy
   type: persons
@@ -3685,6 +4309,12 @@ index:
   title: 约翰·格里尔逊（John Grierson）
   name_original: John Grierson
   language_original: en
+- slug: persons/john-harper
+  type: persons
+  name_en: John Harper
+  title: 约翰·哈珀（John Harper）
+  name_original: John Harper
+  language_original: en
 - slug: persons/john-heartfield
   type: persons
   name_en: John Heartfield
@@ -3696,6 +4326,24 @@ index:
   name_en: John Henry Belter
   title: 约翰·亨利·贝尔特（John Henry Belter）
   name_original: John Henry Belter
+  language_original: en
+- slug: persons/john-herschel
+  type: persons
+  name_en: John Herschel
+  title: 约翰·赫歇尔（John Herschel）
+  name_original: John Herschel
+  language_original: en
+- slug: persons/john-hornby
+  type: persons
+  name_en: C. H. St. John Hornby
+  title: 约翰·霍恩比（C. H. St. John Hornby）
+  name_original: C. H. St. John Hornby
+  language_original: en
+- slug: persons/john-johnson
+  type: persons
+  name_en: John Johnson
+  title: 约翰·约翰逊（John Johnson）
+  name_original: John Johnson
   language_original: en
 - slug: persons/john-kemp-starley
   type: persons
@@ -3714,6 +4362,12 @@ index:
   name_en: John Lockwood Kipling
   title: 约翰·洛克伍德·吉卜林（John Lockwood Kipling）
   name_original: John Lockwood Kipling
+  language_original: en
+- slug: persons/john-macdonald
+  type: persons
+  name_en: John Macdonald
+  title: 约翰·麦克唐纳（John Macdonald）
+  name_original: John Macdonald
   language_original: en
 - slug: persons/john-murray-gibbon
   type: persons
@@ -3738,6 +4392,12 @@ index:
   name_en: John Tengo Jabavu
   title: 约翰·坦恩格·伽巴乌（John Tengo Jabavu）
   name_original: John Tengo Jabavu
+  language_original: en
+- slug: persons/john-walter-ii
+  type: persons
+  name_en: John Walter II
+  title: 约翰·沃尔特二世（John Walter II）
+  name_original: John Walter II
   language_original: en
 - slug: persons/john-warren-norton
   type: persons
@@ -3847,6 +4507,12 @@ index:
   title: 约瑟夫·雷诺（Josep Renau）
   name_original: Josep Renau
   language_original: es
+- slug: persons/joseph-adams
+  type: persons
+  name_en: Joseph A. Adams
+  title: 约瑟夫·亚当斯（Joseph A. Adams）
+  name_original: Joseph A. Adams
+  language_original: en
 - slug: persons/joseph-armand-bombardier
   type: persons
   name_en: Joseph-Armand Bombardier
@@ -3889,6 +4555,12 @@ index:
   title: 约瑟夫·戈培尔（Joseph Goebbels）
   name_original: Joseph Goebbels
   language_original: de
+- slug: persons/joseph-jackson
+  type: persons
+  name_en: Joseph Jackson
+  title: 约瑟夫·杰克逊（Joseph Jackson）
+  name_original: Joseph Jackson
+  language_original: en
 - slug: persons/joseph-maria-olbrich
   type: persons
   name_en: Joseph Maria Olbrich
@@ -3907,6 +4579,12 @@ index:
   title: 李约瑟（Joseph Needham）
   name_original: Joseph Needham
   language_original: en
+- slug: persons/joseph-niepce
+  type: persons
+  name_en: Joseph Niepce
+  title: 约瑟夫·尼埃普斯（Joseph Niepce）
+  name_original: Joseph Nicéphore Niépce
+  language_original: fr
 - slug: persons/joseph-paxton
   type: persons
   name_en: Joseph Paxton
@@ -3925,6 +4603,12 @@ index:
   title: 约瑟夫·西奈尔（Joseph Sinel）
   name_original: Joseph Sinel
   language_original: en
+- slug: persons/joseph-warren-phinney
+  type: persons
+  name_en: Joseph Warren Phinney
+  title: 约瑟夫·沃伦·菲尼（Joseph Warren Phinney）
+  name_original: Joseph Warren Phinney
+  language_original: en
 - slug: persons/joseph-whitworth
   type: persons
   name_en: Joseph Whitworth
@@ -3937,6 +4621,12 @@ index:
   title: 约书亚·威治伍德（Josiah Wedgwood）
   name_original: Josiah Wedgwood
   language_original: en
+- slug: persons/jost-amman
+  type: persons
+  name_en: Jost Amman
+  title: 约斯特·阿曼（Jost Amman）
+  name_original: Jost Amman
+  language_original: de
 - slug: persons/joze-plecnik
   type: persons
   name_en: Jože Plečnik
@@ -4009,6 +4699,18 @@ index:
   title: 朱尔斯·谢雷特（Jules Chéret）
   name_original: Jules Chéret
   language_original: fr
+- slug: persons/jules-destree
+  type: persons
+  name_en: Jules Destrée
+  title: 朱尔斯·德斯特列（Jules Destrée）
+  name_original: Jules Destrée
+  language_original: fr
+- slug: persons/jules-didot
+  type: persons
+  name_en: Jules Didot
+  title: 朱利斯·迪铎（Jules Didot）
+  name_original: Jules Didot
+  language_original: fr
 - slug: persons/jules-jean-louis-forain
   type: persons
   name_en: Jules Jean-Louis Forain
@@ -4021,6 +4723,12 @@ index:
   title: 朱勒斯-路易斯·布莱顿（Jules-Louis Breton）
   name_original: Jules-Louis Breton
   language_original: fr
+- slug: persons/julia-margaret-cameron
+  type: persons
+  name_en: Julia Margaret Cameron
+  title: 朱丽亚·玛格丽特·卡梅隆（Julia Margaret Cameron）
+  name_original: Julia Margaret Cameron
+  language_original: en
 - slug: persons/julia-meech-pekarik
   type: persons
   name_en: Julia Meech-Pekarik
@@ -4033,6 +4741,12 @@ index:
   title: 胡里奥·鲁拉斯（Julio Ruelas）
   name_original: Julio Ruelas
   language_original: es
+- slug: persons/julius-caesar
+  type: persons
+  name_en: Gaius Julius Caesar
+  title: 盖乌斯·尤利乌斯·凯撒（Gaius Julius Caesar）
+  name_original: Gaius Julius Caesar
+  language_original: la
 - slug: persons/julius-klinger
   type: persons
   name_en: Julius Klinger
@@ -4135,6 +4849,12 @@ index:
   title: 卡尔·雅各布·尤克尔（Karl Jacob Jucker）
   name_original: Karl Jacob Jucker
   language_original: de
+- slug: persons/karl-marx
+  type: persons
+  name_en: Karl Marx
+  title: 卡尔·马克思（Karl Marx）
+  name_original: Karl Marx
+  language_original: de
 - slug: persons/karl-schmidt-rottluff
   type: persons
   name_en: Karl Schmidt-Rottluff
@@ -4165,12 +4885,24 @@ index:
   title: 卡达热娜·卡波洛（Katarzyna Kobro）
   name_original: Katarzyna Kobro
   language_original: pl
+- slug: persons/kate-douglas-wiggin
+  type: persons
+  name_en: Kate Douglas Wiggin
+  title: 凯特·道格拉斯·维金（Kate Douglas Wiggin）
+  name_original: Kate Douglas Wiggin
+  language_original: en
 - slug: persons/kate-greenaway
   type: persons
   name_en: Kate Greenaway
   title: 凯特·格林纳威（Kate Greenaway）
   name_original: Kate Greenaway
   language_original: en
+- slug: persons/katsukawa-shunsho
+  type: persons
+  name_en: Katsukawa Shunshō
+  title: 胜川春章（Katsukawa Shunshō）
+  name_original: 勝川春章
+  language_original: ja
 - slug: persons/kawai-kanjiro
   type: persons
   name_en: Kawai Kanjiro
@@ -4195,6 +4927,12 @@ index:
   title: 卡希米尔·马列维奇（Kazimir Malevich）
   name_original: Казимир Малевич
   language_original: ru
+- slug: persons/keisai-eisen
+  type: persons
+  name_en: Keisai Eisen
+  title: 溪斋英泉（Keisai Eisen）
+  name_original: 渓斎英泉
+  language_original: ja
 - slug: persons/keith-murray
   type: persons
   name_en: Keith Murray
@@ -4231,6 +4969,18 @@ index:
   title: 蒙固王（King Mongkut）
   name_original: King Mongkut
   language_original: en
+- slug: persons/kitagawa-utamaro
+  type: persons
+  name_en: Kitagawa Utamaro
+  title: 喜多川歌磨（Kitagawa Utamaro）
+  name_original: 喜多川歌麿
+  language_original: ja
+- slug: persons/kitao-shigemasa
+  type: persons
+  name_en: Kitao Shigemasa
+  title: 北尾重政（Kitao Shigemasa）
+  name_original: 北尾重政
+  language_original: ja
 - slug: persons/kitazawa-rakuten
   type: persons
   name_en: Kitazawa Rakuten
@@ -4369,6 +5119,12 @@ index:
   title: 拉兹洛·莫霍利-纳吉（Laszlo Moholy-Nagy）
   name_original: Moholy-Nagy László
   language_original: hu
+- slug: persons/laurence-housman
+  type: persons
+  name_en: Laurence Housman
+  title: 劳伦斯·豪斯曼（Laurence Housman）
+  name_original: Laurence Housman
+  language_original: en
 - slug: persons/laurence-wackett
   type: persons
   name_en: Lawrence Wackett
@@ -4477,6 +5233,12 @@ index:
   title: 路易斯·戴依（Lewis F. Day）
   name_original: Lewis Foreman Day
   language_original: en
+- slug: persons/lewis-levy
+  type: persons
+  name_en: Louis Levy
+  title: 路易斯·莱维（Louis Levy）
+  name_original: Louis Levy
+  language_original: en
 - slug: persons/lewis-mumford
   type: persons
   name_en: Lewis Mumford
@@ -4531,6 +5293,12 @@ index:
   title: 林风眠（Lin Fengmian）
   name_original: 林风眠
   language_original: zh
+- slug: persons/linn-boyd-benton
+  type: persons
+  name_en: Linn Boyd Benton
+  title: 林·本顿（Linn Boyd Benton）
+  name_original: Linn Boyd Benton
+  language_original: en
 - slug: persons/lionel-neate
   type: persons
   name_en: Lionel Neate
@@ -4573,11 +5341,23 @@ index:
   title: 柯曾爵士（Lord Curzon）
   name_original: Lord Curzon
   language_original: en
+- slug: persons/lord-melbourne
+  type: persons
+  name_en: Lord Melbourne
+  title: 墨尔本爵士（Lord Melbourne）
+  name_original: William Lamb, 2nd Viscount Melbourne
+  language_original: en
 - slug: persons/lord-northcliffe
   type: persons
   name_en: Lord Northcliffe
   title: 诺斯克利夫勋爵（Lord Northcliffe）
   name_original: Lord Northcliffe
+  language_original: en
+- slug: persons/lord-palmerston
+  type: persons
+  name_en: Lord Palmerston
+  title: 帕默斯顿爵士（Lord Palmerston）
+  name_original: Henry John Temple, 3rd Viscount Palmerston
   language_original: en
 - slug: persons/lorenzo-de-medici
   type: persons
@@ -4609,6 +5389,12 @@ index:
   title: 路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）
   name_original: Louis Comfort Tiffany
   language_original: en
+- slug: persons/louis-daguerre
+  type: persons
+  name_en: Louis Daguerre
+  title: 路易斯·达盖尔（Louis Daguerre）
+  name_original: Louis Jacques Daguerre
+  language_original: fr
 - slug: persons/louis-elzevir
   type: persons
   name_en: Louis Elzevir
@@ -4633,6 +5419,12 @@ index:
   title: 路易斯·马若雷勒（Louis Majorelle）
   name_original: Louis Majorelle
   language_original: fr
+- slug: persons/louis-prang
+  type: persons
+  name_en: Louis Prang
+  title: 路易斯·普朗（Louis Prang）
+  name_original: Louis Prang
+  language_original: en
 - slug: persons/louis-raemakers
   type: persons
   name_en: Louis Raemakers
@@ -4645,17 +5437,47 @@ index:
   title: 路易斯·勒内·吕斯（Louis René Luce）
   name_original: Louis René Luce
   language_original: fr
+- slug: persons/louis-rhead
+  type: persons
+  name_en: Louis Rhead
+  title: 路易斯·里德（Louis Rhead）
+  name_original: Louis Rhead
+  language_original: en
+- slug: persons/louis-simonneau
+  type: persons
+  name_en: Louis Simonneau
+  title: 路易斯·西莫诺（Louis Simonneau）
+  name_original: Louis Simonneau
+  language_original: fr
 - slug: persons/louis-sue
   type: persons
   name_en: Louis Süe
   title: 路易·苏（Louis Süe）
   name_original: Louis Süe
   language_original: fr
+- slug: persons/louis-sullivan
+  type: persons
+  name_en: Louis Henry Sullivan
+  title: 路易斯·苏利文（Louis Henry Sullivan）
+  name_original: Louis Henry Sullivan
+  language_original: en
+- slug: persons/louis-xiii
+  type: persons
+  name_en: Louis XIII
+  title: 路易十三（Louis XIII）
+  name_original: Louis XIII
+  language_original: fr
 - slug: persons/louis-xiv
   type: persons
   name_en: Louis XIV
   title: 路易十四（Louis XIV）
   name_original: Louis XIV
+  language_original: fr
+- slug: persons/louis-xv
+  type: persons
+  name_en: Louis XV
+  title: 路易十五（Louis XV）
+  name_original: Louis XV
   language_original: fr
 - slug: persons/louise-jefferson
   type: persons
@@ -4693,6 +5515,12 @@ index:
   title: 吕西安·亨利（Lucien Henry）
   name_original: Lucien Henry
   language_original: fr
+- slug: persons/lucien-pissarro
+  type: persons
+  name_en: Lucien Pissarro
+  title: 卢西安·毕沙罗（Lucien Pissarro）
+  name_original: Lucien Pissarro
+  language_original: fr
 - slug: persons/lucien-vogel
   type: persons
   name_en: Lucien Vogel
@@ -4723,6 +5551,12 @@ index:
   title: 路易斯·埃米利奥·雷卡瓦伦（Luis Emilio Recabarren）
   name_original: Luis Emilio Recabarren
   language_original: es
+- slug: persons/luis-senarens
+  type: persons
+  name_en: Luis P. Senarens
+  title: 路易斯·塞拉伦斯（Luis P. Senarens）
+  name_original: Luis P. Senarens
+  language_original: en
 - slug: persons/lynn-white
   type: persons
   name_en: Lynn White Jr.
@@ -4807,6 +5641,12 @@ index:
   title: 曼努埃尔·梅普尔斯·阿瑟斯（Manuel Maples Arce）
   name_original: Manuel Maples Arce
   language_original: es
+- slug: persons/marc-aurel-stein
+  type: persons
+  name_en: Marc Aurel Stein
+  title: 马尔克·奥莱尔·斯坦因（Marc Aurel Stein）
+  name_original: Marc Aurel Stein
+  language_original: en
 - slug: persons/marc-chagall
   type: persons
   name_en: Marc Chagall
@@ -4987,6 +5827,12 @@ index:
   title: 玛丽二世（Mary II）
   name_original: Mary II
   language_original: en
+- slug: persons/mathew-brady
+  type: persons
+  name_en: Mathew Brady
+  title: 马修·布莱迪（Mathew Brady）
+  name_original: Mathew Brady
+  language_original: en
 - slug: persons/matsuda-gonroku
   type: persons
   name_en: Matsuda Gonroku
@@ -5047,6 +5893,18 @@ index:
   title: 马克斯·布肖茨（Max Burchartz）
   name_original: Max Burchartz
   language_original: de
+- slug: persons/max-levy
+  type: persons
+  name_en: Max Levy
+  title: 麦克斯·莱维（Max Levy）
+  name_original: Max Levy
+  language_original: en
+- slug: persons/maxfield-parrish
+  type: persons
+  name_en: Maxfield Parrish
+  title: 马克斯菲尔德·帕里什（Maxfield Parrish）
+  name_original: Maxfield Parrish
+  language_original: en
 - slug: persons/may-morris
   type: persons
   name_en: May Morris
@@ -5095,6 +5953,12 @@ index:
   title: 米歇尔·德·克勒克（Michel de Klerk）
   name_original: Michel de Klerk
   language_original: nl
+- slug: persons/michel-eugene-chevreul
+  type: persons
+  name_en: Michel Eugène Chevreul
+  title: 米歇尔·欧仁·谢弗勒尔（Michel Eugène Chevreul）
+  name_original: Michel Eugène Chevreul
+  language_original: fr
 - slug: persons/mieczyslaw-szczuka
   type: persons
   name_en: Mieczysław Szczuka
@@ -5112,6 +5976,12 @@ index:
   name_en: Miguel Covarrubias
   title: 米格尔·科瓦鲁比亚斯（Miguel Covarrubias）
   name_original: Miguel Covarrubias
+  language_original: es
+- slug: persons/miguel-de-cervantes
+  type: persons
+  name_en: Miguel de Cervantes
+  title: 米格尔·塞万提斯（Miguel de Cervantes）
+  name_original: Miguel de Cervantes Saavedra
   language_original: es
 - slug: persons/mihaly-biro
   type: persons
@@ -5257,6 +6127,12 @@ index:
   title: N. G. 斯米尔诺夫（N. G. Smirnov）
   name_original: Н. Г. Смирнов
   language_original: ru
+- slug: persons/nadar
+  type: persons
+  name_en: Nadar
+  title: 纳达（Nadar）
+  name_original: Gaspard-Félix Tournachon
+  language_original: fr
 - slug: persons/nadezhda-lamanova
   type: persons
   name_en: Nadezhda Lamanova
@@ -5341,6 +6217,12 @@ index:
   title: 尼古拉斯·凯斯（Nicolas Kis）
   name_original: Nicolas Kis
   language_original: hu
+- slug: persons/nicolas-louis-robert
+  type: persons
+  name_en: Nicolas Louis Robert
+  title: 尼古拉斯·路易斯·罗伯特（Nicolas Louis Robert）
+  name_original: Nicolas Louis Robert
+  language_original: fr
 - slug: persons/nigel-gresley
   type: persons
   name_en: Nigel Gresley
@@ -5389,6 +6271,12 @@ index:
   title: 尼古劳斯·佩夫斯纳（Nikolaus Pevsner）
   name_original: Nikolaus Pevsner
   language_original: de
+- slug: persons/nora-a-smith
+  type: persons
+  name_en: Nora A. Smith
+  title: 诺拉·A·史密斯（Nora A. Smith）
+  name_original: Nora A. Smith
+  language_original: en
 - slug: persons/nora-gulbrandsen
   type: persons
   name_en: Nora Gulbrandsen
@@ -5419,6 +6307,12 @@ index:
   title: 织田信长（Oda Nobunaga）
   name_original: 織田信長
   language_original: ja
+- slug: persons/odilon-redon
+  type: persons
+  name_en: Odilon Redon
+  title: 奥迪隆·雷东（Odilon Redon）
+  name_original: Odilon Redon
+  language_original: fr
 - slug: persons/okuyama-gihachiro
   type: persons
   name_en: Okuyama Gihachiro
@@ -5563,6 +6457,12 @@ index:
   title: P. S. 斯特拉霍夫（P. S. Strakhov）
   name_original: П. С. Страхов
   language_original: ru
+- slug: persons/p-w-fry
+  type: persons
+  name_en: P.W. Fry
+  title: P.W.弗莱（P.W. Fry）
+  name_original: P.W. Fry
+  language_original: en
 - slug: persons/paavo-tynell
   type: persons
   name_en: Paavo Tynell
@@ -5587,6 +6487,18 @@ index:
   title: 帕特里克·布莱克特（Patrick Blackett）
   name_original: Patrick Maynard Stuart Blackett
   language_original: en
+- slug: persons/paul-baudry
+  type: persons
+  name_en: Paul Baudry
+  title: 保罗·博德里（Paul Baudry）
+  name_original: Paul Baudry
+  language_original: fr
+- slug: persons/paul-berthon
+  type: persons
+  name_en: Paul Berthon
+  title: 保罗·伯顿（Paul Berthon）
+  name_original: Paul Berthon
+  language_original: fr
 - slug: persons/paul-cezanne
   type: persons
   name_en: Paul Cézanne
@@ -5623,11 +6535,23 @@ index:
   title: 保罗·高更（Paul Gauguin）
   name_original: Paul Gauguin
   language_original: fr
+- slug: persons/paul-gavarni
+  type: persons
+  name_en: Paul Gavarni
+  title: 保罗·伽瓦尔尼（Paul Gavarni）
+  name_original: Paul Gavarni
+  language_original: fr
 - slug: persons/paul-iribe
   type: persons
   name_en: Paul Iribe
   title: 保罗·艾里布（Paul Iribe）
   name_original: Paul Iribe
+  language_original: fr
+- slug: persons/paul-nadar
+  type: persons
+  name_en: Paul Nadar
+  title: 保罗·纳达（Paul Nadar）
+  name_original: Paul Nadar
   language_original: fr
 - slug: persons/paul-nash
   type: persons
@@ -5815,6 +6739,12 @@ index:
   title: 皮埃尔·阿尔伯特-比罗特（Pierre Albert-Birot）
   name_original: Pierre Albert-Birot
   language_original: fr
+- slug: persons/pierre-francois-didot
+  type: persons
+  name_en: Pierre François Didot
+  title: 皮埃尔·弗朗索瓦·迪铎（Pierre François Didot）
+  name_original: Pierre François Didot
+  language_original: fr
 - slug: persons/pierre-patout
   type: persons
   name_en: Pierre Patout
@@ -5869,6 +6799,12 @@ index:
   title: 波留克列特斯（Polykleitos）
   name_original: Πολύκλειτος
   language_original: el
+- slug: persons/pope-leo-iii
+  type: persons
+  name_en: Pope Leo III
+  title: 里奥三世（Pope Leo III）
+  name_original: Leo III
+  language_original: la
 - slug: persons/porfirio-diaz
   type: persons
   name_en: Porfirio Díaz
@@ -5935,6 +6871,12 @@ index:
   title: 秦始皇（Qin Shi Huang）
   name_original: 秦始皇
   language_original: zh
+- slug: persons/queen-victoria
+  type: persons
+  name_en: Queen Victoria
+  title: 维多利亚女王（Queen Victoria）
+  name_original: Alexandrina Victoria
+  language_original: en
 - slug: persons/r-c-dutt
   type: persons
   name_en: R. C. Dutt
@@ -5983,6 +6925,12 @@ index:
   title: 雷蒙·阿隆尼（Ramon Allones）
   name_original: Ramon Allones
   language_original: es
+- slug: persons/randolph-caldecott
+  type: persons
+  name_en: Randolph Caldecott
+  title: 伦道夫·考尔德科特（Randolph Caldecott）
+  name_original: Randolph Caldecott
+  language_original: en
 - slug: persons/ranson-olds
   type: persons
   name_en: Ransom Olds
@@ -6001,6 +6949,12 @@ index:
   title: 劳尔·豪斯曼（Raoul Hausmann）
   name_original: Raoul Hausmann
   language_original: de
+- slug: persons/raoul-le-fevre
+  type: persons
+  name_en: Raoul Le Fèvre
+  title: 劳尔·勒·费尔热（Raoul Le Fèvre）
+  name_original: Raoul Le Fèvre
+  language_original: fr
 - slug: persons/raphael-frank
   type: persons
   name_en: Raphael Frank
@@ -6031,6 +6985,12 @@ index:
   title: 雷蒙德·索尼耶（Raymond Saulnier）
   name_original: Raymond Saulnier
   language_original: fr
+- slug: persons/rembrandt
+  type: persons
+  name_en: Rembrandt
+  title: 伦勃朗（Rembrandt）
+  name_original: Rembrandt van Rijn
+  language_original: nl
 - slug: persons/reuben-watts
   type: persons
   name_en: Reuben Watts
@@ -6078,6 +7038,12 @@ index:
   name_en: Richard Jordan Gatling
   title: 理查德·乔丹·加特林（Richard Jordan Gatling）
   name_original: Richard Jordan Gatling
+  language_original: en
+- slug: persons/richard-march-hoe
+  type: persons
+  name_en: Richard March Hoe
+  title: 理查德·马赫·霍伊（Richard March Hoe）
+  name_original: Richard March Hoe
   language_original: en
 - slug: persons/richard-pearse
   type: persons
@@ -6127,6 +7093,18 @@ index:
   title: 罗伯特·亚当（Robert Adam）
   name_original: Robert Adam
   language_original: en
+- slug: persons/robert-adamson
+  type: persons
+  name_en: Robert Adamson
+  title: 罗伯特·亚当森（Robert Adamson）
+  name_original: Robert Adamson
+  language_original: en
+- slug: persons/robert-arthur-talbot-gascoyne-cecil
+  type: persons
+  name_en: Robert Arthur Talbot Gascoyne-Cecil
+  title: 罗伯特·盖斯科因-塞西尔（Robert Gascoyne-Cecil）
+  name_original: Robert Arthur Talbot Gascoyne-Cecil, 3rd Marquess of Salisbury
+  language_original: en
 - slug: persons/robert-bosch
   type: persons
   name_en: Robert Bosch
@@ -6163,6 +7141,18 @@ index:
   title: 罗伯特·J. 迪奇（Robert J. Dickie）
   name_original: Robert J. Dickie
   language_original: en
+- slug: persons/robert-judson-clark
+  type: persons
+  name_en: Robert Judson Clark
+  title: 罗伯特·贾德森·克拉克（Robert Judson Clark）
+  name_original: Robert Judson Clark
+  language_original: en
+- slug: persons/robert-louis-stevenson
+  type: persons
+  name_en: Robert Louis Stevenson
+  title: 罗伯特·路易斯·史蒂文森（Robert Louis Stevenson）
+  name_original: Robert Louis Stevenson
+  language_original: en
 - slug: persons/robert-lowry
   type: persons
   name_en: Robert Lowry
@@ -6187,6 +7177,18 @@ index:
   title: 罗伯托·蒙特内格罗（Roberto Montenegro）
   name_original: Roberto Montenegro
   language_original: es
+- slug: persons/roberto-valturio
+  type: persons
+  name_en: Roberto Valturio
+  title: 罗贝托·瓦图里奥（Roberto Valturio）
+  name_original: Roberto Valturio
+  language_original: it
+- slug: persons/rodolphe-salis
+  type: persons
+  name_en: Rodolphe Salis
+  title: 鲁道夫·萨里斯（Rodolphe Salis）
+  name_original: Rodolphe Salis
+  language_original: fr
 - slug: persons/roger-bacon
   type: persons
   name_en: Roger Bacon
@@ -6271,6 +7273,12 @@ index:
   title: 沙阿·库鲁（Sah Kulu）
   name_original: Şah Kulu
   language_original: tr
+- slug: persons/saint-patrick
+  type: persons
+  name_en: St. Patrick
+  title: 圣帕特里克（St. Patrick）
+  name_original: Patricius
+  language_original: la
 - slug: persons/sakakura-junzo
   type: persons
   name_en: Sakakura Junzo
@@ -6313,6 +7321,12 @@ index:
   title: 塞缪尔·托马斯·吉尔（Samuel Thomas Gill）
   name_original: Samuel Thomas Gill
   language_original: en
+- slug: persons/samuel-warner
+  type: persons
+  name_en: Samuel Warner
+  title: 塞缪尔·华纳（Samuel Warner）
+  name_original: Samuel Warner
+  language_original: en
 - slug: persons/samuil-marshak
   type: persons
   name_en: Samuil Marshak
@@ -6343,6 +7357,12 @@ index:
   title: 莎拉·艾兰（Sarah Allan）
   name_original: Sarah Allan
   language_original: en
+- slug: persons/sarah-bernhardt
+  type: persons
+  name_en: Sarah Bernhardt
+  title: 莎拉·伯恩哈特（Sarah Bernhardt）
+  name_original: Sarah Bernhardt
+  language_original: fr
 - slug: persons/sasha-mamontov
   type: persons
   name_en: Sasha Mamontov
@@ -6366,6 +7386,12 @@ index:
   name_en: Sawai Madho Singh II
   title: 沙哇依·玛德侯·辛格二世（Sawai Madho Singh II）
   name_original: Sawai Madho Singh II
+  language_original: en
+- slug: persons/sealy-fourdrinier
+  type: persons
+  name_en: Sealy Fourdrinier
+  title: 西利·弗德利奈（Sealy Fourdrinier）
+  name_original: Sealy Fourdrinier
   language_original: en
 - slug: persons/sei-shonagon
   type: persons
@@ -6481,6 +7507,12 @@ index:
   title: 希格弗里德·宾（Siegfried Bing）
   name_original: Siegfried Bing
   language_original: de
+- slug: persons/simon-de-colines
+  type: persons
+  name_en: Simon de Colines
+  title: 西蒙·德·科林（Simon de Colines）
+  name_original: Simon de Colines
+  language_original: fr
 - slug: persons/simon-gate
   type: persons
   name_en: Simon Gate
@@ -6517,6 +7549,12 @@ index:
   title: 索菲·陶伯-阿尔普（Sophie Taeuber-Arp）
   name_original: Sophie Taeuber-Arp
   language_original: de
+- slug: persons/spurius-carvilius-ruga
+  type: persons
+  name_en: Spurius Carvilius Ruga
+  title: 卡维留斯（Spurius Carvilius Ruga）
+  name_original: Spurius Carvilius Ruga
+  language_original: la
 - slug: persons/stanislaw-witkiewicz
   type: persons
   name_en: Stanisław Witkiewicz
@@ -6571,6 +7609,12 @@ index:
   title: 史蒂芬·戴（Stephen Day）
   name_original: Stephen Day
   language_original: en
+- slug: persons/stephen-h-horgan
+  type: persons
+  name_en: Stephen H. Horgan
+  title: 史蒂芬·霍根（Stephen H. Horgan）
+  name_original: Stephen H. Horgan
+  language_original: en
 - slug: persons/stephen-tallents
   type: persons
   name_en: Stephen Tallents
@@ -6619,6 +7663,12 @@ index:
   title: 苏西·库珀（Susie Cooper）
   name_original: Susie Cooper
   language_original: en
+- slug: persons/suzuki-harunobu
+  type: persons
+  name_en: Suzuki Harunobu
+  title: 铃木春信（Suzuki Harunobu）
+  name_original: 鈴木春信
+  language_original: ja
 - slug: persons/sven-markelius
   type: persons
   name_en: Sven Markelius
@@ -6679,6 +7729,12 @@ index:
   title: 陶元庆（Tao Yuanqing）
   name_original: 陶元庆
   language_original: zh
+- slug: persons/tariq-ibn-ziyad
+  type: persons
+  name_en: Tariq ibn Ziyad
+  title: 塔里克·伊本·齐亚德（Tariq ibn Ziyad）
+  name_original: طارق بن زياد
+  language_original: ar
 - slug: persons/tarsila-do-amaral
   type: persons
   name_en: Tarsila do Amaral
@@ -6703,11 +7759,23 @@ index:
   title: 特奥·凡·杜斯伯格（Theo van Doesburg）
   name_original: Theo van Doesburg
   language_original: nl
+- slug: persons/theodore-devinne
+  type: persons
+  name_en: Theodore Low DeVinne
+  title: 西奥多·卢·德文（Theodore Low DeVinne）
+  name_original: Theodore Low DeVinne
+  language_original: en
 - slug: persons/theodore-low-de-vinne
   type: persons
   name_en: Theodore Low De Vinne
   title: 西奥多·娄·德·文尼（Theodore Low De Vinne）
   name_original: Theodore Low De Vinne
+  language_original: en
+- slug: persons/theodore-roosevelt
+  type: persons
+  name_en: Theodore Roosevelt
+  title: 西奥多·罗斯福（Theodore Roosevelt）
+  name_original: Theodore Roosevelt
   language_original: en
 - slug: persons/theophile-alexandre-steinlen
   type: persons
@@ -6720,6 +7788,12 @@ index:
   name_en: Theyre Lee-Elliott
   title: 李-艾略特（Theyre Lee-Elliott）
   name_original: Theyre Lee-Elliott
+  language_original: en
+- slug: persons/thomas-bensley
+  type: persons
+  name_en: Thomas Bensley
+  title: 托马斯·本斯利（Thomas Bensley）
+  name_original: Thomas Bensley
   language_original: en
 - slug: persons/thomas-bewick
   type: persons
@@ -6751,6 +7825,12 @@ index:
   title: 托马斯·克里斯托弗·法尔克（Thomas Christopher Falck）
   name_original: Thomas Christopher Falck
   language_original: en
+- slug: persons/thomas-cotterell
+  type: persons
+  name_en: Thomas Cotterell
+  title: 托马斯·科特雷尔（Thomas Cotterell）
+  name_original: Thomas Cotterell
+  language_original: en
 - slug: persons/thomas-day
   type: persons
   name_en: Thomas Day
@@ -6763,11 +7843,23 @@ index:
   title: 托马斯·阿尔瓦·爱迪生（Thomas Alva Edison）
   name_original: Thomas Alva Edison
   language_original: en
+- slug: persons/thomas-hendricks
+  type: persons
+  name_en: Thomas Hendricks
+  title: 托马斯·亨德里克斯（Thomas Hendricks）
+  name_original: Thomas Andrews Hendricks
+  language_original: en
 - slug: persons/thomas-holbein-hendley
   type: persons
   name_en: Thomas Holbein Hendley
   title: 托马斯·霍尔本·亨得利（Thomas Holbein Hendley）
   name_original: Thomas Holbein Hendley
+  language_original: en
+- slug: persons/thomas-malory
+  type: persons
+  name_en: Thomas Malory
+  title: 托马斯·马洛里（Thomas Malory）
+  name_original: Thomas Malory
   language_original: en
 - slug: persons/thomas-nast
   type: persons
@@ -6805,6 +7897,18 @@ index:
   title: 托瓦德·宾斯保尔（Thorvald Bindesbøll）
   name_original: Thorvald Bindesbøll
   language_original: da
+- slug: persons/timotheus
+  type: persons
+  name_en: Timotheus
+  title: 提修斯（Timotheus）
+  name_original: Τιμόθεος
+  language_original: grc
+- slug: persons/timothy-osullivan
+  type: persons
+  name_en: Timothy H. O'Sullivan
+  title: 蒂莫西·奥苏利文（Timothy H. O'Sullivan）
+  name_original: Timothy H. O'Sullivan
+  language_original: en
 - slug: persons/tirthankar-roy
   type: persons
   name_en: Tirthankar Roy
@@ -6841,6 +7945,12 @@ index:
   title: 托尼·约翰诺（Tony Johannot）
   name_original: Tony Johannot
   language_original: fr
+- slug: persons/torii-kiyonobu
+  type: persons
+  name_en: Torii Kiyonobu
+  title: 鸟居清信（Torii Kiyonobu）
+  name_original: 鳥居清信
+  language_original: ja
 - slug: persons/torvald-bindesboll
   type: persons
   name_en: Torvald Bindesbøll
@@ -6901,6 +8011,12 @@ index:
   title: 图维亚·阿哈若尼（Tuvia Aharoni）
   name_original: Tuvia Aharoni
   language_original: he
+- slug: persons/ulysses-s-grant
+  type: persons
+  name_en: Ulysses S. Grant
+  title: 尤利西斯·格兰特（Ulysses S. Grant）
+  name_original: Ulysses S. Grant
+  language_original: en
 - slug: persons/umaid-singh
   type: persons
   name_en: Umaid Singh
@@ -6919,6 +8035,24 @@ index:
   title: 乌诺·阿伦（Uno Åhrén）
   name_original: Uno Åhrén
   language_original: sv
+- slug: persons/utagawa-hiroshige
+  type: persons
+  name_en: Utagawa Hiroshige
+  title: 歌川广重（Utagawa Hiroshige）
+  name_original: 歌川広重
+  language_original: ja
+- slug: persons/utagawa-kuniyoshi
+  type: persons
+  name_en: Utagawa Kuniyoshi
+  title: 歌川国芳（Utagawa Kuniyoshi）
+  name_original: 歌川国芳
+  language_original: ja
+- slug: persons/utagawa-toyokuni
+  type: persons
+  name_en: Utagawa Toyokuni
+  title: 歌川丰国（Utagawa Toyokuni）
+  name_original: 歌川豊国
+  language_original: ja
 - slug: persons/utagawa-yoshikazu
   type: persons
   name_en: Utagawa Yoshikazu
@@ -6985,6 +8119,12 @@ index:
   title: 维克多·霍塔（Victor Horta）
   name_original: Victor Horta
   language_original: fr
+- slug: persons/victoria-princess-royal
+  type: persons
+  name_en: Victoria, Princess Royal
+  title: 维多利亚长公主（Victoria, Princess Royal）
+  name_original: Victoria, Princess Royal
+  language_original: en
 - slug: persons/viktor-schreckengost
   type: persons
   name_en: Viktor Schreckengost
@@ -7009,6 +8149,24 @@ index:
   title: 文森特·费金斯（Vincent Figgins）
   name_original: Vincent Figgins
   language_original: en
+- slug: persons/vincent-van-gogh
+  type: persons
+  name_en: Vincent van Gogh
+  title: 文森特·梵高（Vincent van Gogh）
+  name_original: Vincent van Gogh
+  language_original: nl
+- slug: persons/vincenz-rockner
+  type: persons
+  name_en: Vincenzo Rockner
+  title: 文森·洛克奈（Vincenzo Rockner）
+  name_original: Vincenz Rockner
+  language_original: de
+- slug: persons/virgil
+  type: persons
+  name_en: Virgil
+  title: 维吉尔（Virgil）
+  name_original: Publius Vergilius Maro
+  language_original: la
 - slug: persons/vittorio-jano
   type: persons
   name_en: Vittorio Jano
@@ -7069,6 +8227,12 @@ index:
   title: 沃杰克·派西（Vojtěch Preissig）
   name_original: Vojtěch Preissig
   language_original: cs
+- slug: persons/volney-palmer
+  type: persons
+  name_en: Volney Palmer
+  title: 沃尔尼·帕尔默（Volney Palmer）
+  name_original: Volney Palmer
+  language_original: en
 - slug: persons/vsevolod-meyerhold
   type: persons
   name_en: Vsevolod Meyerhold
@@ -7195,6 +8359,12 @@ index:
   title: 威尔斯·科茨（Wells Coates）
   name_original: Wells Coates
   language_original: en
+- slug: persons/wendelin-speyer
+  type: persons
+  name_en: Wendelin Speyer
+  title: 温德林·斯皮耶（Wendelin Speyer）
+  name_original: Wendelin Speyer
+  language_original: de
 - slug: persons/werner-siemens
   type: persons
   name_en: Werner Siemens
@@ -7207,6 +8377,12 @@ index:
   title: 沃纳·韦斯特（Werner West）
   name_original: Werner West
   language_original: fi
+- slug: persons/wesley-harper
+  type: persons
+  name_en: Wesley Harper
+  title: 韦斯利·哈珀（Wesley Harper）
+  name_original: Wesley Harper
+  language_original: en
 - slug: persons/wieland-herzfelde
   type: persons
   name_en: Wieland Herzfelde
@@ -7224,6 +8400,12 @@ index:
   name_en: Wilhelm F. Deffke
   title: 威廉·F. 德法克（Wilhelm F. Deffke）
   name_original: Wilhelm F. Deffke
+  language_original: de
+- slug: persons/wilhelm-ii
+  type: persons
+  name_en: Wilhelm II
+  title: 威廉二世（Wilhelm II）
+  name_original: Wilhelm II
   language_original: de
 - slug: persons/wilhelm-kage
   type: persons
@@ -7273,17 +8455,41 @@ index:
   title: 威廉·艾迪生·德威金斯（William Addison Dwiggins）
   name_original: William Addison Dwiggins
   language_original: en
+- slug: persons/william-blake
+  type: persons
+  name_en: William Blake
+  title: 威廉·布莱克（William Blake）
+  name_original: William Blake
+  language_original: en
 - slug: persons/william-bradford
   type: persons
   name_en: William Bradford
   title: 威廉·布拉德福特（William Bradford）
   name_original: William Bradford
   language_original: en
+- slug: persons/william-bullock
+  type: persons
+  name_en: William Bullock
+  title: 威廉·布洛克（William Bullock）
+  name_original: William Bullock
+  language_original: en
 - slug: persons/william-carey
   type: persons
   name_en: William Carey
   title: 威廉·克里（William Carey）
   name_original: William Carey
+  language_original: en
+- slug: persons/william-carqueville
+  type: persons
+  name_en: William Carqueville
+  title: 威廉·卡奎维尔（William Carqueville）
+  name_original: William Carqueville
+  language_original: en
+- slug: persons/william-caslon-iv
+  type: persons
+  name_en: William Caslon IV
+  title: 威廉·卡斯隆四世（William Caslon IV）
+  name_original: William Caslon IV
   language_original: en
 - slug: persons/william-caslon
   type: persons
@@ -7296,6 +8502,12 @@ index:
   name_en: William Caxton
   title: 威廉·卡克斯顿（William Caxton）
   name_original: William Caxton
+  language_original: en
+- slug: persons/william-cowper
+  type: persons
+  name_en: William Cowper
+  title: 威廉·库珀（William Cowper）
+  name_original: William Cowper
   language_original: en
 - slug: persons/william-crawford
   type: persons
@@ -7333,17 +8545,47 @@ index:
   title: 威廉·戴斯（William Dyce）
   name_original: William Dyce
   language_original: en
+- slug: persons/william-ewart-gladstone
+  type: persons
+  name_en: William Ewart Gladstone
+  title: 威廉·尤尔特·格莱斯顿（William Ewart Gladstone）
+  name_original: William Ewart Gladstone
+  language_original: en
+- slug: persons/william-henry-fox-talbot
+  type: persons
+  name_en: William Henry Fox Talbot
+  title: 威廉·亨利·塔尔博特（William Henry Fox Talbot）
+  name_original: William Henry Fox Talbot
+  language_original: en
 - slug: persons/william-hogarth
   type: persons
   name_en: William Hogarth
   title: 威廉·荷加斯（William Hogarth）
   name_original: William Hogarth
   language_original: en
+- slug: persons/william-holman-hunt
+  type: persons
+  name_en: William Holman Hunt
+  title: 威廉·霍尔曼·亨特（William Holman Hunt）
+  name_original: William Holman Hunt
+  language_original: en
 - slug: persons/william-iii
   type: persons
   name_en: William III
   title: 威廉三世（William III）
   name_original: William III
+  language_original: en
+- slug: persons/william-iv
+  type: persons
+  name_en: William IV
+  title: 威廉四世（William IV）
+  name_original: William IV
+  language_original: en
+- slug: persons/william-leavenworth
+  type: persons
+  name_en: William Leavenworth
+  title: 威廉·莱文沃斯（William Leavenworth）
+  name_original: William Leavenworth
   language_original: en
 - slug: persons/william-leggo
   type: persons
@@ -7417,11 +8659,35 @@ index:
   title: 威廉·理查德·莱斯比（William Richard Lethaby）
   name_original: William Richard Lethaby
   language_original: en
+- slug: persons/william-shakespeare
+  type: persons
+  name_en: William Shakespeare
+  title: 威廉·莎士比亚（William Shakespeare）
+  name_original: William Shakespeare
+  language_original: en
+- slug: persons/william-sharp
+  type: persons
+  name_en: William Sharp
+  title: 威廉·夏普（William Sharp）
+  name_original: William Sharp
+  language_original: en
 - slug: persons/william-shipley
   type: persons
   name_en: William Shipley
   title: 威廉·希普利（William Shipley）
   name_original: William Shipley
+  language_original: en
+- slug: persons/william-thorowgood
+  type: persons
+  name_en: William Thorowgood
+  title: 威廉·索罗古德（William Thorowgood）
+  name_original: William Thorowgood
+  language_original: en
+- slug: persons/william-tweed
+  type: persons
+  name_en: William Tweed
+  title: 威廉·特威德（William Tweed）
+  name_original: William Magear Tweed
   language_original: en
 - slug: persons/william-van-horne
   type: persons
@@ -7440,6 +8706,12 @@ index:
   name_en: Winifried Tete-Ansa
   title: 温弗里德·特特-恩萨（Winifried Tete-Ansa）
   name_original: Winifried Tete-Ansa
+  language_original: en
+- slug: persons/winslow-homer
+  type: persons
+  name_en: Winslow Homer
+  title: 温斯洛·霍默（Winslow Homer）
+  name_original: Winslow Homer
   language_original: en
 - slug: persons/winston-churchill
   type: persons
@@ -7488,6 +8760,12 @@ index:
   name_en: Xie Zhiguang
   title: 谢之光（Xie Zhiguang）
   name_original: 谢之光
+  language_original: zh
+- slug: persons/xu-shen
+  type: persons
+  name_en: Xu Shen
+  title: 许慎（Xu Shen）
+  name_original: 许慎
   language_original: zh
 - slug: persons/xu-yongqing
   type: persons
@@ -7717,6 +8995,12 @@ index:
   title: 阿尔丁徽章（Aldine Device）
   name_original: delfino e ancora
   language_original: it
+- slug: terms/ambrotype
+  type: terms
+  name_en: Ambrotype Portraits
+  title: 阿布罗肖像（Ambrotype Portraits）
+  name_original: Ambrotype
+  language_original: en
 - slug: terms/american-modern-style
   type: terms
   name_en: American Modern
@@ -7800,6 +9084,12 @@ index:
   name_en: Arts and Crafts Movement
   title: 艺术与手工艺运动（Arts and Crafts Movement）
   name_original: Arts and Crafts Movement
+  language_original: en
+- slug: terms/arts-and-crafts-style
+  type: terms
+  name_en: Arts and Crafts Style
+  title: 工艺美术风格（Arts and Crafts Style）
+  name_original: Arts and Crafts Style
   language_original: en
 - slug: terms/association-policy
   type: terms
@@ -7909,6 +9199,18 @@ index:
   title: 青花瓷（Blue-and-White Porcelain）
   name_original: 青花瓷
   language_original: zh
+- slug: terms/book-design-renaissance
+  type: terms
+  name_en: Book Design Renaissance
+  title: 书籍设计的文艺复兴（Book Design Renaissance）
+  name_original: Book Design Renaissance
+  language_original: en
+- slug: terms/boston-school-of-chromolithography
+  type: terms
+  name_en: The Boston School of Chromolithography
+  title: 波士顿彩色石版印刷派（The Boston School of Chromolithography）
+  name_original: The Boston School of Chromolithography
+  language_original: en
 - slug: terms/boulle-style
   type: terms
   name_en: Boulle Style
@@ -7957,6 +9259,12 @@ index:
   title: 图像诗（Calligramme）
   name_original: calligramme
   language_original: fr
+- slug: terms/camera-obscura
+  type: terms
+  name_en: Camera Obscura
+  title: 暗箱（Camera Obscura）
+  name_original: camera obscura
+  language_original: la
 - slug: terms/capitalis-quadrata
   type: terms
   name_en: Capitalis Quadrata
@@ -8047,6 +9355,12 @@ index:
   title: 克罗姆日历（Chromo Calendar）
   name_original: Cromo
   language_original: es
+- slug: terms/chromolithography
+  type: terms
+  name_en: Chromolithography
+  title: 彩色石版印刷（Chromolithography）
+  name_original: Chromolithographie
+  language_original: fr
 - slug: terms/clay-tablet
   type: terms
   name_en: Clay Tablet
@@ -8161,6 +9475,12 @@ index:
   title: 百货商店（Department Store）
   name_original: grand magasin
   language_original: fr
+- slug: terms/design-for-the-masses
+  type: terms
+  name_en: Design for the Masses
+  title: 设计为大众（Design for the Masses）
+  name_original: Design for the Masses
+  language_original: en
 - slug: terms/design
   type: terms
   name_en: Design
@@ -8203,6 +9523,12 @@ index:
   title: 素描／设计（Disegno）
   name_original: disegno
   language_original: it
+- slug: terms/display-type
+  type: terms
+  name_en: Display Typefaces
+  title: 展示字体（Display Typefaces）
+  name_original: Display Typefaces
+  language_original: en
 - slug: terms/division-of-labour
   type: terms
   name_en: Division of Labour
@@ -8220,6 +9546,12 @@ index:
   name_en: Dorset Culture
   title: 多塞特文化（Dorset Culture）
   name_original: Dorset
+  language_original: en
+- slug: terms/dry-plate
+  type: terms
+  name_en: Dry Plate
+  title: 干版（Dry Plate）
+  name_original: Dry Plate
   language_original: en
 - slug: terms/egyptian-furniture
   type: terms
@@ -8299,6 +9631,12 @@ index:
   title: 菲尔字体（Fell Types）
   name_original: Fell types
   language_original: en
+- slug: terms/feminine-art
+  type: terms
+  name_en: Feminine Art
+  title: 女性风格（Feminine Art）
+  name_original: a feminine art
+  language_original: en
 - slug: terms/ferroconcrete-poetry
   type: terms
   name_en: Ferroconcrete Poetry
@@ -8365,6 +9703,12 @@ index:
   title: 总体艺术（Gesamtkunstwerk）
   name_original: Gesamtkunstwerk
   language_original: de
+- slug: terms/gingerbread-woodwork
+  type: terms
+  name_en: Gingerbread Woodwork
+  title: 姜饼装饰（Gingerbread Woodwork）
+  name_original: Gingerbread Woodwork
+  language_original: en
 - slug: terms/glavki-trusts
   type: terms
   name_en: Glavki/Trusts
@@ -8388,6 +9732,12 @@ index:
   name_en: Gothic Architecture
   title: 哥特式建筑（Gothic Architecture）
   name_original: gothic
+  language_original: en
+- slug: terms/gothic-period
+  type: terms
+  name_en: Gothic Period
+  title: 哥特时期（Gothic Period）
+  name_original: Gothic period
   language_original: en
 - slug: terms/gothic-revival
   type: terms
@@ -8413,6 +9763,18 @@ index:
   title: 装饰规则（Grammar of Ornament）
   name_original: ''
   language_original: ''
+- slug: terms/graphic-design
+  type: terms
+  name_en: Graphic Design
+  title: 平面设计（Graphic Design）
+  name_original: graphic design
+  language_original: en
+- slug: terms/greater-and-lesser-arts
+  type: terms
+  name_en: Greater and Lesser Arts
+  title: 大艺术与小艺术（Greater and Lesser Arts）
+  name_original: Greater and Lesser Arts
+  language_original: en
 - slug: terms/greater-east-asia-co-prosperity-sphere
   type: terms
   name_en: Greater East Asia Co-Prosperity Sphere
@@ -8491,6 +9853,12 @@ index:
   title: 手斧（Handaxe）
   name_original: handaxe
   language_original: en
+- slug: terms/handicraft-revival
+  type: terms
+  name_en: Handicraft Revival
+  title: 手工艺复兴（Handicraft Revival）
+  name_original: Handicraft Revival
+  language_original: en
 - slug: terms/hangul
   type: terms
   name_en: Hangul
@@ -8545,6 +9913,12 @@ index:
   title: 平假名（Hiragana）
   name_original: 平仮名
   language_original: ja
+- slug: terms/historicism
+  type: terms
+  name_en: Historicism
+  title: 历史主义（Historicism）
+  name_original: Historicism
+  language_original: en
 - slug: terms/hittites
   type: terms
   name_en: Hittites
@@ -8557,6 +9931,12 @@ index:
   title: 能人（Homo habilis）
   name_original: Homo habilis
   language_original: la
+- slug: terms/honest-art
+  type: terms
+  name_en: Honest Art
+  title: 诚实的艺术（Honest Art）
+  name_original: Honest Art
+  language_original: en
 - slug: terms/honesty-of-materials
   type: terms
   name_en: Honesty of Materials
@@ -8587,6 +9967,12 @@ index:
   title: 进口替代（Import Substitution）
   name_original: sustitución de importaciones
   language_original: es
+- slug: terms/incunabula
+  type: terms
+  name_en: Incunabula
+  title: 因库纳布拉（Incunabula）
+  name_original: incunabula
+  language_original: la
 - slug: terms/indian-deindustrialization
   type: terms
   name_en: De-industrialization in India
@@ -8629,6 +10015,12 @@ index:
   title: 客栈招牌（Inn Sign）
   name_original: inn sign
   language_original: en
+- slug: terms/insular-style
+  type: terms
+  name_en: Insular Style
+  title: 英苏拉风格（Insular Style）
+  name_original: Insular style
+  language_original: en
 - slug: terms/intaglio
   type: terms
   name_en: Intaglio
@@ -8646,6 +10038,12 @@ index:
   name_en: Inuit
   title: 因纽特人（Inuit）
   name_original: Inuit
+  language_original: en
+- slug: terms/ionic-typeface
+  type: terms
+  name_en: Ionic
+  title: 爱奥尼亚体（Ionic）
+  name_original: Ionic
   language_original: en
 - slug: terms/isotype
   type: terms
@@ -8677,6 +10075,12 @@ index:
   title: 坚达尼（Jamdani）
   name_original: jamdani
   language_original: bn
+- slug: terms/japonisme
+  type: terms
+  name_en: Japonisme
+  title: 和风（Japonisme）
+  name_original: Japonisme
+  language_original: fr
 - slug: terms/jomon
   type: terms
   name_en: Jomon
@@ -8773,6 +10177,12 @@ index:
   title: 基里克斯杯（Kylix）
   name_original: κύλιξ
   language_original: el
+- slug: terms/la-belle-epoque
+  type: terms
+  name_en: La Belle Époque
+  title: 美好时代（La Belle Époque）
+  name_original: La Belle Époque
+  language_original: fr
 - slug: terms/la-tene-culture
   type: terms
   name_en: La Tène Culture
@@ -8785,6 +10195,18 @@ index:
   title: 拉丁字母表（Latin Alphabet）
   name_original: abecedarium Latinum
   language_original: la
+- slug: terms/le-style-mucha
+  type: terms
+  name_en: Le Style Mucha
+  title: 穆夏风格（Le Style Mucha）
+  name_original: le style Mucha
+  language_original: fr
+- slug: terms/learn-from-nature
+  type: terms
+  name_en: Learn from Nature
+  title: 向自然学习（Learn from Nature）
+  name_original: Learn from Nature
+  language_original: en
 - slug: terms/lesser-arts
   type: terms
   name_en: The Lesser Arts
@@ -8803,6 +10225,12 @@ index:
   title: 利贝利海报（Libelli）
   name_original: libelli
   language_original: la
+- slug: terms/line-pica
+  type: terms
+  name_en: Line
+  title: 线（Line）
+  name_original: Line
+  language_original: en
 - slug: terms/linear-a
   type: terms
   name_en: Linear A
@@ -8826,6 +10254,12 @@ index:
   name_en: Lustreware
   title: 光瓷（Lustreware）
   name_original: lustreware
+  language_original: en
+- slug: terms/machine-aesthetic
+  type: terms
+  name_en: Machine Aesthetic
+  title: 机器美学（Machine Aesthetic）
+  name_original: Machine Aesthetic
   language_original: en
 - slug: terms/mandarin-duck-and-butterfly-school
   type: terms
@@ -9079,6 +10513,12 @@ index:
   title: 新生活运动（New Life Movement）
   name_original: 新生活运动
   language_original: zh
+- slug: terms/nishiki-e
+  type: terms
+  name_en: Nishiki-e
+  title: 锦绘（Nishiki-e）
+  name_original: 錦絵
+  language_original: ja
 - slug: terms/nok-culture
   type: terms
   name_en: Nok Culture
@@ -9109,6 +10549,12 @@ index:
   title: 图片诗（Picture Poem / obrazová báseň）
   name_original: obrazová báseň
   language_original: cs
+- slug: terms/oil-ink
+  type: terms
+  name_en: Oil-based Ink
+  title: 油性油墨（Oil-based Ink）
+  name_original: oil-based ink
+  language_original: en
 - slug: terms/oinochoe
   type: terms
   name_en: Oinochoe
@@ -9181,6 +10627,12 @@ index:
   title: 旧石器时代（Paleolithic）
   name_original: Paleolithic
   language_original: en
+- slug: terms/pantograph
+  type: terms
+  name_en: Pantograph
+  title: 缩放仪（Pantograph）
+  name_original: Pantograph
+  language_original: en
 - slug: terms/paper-money
   type: terms
   name_en: Paper Money
@@ -9216,6 +10668,12 @@ index:
   name_en: Peripheral Capitalism
   title: 外围资本主义（Peripheral Capitalism）
   name_original: peripheral capitalism
+  language_original: en
+- slug: terms/persuasive-selling
+  type: terms
+  name_en: Persuasive Selling
+  title: 劝说销售（Persuasive Selling）
+  name_original: Persuasive Selling
   language_original: en
 - slug: terms/petroglyph
   type: terms
@@ -9271,6 +10729,12 @@ index:
   title: 充气轮胎（Pneumatic Tyre）
   name_original: ''
   language_original: ''
+- slug: terms/pocketbook
+  type: terms
+  name_en: Pocketbook
+  title: 口袋本（Pocketbook）
+  name_original: pocketbook
+  language_original: en
 - slug: terms/poetism
   type: terms
   name_en: Poetism
@@ -9295,6 +10759,12 @@ index:
   title: 政治讽刺期刊（Political Satire Journal）
   name_original: сатирический журнал
   language_original: ru
+- slug: terms/positive-negative
+  type: terms
+  name_en: Positive and Negative
+  title: 正片与负片（Positive and Negative）
+  name_original: positive/negative
+  language_original: en
 - slug: terms/printing-press
   type: terms
   name_en: Printing Press
@@ -9319,6 +10789,12 @@ index:
   title: 新艺术项目（Proun）
   name_original: Проун
   language_original: ru
+- slug: terms/pub-set
+  type: terms
+  name_en: Pub-set
+  title: 出版方排版（Pub-set）
+  name_original: Pub-set
+  language_original: en
 - slug: terms/public-design-school-network
   type: terms
   name_en: Public Design School Network
@@ -9403,6 +10879,12 @@ index:
   title: 回归秩序（Retour à l'ordre）
   name_original: retour à l'ordre
   language_original: fr
+- slug: terms/rococo
+  type: terms
+  name_en: Rococo
+  title: 洛可可（Rococo）
+  name_original: rococo
+  language_original: fr
 - slug: terms/romain-du-roi
   type: terms
   name_en: Romain du Roi
@@ -9438,6 +10920,12 @@ index:
   name_en: Roman Type
   title: 罗马字体（Roman Type）
   name_original: roman type
+  language_original: en
+- slug: terms/romanesque
+  type: terms
+  name_en: Romanesque
+  title: 罗马式时期（Romanesque）
+  name_original: Romanesque
   language_original: en
 - slug: terms/rondo-cubism
   type: terms
@@ -9511,6 +10999,12 @@ index:
   title: 第二次工业革命（Second Industrial Revolution）
   name_original: Second Industrial Revolution
   language_original: en
+- slug: terms/serif
+  type: terms
+  name_en: Serif
+  title: 饰线（Serif）
+  name_original: serif
+  language_original: en
 - slug: terms/shaker-simplicity
   type: terms
   name_en: Shaker Simplicity
@@ -9577,18 +11071,36 @@ index:
   title: 六种笔法（al-Aqlam al-Sitta）
   name_original: الأقلام الستة
   language_original: ar
+- slug: terms/six-scripts
+  type: terms
+  name_en: Six Scripts
+  title: 六书（Six Scripts）
+  name_original: 六書
+  language_original: zh
 - slug: terms/small-seal-script
   type: terms
   name_en: Small Seal Script
   title: 小篆（Small Seal Script）
   name_original: 小篆
   language_original: zh
+- slug: terms/spanish-pictorial-expressionism
+  type: terms
+  name_en: Spanish Pictorial Expressionism
+  title: 西班牙图画表现主义（Spanish Pictorial Expressionism）
+  name_original: Spanish pictorial expressionism
+  language_original: en
 - slug: terms/star-and-crescent
   type: terms
   name_en: Star and Crescent
   title: 星月符号（Star and Crescent）
   name_original: star and crescent
   language_original: en
+- slug: terms/stile-liberty
+  type: terms
+  name_en: Stile Liberty
+  title: 自由风格（Stile Liberty）
+  name_original: Stile Liberty
+  language_original: it
 - slug: terms/stirrup
   type: terms
   name_en: Stirrup
@@ -9631,6 +11143,12 @@ index:
   title: 瑞典恩典（Swedish Grace）
   name_original: Swedish Grace
   language_original: en
+- slug: terms/symbolism
+  type: terms
+  name_en: Symbolism
+  title: 象征主义（Symbolism）
+  name_original: Symbolisme
+  language_original: fr
 - slug: terms/synthetic-cubism
   type: terms
   name_en: Synthetic Cubism
@@ -9685,6 +11203,12 @@ index:
   title: 旅游艺术（Tourist Art）
   name_original: tourist art
   language_original: en
+- slug: terms/toy-books
+  type: terms
+  name_en: Toy Books
+  title: 玩具书（Toy Books）
+  name_original: Toy Books
+  language_original: en
 - slug: terms/treadle-loom
   type: terms
   name_en: Treadle Loom
@@ -9733,12 +11257,24 @@ index:
   title: 图格拉（Tughra）
   name_original: tuğra
   language_original: tr
+- slug: terms/tuscan-style
+  type: terms
+  name_en: Tuscan-style
+  title: 图斯坎体（Tuscan-style）
+  name_original: Tuscan-style
+  language_original: en
 - slug: terms/typofoto
   type: terms
   name_en: Typofoto
   title: 版饰图像（Typofoto）
   name_original: typofoto
   language_original: cs
+- slug: terms/typography
+  type: terms
+  name_en: Typography
+  title: 排版（Typography）
+  name_original: typographia
+  language_original: la
 - slug: terms/u-boat
   type: terms
   name_en: U-boat
@@ -9805,6 +11341,12 @@ index:
   title: 垂直一体化（Vertical Integration）
   name_original: vertical integration
   language_original: en
+- slug: terms/victorian-era
+  type: terms
+  name_en: Victorian Era
+  title: 维多利亚时期（Victorian Era）
+  name_original: The Victorian Era
+  language_original: en
 - slug: terms/viking-revival
   type: terms
   name_en: Viking Revival
@@ -9834,6 +11376,12 @@ index:
   name_en: War Bond Poster
   title: 战争债券海报（War Bond Poster）
   name_original: war bond poster
+  language_original: en
+- slug: terms/watermark
+  type: terms
+  name_en: Watermark
+  title: 水纹（Watermark）
+  name_original: watermark
   language_original: en
 - slug: terms/watermill
   type: terms
@@ -9901,6 +11449,12 @@ index:
   title: 夏朝（Xia Dynasty）
   name_original: 夏
   language_original: zh
+- slug: terms/xylography
+  type: terms
+  name_en: Xylography
+  title: 木版印刷术（Xylography）
+  name_original: xylography
+  language_original: en
 - slug: terms/yangshao-culture
   type: terms
   name_en: Yangshao Culture
@@ -9979,6 +11533,12 @@ index:
   title: 《阿布·纳达拉》（Abou Naddara）
   name_original: أبو نظارة
   language_original: ar
+- slug: publications/aeneid
+  type: publications
+  name_en: Aeneid
+  title: 《埃涅阿斯游记》（Aeneid）
+  name_original: Aeneis
+  language_original: la
 - slug: publications/african-art-and-craft-trowell
   type: publications
   name_en: African Art and Craft
@@ -10051,6 +11611,12 @@ index:
   title: 《艺术与斯瓦黛西》（Art and Swadeshi, 1911）
   name_original: Art and Swadeshi
   language_original: en
+- slug: publications/art-in-needlework
+  type: publications
+  name_en: Art in Needlework
+  title: 《针线活的艺术》（Art in Needlework）
+  name_original: Art in Needlework
+  language_original: en
 - slug: publications/art-life
   type: publications
   name_en: Art Life
@@ -10073,6 +11639,12 @@ index:
   type: publications
   name_en: Avisa Relation oder Zeitung
   title: 《通告——报道或新闻报》（Avisa Relation oder Zeitung）
+  name_original: Avisa Relation oder Zeitung
+  language_original: de
+- slug: publications/avisa-relation
+  type: publications
+  name_en: Avisa Relation oder Zeitung
+  title: 《阿维沙关系报》（Avisa Relation oder Zeitung）
   name_original: Avisa Relation oder Zeitung
   language_original: de
 - slug: publications/bantu-world
@@ -10105,6 +11677,12 @@ index:
   title: 《海湾圣诗》（Bay Psalm Book）
   name_original: The Whole Booke of Psalmes
   language_original: en
+- slug: publications/bencao-gangmu
+  type: publications
+  name_en: Bencao Gangmu
+  title: 《本草纲目》（Bencao Gangmu）
+  name_original: 本草綱目
+  language_original: zh
 - slug: publications/bengali-grammar-1778
   type: publications
   name_en: A Grammar of the Bengali Language
@@ -10117,6 +11695,12 @@ index:
   title: 《柏林画报》（Berliner Illustrirte Zeitung）
   name_original: Berliner Illustrirte Zeitung
   language_original: de
+- slug: publications/biblia-pauperum
+  type: publications
+  name_en: Biblia Pauperum
+  title: 《贫民圣经》（Biblia Pauperum）
+  name_original: Biblia Pauperum
+  language_original: la
 - slug: publications/blast
   type: publications
   name_en: Blast
@@ -10194,6 +11778,12 @@ index:
   name_en: Champ Fleury
   title: 《鲜花遍野》（Champ Fleury, 1529）
   name_original: Champ Fleury
+  language_original: fr
+- slug: publications/champfleury
+  type: publications
+  name_en: Champfleury
+  title: 《天堂》（Champfleury）
+  name_original: Champfleury
   language_original: fr
 - slug: publications/circus-book
   type: publications
@@ -10327,6 +11917,12 @@ index:
   title: 《德里速写集》（Delhi Sketchbook）
   name_original: Delhi Sketchbook
   language_original: en
+- slug: publications/der-bunte-vogel
+  type: publications
+  name_en: Der Bunte Vogel
+  title: 《彩色鸟》（Der Bunte Vogel）
+  name_original: Der Bunte Vogel
+  language_original: de
 - slug: publications/description-de-l-egypte
   type: publications
   name_en: Description de l'Égypte
@@ -10345,6 +11941,12 @@ index:
   title: 《点石斋画报》（Dianshizhai Huabao）
   name_original: 点石斋画报
   language_original: zh
+- slug: publications/die-insel
+  type: publications
+  name_en: Die Insel
+  title: 《岛》（Die Insel）
+  name_original: Die Insel
+  language_original: de
 - slug: publications/diverse-artifactitious-machines
   type: publications
   name_en: The Diverse and Artifactitious Machines
@@ -10447,6 +12049,12 @@ index:
   title: 《面具》（Fantoches）
   name_original: Fantoches
   language_original: es
+- slug: publications/five-cents-wide-awake-library
+  type: publications
+  name_en: Five Cents Wide Awake Library
+  title: 《五分钱惊醒图书馆》（Five Cents Wide Awake Library）
+  name_original: Five Cents Wide Awake Library
+  language_original: en
 - slug: publications/flight-aviation-verse
   type: publications
   name_en: '''Flight: Aviation Verse'''
@@ -10513,6 +12121,24 @@ index:
   title: 《女子公报》（Hanimlara Mahsus Gazette）
   name_original: Hanimlara Mahsus Gazette
   language_original: tr
+- slug: publications/harper-illuminated-bible
+  type: publications
+  name_en: Harper Illuminated and New Pictorial Bible
+  title: 《哈珀版插图本圣经》（Harper Illuminated and New Pictorial Bible）
+  name_original: Harper Illuminated and New Pictorial Bible
+  language_original: en
+- slug: publications/harper-new-monthly-magazine
+  type: publications
+  name_en: Harper New Monthly Magazine
+  title: 《哈珀新月刊杂志》（Harper New Monthly Magazine）
+  name_original: Harper New Monthly Magazine
+  language_original: en
+- slug: publications/harpers-bazar
+  type: publications
+  name_en: Harper's Bazar
+  title: 《哈珀斯·芭莎》（Harper's Bazar）
+  name_original: Harper's Bazar
+  language_original: en
 - slug: publications/harpers-weekly
   type: publications
   name_en: Harper's Weekly
@@ -10579,6 +12205,12 @@ index:
   title: 《伦敦新闻画报》（The Illustrated London News）
   name_original: The Illustrated London News
   language_original: en
+- slug: publications/illustration-magazine
+  type: publications
+  name_en: Illustration
+  title: 《插图》（Illustration）
+  name_original: Illustration
+  language_original: fr
 - slug: publications/imvo-zabantsundu
   type: publications
   name_en: Imvo Zabantsundu
@@ -10759,6 +12391,12 @@ index:
   title: 《拉丁诗集》（Latin Psalter）
   name_original: Psalterium Latinum
   language_original: la
+- slug: publications/layout-in-advertising
+  type: publications
+  name_en: Layout in Advertising
+  title: 《广告的编排》（Layout in Advertising）
+  name_original: Layout in Advertising
+  language_original: en
 - slug: publications/le-morte-darthur
   type: publications
   name_en: Le Morte d'Arthur
@@ -10771,6 +12409,18 @@ index:
   title: 《左派艺术》（Lef）
   name_original: ЛЕФ
   language_original: ru
+- slug: publications/leslie-weekly
+  type: publications
+  name_en: Leslie Weekly
+  title: 《莱斯利周刊》（Leslie Weekly）
+  name_original: Leslie Weekly
+  language_original: en
+- slug: publications/lippincott-magazine
+  type: publications
+  name_en: Lippincott's Magazine
+  title: 《利平科特》杂志（Lippincott's Magazine）
+  name_original: Lippincott's Magazine
+  language_original: en
 - slug: publications/literature-monthly
   type: publications
   name_en: Literature Monthly
@@ -10849,6 +12499,12 @@ index:
   title: 《近代工艺美术》（Modern Applied Arts）
   name_original: 近代工艺美术
   language_original: zh
+- slug: publications/modern-art-quarterly
+  type: publications
+  name_en: Modern Art Quarterly
+  title: 《现代艺术季刊》（Modern Art Quarterly）
+  name_original: Modern Art Quarterly
+  language_original: en
 - slug: publications/modern-ornamentation-1886
   type: publications
   name_en: Modern Ornamentation
@@ -10891,11 +12547,23 @@ index:
   title: 《最小住宅》（Nejmenší byt, 1932）
   name_original: Nejmenší byt
   language_original: cs
+- slug: publications/new-york-daily-graphic
+  type: publications
+  name_en: New York Daily Graphic
+  title: 《纽约画报》（New York Daily Graphic）
+  name_original: New York Daily Graphic
+  language_original: en
 - slug: publications/new-york-gazette
   type: publications
   name_en: New York Gazette
   title: 《纽约公报》（New York Gazette）
   name_original: The New York Gazette
+  language_original: en
+- slug: publications/new-york-tribune
+  type: publications
+  name_en: New York Tribune
+  title: 《纽约论坛报》（New York Tribune）
+  name_original: New York Tribune
   language_original: en
 - slug: publications/new-youth
   type: publications
@@ -10950,6 +12618,12 @@ index:
   name_en: On the Art of Building
   title: 《论建筑艺术》（On the Art of Building）
   name_original: De re aedificatoria
+  language_original: la
+- slug: publications/opera-virgil-1501
+  type: publications
+  name_en: Opera, 1501
+  title: 《歌剧》（Opera, 1501）
+  name_original: Opera
   language_original: la
 - slug: publications/otkuda-posuda
   type: publications
@@ -11047,6 +12721,12 @@ index:
   title: 《古兰经》（Quran）
   name_original: القرآن
   language_original: ar
+- slug: publications/recuyell-of-troy
+  type: publications
+  name_en: Recuyell of the Histories of Troy
+  title: 《特洛伊历史》（Recuyell of the Histories of Troy）
+  name_original: Recuyell of the Histories of Troy
+  language_original: en
 - slug: publications/revista-de-antropofagia
   type: publications
   name_en: Revista de Antropofagia
@@ -11089,6 +12769,18 @@ index:
   title: 《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）
   name_original: روز اليوسف
   language_original: ar
+- slug: publications/scribner-monthly
+  type: publications
+  name_en: Scribner Monthly
+  title: 《斯克里布纳月刊》（Scribner Monthly）
+  name_original: Scribner Monthly
+  language_original: en
+- slug: publications/scribners-popular-history
+  type: publications
+  name_en: Scribner's Popular History of the United States
+  title: 《斯克利伯纳大众美国史》（Scribner's Popular History of the United States）
+  name_original: Scribner's Popular History of the United States
+  language_original: en
 - slug: publications/seiyo-jijo
   type: publications
   name_en: Seiyō Jijō
@@ -11131,6 +12823,12 @@ index:
   title: 《短篇小说杂志》（Short Story Magazine）
   name_original: 短篇小说杂志
   language_original: zh
+- slug: publications/shuowen-jiezi
+  type: publications
+  name_en: Shuowen Jiezi
+  title: 《说文解字》（Shuowen Jiezi）
+  name_original: 說文解字
+  language_original: zh
 - slug: publications/sic
   type: publications
   name_en: SIC
@@ -11167,6 +12865,12 @@ index:
   title: 《麻雀》（Sparrow）
   name_original: Воробей
   language_original: ru
+- slug: publications/staendebuch
+  type: publications
+  name_en: Ständebuch
+  title: 《各行各业手册》（Ständebuch）
+  name_original: Ständebuch
+  language_original: de
 - slug: publications/stavba-magazine
   type: publications
   name_en: Stavba
@@ -11197,6 +12901,18 @@ index:
   title: 《泰式语法》（A Grammar of the Thai, 1828）
   name_original: A Grammar of the Thai
   language_original: en
+- slug: publications/the-annual-register
+  type: publications
+  name_en: The Annual Register
+  title: 《年度注册目录》（The Annual Register）
+  name_original: The Annual Register
+  language_original: en
+- slug: publications/the-baltimore-sun
+  type: publications
+  name_en: The Baltimore Sun
+  title: 《巴尔的摩太阳报》（The Baltimore Sun）
+  name_original: The Baltimore Sun
+  language_original: en
 - slug: publications/the-blind-man
   type: publications
   name_en: The Blind Man
@@ -11215,18 +12931,54 @@ index:
   title: 《世纪》（The Century）
   name_original: The Century
   language_original: en
+- slug: publications/the-chap-book
+  type: publications
+  name_en: The Chap Book
+  title: 《老友杂志》（The Chap Book）
+  name_original: The Chap Book
+  language_original: en
+- slug: publications/the-collier
+  type: publications
+  name_en: Collier's
+  title: 《科里尔》（Collier's）
+  name_original: Collier's
+  language_original: en
+- slug: publications/the-communist-manifesto
+  type: publications
+  name_en: The Communist Manifesto
+  title: 《共产党宣言》（The Communist Manifesto）
+  name_original: Manifest der Kommunistischen Partei
+  language_original: de
 - slug: publications/the-craftsman
   type: publications
   name_en: The Craftsman
   title: 《手工艺者》（The Craftsman）
   name_original: The Craftsman
   language_original: en
+- slug: publications/the-dime-library
+  type: publications
+  name_en: The Dime Library
+  title: 《一角钱图书馆》（The Dime Library）
+  name_original: The Dime Library
+  language_original: en
+- slug: publications/the-golden-legend
+  type: publications
+  name_en: The Golden Legend
+  title: 《金色传说》（The Golden Legend）
+  name_original: Aurea Legenda
+  language_original: la
 - slug: publications/the-great-instauration
   type: publications
   name_en: The Great Instauration
   title: 《伟大的复兴》（The Great Instauration）
   name_original: Instauratio Magna
   language_original: la
+- slug: publications/the-hobby-horse
+  type: publications
+  name_en: The Century Guild Hobby Horse
+  title: 《玩具马》（The Century Guild Hobby Horse）
+  name_original: The Century Guild Hobby Horse
+  language_original: en
 - slug: publications/the-home
   type: publications
   name_en: The Home
@@ -11239,17 +12991,83 @@ index:
   title: 《印度工匠》（The Indian Craftsman, 1909）
   name_original: The Indian Craftsman
   language_original: en
+- slug: publications/the-inland-printer
+  type: publications
+  name_en: The Inland Printer
+  title: 《内陆印刷》（The Inland Printer）
+  name_original: The Inland Printer
+  language_original: en
+- slug: publications/the-new-york-detective-library
+  type: publications
+  name_en: The New York Detective Library
+  title: 《纽约侦探图书馆》（The New York Detective Library）
+  name_original: The New York Detective Library
+  language_original: en
+- slug: publications/the-pencil-of-nature
+  type: publications
+  name_en: The Pencil of Nature
+  title: 《自然之笔》（The Pencil of Nature）
+  name_original: The Pencil of Nature
+  language_original: en
+- slug: publications/the-psalm
+  type: publications
+  name_en: Psalms
+  title: 《圣诗集》（Psalms）
+  name_original: Psalms
+  language_original: la
+- slug: publications/the-savoy
+  type: publications
+  name_en: The Savoy
+  title: 《萨沃》（The Savoy）
+  name_original: The Savoy
+  language_original: en
+- slug: publications/the-song-of-songs
+  type: publications
+  name_en: The Song of Songs
+  title: 《所罗门的雅歌》（The Song of Songs）
+  name_original: The Song of Songs
+  language_original: en
+- slug: publications/the-story-of-the-glittering-plain
+  type: publications
+  name_en: The Story of the Glittering Plain
+  title: 《呼啸平原的故事》（The Story of the Glittering Plain）
+  name_original: The Story of the Glittering Plain
+  language_original: en
+- slug: publications/the-time-machine
+  type: publications
+  name_en: The Time Machine
+  title: 《时间机器》（The Time Machine）
+  name_original: The Time Machine
+  language_original: en
+- slug: publications/the-times
+  type: publications
+  name_en: The Times
+  title: 《泰晤士报》（The Times）
+  name_original: The Times
+  language_original: en
 - slug: publications/the-transformations-of-man
   type: publications
   name_en: The Transformations of Man
   title: 《人类进化过程》（The Transformations of Man）
   name_original: The Transformations of Man
   language_original: en
+- slug: publications/the-yellow-book
+  type: publications
+  name_en: The Yellow Book
+  title: 《黄书》（The Yellow Book）
+  name_original: The Yellow Book
+  language_original: en
 - slug: publications/theater-of-machines
   type: publications
   name_en: Theater of Machines
   title: 《机械博览》（Theater of Machines）
   name_original: Theatrum machinarum
+  language_original: la
+- slug: publications/thirty-one-line-indulgence
+  type: publications
+  name_en: Thirty-One-Line Letters of Indulgence
+  title: 《三十一行书信集》（Thirty-One-Line Letters of Indulgence）
+  name_original: Letters of Indulgence
   language_original: la
 - slug: publications/tokyo-puck
   type: publications
@@ -11383,12 +13201,24 @@ index:
   title: 《顶点》（Zenit）
   name_original: Zenit
   language_original: sr
+- slug: publications/zhoubi-suanjing
+  type: publications
+  name_en: Zhoubi Suanjing
+  title: 《周髀算经》（Zhoubi Suanjing）
+  name_original: 周髀算經
+  language_original: zh
 - slug: publications/zivot-magazine
   type: publications
   name_en: Život
   title: 《生活》（Život）
   name_original: Život
   language_original: cs
+- slug: works/a-frog-he-would-a-wooing-go
+  type: works
+  name_en: A Frog He Would A-Wooing Go
+  title: 《一只青蛙去求婚》（A Frog He Would A-Wooing Go）
+  name_original: A Frog He Would A-Wooing Go
+  language_original: en
 - slug: works/a4-silver-jubilee-1936
   type: works
   name_en: A4 Silver Jubilee
@@ -11503,6 +13333,12 @@ index:
   title: AMO F-15 卡车（AMO F-15, 1924–1931）
   name_original: АМО Ф-15
   language_original: ru
+- slug: works/an-afficheur-at-work
+  type: works
+  name_en: An Afficheur at Work
+  title: 《工作中的张贴工》（An Afficheur at Work）
+  name_original: An Afficheur at Work
+  language_original: fr
 - slug: works/anglepoise-lamp-1932
   type: works
   name_en: Anglepoise Lamp
@@ -11533,12 +13369,24 @@ index:
   title: 博达夫斯基古体（Antykwa Półtawskiego, 1928）
   name_original: Antykwa Półtawskiego
   language_original: pl
+- slug: works/apocalypse-1498
+  type: works
+  name_en: Apocalypse, 1498
+  title: 丢勒《启示录》木刻（Apocalypse, 1498）
+  name_original: Die Apokalypse
+  language_original: de
 - slug: works/apolinere-enameled
   type: works
   name_en: Apolinère Enameled
   title: 阿波利奈尔珐琅画（Apolinère Enameled）
   name_original: Apolinère Enameled
   language_original: fr
+- slug: works/arch-of-constantine
+  type: works
+  name_en: Arch of Constantine
+  title: 君士坦丁凯旋门（Arch of Constantine）
+  name_original: Arcus Constantini
+  language_original: la
 - slug: works/armstrong-breech-loading-cannon-1859
   type: works
   name_en: Armstrong Breech-loading Cannon
@@ -11623,6 +13471,12 @@ index:
   title: 折叠椅（Zemlyanitsyn Folding Chair）
   name_original: складной стул
   language_original: ru
+- slug: works/babys-own-aesop
+  type: works
+  name_en: Baby's Own Aesop
+  title: 《宝宝的伊索寓言》（Baby's Own Aesop）
+  name_original: Baby's Own Aesop
+  language_original: en
 - slug: works/banania-soldier-poster
   type: works
   name_en: Banania Tirailleur Poster
@@ -11713,6 +13567,12 @@ index:
   title: 《沙坤塔拉的诞生》（Birth of Shakuntala）
   name_original: Birth of Shakuntala
   language_original: en
+- slug: works/birthday-book
+  type: works
+  name_en: Birthday Book
+  title: 《生日书》（Birthday Book）
+  name_original: Birthday Book
+  language_original: en
 - slug: works/bkf-chair
   type: works
   name_en: BKF Chair
@@ -11760,6 +13620,12 @@ index:
   name_en: B-7 Snowmobile
   title: B-7 雪地车（B-7 Snowmobile, 1937）
   name_original: B-7
+  language_original: en
+- slug: works/book-of-durrow
+  type: works
+  name_en: Book of Durrow
+  title: 《都罗之书》（Book of Durrow）
+  name_original: Book of Durrow
   language_original: en
 - slug: works/book-of-ingenious-devices
   type: works
@@ -11839,6 +13705,12 @@ index:
   title: 《英国女性的呼吁——向前进！》海报（British Women's Appeal）
   name_original: British Women's Appeal
   language_original: en
+- slug: works/brook-type
+  type: works
+  name_en: Brook Style
+  title: 布鲁克体（Brook Style）
+  name_original: Brook Style
+  language_original: en
 - slug: works/brownie-camera
   type: works
   name_en: Brownie Camera
@@ -11863,6 +13735,12 @@ index:
   title: 别克 Y-Job 概念车（Buick Y-Job, 1938）
   name_original: ''
   language_original: ''
+- slug: works/bullock-rotary-press
+  type: works
+  name_en: Bullock Rotary Press
+  title: 布洛克转轮印刷机（Bullock Rotary Press）
+  name_original: Bullock Rotary Press
+  language_original: en
 - slug: works/burlington-zephyr
   type: works
   name_en: Burlington Zephyr
@@ -11923,6 +13801,12 @@ index:
   title: 克拉克大帆船（Carrack）
   name_original: carraca
   language_original: pt
+- slug: works/caslon-old-style
+  type: works
+  name_en: Caslon Old Style
+  title: 卡斯隆旧体（Caslon Old Style）
+  name_original: Caslon Old Style
+  language_original: en
 - slug: works/castel-beranger
   type: works
   name_en: Castel Béranger
@@ -11935,6 +13819,12 @@ index:
   title: 弗朗西斯一世盐罐（Cellini Salt Cellar, 1540–1543）
   name_original: Saliera
   language_original: it
+- slug: works/centaur
+  type: works
+  name_en: Centaur
+  title: 森特体（Centaur）
+  name_original: Centaur
+  language_original: en
 - slug: works/century-dictionary
   type: works
   name_en: Century Dictionary and Cyclopedia
@@ -12043,6 +13933,12 @@ index:
   title: 库尔加迪保冷食柜（Coolgardie Safe）
   name_original: Coolgardie Safe
   language_original: en
+- slug: works/copperplate-gothic
+  type: works
+  name_en: Copperplate Gothic
+  title: 铜版哥特体（Copperplate Gothic）
+  name_original: Copperplate Gothic
+  language_original: en
 - slug: works/corliss-steam-engine
   type: works
   name_en: Corliss Steam Engine
@@ -12115,6 +14011,18 @@ index:
   title: 达特桑（Datsun）
   name_original: ダットサン
   language_original: ja
+- slug: works/de-humani-corporis-fabrica
+  type: works
+  name_en: De Humani Corporis Fabrica
+  title: 《人体结构》（De Humani Corporis Fabrica）
+  name_original: De Humani Corporis Fabrica
+  language_original: la
+- slug: works/de-re-militari
+  type: works
+  name_en: De Re Militari
+  title: 《军事论》（De Re Militari）
+  name_original: De Re Militari
+  language_original: la
 - slug: works/death-of-tarelkin
   type: works
   name_en: The Death of Tarelkin
@@ -12157,6 +14065,18 @@ index:
   title: 《堂吉诃德》插图本（Don Quichotte, 1836）
   name_original: Don Quichotte
   language_original: fr
+- slug: works/don-quixote-poster
+  type: works
+  name_en: Don Quixote Poster, 1896
+  title: 《堂吉诃德》歌剧海报（Don Quixote Poster, 1896）
+  name_original: Don Quixote
+  language_original: en
+- slug: works/douce-apocalypse
+  type: works
+  name_en: Douce Apocalypse
+  title: 《杜斯启示录》（Douce Apocalypse）
+  name_original: Douce Apocalypse
+  language_original: en
 - slug: works/douglas-dc-3
   type: works
   name_en: Douglas DC-3
@@ -12247,6 +14167,12 @@ index:
   title: 《混乱中的地球》（The Earth in Turmoil）
   name_original: Земля в смятении
   language_original: ru
+- slug: works/eckmannschrift
+  type: works
+  name_en: Eckmannschrift
+  title: 艾克曼体（Eckmannschrift）
+  name_original: Eckmannschrift
+  language_original: de
 - slug: works/edificio-bacardi
   type: works
   name_en: Edificio Bacardí
@@ -12325,6 +14251,12 @@ index:
   title: 《北部之星》海报（Étoile du Nord, 1927）
   name_original: Étoile du Nord
   language_original: fr
+- slug: works/euclid-elements
+  type: works
+  name_en: Euclid's Elements
+  title: 《欧几里得几何元素》（Euclid's Elements）
+  name_original: Elementa
+  language_original: la
 - slug: works/eva-chair-1934
   type: works
   name_en: Eva Chair
@@ -12361,6 +14293,12 @@ index:
   title: 菲亚特 Lingotto 工厂（Fiat Lingotto, 1923）
   name_original: Lingotto
   language_original: it
+- slug: works/fifty-three-stations-of-the-tokaido
+  type: works
+  name_en: Fifty-Three Stations of the Tōkaidō
+  title: 《东海道五十三次》（Fifty-Three Stations of the Tōkaidō）
+  name_original: 東海道五十三次
+  language_original: ja
 - slug: works/finnish-pavilion-new-york-1939
   type: works
   name_en: Finnish Pavilion, New York 1939
@@ -12415,6 +14353,12 @@ index:
   title: 《西人制衣图》（Foreigner Making Clothes）
   name_original: 西人制衣図
   language_original: ja
+- slug: works/forest-velvet-door-curtain
+  type: works
+  name_en: Forest Velvet Heavy Door Curtain
+  title: 森林天鹅绒重磅窗幔（Forest Velvet Heavy Door Curtain）
+  name_original: Forest Velvet Heavy Door Curtain
+  language_original: en
 - slug: works/forteguerri-relief
   type: works
   name_en: Forteguerri Relief
@@ -12426,6 +14370,18 @@ index:
   name_en: Fountain
   title: 《泉》（Fountain）
   name_original: Fountain
+  language_original: en
+- slug: works/four-cylinder-press
+  type: works
+  name_en: Four-cylinder Steam Press
+  title: 四滚筒蒸汽印刷机（Four-cylinder Steam Press）
+  name_original: Four-cylinder Steam Press
+  language_original: en
+- slug: works/fourdrinier-machine
+  type: works
+  name_en: Fourdrinier Machine
+  title: 弗德利奈造纸机（Fourdrinier Machine）
+  name_original: Fourdrinier Machine
   language_original: en
 - slug: works/frank-ruhl-typeface
   type: works
@@ -12469,6 +14425,12 @@ index:
   title: 机械馆（Galerie des Machines, 1889）
   name_original: Galerie des Machines
   language_original: fr
+- slug: works/gamble-house
+  type: works
+  name_en: Gamble House
+  title: 根堡住宅（Gamble House）
+  name_original: Gamble House
+  language_original: en
 - slug: works/gatling-gun
   type: works
   name_en: Gatling Gun
@@ -12499,6 +14461,12 @@ index:
   title: 吉略特消毒牛奶海报（Gillette Sterilized Milk Poster）
   name_original: Gillette
   language_original: fr
+- slug: works/gismonda-poster
+  type: works
+  name_en: Gismonda Poster
+  title: 《吉斯蒙达》海报（Gismonda Poster）
+  name_original: Gismonda
+  language_original: fr
 - slug: works/giso-lamp-1926
   type: works
   name_en: Giso Lamp
@@ -12523,12 +14491,24 @@ index:
   title: 《小道消息》海报（Gossip Poster, 1928）
   name_original: Сплетня
   language_original: ru
+- slug: works/goudy-old-style
+  type: works
+  name_en: Goudy Old Style
+  title: 高迪旧体（Goudy Old Style）
+  name_original: Goudy Old Style
+  language_original: en
 - slug: works/great-britain-1843
   type: works
   name_en: SS Great Britain
   title: “大不列颠号”（SS Great Britain, 1843）
   name_original: Great Britain
   language_original: en
+- slug: works/great-ke-ding
+  type: works
+  name_en: Great Ke Ding
+  title: 大克鼎（Great Ke Ding）
+  name_original: 大克鼎
+  language_original: zh
 - slug: works/great-turkish-bombard
   type: works
   name_en: Great Turkish Bombard
@@ -12739,6 +14719,12 @@ index:
   title: 冰屋（Igloo）
   name_original: igloo
   language_original: en
+- slug: works/iliad
+  type: works
+  name_en: Iliad
+  title: 《伊利亚特》（Iliad）
+  name_original: Ἰλιάς
+  language_original: grc
 - slug: works/in-the-evening-lying-on-her-bed
   type: works
   name_en: In the Evening, Lying on Her Bed, She Reread the Letter from Her Artilleryman at the Front
@@ -12895,6 +14881,12 @@ index:
   title: 凯尔姆斯哥特“金色”字体（Kelmscott Golden Type）
   name_original: Golden type
   language_original: en
+- slug: works/kennerley
+  type: works
+  name_en: Kennerley
+  title: 肯尼利体（Kennerley）
+  name_original: Kennerley
+  language_original: en
 - slug: works/king-tiger-tank
   type: works
   name_en: King Tiger
@@ -12924,6 +14916,12 @@ index:
   name_en: Kitchener Poster
   title: 《你的国家需要你》海报（Kitchener Poster）
   name_original: Your Country Needs You
+  language_original: en
+- slug: works/kodak-camera
+  type: works
+  name_en: Kodak Camera
+  title: 柯达小型照相机（Kodak Camera）
+  name_original: Kodak Camera
   language_original: en
 - slug: works/kodak-manual-1931
   type: works
@@ -12961,6 +14959,12 @@ index:
   title: 兰吉雅 Aprilia（Lancia Aprilia, 1937）
   name_original: Lancia Aprilia
   language_original: it
+- slug: works/language-of-flowers
+  type: works
+  name_en: Language of Flowers
+  title: 《花之语》（Language of Flowers）
+  name_original: Language of Flowers
+  language_original: en
 - slug: works/lascaux-cave-paintings
   type: works
   name_en: Lascaux Cave Paintings
@@ -12985,6 +14989,12 @@ index:
   title: LCVP 希金斯登陆艇（LCVP）
   name_original: Landing Craft, Vehicle, Personnel
   language_original: en
+- slug: works/le-morte-darthur-illustrations
+  type: works
+  name_en: Illustrations for Le Morte d'Arthur
+  title: 《亚瑟王之死》插图（Illustrations for Le Morte d'Arthur）
+  name_original: The Death of Arthur
+  language_original: en
 - slug: works/lecturas-clasicas-para-ninos
   type: works
   name_en: Lecturas clásicas para niños
@@ -13002,6 +15012,12 @@ index:
   name_en: Les Demoiselles d'Avignon
   title: 《亚维农的少女》（Les Demoiselles d'Avignon）
   name_original: Les Demoiselles d'Avignon
+  language_original: fr
+- slug: works/les-quatre-fils-aymon
+  type: works
+  name_en: Les Quatre Fils Aymon
+  title: 《阿芒四个儿子的历史》（Les Quatre Fils Aymon）
+  name_original: Les Quatre Fils Aymon
   language_original: fr
 - slug: works/lettre-ocean
   type: works
@@ -13045,6 +15061,12 @@ index:
   title: 《林迪斯法恩福音书》（Lindisfarne Gospels）
   name_original: Lindisfarne Gospels
   language_original: la
+- slug: works/linotype-machine
+  type: works
+  name_en: Linotype Machine
+  title: 莱诺行式排版机（Linotype Machine）
+  name_original: Linotype Machine
+  language_original: en
 - slug: works/little-boy-from-manly
   type: works
   name_en: Little Boy from Manly
@@ -13159,6 +15181,12 @@ index:
   title: 马克 V 型坦克（Mark V Tank）
   name_original: Mark V
   language_original: en
+- slug: works/marriage-cupid-psyche
+  type: works
+  name_en: The Marriage of Cupid and Psyche
+  title: 《丘比特和普赛克的婚礼》（The Marriage of Cupid and Psyche）
+  name_original: The Marriage of Cupid and Psyche
+  language_original: en
 - slug: works/maxim-gun
   type: works
   name_en: Maxim Gun
@@ -13207,6 +15235,12 @@ index:
   title: 巴黎地铁入口（Paris Métro Entrances）
   name_original: Entrées du Métro
   language_original: fr
+- slug: works/metro-typeface
+  type: works
+  name_en: Metro
+  title: 大都会体（Metro）
+  name_original: Metro
+  language_original: en
 - slug: works/metropolitaines-typeface
   type: works
   name_en: Metropolitaines
@@ -13225,6 +15259,12 @@ index:
   title: 米其林人（Michelin Man / Bibendum）
   name_original: Bibendum
   language_original: fr
+- slug: works/mikaeri-bijin
+  type: works
+  name_en: Mikaeri Bijin
+  title: 《回眸美人图》（Mikaeri Bijin）
+  name_original: 見返り美人図
+  language_original: ja
 - slug: works/miller-hand-press
   type: works
   name_en: Miller Hand Press
@@ -13309,6 +15349,12 @@ index:
   title: 并木莳绘钢笔（Namiki Maki-e Pen）
   name_original: 並木蒔絵万年筆
   language_original: ja
+- slug: works/neuland
+  type: works
+  name_en: Neuland
+  title: 纽兰体（Neuland）
+  name_original: Neuland
+  language_original: de
 - slug: works/nieuport-11
   type: works
   name_en: Nieuport 11
@@ -13339,6 +15385,12 @@ index:
   title: 橡木床头柜（Oak Bedside Cabinet）
   name_original: 来源未载
   language_original: en
+- slug: works/odyssey
+  type: works
+  name_en: Odyssey
+  title: 《奥德赛》（Odyssey）
+  name_original: Ὀδύσσεια
+  language_original: grc
 - slug: works/official-hat-chair
   type: works
   name_en: Official's Hat Chair
@@ -13387,6 +15439,12 @@ index:
   title: 欧宝“树蛙”（Opel Tree Frog, 1924）
   name_original: Opel Laubfrosch
   language_original: de
+- slug: works/ormesby-psalter
+  type: works
+  name_en: Ormesby Psalter
+  title: 《奥密斯比诗篇》（Ormesby Psalter）
+  name_original: Ormesby Psalter
+  language_original: en
 - slug: works/paddle-wheel-warship
   type: works
   name_en: Paddle-Wheel Warship
@@ -13405,6 +15463,12 @@ index:
   title: 斯托克雷特宫（Palais Stoclet）
   name_original: Palais Stoclet
   language_original: fr
+- slug: works/papyrus-of-hunefer
+  type: works
+  name_en: Papyrus of Hunefer
+  title: 汉尼夫纸草（Papyrus of Hunefer）
+  name_original: Papyrus of Hunefer
+  language_original: en
 - slug: works/parthenon
   type: works
   name_en: Parthenon
@@ -13477,6 +15541,12 @@ index:
   title: 弗诺拉收音机（Phonola, 1939）
   name_original: Phonola
   language_original: it
+- slug: works/pied-piper
+  type: works
+  name_en: Pied Piper
+  title: 《笛声响起》（Pied Piper）
+  name_original: Pied Piper
+  language_original: en
 - slug: works/pielroja-package
   type: works
   name_en: Pielroja Package
@@ -13603,6 +15673,12 @@ index:
   title: “瑞第欧拉”R52“帝国大厦”型收音机（Radiola R52）
   name_original: Radiola R52
   language_original: en
+- slug: works/railroad-alphabet
+  type: works
+  name_en: Railroad Alphabet
+  title: 《铁路字母表》（Railroad Alphabet）
+  name_original: Railroad Alphabet
+  language_original: en
 - slug: works/railway-station-vendor-cart-1920s
   type: works
   name_en: Railway Station Vendor Cart
@@ -13699,6 +15775,12 @@ index:
   title: 罗密欧与朱丽叶雪茄（Romeo y Julieta）
   name_original: Romeo y Julieta
   language_original: es
+- slug: works/rosetta-stone
+  type: works
+  name_en: Rosetta Stone
+  title: 罗塞塔石碑（Rosetta Stone）
+  name_original: Rosetta Stone
+  language_original: en
 - slug: works/rosta-windows-132
   type: works
   name_en: Rosta Window No. 132
@@ -13711,6 +15793,12 @@ index:
   title: 罗斯塔之窗（Rosta Windows）
   name_original: Окна РОСТА
   language_original: ru
+- slug: works/rotary-printing-press
+  type: works
+  name_en: Rotary Printing Press
+  title: 霍伊转轮式连续印刷机（Rotary Printing Press）
+  name_original: Rotary Printing Press
+  language_original: en
 - slug: works/rotary-snowplow
   type: works
   name_en: Rotary Snowplow
@@ -13765,6 +15853,12 @@ index:
   title: 圣家族大教堂（Sagrada Família）
   name_original: Catedral de la Sagrada Família
   language_original: ca
+- slug: works/salome-illustrations
+  type: works
+  name_en: Salomé Illustrations
+  title: 《莎乐美》插图（Salomé Illustrations）
+  name_original: Salomé
+  language_original: en
 - slug: works/santa-carolina-trademark
   type: works
   name_en: Viña Santa Carolina Trademark
@@ -13879,6 +15973,12 @@ index:
   title: 《最小的房子》（Nejmenší dům, 1931）
   name_original: Nejmenší dům
   language_original: cs
+- slug: works/song-of-los
+  type: works
+  name_en: Song of Los
+  title: 《洛杉矶之歌》（Song of Los）
+  name_original: Song of Los
+  language_original: en
 - slug: works/sopwith-camel
   type: works
   name_en: Sopwith Camel
@@ -13915,6 +16015,12 @@ index:
   title: 垦荒犁（Stump-Jump Plough）
   name_original: Stump-Jump Plough
   language_original: en
+- slug: works/suikoden-series
+  type: works
+  name_en: Suikoden Series
+  title: 《水浒传》系列（Suikoden Series）
+  name_original: 水滸伝
+  language_original: ja
 - slug: works/suleymaniye-mosque
   type: works
   name_en: Suleymaniye Mosque
@@ -13993,6 +16099,12 @@ index:
   title: 萨塞克斯椅（Sussex Chair）
   name_original: Sussex chair
   language_original: en
+- slug: works/sussex-chairs
+  type: works
+  name_en: Sussex Chairs
+  title: 苏塞克斯椅（Sussex Chairs）
+  name_original: Sussex Chairs
+  language_original: en
 - slug: works/sutnar-tea-service
   type: works
   name_en: Sutnar Glass Tea Service
@@ -14059,6 +16171,12 @@ index:
   title: 秦始皇兵马俑（Terracotta Army）
   name_original: 兵马俑
   language_original: zh
+- slug: works/the-alphabet-of-old-friends
+  type: works
+  name_en: The Alphabet of Old Friends
+  title: 《老朋友的字母表》（The Alphabet of Old Friends）
+  name_original: The Alphabet of Old Friends
+  language_original: en
 - slug: works/the-city-1919
   type: works
   name_en: The City
@@ -14070,6 +16188,30 @@ index:
   name_en: The Fairy Ship
   title: 《仙船》（The Fairy Ship）
   name_original: The Fairy Ship
+  language_original: en
+- slug: works/the-house-that-jack-built
+  type: works
+  name_en: The House That Jack Built
+  title: 《杰克建造的房子》（The House That Jack Built）
+  name_original: The House That Jack Built
+  language_original: en
+- slug: works/the-merry-adventures-of-robin-hood
+  type: works
+  name_en: The Merry Adventures of Robin Hood
+  title: 《罗宾汉的风流历险记》（The Merry Adventures of Robin Hood）
+  name_original: The Merry Adventures of Robin Hood
+  language_original: en
+- slug: works/the-sphinx-1894
+  type: works
+  name_en: The Sphinx, 1894
+  title: 《斯芬克斯》插图（The Sphinx, 1894）
+  name_original: The Sphinx
+  language_original: en
+- slug: works/the-story-of-king-arthur-and-his-knights
+  type: works
+  name_en: The Story of King Arthur and His Knights
+  title: 《亚瑟王和他的骑士们》（The Story of King Arthur and His Knights）
+  name_original: The Story of King Arthur and His Knights
   language_original: en
 - slug: works/the-studio
   type: works
@@ -14083,6 +16225,12 @@ index:
   title: 《第三国际纪念塔》（Monument to the Third International, 1920）
   name_original: Памятник III Интернационалу
   language_original: ru
+- slug: works/thirty-six-views-of-mount-fuji
+  type: works
+  name_en: Thirty-Six Views of Mount Fuji
+  title: 《富岳三十六景》（Thirty-Six Views of Mount Fuji）
+  name_original: 富嶽三十六景
+  language_original: ja
 - slug: works/thomas-day-rocker
   type: works
   name_en: Thomas Day Rocker
@@ -14131,6 +16279,12 @@ index:
   title: 丰田 AA 型（Toyota AA）
   name_original: トヨタAA型
   language_original: ja
+- slug: works/trajan-column
+  type: works
+  name_en: Trajan's Column
+  title: 图拉真柱（Trajan's Column）
+  name_original: Columna Traiani
+  language_original: la
 - slug: works/trans-iranian-railway
   type: works
   name_en: Trans-Iranian Railway
@@ -14172,6 +16326,18 @@ index:
   name_en: Tutankhamun's Throne
   title: 图坦卡蒙王座（Tutankhamun's Throne）
   name_original: Tutankhamun's throne
+  language_original: en
+- slug: works/twelve-line-pica
+  type: works
+  name_en: 12 Line Pica Letter form
+  title: 12线皮卡体（12 Line Pica Letter form）
+  name_original: 12 Line Pica Letter form
+  language_original: en
+- slug: works/two-lines-english-egyptian
+  type: works
+  name_en: Two Lines English Egyptian
+  title: 双线英国埃及体（Two Lines English Egyptian）
+  name_original: Two Lines English Egyptian
   language_original: en
 - slug: works/type-95-tank
   type: works
@@ -14227,6 +16393,12 @@ index:
   title: 雕花立橱（Vargueño）
   name_original: vargueño
   language_original: es
+- slug: works/vatican-virgil
+  type: works
+  name_en: Vatican Virgil
+  title: 《梵蒂冈维吉尔》（Vatican Virgil）
+  name_original: Vaticanus Vergilius
+  language_original: la
 - slug: works/verrocchio-bronze-lamp-1468
   type: works
   name_en: Verrocchio Bronze Lamp
@@ -14467,6 +16639,12 @@ index:
   title: 郑曼陀大昌烟草月份牌（Zheng Mantuo Dachang Tobacco Poster, 1919）
   name_original: 来源未载
   language_original: zh
+- slug: institutions/a-hoen-and-company
+  type: institutions
+  name_en: A. Hoen and Company
+  title: 霍恩印刷公司（A. Hoen and Company）
+  name_original: A. Hoen and Company
+  language_original: en
 - slug: institutions/abbasid-dynasty
   type: institutions
   name_en: Abbasid Dynasty
@@ -14815,6 +16993,12 @@ index:
   title: 博西格机车厂（Borsig Locomotive Works）
   name_original: Borsig
   language_original: de
+- slug: institutions/boston-society-of-arts-and-crafts
+  type: institutions
+  name_en: Boston Society of Arts and Crafts
+  title: 波士顿工艺美术协会（Boston Society of Arts and Crafts）
+  name_original: Boston Society of Arts and Crafts
+  language_original: en
 - slug: institutions/bratislava-school-applied-arts
   type: institutions
   name_en: School of Applied Arts, Bratislava
@@ -14875,6 +17059,12 @@ index:
   title: 布达佩斯应用艺术博物馆（Budapest Museum of Applied Art）
   name_original: Iparművészeti Múzeum
   language_original: hu
+- slug: institutions/bufford-company
+  type: institutions
+  name_en: Bufford's Lithograph
+  title: 布福德公司（Bufford's Lithograph）
+  name_original: John H. Bufford's Lithograph
+  language_original: en
 - slug: institutions/bulaq-press
   type: institutions
   name_en: Bulaq Press
@@ -15025,11 +17215,23 @@ index:
   title: 昌德拉王朝（Chandela Dynasty）
   name_original: Chandela
   language_original: sa
+- slug: institutions/chicago-school-of-architecture
+  type: institutions
+  name_en: Chicago School of Architecture
+  title: 芝加哥建筑学派（Chicago School of Architecture）
+  name_original: Chicago School of Architecture
+  language_original: en
 - slug: institutions/chinese-manufacturers-association
   type: institutions
   name_en: Chinese Manufacturers Association
   title: 中国制造商协会（Chinese Manufacturers Association, 1934）
   name_original: Chinese Manufacturers Association
+  language_original: en
+- slug: institutions/chiswick-press
+  type: institutions
+  name_en: Chiswick Press
+  title: 奇斯维克出版社（Chiswick Press）
+  name_original: Chiswick Press
   language_original: en
 - slug: institutions/chola-dynasty
   type: institutions
@@ -15067,6 +17269,12 @@ index:
   title: 雪铁龙公司（Citroën）
   name_original: Citroën
   language_original: fr
+- slug: institutions/city-and-guilds-art-school
+  type: institutions
+  name_en: City and Guilds Art School
+  title: 市立行会艺术学校（City and Guilds Art School）
+  name_original: The City & Guilds Art School
+  language_original: en
 - slug: institutions/city-tobacco-company-bangalore
   type: institutions
   name_en: City Tobacco Company of Bangalore
@@ -15097,6 +17305,12 @@ index:
   title: 科利尔和比尔（Collier & Beale）
   name_original: Collier & Beale
   language_original: en
+- slug: institutions/collins-publishers
+  type: institutions
+  name_en: Collins
+  title: 柯林斯出版公司（Collins）
+  name_original: Collins
+  language_original: en
 - slug: institutions/coltabaco
   type: institutions
   name_en: Coltabaco
@@ -15109,6 +17323,12 @@ index:
   title: 柯特耶尔（Coltejer）
   name_original: Compañía Colombiana de Tejidos (Coltejer)
   language_original: es
+- slug: institutions/combined-arts-society
+  type: institutions
+  name_en: Combined Arts Society
+  title: 联合艺术协会（Combined Arts Society）
+  name_original: Combined Arts Society
+  language_original: en
 - slug: institutions/commercial-press
   type: institutions
   name_en: Commercial Press
@@ -15337,6 +17557,12 @@ index:
   title: 德夫采勒（Devětsil）
   name_original: Devětsil
   language_original: cs
+- slug: institutions/dickinson-type-foundry
+  type: institutions
+  name_en: Dickinson Type Foundry
+  title: 迪金森铸字公司（Dickinson Type Foundry）
+  name_original: Dickinson Type Foundry
+  language_original: en
 - slug: institutions/die-brucke
   type: institutions
   name_en: Die Brücke
@@ -15457,6 +17683,12 @@ index:
   title: 黎巴嫩艺术贸易学校（École Libanaise des Arts et Métiers）
   name_original: École Libanaise des Arts et Métiers
   language_original: fr
+- slug: institutions/ecole-nationale-de-dessin
+  type: institutions
+  name_en: École Nationale de Dessin
+  title: 国立德辛学校（École Nationale de Dessin）
+  name_original: École Nationale de Dessin
+  language_original: fr
 - slug: institutions/ecole-pinet-laprade
   type: institutions
   name_en: École Pinet-Laprade
@@ -15540,6 +17772,12 @@ index:
   name_en: English Royal Workshops
   title: 英国王室工坊（English Royal Workshops）
   name_original: Royal Workshops
+  language_original: en
+- slug: institutions/eragny-press
+  type: institutions
+  name_en: Eragny Press
+  title: 伊拉格尼出版公司（Eragny Press）
+  name_original: Eragny Press
   language_original: en
 - slug: institutions/escuela-de-artes-aplicadas-chile
   type: institutions
@@ -15631,6 +17869,12 @@ index:
   title: 福尔日·圣-莫里斯（Forges St.-Maurice）
   name_original: Forges Saint-Maurice
   language_original: fr
+- slug: institutions/frank-holme-school-of-illustration
+  type: institutions
+  name_en: Frank Holme School of Illustration
+  title: 弗兰克·霍姆插图学校（Frank Holme School of Illustration）
+  name_original: Frank Holme School of Illustration
+  language_original: en
 - slug: institutions/french-east-india-company
   type: institutions
   name_en: French East India Company
@@ -15649,6 +17893,12 @@ index:
   title: 福州船政学堂（Fuzhou Naval School）
   name_original: 福州船政学堂
   language_original: zh
+- slug: institutions/g-peignot-typefoundry
+  type: institutions
+  name_en: G. Peignot et Fils Typefoundry
+  title: 皮格诺·弗列尔铸字公司（G. Peignot et Fils Typefoundry）
+  name_original: G. Peignot et Fils
+  language_original: fr
 - slug: institutions/ganz-company
   type: institutions
   name_en: Ganz & Company
@@ -15876,6 +18126,12 @@ index:
   name_en: Holden's Motor Body Builders
   title: 霍尔顿车身制造公司（Holden's Motor Body Builders）
   name_original: Holden's Motor Body Builders
+  language_original: en
+- slug: institutions/houghton-mifflin-company
+  type: institutions
+  name_en: Houghton Mifflin Company
+  title: 霍顿·米夫林公司（Houghton Mifflin Company）
+  name_original: Houghton Mifflin Company
   language_original: en
 - slug: institutions/house-of-medici
   type: institutions
@@ -16129,6 +18385,18 @@ index:
   title: 凯姆斯科特出版社（Kelmscott Press）
   name_original: Kelmscott Press
   language_original: en
+- slug: institutions/klingspor-foundry
+  type: institutions
+  name_en: Klingspor Foundry
+  title: 克林斯波字体铸造厂（Klingspor Foundry）
+  name_original: Klingspor Foundry
+  language_original: de
+- slug: institutions/klingspor-type-foundry
+  type: institutions
+  name_en: Klingspor Type Foundry
+  title: 克林斯波字体铸造厂（Klingspor Type Foundry）
+  name_original: Klingspor Type Foundry
+  language_original: de
 - slug: institutions/koberger-printing-house
   type: institutions
   name_en: Koberger Printing House
@@ -16177,6 +18445,12 @@ index:
   title: 美丽家装（Krásná jizba）
   name_original: Krásná jizba
   language_original: cs
+- slug: institutions/krebs-lithographing-company
+  type: institutions
+  name_en: Krebs Lithographing Company
+  title: 克里伯斯石印公司（Krebs Lithographing Company）
+  name_original: Krebs Lithographing Company
+  language_original: en
 - slug: institutions/krupp
   type: institutions
   name_en: Krupp
@@ -16201,6 +18475,18 @@ index:
   title: 斯泰因公司（L. Stein and Company）
   name_original: L. Stein & Co.
   language_original: en
+- slug: institutions/la-maison-japonaise
+  type: institutions
+  name_en: La Maison Japonaise
+  title: 日本之家（La Maison Japonaise）
+  name_original: La Maison Japonaise
+  language_original: fr
+- slug: institutions/la-maison-moderne
+  type: institutions
+  name_en: La Maison Moderne
+  title: 现代之家（La Maison Moderne）
+  name_original: La Maison Moderne
+  language_original: fr
 - slug: institutions/la-maitrise
   type: institutions
   name_en: La Maîtrise
@@ -16224,6 +18510,12 @@ index:
   name_en: L'Art Nouveau
   title: 新艺术之家（L'Art Nouveau）
   name_original: L'Art Nouveau
+  language_original: fr
+- slug: institutions/le-chat-noir
+  type: institutions
+  name_en: Le Chat Noir
+  title: 黑猫夜总会（Le Chat Noir）
+  name_original: Le Chat Noir
   language_original: fr
 - slug: institutions/leerdam
   type: institutions
@@ -16357,6 +18649,12 @@ index:
   title: 鲁特马（Luterma）
   name_original: Luterma
   language_original: et
+- slug: institutions/mackellar-smiths-jordan-foundry
+  type: institutions
+  name_en: MacKellar, Smiths & Jordan
+  title: 马克凯拉-史密斯-约旦铸字公司（MacKellar, Smiths & Jordan）
+  name_original: MacKellar, Smiths & Jordan Foundry
+  language_original: en
 - slug: institutions/madras-industry-department
   type: institutions
   name_en: Madras Department of Industries
@@ -16543,6 +18841,12 @@ index:
   title: 莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）
   name_original: Morris, Marshall, Faulkner and Co.
   language_original: en
+- slug: institutions/morris-pereet-fils
+  type: institutions
+  name_en: Morris Pereet Fils
+  title: 莫里斯·皮埃尔公司（Morris Pereet Fils）
+  name_original: Morris Pereet Fils
+  language_original: fr
 - slug: institutions/mosdrev
   type: institutions
   name_en: Mosdrev
@@ -16945,6 +19249,12 @@ index:
   title: 布拉格艺术协会（Prague Artistic Workshops）
   name_original: Pražské umělecké dílny
   language_original: cs
+- slug: institutions/prang-and-company
+  type: institutions
+  name_en: L. Prang & Company
+  title: 普朗公司（L. Prang & Company）
+  name_original: L. Prang & Company
+  language_original: en
 - slug: institutions/premier-automobiles-1944
   type: institutions
   name_en: Premier Automobiles
@@ -16962,6 +19272,12 @@ index:
   name_en: Pro-Jerusalem Society
   title: 耶路撒冷支持社团（Pro-Jerusalem Society）
   name_original: Pro-Jerusalem Society
+  language_original: en
+- slug: institutions/purdue-university
+  type: institutions
+  name_en: Purdue University
+  title: 普渡大学（Purdue University）
+  name_original: Purdue University
   language_original: en
 - slug: institutions/putilov-company
   type: institutions
@@ -16998,6 +19314,18 @@ index:
   name_en: Railways Studios
   title: 铁路工作室（Railways Studios）
   name_original: Railways Studios
+  language_original: en
+- slug: institutions/rand-mcnally
+  type: institutions
+  name_en: Rand McNally
+  title: 兰德·麦克奈利出版公司（Rand McNally）
+  name_original: Rand McNally
+  language_original: en
+- slug: institutions/random-house
+  type: institutions
+  name_en: Random House
+  title: 兰登出版公司（Random House）
+  name_original: Random House
   language_original: en
 - slug: institutions/ravi-varma-press
   type: institutions
@@ -17047,6 +19375,12 @@ index:
   title: 河畔印刷所（Riverside Press）
   name_original: Riverside Press
   language_original: en
+- slug: institutions/riverside-print-company
+  type: institutions
+  name_en: Riverside Print Company
+  title: 河边印刷公司（Riverside Print Company）
+  name_original: Riverside Print Company
+  language_original: en
 - slug: institutions/roman-army
   type: institutions
   name_en: Roman Army
@@ -17064,6 +19398,18 @@ index:
   name_en: Rookwood Pottery
   title: 鲁克伍德陶瓷厂（Rookwood Pottery）
   name_original: Rookwood Pottery
+  language_original: en
+- slug: institutions/rouchon-company
+  type: institutions
+  name_en: Rouchon
+  title: 罗尚公司（Rouchon）
+  name_original: Rouchon
+  language_original: fr
+- slug: institutions/royal-academy
+  type: institutions
+  name_en: Royal Academy
+  title: 英国皇家学会（Royal Academy）
+  name_original: Royal Academy
   language_original: en
 - slug: institutions/royal-air-force
   type: institutions
@@ -17095,6 +19441,12 @@ index:
   title: 皇家佃农（Roycrofters）
   name_original: Roycrofters
   language_original: en
+- slug: institutions/roycrofters
+  type: institutions
+  name_en: Roycrofters
+  title: 罗克洛夫特公司（Roycrofters）
+  name_original: Roycrofters
+  language_original: en
 - slug: institutions/salon-des-arts-menagers
   type: institutions
   name_en: Salon des Arts Ménagers
@@ -17113,6 +19465,12 @@ index:
   title: 设计学校（Schools of Design）
   name_original: Schools of Design
   language_original: ''
+- slug: institutions/schumacher-and-ettlinger
+  type: institutions
+  name_en: Schumacher & Ettlinger
+  title: 舒马赫与阿特林格公司（Schumacher & Ettlinger）
+  name_original: Schumacher & Ettlinger Lithography
+  language_original: en
 - slug: institutions/science-and-industry-education-association
   type: institutions
   name_en: Association for the Advancement of Scientific and Industrial Education
@@ -17395,6 +19753,12 @@ index:
   title: 斯通和金博尔公司（Stone & Kimball）
   name_original: Stone & Kimball
   language_original: en
+- slug: institutions/strobridge-lithographing-company
+  type: institutions
+  name_en: Strobridge Lithographing Company
+  title: 斯托罗布里奇石印公司（Strobridge Lithographing Company）
+  name_original: Strobridge Lithographing Company
+  language_original: en
 - slug: institutions/sumerbank
   type: institutions
   name_en: Sumerbank
@@ -17473,6 +19837,12 @@ index:
   title: 国家航空制造工厂（TNCA）
   name_original: Talleres Nacionales de Construcciones Aeronáuticas
   language_original: es
+- slug: institutions/tammany-hall
+  type: institutions
+  name_en: Tammany Hall
+  title: 坦慕尼协会（Tammany Hall）
+  name_original: Tammany Hall
+  language_original: en
 - slug: institutions/tata-iron-and-steel-company
   type: institutions
   name_en: Tata Iron and Steel Company
@@ -17617,6 +19987,12 @@ index:
   title: 工作大学（Universidad del Trabajo）
   name_original: Universidad del Trabajo del Uruguay
   language_original: es
+- slug: institutions/university-of-oxford
+  type: institutions
+  name_en: University of Oxford
+  title: 牛津大学（University of Oxford）
+  name_original: University of Oxford
+  language_original: en
 - slug: institutions/unovis
   type: institutions
   name_en: UNOVIS
@@ -17640,6 +20016,12 @@ index:
   name_en: Utility Design Panel
   title: 实用家具设计小组（Utility Design Panel）
   name_original: Utility Design Panel
+  language_original: en
+- slug: institutions/vale-press
+  type: institutions
+  name_en: Vale Press
+  title: 瓦尔出版公司（Vale Press）
+  name_original: Vale Press
   language_original: en
 - slug: institutions/vank
   type: institutions
@@ -17695,6 +20077,12 @@ index:
   title: 维也纳分离派（Vienna Secession）
   name_original: Wiener Secession
   language_original: de
+- slug: institutions/village-letter-foundry
+  type: institutions
+  name_en: Village Letter Foundry
+  title: 乡村字体铸造厂（Village Letter Foundry）
+  name_original: Village Letter Foundry
+  language_original: en
 - slug: institutions/vitebsk-art-institute
   type: institutions
   name_en: Vitebsk Art Institute
@@ -17749,6 +20137,18 @@ index:
   title: 克拉科夫工作坊（Warsztaty Krakowskie）
   name_original: Warsztaty Krakowskie
   language_original: pl
+- slug: institutions/wayside-press
+  type: institutions
+  name_en: Wayside Press
+  title: 维塞特出版社（Wayside Press）
+  name_original: Wayside Press
+  language_original: en
+- slug: institutions/weimar-school-of-arts-and-crafts
+  type: institutions
+  name_en: Weimar School of Arts and Crafts
+  title: 魏玛工艺与实用美术学校（Weimar School of Arts and Crafts）
+  name_original: Kunstgewerbeschule Weimar
+  language_original: de
 - slug: institutions/wg-armstrong
   type: institutions
   name_en: W. G. Armstrong & Company
@@ -17767,6 +20167,12 @@ index:
   title: 维也纳工作室（Wiener Werkstätte）
   name_original: Wiener Werkstätte
   language_original: de
+- slug: institutions/william-morris-society
+  type: institutions
+  name_en: William Morris Society
+  title: 威廉·莫里斯协会（William Morris Society）
+  name_original: William Morris Society
+  language_original: en
 - slug: institutions/wing-on-department-store
   type: institutions
   name_en: Wing On Department Store

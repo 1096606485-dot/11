@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "generator": "scripts/build_discovery_index.py",
   "parameters": [],
-  "baseline_input_fingerprint": "sha256:756767658b569468f38c40109b0494a4b7faf9c2243258ed535b5648fdf769dd",
+  "baseline_input_fingerprint": "sha256:52296954f5bcb75374d67ba18c34d17c3681cc4c273144c2085a7b366b95d59f",
   "input_state": {
     "03-processing/2015-margolin-world-history-design-ch01/candidate-ledger.jsonl": "sha256:2129a3fbb240b80fc2598a9318a53b3d8ec20db7c8fef97c487bf35a92812d01",
     "03-processing/2015-margolin-world-history-design-ch02/candidate-ledger.jsonl": "sha256:c1c0a580daa5c5454f98b0f3856d653f562b3c8a0402d72cc8f0265240da2ec2",
@@ -41,6 +41,11 @@
     "03-processing/2017-margolin-world-history-design-ch35/candidate-ledger.jsonl": "sha256:c8aa471a4364952406a413a8a33fdbe55b62298c6bd3d3c5f14c27c0d6293daa",
     "03-processing/2017-margolin-world-history-design-ch36/candidate-ledger.jsonl": "sha256:3b81bc79d53d6098dff7418fed298b2af2668d98c8b7d37111875b149a648420",
     "03-processing/2017-margolin-world-history-design-ch37/candidate-ledger.jsonl": "sha256:20a27448b4028a589506b1121c962180f4f0c5d224cbf80adb3f0504acdc7271",
+    "03-processing/wang-shouzhi-world-graphic-design-ch01/candidate-ledger.jsonl": "sha256:10ff5d867cdb12bbf65a808fa4e0436ad57b007386f861eba2f3b0aff524c5c4",
+    "03-processing/wang-shouzhi-world-graphic-design-ch02/candidate-ledger.jsonl": "sha256:76942adca9e1a7bb3d002ba1d1f0c1c380ee59a1185422b8717cf2d922daa181",
+    "03-processing/wang-shouzhi-world-graphic-design-ch03/candidate-ledger.jsonl": "sha256:f0f39725cc128414a166ddd2aaa0869f0cfd6dfe06042e7a0ffc2c73c1f6e751",
+    "03-processing/wang-shouzhi-world-graphic-design-ch04/candidate-ledger.jsonl": "sha256:fc1b6a56cbb402c5598b3ddc21b4833603e86d0077ce45c38d0335a261c35968",
+    "03-processing/wang-shouzhi-world-graphic-design-ch05/candidate-ledger.jsonl": "sha256:0e80d83d6efea650d11df4893e8a3b8438e187621a7196ae1c86685c43ed562b",
     "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88",
     "06-runtime/automation/2026-11-29-margolin-ch07-distill/candidate-decision-ledger.jsonl": "sha256:c34369655cdb558cab1e4286760870c8c910c40af42b00aa23eb1d81fd0276e6",
     "06-runtime/automation/2026-11-29-margolin-fullbook-pilot/candidate-decision-ledger.jsonl": "sha256:5850aa9290d95f3032d7a1f3ec9e7442543be796a559b2d4222073361cef4d37"
@@ -83,6 +88,11 @@
     "03-processing/2017-margolin-world-history-design-ch35/candidate-ledger.jsonl": 226,
     "03-processing/2017-margolin-world-history-design-ch36/candidate-ledger.jsonl": 238,
     "03-processing/2017-margolin-world-history-design-ch37/candidate-ledger.jsonl": 193,
+    "03-processing/wang-shouzhi-world-graphic-design-ch01/candidate-ledger.jsonl": 230,
+    "03-processing/wang-shouzhi-world-graphic-design-ch02/candidate-ledger.jsonl": 201,
+    "03-processing/wang-shouzhi-world-graphic-design-ch03/candidate-ledger.jsonl": 217,
+    "03-processing/wang-shouzhi-world-graphic-design-ch04/candidate-ledger.jsonl": 192,
+    "03-processing/wang-shouzhi-world-graphic-design-ch05/candidate-ledger.jsonl": 207,
     "04-knowledge/quality/relation-candidates.yml": 0
   },
   "candidate_transition_source_counts": {
@@ -93,36 +103,36 @@
     "approved->applied": 1239
   },
   "candidate_counts": {
-    "total": 7914,
+    "total": 8961,
     "by_origin_type": {
-      "source": 7914
+      "source": 8961
     },
     "by_candidate_type": {
-      "claim": 538,
-      "relation": 3933,
-      "unit": 3443
+      "claim": 609,
+      "relation": 4471,
+      "unit": 3881
     },
     "by_state": {
       "applied": 1239,
-      "approved": 6675
+      "approved": 7722
     },
     "by_lifecycle_class": {
-      "active": 6675,
+      "active": 7722,
       "terminal": 1239
     }
   },
   "actionable_candidate_counts": {
-    "total": 6675,
+    "total": 7722,
     "by_origin_type": {
-      "source": 6675
+      "source": 7722
     },
     "by_candidate_type": {
-      "claim": 447,
-      "relation": 3421,
-      "unit": 2807
+      "claim": 518,
+      "relation": 3959,
+      "unit": 3245
     },
     "by_state": {
-      "approved": 6675
+      "approved": 7722
     }
   },
   "legacy_projection_normalizations": {
@@ -130,6 +140,6 @@
   },
   "issues": [],
   "output_hashes": {
-    "06-runtime/state/candidate-index.jsonl": "sha256:d8a0e5d4275ff5aea70bf18c24a5a921bf1589fa59716972cca0bf0f543050f3"
+    "06-runtime/state/candidate-index.jsonl": "sha256:85ec372874db07a6896ff4e71dc899bdd62c82724b6b90a4ef86e83f5d5134f8"
   }
 }
