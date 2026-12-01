@@ -26,6 +26,11 @@
 | ch03 | 624 | 80 | wang-shouzhi-world-graphic-design-ch03 | 完成：87 KU / 13 claim / 117 关系；validator 通过 |
 | ch04 | 572 | 49 | wang-shouzhi-world-graphic-design-ch04 | 完成：81 KU / 13 claim / 98 关系；validator 通过 |
 | ch05 | 675 | 79 | wang-shouzhi-world-graphic-design-ch05 | 完成：85 KU / 16 claim / 106 关系；validator 通过 |
+| ch06 | 559 | 60 | wang-shouzhi-world-graphic-design-ch06 | 完成：75 KU / 11 claim / 84 关系；validator 通过 |
+| ch07 | 443 | 61 | wang-shouzhi-world-graphic-design-ch07 | 完成：70 KU / 10 claim / 85 关系（删除与 ch08 重复的军火库展览）；validator 通过 |
+| ch08 | 603 | 87 | wang-shouzhi-world-graphic-design-ch08 | 完成：85 KU / 14 claim / 100 关系；validator 通过 |
+| ch09 | 1078 | 118 | wang-shouzhi-world-graphic-design-ch09 | 完成：111 KU / 16 claim / 118 关系；validator 通过 |
+| ch10 | 930 | 88 | wang-shouzhi-world-graphic-design-ch10 | 完成：103 KU / 16 claim / 112 关系；validator 通过 |
 
 ## 流水线
 

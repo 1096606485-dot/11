@@ -1,0 +1,17 @@
+{
+  "doc_id": "wang-shouzhi-world-graphic-design-ch07",
+  "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch07/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/wang-shouzhi-world-graphic-design-ch07/original.md",
+      "sha256": "sha256:54fd2aa111bd24f07d3abb7e298ef68922fbaeebd4288a19c411aa257470da8f",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:ef9d2c5f7c1b2e47b3306b00fe0564d2dbd2b1453ae21b6da8c6709cd006955a",
+  "chapter": "第7章 现代艺术对平面设计的影响",
+  "pages": "未载",
+  "registered_at": "2026-11-30",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

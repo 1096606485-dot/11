@@ -58,6 +58,49 @@ CHAPTERS = {
         tag="wgd-ch05",
         series="world-graphic-design",
     ),
+    "ch06": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch06",
+        parts=["第06章_现代平面设计的源起.md"],
+        title="第6章 现代平面设计的源起",
+        pages="未载",
+        tag="wgd-ch06",
+        series="world-graphic-design",
+    ),
+    "ch07": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch07",
+        parts=["第07章_现代艺术对平面设计的影响.md"],
+        title="第7章 现代艺术对平面设计的影响",
+        pages="未载",
+        tag="wgd-ch07",
+        series="world-graphic-design",
+    ),
+    "ch08": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch08",
+        parts=["第08章_“装饰艺术”运动和 “图画现代主义”平面设计.md"],
+        title="第8章 “装饰艺术”运动和 “图画现代主义”平面设计",
+        pages="未载",
+        tag="wgd-ch08",
+        series="world-graphic-design",
+    ),
+    "ch09": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch09",
+        parts=[
+            "第09章_01_构成主义、风格派和 包豪斯时期的平面设计.md",
+            "第09章_02_构成主义、风格派和 包豪斯时期的平面设计.md",
+        ],
+        title="第9章 构成主义、风格派和包豪斯时期的平面设计",
+        pages="未载",
+        tag="wgd-ch09",
+        series="world-graphic-design",
+    ),
+    "ch10": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch10",
+        parts=["第10章_“新版面设计”运动及其他运动.md"],
+        title="第10章 “新版面设计”运动及其他运动",
+        pages="未载",
+        tag="wgd-ch10",
+        series="world-graphic-design",
+    ),
 }
 
 

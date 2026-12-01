@@ -1,5 +1,5 @@
 # 世界设计史多章来源断言（ch01、ch07）；2026-11-29 摄入。
-# total: 609
+# total: 676
 - claim_id: claim-cromberger-first-press-mexico
   statement_zh: 1538年，塞维利亚印刷商胡安·克伦伯格在墨西哥城建立新大陆第一家印刷企业；1540年印出第一部书《成人手艺指南》。
   statement_en: In 1538 Juan Cromberger established the first printing enterprise in Mexico City and the New World; the first book, Manual de Adultos, appeared in 1540.
@@ -13273,3 +13273,1333 @@
   created: '2026-11-30'
   updated: '2026-11-30'
   discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch05）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-modern-art-periodization
+  statement_zh: 现代艺术运动在1907年至两次世界大战之间形成，核心是改革传统艺术的内容、方法与媒介。
+  statement_en: The modern art movement took shape between 1907 and the two world wars, and its core was reforming the content, methods, and media of traditional art.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L5–L9
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/terms/modern-art.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-expressionism-subjective-turn
+  statement_zh: 表现主义把艺术目的从客观再现转为主观表现，改变了艺术有史以来的功能。
+  statement_en: Expressionism turned art's purpose from objective representation to subjective expression, changing the function art had held since antiquity.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L68–L70
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/persons/edvard-munch.md
+  - 04-knowledge/units/persons/james-ensor.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-brucke-and-blaue-reiter-institutionalize
+  statement_zh: 桥社与蓝骑士把德国表现主义组织成有明确成员与展览活动的团体，使其成为国际性运动。
+  statement_en: Die Brücke and Der Blaue Reiter organized German Expressionism into groups with defined members and exhibitions, turning it into an international movement.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L90–L104
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/persons/emil-nolde.md
+  - 04-knowledge/units/persons/franz-marc.md
+  - 04-knowledge/units/persons/gabriele-munter.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-cubism-as-core-source
+  statement_zh: 立体主义以理性解析与综合构成成为20世纪初现代主义艺术的核心与源泉。
+  statement_en: With its rational analysis and synthetic construction, Cubism became the core and source of early twentieth-century modernist art.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L156–L163
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/terms/analytic-cubism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-cubism-two-phase-periodization
+  statement_zh: 立体主义以1912年拼贴与纸拼贴的发明为转折，由分析立体主义进入综合立体主义阶段。
+  statement_en: The invention of collage and papier collé in 1912 marked Cubism's turn from its analytic phase into synthetic Cubism.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L163–L175
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/terms/analytic-cubism.md
+  - 04-knowledge/units/terms/pointillism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-futurism-typographic-freedom
+  statement_zh: 未来主义把工业化的速度与机械美学转化为版面上的自由文字，使文字成为视觉结构材料。
+  statement_en: Futurism translated industrial speed and machine aesthetics into free typography, turning words into visual structural material.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L231–L233
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/persons/fortunato-depero.md
+  - 04-knowledge/units/works/futurist-manifesto.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-dada-dismantles-layout
+  statement_zh: 达达主义以偶然性、现成品与拼贴解构传统版面，并为超现实主义奠定基础。
+  statement_en: Dadaism used chance, readymades, and collage to dismantle traditional layout and laid the groundwork for Surrealism.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L304–L312
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/persons/man-ray.md
+  - 04-knowledge/units/terms/ready-made.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-surrealism-freudian-design
+  statement_zh: 超现实主义把弗洛伊德的潜意识理论引入艺术，进而影响平面设计的观念与插图表现。
+  statement_en: Surrealism brought Freudian theories of the unconscious into art and thereby influenced the concepts and illustration of graphic design.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L375–L383
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/persons/sigmund-freud.md
+  - 04-knowledge/units/terms/surrealism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-photography-as-expression-medium
+  statement_zh: 摄影在现代艺术运动中从记录现实的工具转变为摄影师个人表现的新媒介。
+  statement_en: Within the modern art movement, photography shifted from a tool for recording reality to a new medium for the photographer's personal expression.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L397–L405
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/persons/man-ray.md
+  - 04-knowledge/units/persons/francis-bruguiere.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch07-three-movements-three-design-lessons
+  statement_zh: 立体主义、未来主义、达达与超现实主义分别从形式、观念、版面与插图等方面影响现代平面设计。
+  statement_en: Cubism, Futurism, Dada, and Surrealism influenced modern graphic design through form, ideology, layout, and illustration respectively.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch07
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch07/original.md
+    source_span: L60–L60
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第7章 现代艺术对平面设计的影响。
+  supported_by:
+  - 04-knowledge/units/terms/ready-made.md
+  - 04-knowledge/units/terms/surrealism.md
+  - 04-knowledge/units/works/manifesto-of-futurist-painters.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch07）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-constructivism-synthesis-with-politics
+  statement_zh: 俄国构成主义把立体主义与未来主义综合为一种具有明确政治诉求的设计语言，而非纯粹形式实验。
+  statement_en: Russian Constructivism synthesized Cubism and Futurism into a design language with an explicit political program rather than a purely formal experiment.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L190–L198
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/beat-the-whites-with-the-red-wedge-1920.md
+  - 04-knowledge/units/terms/constructivist-principles.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-lissitzky-poster-translates-suprematism
+  statement_zh: 利西茨基把至上主义的非政治化形式转译为政治海报，《红楔子攻打白军》以红色楔形与白黑方格承载革命含义。
+  statement_en: Lissitzky translated Suprematist non-political forms into a political poster, using a red wedge against black-and-white squares to carry revolutionary meaning.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L204–L204
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/beat-the-whites-with-the-red-wedge-1920.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-gan-three-principles
+  statement_zh: 1922 年甘发表《构成主义》宣言，提出技术性、肌理、结构三项原则，概括了构成主义设计的内容特征。
+  statement_en: In 1922 Gan published the Constructivist manifesto, proposing the three principles of tectonics, texture and construction that summarized Constructivist design.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L198–L198
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/constructivist-principles.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-constructivism-turns-to-urban-planning
+  statement_zh: 受政治压制后，俄国后期构成主义转向城市规划，谢门诺夫与米卢廷分别提出放射状与线性规划方案。
+  statement_en: After political suppression, later Russian Constructivism shifted to urban planning, with Semenov and Milutin proposing radial and linear plans respectively.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L170–L170
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/vladimir-semenov.md
+  - 04-knowledge/units/persons/nikolai-milutin.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-asnova-and-osa-two-poles
+  statement_zh: 阿斯诺瓦与 OSA 是俄国构成主义建筑的两大组织，前者以理性主义研究空间，后者以结构与功能为建筑表达。
+  statement_en: ASNOVA and OSA were the two major Constructivist architectural organizations, the former studying space through rationalism and the latter expressing structure and function.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L94–L100
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/asnova.md
+  - 04-knowledge/units/institutions/osa.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-de-stijl-loose-magazine-network
+  statement_zh: 风格派并非有统一纲领的严密组织，而是以《风格》杂志为纽带、成员互不熟识的松散团体。
+  statement_en: De Stijl was not a tightly organized group with a unified program but a loose circle bound by the De Stijl journal whose members barely knew one another.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L317–L319
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/vilmos-huszar.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-schoenmakers-shapes-mondrian
+  statement_zh: 蒙德里安在逊马克哲学影响下转向纵横直线结构与红黄蓝三原色，形成高度理性的抽象绘画。
+  statement_en: Under Schoenmakers's philosophy Mondrian turned to vertical-horizontal line structures and the three primary colors, forming a highly rational abstract painting.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L400–L400
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/m-h-j-schoenmakers.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-ideal-house-extends-de-stijl-to-space
+  statement_zh: 杜斯伯格的“理想房屋”把风格派的二维原则延伸到三维空间，并提出墙面浮置与四度空间的设想。
+  statement_en: Doesburg's Ideal House extended De Stijl's two-dimensional principles into three-dimensional space, proposing floating walls and a fourth dimension.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L377–L379
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/cornelis-van-eesteren.md
+  - 04-knowledge/units/works/ideal-house-1923.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-eastern-europe-mediates-constructivism
+  statement_zh: 构成主义与风格派经东欧中介传播，伯利维的麦查诺-法克图拉与苏特纳的书籍设计是波兰、捷克接受这一潮流的典型。
+  statement_en: Constructivism and De Stijl spread through Eastern European intermediaries, with Berlewi's Mechano-Faktura and Sutnar's book design typifying their reception in Poland and Czechoslovakia.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L507–L513
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/aleksander-wat.md
+  - 04-knowledge/units/institutions/roklama-mechano.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-bauhaus-merger-of-two-weimar-schools
+  statement_zh: 包豪斯于1919年由魏玛工艺美术学校与魏玛美术学院合并而成，格罗皮乌斯出任校长。
+  statement_en: The Bauhaus was formed in 1919 by merging the Weimar School of Arts and Crafts with the Weimar Academy of Fine Art, with Gropius as director.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L559–L559
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/weimar-academy-of-fine-art.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-bauhaus-vorkurs-theory-and-technology
+  statement_zh: 包豪斯基础课以伊顿、克利、康定斯基的理论体系为支柱，把技术训练与理论依据结合，成为现代设计教育的范式。
+  statement_en: The Bauhaus foundation course rested on the theoretical systems of Itten, Klee and Kandinsky, combining technical training with theory and becoming a model for modern design education.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L736–L741
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/paul-klee.md
+  - 04-knowledge/units/publications/punkt-und-linie-zur-flache-1926.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-moholy-nagy-shifts-bauhaus-to-industry
+  statement_zh: 莫霍利-纳吉接替伊顿后，包豪斯由表现主义与手工艺倾向转向理性主义和大工业生产服务。
+  statement_en: After Moholy-Nagy replaced Itten, the Bauhaus shifted from Expressionism and craft toward rationalism and service to industrial mass production.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L826–L829
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/anti-painting.md
+  - 04-knowledge/units/procedures/paper-forming.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-bayer-lowercase-sans-serif-reform
+  statement_zh: 拜耶1925年创造通用体并在包豪斯出版物中取消大写字母，使无饰线字体成为包豪斯平面设计的显著特征。
+  statement_en: In 1925 Bayer created the Universal typeface and abolished capital letters in Bauhaus publications, making sans-serif type a hallmark of Bauhaus graphic design.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L918–L949
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/bayer-type-1933.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-dessau-building-as-modernist-model
+  statement_zh: 赫斯资助建成的德绍包豪斯校舍以预制件、玻璃幕墙与无装饰形式，被视为20世纪20年代现代主义建筑群的代表。
+  statement_en: The Dessau Bauhaus building funded by Hesse, with prefabrication, glass curtain walls and no ornament, is regarded as a representative modernist complex of the 1920s.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L883–L908
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/fritz-hesse.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-mies-reduces-bauhaus-to-architecture
+  statement_zh: 密斯以建筑为核心改造包豪斯，压缩艺术与社会课程，使学院变成一个单纯的设计教育中心。
+  statement_en: Mies reorganized the Bauhaus around architecture, cutting art and social courses and reducing the school to a purely design-education center.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L1020–L1024
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/works/barcelona-pavilion-1929.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch09-bauhaus-closure-and-american-diaspora
+  statement_zh: 1933年包豪斯被纳粹关闭，师生迁往美国，把欧洲现代主义转化为战后国际主义风格。
+  statement_en: The Bauhaus was closed by the Nazis in 1933; its teachers and students moved to America, turning European modernism into the postwar International Style.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L1030–L1034
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第9章 构成主义、风格派和包豪斯时期的平面设计。
+  supported_by:
+  - 04-knowledge/units/institutions/black-mountain-college.md
+  - 04-knowledge/units/institutions/yale-school-of-art.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch09）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-two-interwar-movements
+  statement_zh: 新版面设计与依索体系是第一次与第二次世界大战之间平行发展、相互影响并最终融合的两场平面设计运动。
+  statement_en: The New Typography and the Isotype Movement were two graphic-design movements that developed in parallel, influenced each other, and ultimately merged between the two world wars.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L5–L7
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/works/elementare-typographie.md
+  - 04-knowledge/units/terms/isotype-movement.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-tschichold-1925-turning-point
+  statement_zh: 1925年奇肖尔德在《版面传达设计》发表24页《平面设计的因素》及示范，向德国印刷界解释非对称版面与新字体。
+  statement_en: In 1925 Tschichold published the twenty-four-page 'Elementare Typographie' with demonstrations in Typographische Mitteilungen, explaining asymmetric layout and the new typefaces to German
+    printers.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L11–L11
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/publications/typographische-mitteilungen.md
+  - 04-knowledge/units/works/elementare-typographie.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-neue-typografie-program
+  statement_zh: 《新版面设计》把准确视觉传达确立为首要目标，主张以非对称版面、机械美学和无饰线字体取代装饰与对称。
+  statement_en: Die Neue Typografie made precise visual communication the primary goal and argued for asymmetric layout, machine aesthetics, and sans-serif type in place of decoration and symmetry.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L13–L15
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/publications/die-neue-typografie.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-tschichold-contextual-style
+  statement_zh: 奇肖尔德后期转向辩证立场：现代风格适用于工商业出版物，文学艺术类书籍则应采用较传统的设计。
+  statement_en: 'Tschichold later adopted a dialectical position: modern style suited industrial and commercial publishing, while literary and artistic books called for more traditional design.'
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L47–L49
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/publications/die-neue-typografie.md
+  - 04-knowledge/units/publications/penguin-books.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-sans-serif-as-modern-norm
+  statement_zh: 20世纪上半叶无饰线体从德、荷、俄推广到使用字母的各国，成为现代平面设计的基本要素。
+  statement_en: In the first half of the twentieth century the sans-serif spread from Germany, the Netherlands, and Russia to other alphabet-using countries and became a basic element of modern graphic
+    design.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L53–L106
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/works/futura-typeface.md
+  - 04-knowledge/units/works/kabel-typeface.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-futura-geometric-rationalism
+  statement_zh: 未来体以15种字体组成完整系列，其几何理性形式体现了包豪斯式现代字体设计的方向。
+  statement_en: Futura formed a complete family of fifteen types whose geometric, rational forms embodied the Bauhaus-oriented direction of modern type design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L104–L104
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/works/futura-typeface.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-isotype-two-part-system
+  statement_zh: 依索体系由独立的国际性图形和把图形组合起来使用的“syntax”表达系统两部分构成。
+  statement_en: 'Isotype consisted of two parts: a set of independent, internationally legible pictograms and a ''syntax'' for combining them.'
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L207–L207
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/terms/graphic-syntax.md
+  - 04-knowledge/units/terms/isotype-movement.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-isotype-democratic-motive
+  statement_zh: 新版面设计与依索体系共享现代主义的民主化诉求，以图形取代文字正是为文化水平较低的公众考虑。
+  statement_en: The New Typography and Isotype shared modernism's democratic impulse; replacing words with pictures was intended to serve audiences with limited literacy.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L174–L180
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/terms/vienna-method.md
+  - 04-knowledge/units/terms/isotype-movement.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-beck-topological-abstraction
+  statement_zh: 贝克的地铁图放弃准确地理尺度，以隐藏方格、线路色彩和小方格换乘点重构空间，因而具有极强的视觉传达功能。
+  statement_en: Beck's tube map abandoned accurate geographic scale, using a hidden grid, line colours, and small squares for interchanges to reconstruct space and achieve strong visual communication.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L231–L233
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/works/london-underground-map-1938.md
+  - 04-knowledge/units/terms/underlying-grid.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-dutch-independent-modernism
+  statement_zh: 风格派之外，兹瓦特、维德曼、舒特玛与桑伯格等荷兰独立现代主义者以广告、印刷实验和博物馆设计推进了现代平面设计。
+  statement_en: Beyond De Stijl, Dutch independent modernists such as Zwart, Werkman, Schuitema, and Sandberg advanced modern graphic design through advertising, printing experiments, and museum work.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L273–L319
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/persons/hendrik-werkman.md
+  - 04-knowledge/units/persons/paul-schuitema.md
+  - 04-knowledge/units/terms/typetekt.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-photography-as-creative-tool
+  statement_zh: 玛特与赫德格把摄影从印刷的中性工具提升为创造性设计手段，摄影蒙太奇成为现代海报的核心语汇。
+  statement_en: Matter and Herdeg elevated photography from a neutral printing tool to a creative design medium, making photomontage a core vocabulary of the modern poster.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L602–L608
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/persons/herbert-matter.md
+  - 04-knowledge/units/works/route-to-switzerland-poster.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-herdeg-graphis-synthesis
+  statement_zh: 赫德格主张把美学与信息价值合成为图解演示的最高目标，其《格拉菲斯》杂志与图表著作实践了这一主张。
+  statement_en: Herdeg held the optimal synthesis of aesthetic and informational value to be the highest goal of diagrammatic presentation, a principle practised in Graphis and his diagrams book.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L637–L637
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/publications/graphis-magazine.md
+  - 04-knowledge/units/publications/graphis-diagrams.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-soviet-poster-political-function
+  statement_zh: 苏联平面设计因计划经济下消费品匮乏而集中于政治宣传，海报以直接口号和明确图解服务于工农大众。
+  statement_en: Soviet graphic design concentrated on political propaganda because consumer goods were scarce under the planned economy, and posters served workers and peasants with direct slogans and clear
+    diagrams.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L659–L668
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/persons/alexander-apsit.md
+  - 04-knowledge/units/institutions/rosta.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-tass-studio-scale
+  statement_zh: 塔斯窗口海报工作室1941年成立，战争结束时发展到300余人，创作近1300张海报，印量超过千万张。
+  statement_en: The TASS Window Poster Studio was founded in 1941, grew to more than 300 people by the war's end, produced nearly 1,300 posters, and printed over ten million copies.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L821–L822
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/institutions/tass-window-poster-studio.md
+  - 04-knowledge/units/events/windows-on-the-war-2011.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-kukryniksy-collective-pseudonym
+  statement_zh: “库克鲁尼克西”不是一位艺术家，而是克雷洛夫、库普里安诺夫与索科洛夫自1924年起合用的笔名。
+  statement_en: Kukryniksy was not a single artist but a pen name shared since 1924 by Krylov, Kupriianov, and Sokolov.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L847–L848
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/persons/porfirii-krylov.md
+  - 04-knowledge/units/works/fritz-transformation-poster.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch10-soviet-poster-tradition-decline
+  statement_zh: 苏联政治海报传统延续到战后，至20世纪80年代才逐渐消退；50年代后因七年计划与党代会号召再度扩张。
+  statement_en: The Soviet political-poster tradition continued after the war and only faded in the 1980s; after the 1950s it expanded again under the seven-year plan and party congress appeals.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch10
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch10/original.md
+    source_span: L888–L890
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第10章 “新版面设计”运动及其他运动。
+  supported_by:
+  - 04-knowledge/units/persons/boris-efimov.md
+  - 04-knowledge/units/persons/victor-govorkov.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch10）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-modernism-as-revolutionary-change
+  statement_zh: 现代主义设计不是单纯装饰形式的更替，而是工业化导致经济基础彻底改变后的革命性转变。
+  statement_en: Modernist design was not a mere change of decorative form but a revolutionary shift driven by industrialization's transformation of the economic base.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L5
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/modernist-design.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-modern-design-versus-modernist-thought
+  statement_zh: 现代设计是技术层面的体系，现代主义设计是思想层面的原则，二者相辅相成而构成现代主义设计的整体。
+  statement_en: Modern design is the technical system while modernist design is the ideological one; the two are complementary and together form the whole of modernist design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L9
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/modernist-design.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-graphic-design-modernism-focus-on-purpose
+  statement_zh: 平面设计的现代主义运动中心议题不在技术，而在“为谁设计、宣传什么”，因而具有不同于建筑的发展方式。
+  statement_en: The central issue of graphic design's modernist movement was not technology but whom it served and what it promoted, giving it a development path distinct from architecture.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L38
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/modernist-design.md
+  - 04-knowledge/units/terms/international-style.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-wright-form-and-function-organic
+  statement_zh: 莱特把苏利文的“形式追随功能”发展为“形式与功能一体”，并由此形成综合、功能主义的有机设计观。
+  statement_en: Wright developed Sullivan's 'form follows function' into 'form and function are one,' yielding a synthetic, functionalist conception of organic design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L79
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/form-follows-function.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-mackintosh-transition-to-machine-production
+  statement_zh: 马金托什主张直线、几何造型与黑白中性色，恰为机械化、批量化、工业化生产奠定了形式基础。
+  statement_en: Mackintosh's advocacy of straight lines, geometric forms and neutral black-and-white colors laid a formal foundation for mechanized, mass and industrial production.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L241
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/glasgow-style.md
+  - 04-knowledge/units/works/scottish-musical-review-poster.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-secession-earliest-organized-modern-thought
+  statement_zh: 维也纳分离派是世界上最早以组织形式提出现代设计思想的设计团体，其探索为传统向现代转型奠基。
+  statement_en: The Vienna Secession was the earliest design group to articulate modernist design thought in organized form, and its explorations laid the groundwork for the transition from tradition to
+    modernity.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L306
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/stadtbahn.md
+  - 04-knowledge/units/works/vienna-secession-building.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-secession-geometric-rationalization
+  statement_zh: 分离派把功能强调与几何归纳相结合，其产品、建筑与印刷图案日趋理性化，为现代主义奠立基础。
+  statement_en: The Secession combined a stress on function with geometric reduction; its products, buildings and printed patterns grew increasingly rational, laying a basis for modernism.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L332
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/institutions/vienna-school-of-applied-arts.md
+  - 04-knowledge/units/works/vienna-secession-building.md
+  - 04-knowledge/units/works/maiolica-house.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-aeg-logo-first-complete-corporate-identity
+  statement_zh: 贝伦斯1907年为AEG设计的标志是世界第一个完整的现代企业形象设计，兼顾从名片到建筑的广泛运用。
+  statement_en: Behrens's 1907 AEG logo was the world's first complete modern corporate identity design, functioning from business cards to buildings.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L464
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/corporate-identity.md
+  - 04-knowledge/units/persons/emil-rathenau.md
+  - 04-knowledge/units/works/aeg-logo.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-werkbund-affirms-industrialization
+  statement_zh: 德国工业同盟肯定工业化，与否定工业化的英国工艺美术运动立场截然不同，并提出重塑物质世界的“新文化”。
+  statement_en: The German Werkbund affirmed industrialization, unlike the industrialization-rejecting British Arts and Crafts movement, and proposed a 'new culture' to reshape the material world.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L505
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/total-design.md
+  - 04-knowledge/units/terms/gesamtkultur.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-werkbund-split-standardization-vs-artistic-freedom
+  statement_zh: 工业同盟分裂为穆特修斯主张标准化批量化与威尔德主张艺术家个人创造至上两个对抗派别。
+  statement_en: 'The Werkbund split into two opposing camps: Muthesius''s standardization and mass production versus van de Velde''s primacy of individual artistic creation.'
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L511
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/terms/gesamtkultur.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch06-sans-serif-as-key-modernist-element
+  statement_zh: 无饰线体是20世纪现代主义平面设计的关键因素，故贝伦斯对无饰线体的探索使其成为现代平面设计的重要奠基人之一。
+  statement_en: Sans-serif type was a key element of twentieth-century modernist graphic design, so Behrens's exploration of it makes him one of the important founders of modern graphic design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch06
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch06/original.md
+    source_span: L437
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第6章 现代平面设计的源起。
+  supported_by:
+  - 04-knowledge/units/publications/celebration-of-life-and-art.md
+  - 04-knowledge/units/works/akzidenz-grotesk.md
+  - 04-knowledge/units/works/behrens-schrift.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch06）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-art-deco-social-background
+  statement_zh: “装饰艺术”运动的社会基础是20世纪20年代城市中产阶级既要求现代风格又要求装饰细节乃至奢华的消费需求。
+  statement_en: The social basis of Art Deco was the 1920s urban middle class's demand for a style that was modern yet decorative, even luxurious.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L3–L9
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/popular-modernism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-art-deco-name-and-heterogeneity
+  statement_zh: “装饰艺术”之名出自1925年巴黎装饰艺术展览，但该风格从爵士图案、流线型设计到洛克菲勒中心，内部差异强烈，并非统一风格。
+  statement_en: The name Art Deco came from the 1925 Paris decorative arts exhibition, yet the style ranged from Jazz Patterns and streamlining to Rockefeller Center, making it far from uniform.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L9–L9
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/jazz-patterns.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-art-deco-class-base
+  statement_zh: “装饰艺术”承袭为富裕上层阶级服务的传统立场，现代主义强调为大众服务，两者的产生动机与意识形态判然有别。
+  statement_en: Art Deco inherited the tradition of serving the wealthy upper class, while modernism stressed design for the masses, so their motives and ideologies were clearly distinct.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L13–L22
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/popular-modernism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-tutankhamun-discovery-impact
+  statement_zh: 1922年卡特发现图坦卡蒙陵墓，金面具仅以简单几何图形和金属色系便达到强烈装饰效果，给欧洲设计师强有力启示。
+  statement_en: Carter's 1922 discovery of Tutankhamun's tomb revealed a golden mask whose simple geometry and metallic palette achieved powerful ornament, strongly inspiring European designers.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L42–L42
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/howard-carter.md
+  - 04-knowledge/units/works/tutankhamun-golden-mask.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-geometric-motifs-source
+  statement_zh: 装饰艺术常用的阳光放射、闪电、曲折、重叠箭头等几何母题，其来源仍是古埃及与中美洲、南美古代印第安文化。
+  statement_en: The sunburst, lightning, zigzag and chevron motifs favored by Art Deco ultimately derive from ancient Egypt and from Mesoamerican and South American Indian cultures.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L61–L61
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/art-deco-geometric-motifs.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-ballet-jazz-influence
+  statement_zh: 俄国芭蕾舞团的舞台改革与美国爵士乐的节奏韵律，分别通过视觉与听觉经验影响了装饰艺术的形式语言。
+  statement_en: The Ballets Russes' stage reforms and the rhythm of American jazz influenced Art Deco's formal language through visual and auditory experience respectively.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L63–L63
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/jazz-patterns.md
+  - 04-knowledge/units/institutions/ballets-russes.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-streamline-blurs-art-deco
+  statement_zh: 汽车设计与流线型运动同装饰艺术互相渗透，使20世纪二三十年代的美国高层建筑与产品常难以区分两者归属。
+  statement_en: Automobile design and streamlining interpenetrated Art Deco, making it often impossible to separate the two in American buildings and products of the 1920s and 1930s.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L69–L69
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/streamline-moderne.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-art-deco-typography-character
+  statement_zh: 装饰艺术字体以粗壮黑体与平行装饰线为特征，个人创造痕迹强烈，更接近中国所说的“美术字”，并且在20年间大量涌现却多数未能延续。
+  statement_en: Art Deco typefaces featured bold sans-serif forms and parallel decorative lines, bore strong personal invention, resembled Chinese meishuzi, and proliferated for two decades though most
+    did not endure.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L103–L123
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/art-deco-typeface.md
+  - 04-knowledge/units/works/broadway-font.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-pictorial-modernism-origin
+  statement_zh: 图画现代主义以海报为中心，源自德国伯恩哈特1905年的普莱斯特火柴广告，延续至第二次世界大战爆发前，是独立的平面设计运动。
+  statement_en: Pictorial Modernism centered on the poster, began with Bernhard's 1905 Priester match advertisement in Germany, and lasted until the eve of World War II as a distinct graphic design movement.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L133–L133
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/pictorial-modernism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-pictorial-modernism-visual-language
+  statement_zh: 图画现代主义脱离自然主义，以简洁形象、平涂原色和抽象变形形成诉求明确的现代视觉语言。
+  statement_en: Pictorial Modernism broke from naturalism, using simple images, flat primary colours and abstract distortion to create a modern visual language with clear appeal.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L152–L154
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/pictorial-modernism.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-cassandre-symbolic-cubism
+  statement_zh: 卡桑德拉把文字与图形融为一体，以象征性立体主义手法创作海报，其大西洋号、北线快车等作品成为装饰艺术平面设计经典。
+  statement_en: Cassandre fused type and image in a symbolic Cubist manner; his L'Atlantique and Nord Express posters became classics of Art Deco graphic design.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L199–L201
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/works/l-atlantique-poster.md
+  - 04-knowledge/units/works/nord-express-poster.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-american-magazine-modernisation
+  statement_zh: 艾蒂、亚加、布罗多维奇等俄裔设计师把欧洲现代设计带入美国杂志，通过封面、版面与摄影改革推动了美国平面设计的现代化。
+  statement_en: Russian-born designers such as Erté, Agha and Brodovitch brought European modern design into American magazines, modernizing US graphic design through covers, layouts and photography.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L393–L431
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/persons/erte.md
+  - 04-knowledge/units/persons/martin-munkacsi.md
+  - 04-knowledge/units/publications/vogue-magazine.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-dwiggins-coins-graphic-design
+  statement_zh: 德威金斯1922年首次提出用“平面设计”这一英文名称涵括书籍装帧、插图、印刷与字体设计。
+  statement_en: In 1922 Dwiggins first proposed the English term graphic design to cover bookbinding, illustration, printing and type design.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L462–L462
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/works/metroblack-no-2.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch08-leyendecker-iconography
+  statement_zh: 莱恩德克创造箭领人、新年宝贝、科洛格孩子等广告人物，并带起母亲节鲜花、独立日焰火与红衣圣诞老人等美国视觉符号。
+  statement_en: Leyendecker created advertising figures such as the Arrow Collar Man, New Year Baby and Kellogg Kids, and popularized American visual symbols from Mother's Day flowers to the red-suited
+    Santa Claus.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L534–L534
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第8章 “装饰艺术”运动和 “图画现代主义”平面设计。
+  supported_by:
+  - 04-knowledge/units/terms/arrow-collar-man.md
+  - 04-knowledge/units/works/new-year-baby.md
+  - 04-knowledge/units/works/kellogg-kids.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
