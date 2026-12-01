@@ -15,4 +15,6 @@
 | 第8章 “装饰艺术”运动和 “图画现代主义”平面设计 | `wgd-ch08` | `wang-shouzhi-world-graphic-design-ch08` | 85 | [ch08](chapters/ch08.md) |
 | 第9章 构成主义、风格派和包豪斯时期的平面设计 | `wgd-ch09` | `wang-shouzhi-world-graphic-design-ch09` | 111 | [ch09](chapters/ch09.md) |
 | 第10章 “新版面设计”运动及其他运动 | `wgd-ch10` | `wang-shouzhi-world-graphic-design-ch10` | 103 | [ch10](chapters/ch10.md) |
-| **合计** | | | **882** | |
+| 第11章 美国现代平面设计的发展 | `wgd-ch11` | `wang-shouzhi-world-graphic-design-ch11` | 113 | [ch11](chapters/ch11.md) |
+| 第12章 国际主义平面设计运动 | `wgd-ch12` | `wang-shouzhi-world-graphic-design-ch12` | 120 | [ch12](chapters/ch12.md) |
+| **合计** | | | **1115** | |

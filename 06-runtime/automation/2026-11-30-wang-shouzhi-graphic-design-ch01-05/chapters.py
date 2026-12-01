@@ -101,6 +101,29 @@ CHAPTERS = {
         tag="wgd-ch10",
         series="world-graphic-design",
     ),
+    "ch11": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch11",
+        parts=[
+            "第11章_01_美国现代平面设计的发展.md",
+            "第11章_02_美国现代平面设计的发展.md",
+        ],
+        title="第11章 美国现代平面设计的发展",
+        pages="未载",
+        tag="wgd-ch11",
+        series="world-graphic-design",
+    ),
+    "ch12": dict(
+        doc_id="wang-shouzhi-world-graphic-design-ch12",
+        parts=[
+            "第12章_01_国际主义平面设计运动.md",
+            "第12章_02_国际主义平面设计运动.md",
+            "第12章_03_国际主义平面设计运动.md",
+        ],
+        title="第12章 国际主义平面设计运动",
+        pages="未载",
+        tag="wgd-ch12",
+        series="world-graphic-design",
+    ),
 }
 
 

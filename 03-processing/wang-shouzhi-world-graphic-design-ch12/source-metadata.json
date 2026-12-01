@@ -1,0 +1,17 @@
+{
+  "doc_id": "wang-shouzhi-world-graphic-design-ch12",
+  "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch12/original.md",
+  "source_assets": [
+    {
+      "path": "02-sources/wang-shouzhi-world-graphic-design-ch12/original.md",
+      "sha256": "sha256:4ff8f997fdf8abc5a1a5e601df9d89d1f9dcdf4faaed84e1c2b615bcb167a83d",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:061f24e071c5746f4ef7c4638482abb64d4ec24e4977a87d4ce7919e7aac8c80",
+  "chapter": "第12章 国际主义平面设计运动",
+  "pages": "未载",
+  "registered_at": "2026-11-30",
+  "asset_note": "Text is fingerprinted; referenced JPGs are supporting assets outside the text fingerprint."
+}

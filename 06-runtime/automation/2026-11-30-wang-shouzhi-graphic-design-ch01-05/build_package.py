@@ -20,7 +20,7 @@ sys.path.insert(0, str(BASE / "scripts"))
 sys.path.insert(0, str(WP))
 from _source_fingerprint import aggregate_input_fingerprint, source_sha256  # noqa: E402
 
-MODULES = {f"ch{n:02d}": f"data_ch{n:02d}" for n in range(1, 11)}
+MODULES = {f"ch{n:02d}": f"data_ch{n:02d}" for n in range(1, 13)}
 NOW = "2026-11-30T00:00:00+08:00"
 TODAY = "2026-11-30"
 

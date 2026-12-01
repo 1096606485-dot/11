@@ -1,5 +1,5 @@
 # 世界设计史多章来源断言（ch01、ch07）；2026-11-29 摄入。
-# total: 676
+# total: 710
 - claim_id: claim-cromberger-first-press-mexico
   statement_zh: 1538年，塞维利亚印刷商胡安·克伦伯格在墨西哥城建立新大陆第一家印刷企业；1540年印出第一部书《成人手艺指南》。
   statement_en: In 1538 Juan Cromberger established the first printing enterprise in Mexico City and the New World; the first book, Manual de Adultos, appeared in 1540.
@@ -14603,3 +14603,729 @@
   created: '2026-11-30'
   updated: '2026-11-30'
   discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch08）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-international-style-as-system
+  statement_zh: 国际主义风格以方格网络、非对称版面和无饰线体把设计转化为可复制的标准化视觉系统，因而能在全球迅速普及。
+  statement_en: The International Typographic Style turned design into a reproducible standardized visual system through grids, asymmetric layout, and sans-serif type, which explains its rapid global spread.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L5–L9
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/terms/international-typographic-style.md
+  - 04-knowledge/units/terms/swiss-style.md
+  - 04-knowledge/units/terms/grotesque-type.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-two-swiss-schools-divergence
+  statement_zh: 苏黎世与巴塞尔两所学院相距百余公里却走出不同道路：苏黎世偏绝对理性，巴塞尔更讲究理性中的艺术趣味。
+  statement_en: 'The Zurich and Basel schools, only about a hundred kilometers apart, followed different paths: Zurich was absolutely rational while Basel retained artistic interest within rationality.'
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L27–L27
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/armin-hofmann.md
+  - 04-knowledge/units/institutions/zurich-school-of-applied-arts.md
+  - 04-knowledge/units/institutions/basel-school-of-design.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-univers-family-typology
+  statement_zh: 通用体以21种字号构成首个统一命名、彼此兼容的完整字族，字号差异只体现在宽度、粗细和疏密而非高度。
+  statement_en: Univers was the first complete type family of twenty-one consistently named, compatible styles, differing in width, weight, and spacing rather than in height.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L135–L135
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/adrian-frutiger.md
+  - 04-knowledge/units/institutions/deberny-peignot.md
+  - 04-knowledge/units/works/univers-typeface.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-helvetica-as-modern-symbol
+  statement_zh: 赫尔维提加体因其完善的中性结构与多语系版本，成为20世纪50至70年代世界最流行的无饰线体，并被视作现代设计的象征。
+  statement_en: Helvetica, with its refined neutral structure and multilingual versions, became the world's most popular sans-serif from the 1950s to the 1970s and a symbol of modern design.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L31–L31
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/max-miedinger.md
+  - 04-knowledge/units/persons/edouard-hoffman.md
+  - 04-knowledge/units/works/helvetica.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-ulm-design-as-science
+  statement_zh: 乌尔姆设计学院把设计视为社会工程与科学过程，平面设计由此从个人艺术表现转向系统化、技术化的传达规划。
+  statement_en: The Ulm School treated design as social engineering and a scientific process, shifting graphic design from personal artistic expression to systematic, technical communication planning.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L385–L391
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/thomas-maldonado.md
+  - 04-knowledge/units/institutions/ulm-school-of-design.md
+  - 04-knowledge/units/terms/systematized-design.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-lufthansa-cis-model
+  statement_zh: 汉莎航空CIS以字体为主、图形为辅并覆盖全部载体，成为世界许多航空公司设计企业形象的模范。
+  statement_en: The Lufthansa identity system, type-centered with the mark secondary and applied across every carrier, became a model for airline identity programs worldwide.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L408–L411
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/otto-aicher.md
+  - 04-knowledge/units/institutions/deutsche-lufthansa.md
+  - 04-knowledge/units/works/lufthansa-logo.md
+  - 04-knowledge/units/procedures/lufthansa-corporate-identity-program.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-cis-not-omnipotent
+  statement_zh: 企业形象系统只能强化视觉识别，无法替代产品质量、服务与渠道；将其夸大为万能手段是本末倒置。
+  statement_en: A corporate identity system can only reinforce visual recognition; it cannot replace product quality, service, or distribution, and treating it as omnipotent is to put the cart before the
+    horse.
+  claim_type: contested_claim
+  claim_scope: contested_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L555–L557
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/terms/corporate-identity-system.md
+  - 04-knowledge/units/terms/visual-identity.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-cbs-design-management
+  statement_zh: CBS企业形象的成功本质上是设计管理的成功：公司设立设计政策、聘用合适人员并让设计者进入高层。
+  statement_en: 'CBS''s corporate identity success was fundamentally a success of design management: the company set design policy, hired the right people, and brought designers into top management.'
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L671–L671
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/william-golden.md
+  - 04-knowledge/units/persons/lou-dorfsman.md
+  - 04-knowledge/units/persons/frank-stanton.md
+  - 04-knowledge/units/institutions/columbia-broadcasting-system.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-new-haven-transport-identity
+  statement_zh: 1954年纽黑文铁路在麦克金斯主持下发起视觉设计系统项目，由玛特设计NH叠加标志与指示系统。
+  statement_en: In 1954 the New Haven Railroad, under Patrick McGinnis, launched a visual design program in which Herbert Matter designed the overlapping NH mark and signage.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L704–L704
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/institutions/new-haven-railroad.md
+  - 04-knowledge/units/places/new-haven.md
+  - 04-knowledge/units/events/new-haven-railroad-design-program.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-dot-pictograms-global-standard
+  statement_zh: DOT图识以34种无文字图形和288页标准手册统一机场标识，推动了国际公共交通视觉符号的标准化。
+  statement_en: The DOT pictograms, with thirty-four wordless symbols and a 288-page standards manual, unified airport signage and advanced the standardization of international transit symbols.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L989–L1001
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/tom-geismar.md
+  - 04-knowledge/units/institutions/us-department-of-transportation.md
+  - 04-knowledge/units/works/dot-pictograms.md
+  - 04-knowledge/units/procedures/dot-pictogram-program.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-olympic-identity-milestones
+  statement_zh: 1968年墨西哥城、1972年慕尼黑与1984年洛杉矶三届奥运会的视觉系统，构成大型国际活动视觉传达设计的里程碑。
+  statement_en: The visual systems of Mexico City 1968, Munich 1972, and Los Angeles 1984 stand as milestones in visual communication design for large international events.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L1010–L1010
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/procedures/olympic-identity-system.md
+  - 04-knowledge/units/events/1968-mexico-city-olympiad.md
+  - 04-knowledge/units/events/1972-munich-olympiad.md
+  - 04-knowledge/units/events/1984-los-angeles-olympiad.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-mexico-68-color-wayfinding
+  statement_zh: 墨西哥城奥运以彩虹色标出主要道路并把同色涂在人行道边缘，使不懂文字与语言的观众也能按色寻路。
+  statement_en: Mexico City 1968 color-coded main roads on maps and painted the same colors on sidewalk edges, letting visitors navigate by color regardless of language or literacy.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L1024–L1031
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/lance-wyman.md
+  - 04-knowledge/units/works/mexico-68-olympic-identity.md
+  - 04-knowledge/units/events/1968-mexico-city-olympiad.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-munich-mexico-contrast
+  statement_zh: 慕尼黑与墨西哥城视觉系统的差异，折射出欧洲理性的冷峻与拉美奔放浪漫的民族性格差异。
+  statement_en: The contrast between the Munich and Mexico City systems reflects the difference between cool European rationality and the exuberant, romantic character associated with Latin America.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L1070–L1070
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/otto-aicher.md
+  - 04-knowledge/units/persons/lance-wyman.md
+  - 04-knowledge/units/events/1968-mexico-city-olympiad.md
+  - 04-knowledge/units/events/1972-munich-olympiad.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-la-84-festive-private-model
+  statement_zh: 洛杉矶奥运会以私营运作、预制构件与明快色彩在有限预算下创造节庆形象，并开创奥运盈利先例。
+  statement_en: The Los Angeles Olympics used private operation, prefabricated structures, and bright color to create a festive identity on a limited budget, setting a precedent for profitable Games.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L1084–L1108
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/deborah-sussman.md
+  - 04-knowledge/units/persons/jon-adams-jerde.md
+  - 04-knowledge/units/works/la-84-olympic-identity.md
+  - 04-knowledge/units/events/1984-los-angeles-olympiad.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-japanese-cis-expansion
+  statement_zh: 日本把美国以视觉为主的CI扩展为VI、BI、MI三层CIS，并传入韩国、台湾、香港与中国大陆，形成企业形象热。
+  statement_en: Japan expanded the American visually centered CI into a three-level CIS of VI, BI, and MI, which then spread to Korea, Taiwan, Hong Kong, and mainland China as a corporate identity boom.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L1144–L1147
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/institutions/paos.md
+  - 04-knowledge/units/terms/corporate-identity-system.md
+  - 04-knowledge/units/terms/behavior-identity.md
+  - 04-knowledge/units/terms/mind-identity.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch12-us-central-in-international-style
+  statement_zh: 国际主义风格虽源起瑞士、荷兰与西德，却在美国获得全面发展并反过来影响国际平面设计整体走向。
+  statement_en: Although the International Typographic Style originated in Switzerland, the Netherlands, and West Germany, it reached full development in the United States and in turn shaped international
+    graphic design.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch12
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch12/original.md
+    source_span: L476–L478
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第12章 国际主义平面设计运动。
+  supported_by:
+  - 04-knowledge/units/persons/jacqueline-casey.md
+  - 04-knowledge/units/persons/noel-martin.md
+  - 04-knowledge/units/persons/rudolph-de-harak.md
+  - 04-knowledge/units/terms/international-typographic-style.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch12）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-immigrant-designers-built-us-modernism
+  statement_zh: 欧洲移民设计师带来了美国现代设计所急需的欧洲现代主义知识、方法与教育经验，是美国战后成为世界设计大国的重要条件。
+  statement_en: European émigré designers brought the knowledge, methods, and teaching experience of European modernism that American design lacked, and were a key condition for the United States becoming
+    a world design power after the war.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L79–L85
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/george-salter.md
+  - 04-knowledge/units/persons/george-giusti.md
+  - 04-knowledge/units/persons/will-burtin.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-salter-jacket-as-imaginative-bridge
+  statement_zh: 萨尔特把书籍封套视为作者与读者之间的桥梁，强调以画面、字体和版面提供想象空间，而非简单复述书中场景。
+  statement_en: Salter treated the book jacket as a bridge between author and reader, using image, type, and layout to offer an imaginative space rather than merely restating scenes from the book.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L91–L108
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/george-salter.md
+  - 04-knowledge/units/works/absalom-absalom-cover.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-giusti-warmed-european-modernism
+  statement_zh: 吉斯提把欧洲现代主义的准确、简单传达原则与美国民众喜闻乐见的绘画方式结合，使冷漠的现代主义设计获得人情味。
+  statement_en: Giusti combined the precise, simple communication principles of European modernism with the kind of illustration Americans enjoyed, giving cold modernist design a human warmth.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L137–L141
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/george-giusti.md
+  - 04-knowledge/units/publications/holiday-magazine.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-new-deal-institutionalized-design-patronage
+  statement_zh: 新政通过WPA与联邦艺术项目把联邦政府变成美国历史上最大规模的平面设计赞助者，以数万种海报和大量就业把现代设计推向全国。
+  statement_en: Through the WPA and the Federal Art Project, the New Deal made the federal government the largest patron of graphic design in American history, spreading modern design nationwide through
+    tens of thousands of posters and mass employment.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L184–L188
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/institutions/works-progress-administration.md
+  - 04-knowledge/units/institutions/federal-art-project.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-wpa-screenprint-spread-modernism
+  statement_zh: WPA海报以丝网印刷的平涂色彩和高度概括的象征手法，与当时流行的写实海报形成对比，使欧洲现代主义视觉语言进入美国公共空间。
+  statement_en: WPA posters used the flat color of screen printing and highly abbreviated symbolism, contrasting with the popular realist posters of the day and bringing European modernist visual language
+    into American public space.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L213–L215
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/institutions/works-progress-administration.md
+  - 04-knowledge/units/procedures/screen-printing.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-fap-supported-abstract-art
+  statement_zh: 联邦艺术项目对抽象艺术持开放态度，在抽象画几乎没有市场时仍资助波洛克，显示国家赞助对艺术探索的保护作用。
+  statement_en: The Federal Art Project was open to abstract art and funded Pollock when abstract painting had almost no market, showing how state patronage protected artistic experimentation.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L245–L245
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/jackson-pollock.md
+  - 04-knowledge/units/institutions/federal-art-project.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-corporate-patronage-as-design-driver
+  statement_zh: 美国集装箱公司在皮普克支持下设立设计部、推行系列海报与企业形象项目，把商业赞助转化为推动美国现代平面设计发展的重要力量。
+  statement_en: With Paepke's support, the Container Corporation of America established a design department and carried out poster series and corporate-identity programs, turning corporate patronage into
+    a major force in American modern graphic design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L304–L321
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/walter-paepke.md
+  - 04-knowledge/units/persons/egbert-jacobson.md
+  - 04-knowledge/units/events/great-ideas-of-western-man.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-moma-canonized-modern-design
+  statement_zh: MoMA在20世纪30年代通过国际主义风格展、机械艺术展、立体主义与抽象艺术展及包豪斯回顾展，把欧洲现代设计系统化地纳入美国博物馆体制与公共认知。
+  statement_en: In the 1930s MoMA systematically brought European modern design into the American museum system and public consciousness through the International Style, Machine Art, Cubism and Abstract
+    Art, and Bauhaus exhibitions.
+  claim_type: synthetic_claim
+  claim_scope: synthetic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L364–L420
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/events/international-style-exhibition.md
+  - 04-knowledge/units/events/machine-art-exhibition.md
+  - 04-knowledge/units/events/cubism-and-abstract-art-exhibition.md
+  - 04-knowledge/units/events/bauhaus-1919-1928-exhibition.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-owi-coordinated-wartime-graphic-propaganda
+  statement_zh: 美国战争信息办公室通过图形统计局统一组织战时宣传，二战期间美国印行近20万种海报广告，数量居所有参战国之首。
+  statement_en: The Office of War Information coordinated wartime propaganda through its Bureau of Graphics; during the Second World War the United States printed nearly 200,000 kinds of posters and advertisements,
+    more than any other combatant.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L504–L512
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/institutions/office-of-war-information.md
+  - 04-knowledge/units/works/america-s-answer-production.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-four-freedoms-mass-mediation
+  statement_zh: 洛克威尔把罗斯福的政治演讲转化为《四大自由》组画，并被财政部用作战争债券海报，是政治理念经由大众图像完成广泛传播的典型。
+  statement_en: Rockwell translated Roosevelt's political speech into the Four Freedoms paintings, which the Treasury then used as war-bond posters—a classic case of political ideas reaching a mass audience
+    through popular imagery.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L541–L541
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/works/four-freedoms.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-art-directors-created-modern-magazine
+  statement_zh: 布罗多维奇、里伯曼与皮涅丽丝等艺术总监把摄影、版面与字体整合为杂志的整体视觉语言，使杂志成为美国现代平面设计的中心场域。
+  statement_en: Art directors such as Brodovitch, Liberman, and Pineles integrated photography, layout, and type into a total visual language for magazines, making magazines a central field of American
+    modern graphic design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L614–L642
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/alexander-liberman.md
+  - 04-knowledge/units/persons/cipe-pineles.md
+  - 04-knowledge/units/publications/seventeen-magazine.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-pineles-expanded-modernism-audience
+  statement_zh: 皮涅丽丝把高水平艺术与设计带入面向青少年的《十七岁》和《小姐》，在保持现代主义风格的同时扩大了现代设计的受众。
+  statement_en: Pineles brought high-level art and design to the youth magazines Seventeen and Mademoiselle, expanding the audience for modern design while retaining a modernist character.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L640–L642
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/cipe-pineles.md
+  - 04-knowledge/units/publications/seventeen-magazine.md
+  - 04-knowledge/units/publications/mademoiselle-magazine.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-pulp-magazine-created-mass-visual-culture
+  statement_zh: 廉价杂志以鲜艳封面、粗壮字体和类型化故事形成独特的大众视觉文化，为大量插图画家提供工作，并影响后来的电影、电视与科幻。
+  statement_en: Pulp magazines created a distinctive mass visual culture through bright covers, bold type, and genre formulas, employed many illustrators, and influenced later film, television, and science
+    fiction.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L731–L741
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/frank-r-paul.md
+  - 04-knowledge/units/terms/pulp-magazine.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-sutnar-function-flow-form-discipline
+  statement_zh: 苏特纳的“功能、流畅、形式”原则把科技与工业资讯设计提升为以传达逻辑为核心的理性学科，成为信息设计的奠基性方法。
+  statement_en: Sutnar's 'function, flow, form' principle elevated scientific and industrial information design into a rational discipline centered on communication logic, laying a foundation for information
+    design.
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L807–L817
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/institutions/sweets-catalog-service.md
+  - 04-knowledge/units/terms/information-design.md
+  - 04-knowledge/units/terms/function-flow-form.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-burtin-made-science-visible
+  statement_zh: 伯丁以图表、展览与三维科学模型把抽象艰深的科学概念转化为通俗准确的视觉形式，是“让科学看得见”的信息设计先驱。
+  statement_en: Burtin translated abstract scientific concepts into accessible and accurate visual forms through charts, exhibitions, and three-dimensional models, pioneering information design that 'makes
+    science visible.'
+  claim_type: interpretive_claim
+  claim_scope: interpretive_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L825–L857
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/will-burtin.md
+  - 04-knowledge/units/institutions/upjohn-company.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-new-york-school-americanized-modernism
+  statement_zh: 纽约平面设计派把欧洲现代主义的理性结构与美国人的幽默、务实和直观趣味结合，标志美国平面设计真正形成系统而独立的风格。
+  statement_en: The New York School combined the rational structure of European modernism with American humor, pragmatism, and directness, marking the emergence of a systematic and independent American
+    graphic-design style.
+  claim_type: historiographic_claim
+  claim_scope: historiographic_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L869–L892
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/otto-storch.md
+  - 04-knowledge/units/persons/george-tscherny.md
+  - 04-knowledge/units/terms/new-york-school.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-bass-extended-graphic-design-into-film
+  statement_zh: 巴斯把平面设计方法应用于电影片头与海报，将平面设计与动画、音乐结合，扩展了平面设计的媒介边界并为多媒体设计开创先例。
+  statement_en: Bass applied graphic-design methods to film titles and posters, combining graphic design with animation and music, expanding the medium's boundaries and setting a precedent for multimedia
+    design.
+  claim_type: evaluative_claim
+  claim_scope: evaluative_claim
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L1062–L1062
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/works/the-man-with-the-golden-arm.md
+  - 04-knowledge/units/works/exodus-poster.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。
+- claim_id: claim-wgd-ch11-design-firm-professionalized-new-york-school
+  statement_zh: 1957年布朗约翰、切尔马耶夫与盖斯玛以“设计事务所”而非“艺术工作室”自称，显示纽约平面设计派职业化与企业化的发展方向。
+  statement_en: In 1957 Brownjohn, Chermayeff, and Geismar called their practice a 'design office' rather than an 'art studio,' signaling the professionalization and corporatization of the New York School.
+  claim_type: factual_claim
+  claim_scope: basic_fact
+  source:
+    doc_id: wang-shouzhi-world-graphic-design-ch11
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch11/original.md
+    source_span: L1087–L1087
+    citation: 王受之：《世界平面设计史》，北京：中国青年出版社，出版年未载，第11章 美国现代平面设计的发展。
+  supported_by:
+  - 04-knowledge/units/persons/ivan-chermayeff.md
+  - 04-knowledge/units/persons/thomas-geismar.md
+  - 04-knowledge/units/persons/robert-brownjohn.md
+  supports: []
+  confidence: medium
+  consensus: tentative
+  evidence_status: source_backed
+  created: '2026-11-30'
+  updated: '2026-11-30'
+  discussion_notes: 单一 OCR 来源（wang-shouzhi-world-graphic-design-ch11）；未做外部核验；consensus 保持 tentative。

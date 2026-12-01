@@ -380,3 +380,19 @@
 - SHA-256 (`text_crlf_to_lf_v1`): `sha256:96f409f901da578c4cda36405a71b81d47c82990cc105d9b70ef027d467ba715`
 - 图片: 引用 88 张，复制 88 张，缺失 0 张；仅文本参与指纹
 - 登记日期: 2026-11-30
+
+## wang-shouzhi-world-graphic-design-ch11
+
+- 来源文件: `02-sources/wang-shouzhi-world-graphic-design-ch11/original.md`（由 `世界平面设计史_分卷` 复制；第 1 章为两个分文件按序拼接；仅图片链接前缀归一）
+- 书目: 王受之《世界平面设计史》，北京：中国青年出版社，出版年未载；第11章 美国现代平面设计的发展
+- SHA-256 (`text_crlf_to_lf_v1`): `sha256:18207407fbc4ef8754a98979b96e5c898f241b230cac54065df3efe3da611c68`
+- 图片: 引用 150 张，复制 150 张，缺失 0 张；仅文本参与指纹
+- 登记日期: 2026-11-30
+
+## wang-shouzhi-world-graphic-design-ch12
+
+- 来源文件: `02-sources/wang-shouzhi-world-graphic-design-ch12/original.md`（由 `世界平面设计史_分卷` 复制；第 1 章为两个分文件按序拼接；仅图片链接前缀归一）
+- 书目: 王受之《世界平面设计史》，北京：中国青年出版社，出版年未载；第12章 国际主义平面设计运动
+- SHA-256 (`text_crlf_to_lf_v1`): `sha256:4ff8f997fdf8abc5a1a5e601df9d89d1f9dcdf4faaed84e1c2b615bcb167a83d`
+- 图片: 引用 124 张，复制 124 张，缺失 0 张；仅文本参与指纹
+- 登记日期: 2026-11-30

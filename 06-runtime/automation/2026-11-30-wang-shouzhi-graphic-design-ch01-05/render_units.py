@@ -20,7 +20,7 @@ import yaml
 BASE = Path(__file__).resolve().parents[3]
 WP = Path(__file__).resolve().parent
 sys.path.insert(0, str(WP))
-MODULES = {f"ch{n:02d}": f"data_ch{n:02d}" for n in range(1, 11)}
+MODULES = {f"ch{n:02d}": f"data_ch{n:02d}" for n in range(1, 13)}
 TYPE_DIR = {"person": "persons", "institution": "institutions", "place": "places", "work": "works",
             "publication": "publications", "term": "terms", "procedure": "procedures", "event": "events"}
 TODAY = "2026-11-30"

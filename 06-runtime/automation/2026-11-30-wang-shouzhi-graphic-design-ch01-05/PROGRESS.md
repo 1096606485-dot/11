@@ -31,6 +31,8 @@
 | ch08 | 603 | 87 | wang-shouzhi-world-graphic-design-ch08 | 完成：85 KU / 14 claim / 100 关系；validator 通过 |
 | ch09 | 1078 | 118 | wang-shouzhi-world-graphic-design-ch09 | 完成：111 KU / 16 claim / 118 关系；validator 通过 |
 | ch10 | 930 | 88 | wang-shouzhi-world-graphic-design-ch10 | 完成：103 KU / 16 claim / 112 关系；validator 通过 |
+| ch11 | 1146 | 150 | wang-shouzhi-world-graphic-design-ch11 | 完成：113 KU / 18 claim / 113 关系；validator 通过 |
+| ch12 | 1188 | 124 | wang-shouzhi-world-graphic-design-ch12 | 完成：120 KU / 16 claim / 136 关系；validator 通过 |
 
 ## 流水线
 
