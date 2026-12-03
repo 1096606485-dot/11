@@ -24,3 +24,11 @@
 - 层级版本：`04-knowledge/structure/hierarchy/index.md` v1.1。
 - 未做：Topic 物化、知识元层级字段回填（0/4516）。
 - 校验：Theme code 与主维度前缀一致；`structure_node_type_issues=0`、`hierarchy_structure_issues=0`。
+
+## 设计史 Topic pilot 物化（2026-12-03）
+
+- 物化 15 个 pilot Topic，覆盖 HD-P/HD-V/HD-I/HD-C 四个维度，候选材料指向王受之第 1–12 章相关段落。
+- 结构节点：domains 1、dimensions 4、themes 12、topics 15；structure_node_coverage 4/4。
+- 层级版本：`04-knowledge/structure/hierarchy/index.md` v1.2。
+- 未做：`topic_memberships` 与知识元 `primary_domain`/`primary_dimension`/`primary_theme` 回填（0/4516）；Topic 的理论/实证/文献支撑待评估。
+- 真实性边界：本批只新增结构节点，不修改任何知识元正文、claim、证据或关系；重建图谱前后单元节点与边哈希一致。

@@ -245514,7 +245514,203 @@
         "path": "themes/hd-v-3-information-graphics.md"
       }
     ],
-    "topics": []
+    "topics": [
+      {
+        "id": "advertising-agencies-consumer-culture",
+        "code": "advertising-agencies-consumer-culture",
+        "title": "广告代理与消费文化（Advertising Agencies and Consumer Culture）",
+        "name_en": "Advertising Agencies and Consumer Culture",
+        "core_question": "广告代理、营销制度与消费市场如何改变平面设计的传播方式与说服策略？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-C",
+        "parent_theme": "HD-C.2",
+        "secondary_themes": [],
+        "summary": "关注传播组织与市场机制；海报与广告图像的形式归 HD-V.2，企业赞助归 HD-I.3。",
+        "path": "topics/advertising-agencies-consumer-culture.md"
+      },
+      {
+        "id": "art-deco-pictorial-modernism-posters",
+        "code": "art-deco-pictorial-modernism-posters",
+        "title": "装饰艺术与图画现代主义海报（Art Deco and Pictorial Modernism Posters）",
+        "name_en": "Art Deco and Pictorial Modernism Posters",
+        "core_question": "装饰艺术与图画现代主义如何塑造两次世界大战之间的商业图像与海报语言？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "HD-V.2",
+        "secondary_themes": [],
+        "summary": "关注视觉形式与图像修辞；广告代理与消费市场归 HD-C.2，摄影复制技术归 HD-P.3。",
+        "path": "topics/art-deco-pictorial-modernism-posters.md"
+      },
+      {
+        "id": "art-nouveau-poster-language",
+        "code": "art-nouveau-poster-language",
+        "title": "新艺术运动海报的视觉语言（Art Nouveau Poster Language）",
+        "name_en": "Art Nouveau Poster Language",
+        "core_question": "新艺术运动海报如何以曲线、装饰与人物形象构造现代商业视觉？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "HD-V.2",
+        "secondary_themes": [],
+        "summary": "关注海报的视觉形式与修辞；石印生产归 HD-P.1，广告制度归 HD-C.2。",
+        "path": "topics/art-nouveau-poster-language.md"
+      },
+      {
+        "id": "bauhaus-design-education",
+        "code": "bauhaus-design-education",
+        "title": "包豪斯与设计教育（Bauhaus and Design Education）",
+        "name_en": "Bauhaus and Design Education",
+        "core_question": "包豪斯的基础课程与工坊制如何重组设计教育，并影响后续设计学校？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-I",
+        "parent_theme": "HD-I.1",
+        "secondary_themes": [],
+        "summary": "关注教育制度与教学法；具体字体与版面实验归 HD-V.1，包豪斯作品作为知识元通过关系连接。",
+        "path": "topics/bauhaus-design-education.md"
+      },
+      {
+        "id": "constructivist-and-new-typography",
+        "code": "constructivist-and-new-typography",
+        "title": "构成主义与“新版面”实验（Constructivist and New Typography Experiments）",
+        "name_en": "Constructivist and New Typography Experiments",
+        "core_question": "构成主义、风格派与“新版面”如何实验不对称、几何化与功能化的版面？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "HD-V.1",
+        "secondary_themes": [],
+        "summary": "关注版面与字体的形式实验；政治宣传的社会功能归 HD-C.2，教育制度归 HD-I.1。",
+        "path": "topics/constructivist-and-new-typography.md"
+      },
+      {
+        "id": "corporate-design-departments-state-projects",
+        "code": "corporate-design-departments-state-projects",
+        "title": "企业设计部门与国家项目（Corporate Design Departments and State Projects）",
+        "name_en": "Corporate Design Departments and State Projects",
+        "core_question": "企业设计部门、政府采购与国家项目如何设定设计任务、评价标准与传播议程？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-I",
+        "parent_theme": "HD-I.3",
+        "secondary_themes": [],
+        "summary": "关注赞助与委托制度；设计师个人创作归作品或人物知识元，广告市场归 HD-C.2。",
+        "path": "topics/corporate-design-departments-state-projects.md"
+      },
+      {
+        "id": "design-periodicals-publishing",
+        "code": "design-periodicals-publishing",
+        "title": "设计期刊与出版文化（Design Periodicals and Publishing Culture）",
+        "name_en": "Design Periodicals and Publishing Culture",
+        "core_question": "设计期刊与出版机构如何建构现代设计的公共舆论、批评与知识传播？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-C",
+        "parent_theme": "HD-C.1",
+        "secondary_themes": [],
+        "summary": "关注出版机构、编辑与读者；版面形式归 HD-V.1，印刷技术归 HD-P.1。",
+        "path": "topics/design-periodicals-publishing.md"
+      },
+      {
+        "id": "designers-associations-professionalization",
+        "code": "designers-associations-professionalization",
+        "title": "设计师协会与职业化（Designers' Associations and Professionalization）",
+        "name_en": "Designers' Associations and Professionalization",
+        "core_question": "设计师协会、职业团体与展览组织如何推动职业规范、伦理与公共身份？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-I",
+        "parent_theme": "HD-I.2",
+        "secondary_themes": [],
+        "summary": "关注职业组织与制度；国家项目与企业赞助归 HD-I.3，教育与课程归 HD-I.1。",
+        "path": "topics/designers-associations-professionalization.md"
+      },
+      {
+        "id": "industrialization-graphic-design-production",
+        "code": "industrialization-graphic-design-production",
+        "title": "工业化与平面设计生产体系（Industrialization and Graphic Design Production）",
+        "name_en": "Industrialization and Graphic Design Production",
+        "core_question": "工业革命如何重组平面设计的生产、分工、材料与职业结构？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-P",
+        "parent_theme": "HD-P.2",
+        "secondary_themes": [],
+        "summary": "关注生产体系与职业结构；具体版面形式归 HD-V，消费与传播归 HD-C。",
+        "path": "topics/industrialization-graphic-design-production.md"
+      },
+      {
+        "id": "international-style-grid",
+        "code": "international-style-grid",
+        "title": "国际主义平面设计与网格系统（International Typographic Style and the Grid）",
+        "name_en": "International Typographic Style and the Grid",
+        "core_question": "国际主义风格如何把网格、无衬线字体与客观摄影确立为跨语言的版面规范？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "HD-V.1",
+        "secondary_themes": [],
+        "summary": "关注版面规范与形式语言；设计期刊与出版机构归 HD-C.1，教育制度归 HD-I.1。",
+        "path": "topics/international-style-grid.md"
+      },
+      {
+        "id": "lithography-color-poster-production",
+        "code": "lithography-color-poster-production",
+        "title": "石印技术与彩色海报生产（Lithography and Colour Poster Production）",
+        "name_en": "Lithography and Colour Poster Production",
+        "core_question": "石印与彩色石印技术如何使大规模海报生产成为可能，并改变设计师与印刷厂的分工？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-P",
+        "parent_theme": "HD-P.1",
+        "secondary_themes": [],
+        "summary": "关注印刷技术与生产组织；海报的视觉形式与修辞归 HD-V.2，市场与广告制度归 HD-C.2。",
+        "path": "topics/lithography-color-poster-production.md"
+      },
+      {
+        "id": "modernist-type-and-layout",
+        "code": "modernist-type-and-layout",
+        "title": "现代主义字体与版面（Modernist Type and Layout）",
+        "name_en": "Modernist Type and Layout",
+        "core_question": "现代主义如何重新定义字体、版面结构与阅读秩序？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "HD-V.1",
+        "secondary_themes": [],
+        "summary": "关注字体与版面的形式决策；印刷工艺归 HD-P.1，教育制度归 HD-I.1。",
+        "path": "topics/modernist-type-and-layout.md"
+      },
+      {
+        "id": "photography-photomechanical-reproduction",
+        "code": "photography-photomechanical-reproduction",
+        "title": "摄影与照相制版的应用（Photography and Photomechanical Reproduction）",
+        "name_en": "Photography and Photomechanical Reproduction",
+        "core_question": "摄影与照相制版如何进入海报、插图与出版，并改变图像的生产与复制流程？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-P",
+        "parent_theme": "HD-P.3",
+        "secondary_themes": [],
+        "summary": "关注复制技术与生产流程；摄影作为纯艺术创作只在涉及设计复制任务时纳入。",
+        "path": "topics/photography-photomechanical-reproduction.md"
+      },
+      {
+        "id": "pre-industrial-book-printing-layout",
+        "code": "pre-industrial-book-printing-layout",
+        "title": "前工业时代的书籍与印刷版面（Pre-industrial Book and Print Layout）",
+        "name_en": "Pre-industrial Book and Print Layout",
+        "core_question": "活字印刷引入前后，书籍与印刷品的版面如何被组织，谁决定其形式？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-P",
+        "parent_theme": "HD-P.1",
+        "secondary_themes": [],
+        "summary": "限定在书籍与早期印刷品的版面生产；不把纯文本内容史或纯书法史纳入。手抄本只在解释印刷版面继承关系时作为对照。",
+        "path": "topics/pre-industrial-book-printing-layout.md"
+      },
+      {
+        "id": "worlds-fairs-design-display",
+        "code": "worlds-fairs-design-display",
+        "title": "世界博览会与设计展示（World's Fairs and Design Display）",
+        "name_en": "World's Fairs and Design Display",
+        "core_question": "世界博览会、博物馆与商业陈列如何向公众展示设计并塑造品味与国家标准？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-C",
+        "parent_theme": "HD-C.3",
+        "secondary_themes": [],
+        "summary": "关注展示、观看与品味塑造；展览作为机构行为归 HD-I，展品形式归 HD-V。",
+        "path": "topics/worlds-fairs-design-display.md"
+      }
+    ]
   },
   "stats": {
     "total_nodes": 4516,
@@ -245541,7 +245737,7 @@
       "domains": 1,
       "dimensions": 4,
       "themes": 12,
-      "topics": 0
+      "topics": 15
     }
   }
 }
