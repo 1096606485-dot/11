@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T22:30:44",
+  "timestamp": "2026-12-03T22:41:15",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -15,14 +15,14 @@
     "total_units": 4516,
     "type_coverage": "8/8",
     "base_type_coverage": "8/8",
-    "structure_node_coverage": "2/4",
+    "structure_node_coverage": "3/4",
     "deprecated_type_drift": 0,
-    "hierarchy_version": "missing"
+    "hierarchy_version": "v1.1"
   },
   "structure_node_counts": {
     "domains": 1,
     "dimensions": 4,
-    "themes": 0,
+    "themes": 12,
     "topics": 0
   },
   "structure_node_type_issues": [],
@@ -650,7 +650,7 @@
     ]
   },
   "rule_drift": {
-    "findings": 67,
+    "findings": 66,
     "details": [
       {
         "issue": "script_not_in_settings",
@@ -698,11 +698,6 @@
         "issue": "active_reference_target_missing",
         "file": ".agents/skills/00-coordination/system-upgrade/references/index-layering-contract.md",
         "path": "04-knowledge/structure/dimension-candidates.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/00-coordination/system-upgrade/references/index-layering-contract.md",
-        "path": "04-knowledge/structure/hierarchy/index.md"
       },
       {
         "issue": "active_reference_target_missing",
@@ -938,7 +933,7 @@
   "architecture_drift": {
     "deprecated_type_drift": 0,
     "deprecated_details": {},
-    "hierarchy_version": "missing",
+    "hierarchy_version": "v1.1",
     "hierarchy_has_old_type_refs": false,
     "hierarchy_has_old_statistics": false
   },

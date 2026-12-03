@@ -63,7 +63,7 @@
 | HD-I | 机构与职业 | Institutions and Professions | 学校、协会、企业与政府项目如何塑造设计职业？ | pilot |
 | HD-C | 流通与消费 | Circulation and Consumption | 广告、杂志、展览与市场如何送达公众并塑造消费？ | pilot |
 
-说明：四个维度服务于 `history-of-design` 域，代码带 `HD-` 前缀以避免与 A–E 冲突；Theme/Topic 尚未物化。
+说明：四个维度服务于 `history-of-design` 域，代码带 `HD-` 前缀以避免与 A–E 冲突；已物化 12 个 pilot Theme（每维度 3 个），Topic 尚未物化。
 
 ## 七、变更记录
 

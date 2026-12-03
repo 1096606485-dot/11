@@ -1,7 +1,7 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-03 22:30
+> Snapshot: 2026-12-03 22:41
 > Structural health: 123/130
 > Knowledge units: 4516
 > Maturity metrics: unscored_semantic_maturity
@@ -10,7 +10,7 @@
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P0-RULE-DRIFT | active rules differ from repository facts | 67 findings | open |
+| P0-RULE-DRIFT | active rules differ from repository facts | 66 findings | open |
 
 ## System defects - P1
 

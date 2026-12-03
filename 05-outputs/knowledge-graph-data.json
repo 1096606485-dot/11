@@ -245356,7 +245356,164 @@
         "path": "dimensions/hd-v-visual-form-and-communication.md"
       }
     ],
-    "themes": [],
+    "themes": [
+      {
+        "id": "hd-c-1-periodicals-and-publishing",
+        "code": "HD-C.1",
+        "title": "期刊与出版（Periodicals and Publishing）",
+        "name_en": "Periodicals and Publishing",
+        "core_question": "杂志、书籍与出版机构如何把设计带入公共阅读？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-C",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注期刊、书籍、出版社与发行网络如何组织设计的公共传播与阅读。排版技术归 HD-P.1，版面形式归 HD-V.1；本主题关注出版机构、读者与流通机制。",
+        "path": "themes/hd-c-1-periodicals-and-publishing.md"
+      },
+      {
+        "id": "hd-c-2-advertising-and-marketing",
+        "code": "HD-C.2",
+        "title": "广告与营销（Advertising and Marketing）",
+        "name_en": "Advertising and Marketing",
+        "core_question": "广告代理、营销与品牌如何组织设计的传播与消费？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-C",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注广告代理、营销策略、品牌建设、橱窗与促销如何把设计转化为消费说服。海报与广告图像的形式归 HD-V.2；本主题关注传播组织、市场与消费效果。",
+        "path": "themes/hd-c-2-advertising-and-marketing.md"
+      },
+      {
+        "id": "hd-c-3-exhibitions-and-museums",
+        "code": "HD-C.3",
+        "title": "展览与博物馆（Exhibitions and Museums）",
+        "name_en": "Exhibitions and Museums",
+        "core_question": "博览会、博物馆与陈列如何向公众展示设计并塑造品味？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-C",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注世界博览会、博物馆、陈列与展示设计如何组织公众观看、教育与企业宣传。展览作为机构行为归 HD-I 的辅助归属；本主题关注展示、观看与品味塑造。",
+        "path": "themes/hd-c-3-exhibitions-and-museums.md"
+      },
+      {
+        "id": "hd-i-1-design-education",
+        "code": "HD-I.1",
+        "title": "设计教育（Design Education）",
+        "name_en": "Design Education",
+        "core_question": "学校、课程与师徒制如何培养设计师并形成知识传承？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-I",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注设计学校、课程体系、教学法、师徒制与资格认证如何塑造职业能力与设计观念。学校作为展览或出版机构时，按主导问题选择主主题并记录辅助归属。",
+        "path": "themes/hd-i-1-design-education.md"
+      },
+      {
+        "id": "hd-i-2-professional-organizations",
+        "code": "HD-I.2",
+        "title": "专业组织（Professional Organizations）",
+        "name_en": "Professional Organizations",
+        "core_question": "协会、行会、展览组织与职业团体如何建立设计规范与身份？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-I",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注设计师协会、行会、职业团体、展览组织与标准制定机构如何形成职业规范、伦理与公共身份。纯商业公司内部的设计部门归 HD-I.3。",
+        "path": "themes/hd-i-2-professional-organizations.md"
+      },
+      {
+        "id": "hd-i-3-state-and-corporate-patronage",
+        "code": "HD-I.3",
+        "title": "国家与企业赞助（State and Corporate Patronage）",
+        "name_en": "State and Corporate Patronage",
+        "core_question": "政府项目、企业设计部门与赞助制度如何塑造设计议程？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-I",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注国家项目、政府采购、企业设计部门、赞助人与委托制度如何设定设计任务与评价标准。个体设计师的创作归作品或人物知识元；本主题只组织其制度语境。",
+        "path": "themes/hd-i-3-state-and-corporate-patronage.md"
+      },
+      {
+        "id": "hd-p-1-printing-and-typesetting",
+        "code": "HD-P.1",
+        "title": "印刷与排版（Printing and Typesetting）",
+        "name_en": "Printing and Typesetting",
+        "core_question": "印刷技术、字体铸造与排版方式如何塑造设计的生产与传播？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-P",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注活字、石印、照相制版、铸字与排版机械化的技术与组织条件，以及它们对版面与字体生产的约束。不纳入没有印刷语境的纯书法，也不把印刷企业的经营史当作设计实践本身。",
+        "path": "themes/hd-p-1-printing-and-typesetting.md"
+      },
+      {
+        "id": "hd-p-2-industrial-production",
+        "code": "HD-P.2",
+        "title": "工业化生产（Industrial Production）",
+        "name_en": "Industrial Production",
+        "core_question": "机器制造、标准化与批量生产如何改变产品与平面设计的可能？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-P",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注工厂体系、模具与标准化、材料替代、流水线与批量化对设计决策的影响。不把没有设计决策的纯工程技术史纳入；手工工艺复兴作为对照案例通过关系表达。",
+        "path": "themes/hd-p-2-industrial-production.md"
+      },
+      {
+        "id": "hd-p-3-reproduction-technologies",
+        "code": "HD-P.3",
+        "title": "复制与再现技术（Reproduction Technologies）",
+        "name_en": "Reproduction Technologies",
+        "core_question": "摄影、照相制版、复印与数字复制如何改变图像的生产与流通？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-P",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注摄影、照相石印、网版、复印、扫描与数字复制等技术对图像复制、版本与流通的影响。纯摄影艺术创作只在涉及复制与传播任务时纳入。",
+        "path": "themes/hd-p-3-reproduction-technologies.md"
+      },
+      {
+        "id": "hd-v-1-typography-and-layout",
+        "code": "HD-V.1",
+        "title": "字体与版面（Typography and Layout）",
+        "name_en": "Typography and Layout",
+        "core_question": "字体选择、字距行距、网格与版面结构如何组织阅读与意义？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注字体设计、排印、网格、版式与阅读秩序的形式决策。不重复印刷工艺本身（归 HD-P.1）；字体作为商品或企业资产时，通过关系连接机构与流通主题。",
+        "path": "themes/hd-v-1-typography-and-layout.md"
+      },
+      {
+        "id": "hd-v-2-image-and-poster",
+        "code": "HD-V.2",
+        "title": "图像与海报（Image and Poster）",
+        "name_en": "Image and Poster",
+        "core_question": "插图、海报与广告图像如何构造视觉修辞与说服？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注海报、插图、广告图形、视觉隐喻与图像叙事的形式与修辞。摄影技术本身归 HD-P.3；图像的流通与消费效果归 HD-C.2。",
+        "path": "themes/hd-v-2-image-and-poster.md"
+      },
+      {
+        "id": "hd-v-3-information-graphics",
+        "code": "HD-V.3",
+        "title": "信息图形（Information Graphics）",
+        "name_en": "Information Graphics",
+        "core_question": "图表、地图、示意图与数据图形如何把信息转成可视形式？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注统计图形、地图、示意图、数据可视化与信息设计的视觉编码。与 `information-visualization-history-and-theory` 域交叉，交叉对象用关系连接，不复制知识元。",
+        "path": "themes/hd-v-3-information-graphics.md"
+      }
+    ],
     "topics": []
   },
   "stats": {
@@ -245383,7 +245540,7 @@
     "structure_nodes": {
       "domains": 1,
       "dimensions": 4,
-      "themes": 0,
+      "themes": 12,
       "topics": 0
     }
   }

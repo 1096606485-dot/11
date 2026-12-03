@@ -16,3 +16,11 @@
 - 层级版本：`04-knowledge/structure/hierarchy/index.md` v1.0。
 - 未做：Theme/Topic 物化、知识元层级字段回填（0/4516）、外部权威 ID、属性结构化。
 - 校验：`structure_node_type_issues=0`、`hierarchy_structure_issues=0`。
+
+## 设计史 Theme pilot 物化（2026-12-03）
+
+- 物化 12 个 pilot Theme（每维度 3 个）：HD-P.1–3、HD-V.1–3、HD-I.1–3、HD-C.1–3。
+- 结构节点：domains 1、dimensions 4、themes 12、topics 0；structure_node_coverage 3/4。
+- 层级版本：`04-knowledge/structure/hierarchy/index.md` v1.1。
+- 未做：Topic 物化、知识元层级字段回填（0/4516）。
+- 校验：Theme code 与主维度前缀一致；`structure_node_type_issues=0`、`hierarchy_structure_issues=0`。
