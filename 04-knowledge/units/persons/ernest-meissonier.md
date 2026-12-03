@@ -24,8 +24,20 @@ sources:
     chapter_id: ch05
     chunk_id: null
 hierarchy_scope_note: 章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+relations:
+- relation_type: associated_person
+  target: ../persons/felix-bracquemond.md
+  target_type: person
+  note: 1865年布拉克蒙将“北斋漫画”介绍给梅索尼埃等印象派友人。
+  evidence_ref:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L85
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
 created: '2026-11-30'
-updated: '2026-11-30'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
@@ -58,7 +70,7 @@ version: 1
 
 ## 相关知识元
 
-暂无已建立的正式关系。
+- [菲利克斯·布拉克蒙（Félix Bracquemond）](../persons/felix-bracquemond.md)（associated_person：1865年布拉克蒙将“北斋漫画”介绍给梅索尼埃等印象派友人。）
 
 ## 验证状态
 

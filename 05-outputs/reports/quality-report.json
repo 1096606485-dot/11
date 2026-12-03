@@ -24,13 +24,9 @@
     "book_world_design_history": 2172,
     "book_world_graphic_design": 632
   },
-  "relations_index_rows": 18023,
-  "isolated_units": 7,
-  "isolated_by_type": {
-    "person": 5,
-    "place": 1,
-    "procedure": 1
-  },
+  "relations_index_rows": 18034,
+  "isolated_units": 0,
+  "isolated_by_type": {},
   "duplicate_name_en_groups": {},
   "chapters": {
     "vol1-ch01": {

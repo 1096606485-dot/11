@@ -22,8 +22,20 @@ sources:
     chapter_id: ch08
     chunk_id: null
 hierarchy_scope_note: 章节标签 wgd-ch08；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+relations:
+- relation_type: member_of
+  target: ../places/france.md
+  target_type: place
+  note: 波尔多是法国“装饰艺术”平面设计的两个中心之一。
+  evidence_ref:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L195
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
 created: '2026-11-30'
-updated: '2026-11-30'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
@@ -55,7 +67,7 @@ version: 1
 
 ## 相关知识元
 
-暂无已建立的正式关系。
+- [法国（France）](../places/france.md)（member_of：波尔多是法国“装饰艺术”平面设计的两个中心之一。）
 
 ## 验证状态
 

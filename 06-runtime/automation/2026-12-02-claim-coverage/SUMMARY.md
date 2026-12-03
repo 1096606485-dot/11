@@ -92,6 +92,20 @@ m13 54、m14 53、m15 37、m16 42、m17 43、m18 45、m19 38、m20 121、m21 42�
 - `audit_relation_consistency`：broken/invalid/inverse/weak 均 0；孤立 7。
 - `audit_repo`：claim 2804 条均有 source/span/supported_by/statement_en；证据引用 4516 全可解析。
 
+### 孤立知识元处理（2026-12-03）
+
+7 个孤立单元各补 1 条有原文行号证据的正式关系，孤立单元降为 0：
+
+| 单元 | 关系 | 证据 |
+|---|---|---|
+| 阿里斯提德·布莱恩特 | associated_person → 图卢兹-劳特累克 | L224 |
+| 夏尔·维努尔 | associated_person → 斯泰因勒 | L258 |
+| 梅索尼埃 | associated_person → 布拉克蒙 | L85 |
+| 琼·克劳馥 | instantiates → 装饰艺术风格 | L474 |
+| 托尼·杜奎特 | located_at → 洛杉矶 | L469 |
+| 波尔多 | member_of → 法国 | L195 |
+| 照片剪贴 | procedure_used_by → 利西茨基 | L259 |
+
 ### 仍待处理（非本批 claim 范围）
 
-- 7 个孤立知识元、68 条规则漂移（输出未登记等治理项）、4516 个单元的单一来源/tentative/层级未分配研究债。
+- 67 条规则漂移（输出未登记等治理项）、4516 个单元的单一来源/tentative/层级未分配研究债。

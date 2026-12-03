@@ -21,8 +21,20 @@ sources:
     chapter_id: ch09
     chunk_id: null
 hierarchy_scope_note: 章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+relations:
+- relation_type: procedure_used_by
+  target: ../persons/el-lissitzky.md
+  target_type: person
+  note: 利西茨基广泛采用照片剪贴设计插图和海报。
+  evidence_ref:
+    doc_id: wang-shouzhi-world-graphic-design-ch09
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
+    source_span: L259
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
 created: '2026-11-30'
-updated: '2026-11-30'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
@@ -54,7 +66,7 @@ version: 1
 
 ## 相关知识元
 
-暂无已建立的正式关系。
+- [埃尔·利西茨基（El Lissitzky）](../persons/el-lissitzky.md)（procedure_used_by：利西茨基广泛采用照片剪贴设计插图和海报。）
 
 ## 验证状态
 

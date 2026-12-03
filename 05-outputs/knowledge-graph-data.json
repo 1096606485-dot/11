@@ -136671,6 +136671,19 @@
       }
     },
     {
+      "source": "persons:aristide-bruant",
+      "target": "persons:henri-de-toulouse-lautrec",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch05",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch05/original.md",
+        "source_span": "L224"
+      }
+    },
+    {
       "source": "persons:armin-hofmann",
       "target": "institutions:basel-school-of-design",
       "relation_type": "member_of",
@@ -138280,6 +138293,19 @@
         "doc_id": "wang-shouzhi-world-graphic-design-ch01",
         "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch01/original.md",
         "source_span": "L499"
+      }
+    },
+    {
+      "source": "persons:charles-verneau",
+      "target": "persons:theophile-alexandre-steinlen",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch05",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch05/original.md",
+        "source_span": "L258"
       }
     },
     {
@@ -140152,6 +140178,19 @@
         "doc_id": "2017-margolin-world-history-design-ch31",
         "source_file": "02-sources/2017-margolin-world-history-design-ch31/original.md",
         "source_span": "L579"
+      }
+    },
+    {
+      "source": "persons:ernest-meissonier",
+      "target": "persons:felix-bracquemond",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch05",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch05/original.md",
+        "source_span": "L85"
       }
     },
     {
@@ -145365,6 +145404,19 @@
         "doc_id": "wang-shouzhi-world-graphic-design-ch09",
         "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch09/original.md",
         "source_span": "L515"
+      }
+    },
+    {
+      "source": "persons:joan-crawford",
+      "target": "terms:art-deco",
+      "relation_type": "instantiates",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch08",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch08/original.md",
+        "source_span": "L474"
       }
     },
     {
@@ -154868,6 +154920,19 @@
         "doc_id": "2017-margolin-world-history-design-ch36",
         "source_file": "02-sources/2017-margolin-world-history-design-ch36/original.md",
         "source_span": "L121"
+      }
+    },
+    {
+      "source": "persons:tony-duquette",
+      "target": "places:los-angeles",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch08",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch08/original.md",
+        "source_span": "L469"
       }
     },
     {
@@ -168258,6 +168323,19 @@
         "doc_id": "2015-margolin-world-history-design-ch16",
         "source_file": "02-sources/2015-margolin-world-history-design-ch16/original.md",
         "source_span": "L63"
+      }
+    },
+    {
+      "source": "places:bordeaux",
+      "target": "places:france",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch08",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch08/original.md",
+        "source_span": "L195"
       }
     },
     {
@@ -198187,6 +198265,19 @@
       }
     },
     {
+      "source": "procedures:photocollage",
+      "target": "persons:el-lissitzky",
+      "relation_type": "procedure_used_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch09",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch09/original.md",
+        "source_span": "L259"
+      }
+    },
+    {
       "source": "procedures:photoengraving",
       "target": "persons:john-calvin-moss",
       "relation_type": "introduced_by",
@@ -207469,6 +207560,19 @@
       }
     },
     {
+      "source": "terms:art-deco",
+      "target": "persons:joan-crawford",
+      "relation_type": "exemplified_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch08",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch08/original.md",
+        "source_span": "L474"
+      }
+    },
+    {
       "source": "terms:cubism",
       "target": "persons:joan-miro",
       "relation_type": "exemplified_by",
@@ -211886,6 +211990,19 @@
         "doc_id": "2017-margolin-world-history-design-ch36",
         "source_file": "02-sources/2017-margolin-world-history-design-ch36/original.md",
         "source_span": "L121"
+      }
+    },
+    {
+      "source": "places:los-angeles",
+      "target": "persons:tony-duquette",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch08",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch08/original.md",
+        "source_span": "L469"
       }
     },
     {
@@ -219998,6 +220115,19 @@
         "doc_id": "2015-margolin-world-history-design-ch16",
         "source_file": "02-sources/2015-margolin-world-history-design-ch16/original.md",
         "source_span": "L63"
+      }
+    },
+    {
+      "source": "places:france",
+      "target": "places:bordeaux",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch08",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch08/original.md",
+        "source_span": "L195"
       }
     },
     {
@@ -243492,6 +243622,19 @@
       }
     },
     {
+      "source": "persons:el-lissitzky",
+      "target": "procedures:photocollage",
+      "relation_type": "uses_procedure",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch09",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch09/original.md",
+        "source_span": "L259"
+      }
+    },
+    {
       "source": "persons:john-calvin-moss",
       "target": "procedures:photoengraving",
       "relation_type": "introducer_of",
@@ -245151,8 +245294,8 @@
   },
   "stats": {
     "total_nodes": 4516,
-    "total_links": 8455,
-    "relation_index_total": 18023,
+    "total_links": 8466,
+    "relation_index_total": 18034,
     "skipped_non_unit_relations": 9568,
     "by_type": {
       "person": 1738,

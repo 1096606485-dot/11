@@ -24,8 +24,20 @@ sources:
     chapter_id: ch08
     chunk_id: null
 hierarchy_scope_note: 章节标签 wgd-ch08；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+relations:
+- relation_type: located_at
+  target: ../places/los-angeles.md
+  target_type: place
+  note: 杜奎特1930年代为洛杉矶布洛克百货公司做室内设计。
+  evidence_ref:
+    doc_id: wang-shouzhi-world-graphic-design-ch08
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch08/original.md
+    source_span: L469
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
 created: '2026-11-30'
-updated: '2026-11-30'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
@@ -58,7 +70,7 @@ version: 1
 
 ## 相关知识元
 
-暂无已建立的正式关系。
+- [洛杉矶（Los Angeles）](../places/los-angeles.md)（located_at：杜奎特1930年代为洛杉矶布洛克百货公司做室内设计。）
 
 ## 验证状态
 

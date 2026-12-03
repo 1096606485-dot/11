@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T17:20:58",
+  "timestamp": "2026-12-03T19:38:16",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -204,8 +204,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 14750,
-    "explicit_relations_with_evidence": 14750
+    "explicit_relations": 14757,
+    "explicit_relations_with_evidence": 14757
   },
   "source_hash": {
     "total_sources": 49,
@@ -650,7 +650,7 @@
     ]
   },
   "rule_drift": {
-    "findings": 68,
+    "findings": 67,
     "details": [
       {
         "issue": "script_not_in_settings",
@@ -920,18 +920,6 @@
         "path": "05-outputs/knowledge-graph-2d-manifest.json"
       },
       {
-        "issue": "runtime_index_snapshot_stale",
-        "file": "06-runtime/automation/index.md",
-        "declared": {
-          "directories": 3,
-          "files": 159
-        },
-        "actual": {
-          "directories": 4,
-          "files": 309
-        }
-      },
-      {
         "issue": "output_navigation_snapshot_input_missing",
         "file": "05-outputs/index/index.md"
       },
@@ -1010,12 +998,12 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 18023,
-    "explicit_relation_count": 14750,
-    "inferred_relation_count": 3273,
+    "relation_index_total": 18034,
+    "explicit_relation_count": 14757,
+    "inferred_relation_count": 3277,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
-    "weak_evidence_count": 8455,
+    "weak_evidence_count": 8466,
     "needs_evidence_count": 0,
     "relation_type_coverage": "51/67"
   },
@@ -1085,16 +1073,8 @@
       "source_backed": 4516
     },
     "isolated_units": {
-      "count": 7,
-      "sample": [
-        "persons/aristide-bruant.md",
-        "persons/charles-verneau.md",
-        "persons/ernest-meissonier.md",
-        "persons/joan-crawford.md",
-        "persons/tony-duquette.md",
-        "places/bordeaux.md",
-        "procedures/photocollage.md"
-      ]
+      "count": 0,
+      "sample": []
     },
     "candidate_debt": {
       "total": 9250,

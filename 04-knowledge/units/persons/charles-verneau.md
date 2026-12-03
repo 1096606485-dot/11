@@ -24,8 +24,20 @@ sources:
     chapter_id: ch05
     chunk_id: null
 hierarchy_scope_note: 章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+relations:
+- relation_type: associated_person
+  target: ../persons/theophile-alexandre-steinlen.md
+  target_type: person
+  note: 斯坦兰1896年为维努尔印刷公司绘制大型海报《街道》。
+  evidence_ref:
+    doc_id: wang-shouzhi-world-graphic-design-ch05
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
+    source_span: L258
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
 created: '2026-11-30'
-updated: '2026-11-30'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
@@ -58,7 +70,7 @@ version: 1
 
 ## 相关知识元
 
-暂无已建立的正式关系。
+- [泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinlen）](../persons/theophile-alexandre-steinlen.md)（associated_person：斯坦兰1896年为维努尔印刷公司绘制大型海报《街道》。）
 
 ## 验证状态
 
