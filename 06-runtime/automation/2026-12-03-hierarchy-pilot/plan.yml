@@ -1,0 +1,65 @@
+schema_version: topic-membership-plan-v1
+base_commit: 4e975fee8d4427825dbc5b90b14f4c29e63e4144
+existing_hierarchy_policy: merge
+reviewed_by: Claude Code（用户授权；逐对象语义审查）
+reviewed_at: '2026-12-03'
+topics:
+- topic: topics/art-nouveau-poster-language.md
+  sha256: 788E04C7883B0F6FCD547D5DDA5CD53B438688F488B4F8A46AD423380BE2D0E5
+  approve_explicit_links: true
+  role_overrides:
+    units/terms/la-belle-epoque.md: historical_context
+hierarchy_overrides:
+  units/institutions/g-peignot-typefoundry.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/institutions/la-maison-japonaise.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/institutions/la-maison-moderne.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/institutions/le-chat-noir.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/persons/emmanuel-orazi.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/persons/ethel-reed.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/persons/georges-de-feure.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/persons/hans-christiansen.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/persons/louis-rhead.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/persons/paul-berthon.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/persons/william-carqueville.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/publications/der-bunte-vogel.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/publications/lippincott-magazine.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/publications/the-chap-book.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/publications/the-inland-printer.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/publications/the-savoy.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/publications/the-yellow-book.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/terms/feminine-art.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/terms/historicism.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/terms/japonisme.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/terms/la-belle-epoque.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+    role_in_theme: historical_context
+  units/terms/le-style-mucha.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/terms/stile-liberty.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/terms/symbolism.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/works/don-quixote-poster.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。
+  units/works/gismonda-poster.md:
+    hierarchy_scope_note: V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。

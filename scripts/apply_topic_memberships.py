@@ -36,6 +36,8 @@ HIERARCHY_KEYS = {
     "topic_memberships",
     "hierarchy_scope_note",
 }
+# A bare hierarchy_scope_note is a placeholder, not an existing assignment.
+ASSIGNMENT_KEYS = {"primary_domain", "primary_dimension", "primary_theme", "topic_memberships"}
 ALLOWED_ROLES = {
     "term_anchor",
     "representative_work",
@@ -375,7 +377,7 @@ def mutate_frontmatter(
     allow_existing: bool = False,
 ) -> tuple[str, str]:
     data, match, before = parse_frontmatter(path)
-    present = sorted(HIERARCHY_KEYS.intersection(data))
+    present = sorted(ASSIGNMENT_KEYS.intersection(data))
     if present and not allow_existing:
         raise PlanError(f"目标已有层级字段，拒绝覆盖：{path}: {present}")
     unit_type = str(data.get("type") or data.get("node_type") or "").strip()
@@ -486,7 +488,7 @@ def build_changes(plan_path: Path, root: Path = ROOT) -> tuple[list[PlannedChang
         membership_count += len(planned_memberships)
         target = root / unit_path
         data, _, _ = parse_frontmatter(target)
-        present = HIERARCHY_KEYS.intersection(data)
+        present = ASSIGNMENT_KEYS.intersection(data)
         if present and existing_hierarchy_policy == "reject":
             raise PlanError(f"目标已有层级字段，拒绝覆盖：{target}: {sorted(present)}")
 

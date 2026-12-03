@@ -192,6 +192,23 @@ class ApplyTopicMembershipsTests(unittest.TestCase):
         self.assertIn("topic: topics/example-topic.md", changes[0].after)
         self.assertIn("secondary_themes: [B.4]", changes[0].after)
 
+    def test_merge_treats_scope_note_placeholder_as_no_hierarchy(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            plan_path = self.make_fixture(root)
+            unit = root / "04-knowledge" / "units" / "terms" / "example.md"
+            text = unit.read_text(encoding="utf-8")
+            unit.write_text(
+                text.replace("type: term\n", 'type: term\nhierarchy_scope_note: "层级未挂载：占位"\n'),
+                encoding="utf-8",
+            )
+            self.enable_merge(plan_path)
+            changes, result = self.build(plan_path)
+
+        self.assertEqual(result["units_planned"], 1)
+        self.assertEqual(result["memberships_added"], 1)
+        self.assertIn("primary_domain: example-domain", changes[0].after)
+
     def test_refuses_topic_hash_drift(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

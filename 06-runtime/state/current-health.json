@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T22:59:19",
+  "timestamp": "2026-12-03T23:14:43",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -17,7 +17,7 @@
     "base_type_coverage": "8/8",
     "structure_node_coverage": "4/4",
     "deprecated_type_drift": 0,
-    "hierarchy_version": "v1.3"
+    "hierarchy_version": "v1.4"
   },
   "structure_node_counts": {
     "domains": 1,
@@ -29,13 +29,13 @@
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
     "total_units": 4516,
-    "complete_assignments": 0,
-    "units_missing_any_assignment": 4516,
+    "complete_assignments": 26,
+    "units_missing_any_assignment": 4490,
     "field_coverage": {
-      "primary_domain": "0/4516",
-      "primary_dimension": "0/4516",
-      "primary_theme": "0/4516",
-      "topic_memberships": "0/4516"
+      "primary_domain": "26/4516",
+      "primary_dimension": "26/4516",
+      "primary_theme": "26/4516",
+      "topic_memberships": "26/4516"
     }
   },
   "counts_by_type": {
@@ -650,7 +650,7 @@
     ]
   },
   "rule_drift": {
-    "findings": 66,
+    "findings": 67,
     "details": [
       {
         "issue": "script_not_in_settings",
@@ -915,6 +915,18 @@
         "path": "05-outputs/knowledge-graph-2d-manifest.json"
       },
       {
+        "issue": "runtime_index_snapshot_stale",
+        "file": "06-runtime/automation/index.md",
+        "declared": {
+          "directories": 4,
+          "files": 309
+        },
+        "actual": {
+          "directories": 5,
+          "files": 315
+        }
+      },
+      {
         "issue": "output_navigation_snapshot_input_missing",
         "file": "05-outputs/index/index.md"
       },
@@ -933,7 +945,7 @@
   "architecture_drift": {
     "deprecated_type_drift": 0,
     "deprecated_details": {},
-    "hierarchy_version": "v1.3",
+    "hierarchy_version": "v1.4",
     "hierarchy_has_old_type_refs": false,
     "hierarchy_has_old_statistics": false
   },
@@ -1010,12 +1022,12 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 309,
-    "r1_provenance": 203,
+    "files": 315,
+    "r1_provenance": 209,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 106,
-    "duplicate_capacity_signal": 0,
+    "duplicate_capacity_signal": 28908,
     "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
   },
   "structural_health": {
@@ -1109,7 +1121,7 @@
       "tentative_units": 4516,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 4516
+      "units_missing_hierarchy_assignment": 4490
     }
   },
   "content_quality": {

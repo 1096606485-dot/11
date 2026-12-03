@@ -1,0 +1,153 @@
+{
+  "schema_version": "topic-membership-result-v1",
+  "plan": "06-runtime/automation/2026-12-03-hierarchy-pilot/plan.yml",
+  "plan_sha256": "CE640DBC4675F75AA5428576CE0B4232FA63D9BDDF8951E086F1D1BB2794AA47",
+  "base_commit": "4e975fee8d4427825dbc5b90b14f4c29e63e4144",
+  "reviewed_by": "Claude Code（用户授权；逐对象语义审查）",
+  "reviewed_at": "2026-12-03",
+  "existing_hierarchy_policy": "merge",
+  "topics_reviewed": 1,
+  "explicit_link_candidates": 26,
+  "memberships_approved": 26,
+  "memberships_rejected": 0,
+  "memberships_added": 26,
+  "memberships_updated": 0,
+  "units_planned": 26,
+  "units_no_delta": 0,
+  "rejected": [],
+  "targets": [
+    {
+      "unit": "04-knowledge/units/institutions/g-peignot-typefoundry.md",
+      "before_sha256": "1C94DBF38F9A54A9B0DAC3A7E6C857D8F92EC709CF1EF878F574C7FDF8FA53FC",
+      "after_sha256": "125E33A9CC794476568A850016C0AB9AAC9CF98B5EAF4E49DA0121765FAE9D38"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/la-maison-japonaise.md",
+      "before_sha256": "80866C94E4C1D0DC3BFE97432283699B124C34C7C9E0702189C3EC663FF30898",
+      "after_sha256": "521AD94EE12525BC20C7EAB16F1EB21699F328D7988A6FE7D06077A2749019BE"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/la-maison-moderne.md",
+      "before_sha256": "534D8B5116DBAA3E09B14832ACCA4CCC74B925D69551A5E4E5BD9E38EBA74505",
+      "after_sha256": "1E2BF8C8E69A5D2AA6C7A848B242E4E249267A89C3F6F9FBA51129CA31DA2680"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/le-chat-noir.md",
+      "before_sha256": "5A7196FBADDAC018E49B8CE7D87C769FFD0BFBDF61D168E81CF64A36D5675C3E",
+      "after_sha256": "72A232712FA0625CDD4A68A6810648984EF3668758A4AB827EC831F0C2BB1B04"
+    },
+    {
+      "unit": "04-knowledge/units/persons/emmanuel-orazi.md",
+      "before_sha256": "85B118D4557C5B32EE9783A1D53082E37A13853BC6F61ED1E100181833CB1512",
+      "after_sha256": "98891EF067BB7749915D97602929EA2E2C8FDBB212415405D69852E544C19364"
+    },
+    {
+      "unit": "04-knowledge/units/persons/ethel-reed.md",
+      "before_sha256": "32D362FF5B24A436AF6CC9702DC6D56055431919D81469F0B5D259BB8868D477",
+      "after_sha256": "5D8899117B3F58E3A176BFCDC6A0C71A046E1238CB3324E611AE9998C9D1E559"
+    },
+    {
+      "unit": "04-knowledge/units/persons/georges-de-feure.md",
+      "before_sha256": "27D02620DAF81479C0FFEA84D3995FA088AD6D720DF23368D5E5179EA29669C5",
+      "after_sha256": "E591372C73895CFD2D33109FE7C4999EEABBBF1C96380344A8F5F57BFD434586"
+    },
+    {
+      "unit": "04-knowledge/units/persons/hans-christiansen.md",
+      "before_sha256": "9DAD1038C1E47E4142E426C8E048461DDACC8E50ABB7BF88322844C9723816D6",
+      "after_sha256": "2AEBEA7B07DCAC2B3BDEFB77519E574A130B5970C59270135280AE43E2850282"
+    },
+    {
+      "unit": "04-knowledge/units/persons/louis-rhead.md",
+      "before_sha256": "BDCD3245E2E307C125F77F22C339A0A37B53961B502C7A742C983FC4CDDF5F16",
+      "after_sha256": "19674EF6F2BB69EF03D59AC3027B3136F555A3891D317B26603CE6F5DC09F7A3"
+    },
+    {
+      "unit": "04-knowledge/units/persons/paul-berthon.md",
+      "before_sha256": "3FAFC3CCCF4644FDF0DEB6FF845CE389B566EC653443FBF3CB612B007BCC2779",
+      "after_sha256": "24FB5D8B6A62B01D45105FB0B11DEE33FF86F9A91BD71FFB7C70E1D8D8E5FF9E"
+    },
+    {
+      "unit": "04-knowledge/units/persons/william-carqueville.md",
+      "before_sha256": "D142418C6A4B343641BE049AC7539880B9456CB9C2F53578808CF6B7D7168B58",
+      "after_sha256": "CB6AE0E95501DB2B6A4AE4BC2780E224B4FE6BD72AEC5BE0CD4A6FB97E6BFF7A"
+    },
+    {
+      "unit": "04-knowledge/units/publications/der-bunte-vogel.md",
+      "before_sha256": "E47A920B371EA00816848808864DE0FF4CC438ACBBC77D2E1A16B7D234464E5D",
+      "after_sha256": "F274737B9FD66C8CE4B3E9E04AEA6E64AD4893B54D11DC2FCE0B32ACA37A57E1"
+    },
+    {
+      "unit": "04-knowledge/units/publications/lippincott-magazine.md",
+      "before_sha256": "24E0507A2E93049EA019C556782FE3FF9F33F8E61FCB6A9B45648CCD960B0C1D",
+      "after_sha256": "FD2389BBC3CF14F58C12778EA1045A7AD4471B4DA28E134629D93195577B31BA"
+    },
+    {
+      "unit": "04-knowledge/units/publications/the-chap-book.md",
+      "before_sha256": "8462D86B779FB881E1C005201EBD18C01D07112C73F3FC168F27E8F28944BFA5",
+      "after_sha256": "1BBAFF8049422A578E4DE262C735F3483380976359ECA5D216902115D67A6968"
+    },
+    {
+      "unit": "04-knowledge/units/publications/the-inland-printer.md",
+      "before_sha256": "8D19F56CA3980ACD0E426B54CD13CEC633E496DB47F5F12B70D6216C4A5915CB",
+      "after_sha256": "F79D9662A79DF4C10B998006687B46BA9F4F035FF08CF7D27042E8989F0E3C92"
+    },
+    {
+      "unit": "04-knowledge/units/publications/the-savoy.md",
+      "before_sha256": "A02F100DD0938322312D38C3BB13AD7E6EEAEBA186C93D6A7A536C5A3FE31470",
+      "after_sha256": "D0C0FF2AF8A7A81FAF69A6F6227E8B0BEB0A17C278E304481BB79DEB8B9F89D0"
+    },
+    {
+      "unit": "04-knowledge/units/publications/the-yellow-book.md",
+      "before_sha256": "749EE55F43BF9F623674B5A1FBAFE294B25E346F894944E9E0810B5327E061D8",
+      "after_sha256": "BF035BF4E7A56A841B9D6D57E5FBDD1511743F9FB14C7DBDE8A5180D6864791F"
+    },
+    {
+      "unit": "04-knowledge/units/terms/feminine-art.md",
+      "before_sha256": "03B10126AEECC56D1EA996FBA241276D08E5616923746B170AEDAF019AAC166D",
+      "after_sha256": "A7CF67DC11C52F513953DC644AD9E759BFE6E4439FD0D16427D0CE53B1F2311C"
+    },
+    {
+      "unit": "04-knowledge/units/terms/historicism.md",
+      "before_sha256": "2945FA2F66C80D39DD05407ACBB08FBD2F052D5F1F4B145405993F3DBD955C2B",
+      "after_sha256": "1CDCDA0931272BC72FCAA4DB2E394955EAAA5D5A9404C9DC8E556145D05651F3"
+    },
+    {
+      "unit": "04-knowledge/units/terms/japonisme.md",
+      "before_sha256": "6091B829AC68D4625B794DB1DB67A85765C526695661C5E4B1E0BD50F6B311FE",
+      "after_sha256": "0EE7BB7D5E1CF282483848600BD4767437FA9D16A17618F594B85D8209DB52F8"
+    },
+    {
+      "unit": "04-knowledge/units/terms/la-belle-epoque.md",
+      "before_sha256": "9C9247C7AFE78A919242FB477FD3887C0CE88F2ACDAFCF39105BC19C5EB475FE",
+      "after_sha256": "E00FBA00B83109F033B0535CD6C151942DB5576E6FF6EE6C836D97B19B667F67"
+    },
+    {
+      "unit": "04-knowledge/units/terms/le-style-mucha.md",
+      "before_sha256": "E2432AACDE65B57A49D31331F0CE3FF23FC61846DE5AB7E8F7E6429AB9CF0F89",
+      "after_sha256": "4E406B3CBF320C8E8AE2218B62C1E42A608E774393741EB7BE38941DDDD4A7E7"
+    },
+    {
+      "unit": "04-knowledge/units/terms/stile-liberty.md",
+      "before_sha256": "4FEF5C51FC056D4923917C33EF0E4F0E38E2D3AA498DE4993E93B3469DA5B085",
+      "after_sha256": "FC4E4457F72AB28295FB849A228C0486EF598EB3F834D36E9319C831EA1632E5"
+    },
+    {
+      "unit": "04-knowledge/units/terms/symbolism.md",
+      "before_sha256": "C2BFBDA7900D0E6395D7CC4C4680BA65C559569E4EBBA4C939D5A09239DCBD68",
+      "after_sha256": "615C6EF9087FAF680E523A38CE33AB386C3DA14C22AC89305E921C5C5C113F65"
+    },
+    {
+      "unit": "04-knowledge/units/works/don-quixote-poster.md",
+      "before_sha256": "E1D8A044F32655DFD1D70D81451FE86BCA016CE3DA00FC6D733A7A43FDA75D02",
+      "after_sha256": "B516734C091884D4252941F0308607339B26ABA188CDBDED16F4302E49FAA71C"
+    },
+    {
+      "unit": "04-knowledge/units/works/gismonda-poster.md",
+      "before_sha256": "BCF53027D13C8BD2CCF2D42E5DA976392FC17300C4E27A2C14B7042363A60197",
+      "after_sha256": "106302072AFBE8215CFCE25E4DFAC9F2C632AA2A2FAE25EE96531DD8D695FD5C"
+    }
+  ],
+  "outcome": "applied",
+  "diff": "06-runtime/automation/2026-12-03-hierarchy-pilot/apply.diff",
+  "diff_sha256": "0923AAB3BC5FC5984ABC4F59A80254ED61803D9667EA41C4574CFE67E6783FB9"
+}

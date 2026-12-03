@@ -12436,13 +12436,18 @@
       "evidence_status": "source_backed",
       "description": "法国铸字公司；1900年委托格拉谢特设计一系列新艺术风格字体，是格拉谢特最后的字体设计工作，体现新艺术在字体设计上的延伸。",
       "path": "institutions/g-peignot-typefoundry.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_institution"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -15700,13 +15705,18 @@
       "evidence_status": "source_backed",
       "description": "博维1884年在比利时列日开设的商店，经营进口日本陶瓷与工艺品，体现比利时对新艺术日本趣味的偏爱。",
       "path": "institutions/la-maison-japonaise.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_institution"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -15730,13 +15740,18 @@
       "evidence_status": "source_backed",
       "description": "巴黎“现代之家”艺术品商店与设计事务所，与宾的“新艺术之家”、六人集团并列为巴黎新艺术设计中心。",
       "path": "institutions/la-maison-moderne.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_institution"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -15880,13 +15895,18 @@
       "evidence_status": "source_backed",
       "description": "巴黎的“黑猫”夜总会，萨里斯经营；格拉谢特、图卢兹-罗特列克、斯坦兰等艺术家在此活动，是巴黎艺术家社交网络的重要据点。",
       "path": "institutions/le-chat-noir.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_institution"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -38063,13 +38083,18 @@
       "evidence_status": "source_backed",
       "description": "法国平面设计师；为“现代之家”艺术品商店设计海报，是法国新艺术平面设计代表人物之一，其海报以装饰线描和优雅女性形象见长。",
       "path": "persons/emmanuel-orazi.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_person"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -38783,13 +38808,18 @@
       "evidence_status": "source_backed",
       "description": "美国女设计师、艺术家；1894—1898年创作书籍插图与海报，把新艺术风格引入美国平面设计，其海报以流畅曲线和典雅女性形象为特征。",
       "path": "persons/ethel-reed.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_person"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -42438,13 +42468,18 @@
       "evidence_status": "source_backed",
       "description": "法国设计师；为巴黎年鉴设计封面，是法国新艺术平面设计代表人物之一，其设计兼跨海报、书籍与装饰艺术。",
       "path": "persons/georges-de-feure.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_person"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -44568,13 +44603,18 @@
       "evidence_status": "source_backed",
       "description": "德国设计师；《青年》杂志主要设计师，设计其标志、插图、封面与版面，使《青年》形成统一的视觉面貌，是青年风格主要领导人之一。",
       "path": "persons/hans-christiansen.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_person"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -57660,13 +57700,18 @@
       "evidence_status": "source_backed",
       "description": "英国裔美国平面设计师；把欧洲海报引入美国，采用曲线女性与强烈色彩，影响布莱德利等美国同行。",
       "path": "persons/louis-rhead.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_person"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -63835,13 +63880,18 @@
       "evidence_status": "source_backed",
       "description": "法国海报设计师；与奥拉兹、德·弗尔共同推动法国新艺术平面设计的发展，其作品延续了法国新艺术海报的装饰传统。",
       "path": "persons/paul-berthon.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_person"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -75518,13 +75568,18 @@
       "evidence_status": "source_backed",
       "description": "美国设计师；创办《利平科特》杂志，封面与插图带有明显的新艺术特征，其杂志设计扩大了新艺术在美国大众出版中的影响。",
       "path": "persons/william-carqueville.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "key_person"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -90623,13 +90678,18 @@
       "evidence_status": "source_backed",
       "description": "德国杂志；贝伦斯为其设计插图和版面，与《岛》同为贝伦斯青年风格时期的重要刊物实践，其封面与版面延续青年风格的曲线装饰。",
       "path": "publications/der-bunte-vogel.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "source_publication"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -93706,13 +93766,18 @@
       "evidence_status": "source_backed",
       "description": "美国杂志，由威廉·卡奎维尔创办；内容与封面插图均模仿《哈珀杂志》，带有明显新艺术特征，卡奎维尔因此成为美国新艺术杂志设计代表之一。",
       "path": "publications/lippincott-magazine.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "source_publication"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -96908,13 +96973,18 @@
       "evidence_status": "source_backed",
       "description": "美国文学与艺术杂志；1894年刊载布莱德利插图，与《内陆印刷》共同开启美国新艺术风格，是其早期插图的重要发表平台。",
       "path": "publications/the-chap-book.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "source_publication"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -97268,13 +97338,18 @@
       "evidence_status": "source_backed",
       "description": "美国印刷业杂志；1894年刊载布莱德利的插图，被视为美国新艺术运动在平面设计与插图上的开端之一。",
       "path": "publications/the-inland-printer.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "source_publication"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -97478,13 +97553,18 @@
       "evidence_status": "source_backed",
       "description": "比亚兹莱1895年退出《黄书》后接手编辑与设计的刊物，共出版八期，设计与插图精良，被认为是他最杰出的代表作。",
       "path": "publications/the-savoy.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "source_publication"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -97688,13 +97768,18 @@
       "evidence_status": "source_backed",
       "description": "1894年伦敦出版的文学艺术季刊，比亚兹莱主持平面设计；黄色封面使其得名，成为英国新艺术插图的重要阵地。",
       "path": "publications/the-yellow-book.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "source_publication"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -102687,13 +102772,18 @@
       "evidence_status": "source_backed",
       "description": "新艺术运动因大量采用花卉、植物、昆虫等细腻装饰而获得的称谓，与工艺美术运动男性化的哥特趣味形成对照。",
       "path": "terms/feminine-art.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "term_anchor"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -104305,13 +104395,18 @@
       "evidence_status": "source_backed",
       "description": "19世纪设计界依赖古典、哥特、文艺复兴等往昔风格的倾向；新艺术运动首次否定历史主义，转而从自然中汲取动机。",
       "path": "terms/historicism.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "term_anchor"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -105233,13 +105328,18 @@
       "evidence_status": "source_backed",
       "description": "19世纪后半叶欧洲受日本艺术与工艺品影响形成的审美潮流；浮世绘传入后掀起“和风”，并推动新艺术运动。",
       "path": "terms/japonisme.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "term_anchor"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -105802,13 +105902,18 @@
       "evidence_status": "source_backed",
       "description": "指图卢兹-罗特列克所沉浸的巴黎奢华斑斓的时代，约当19世纪末；他在这段“美好时代”的夜生活中创作海报。",
       "path": "terms/la-belle-epoque.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "historical_context",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "historical_context"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -105892,13 +105997,18 @@
       "evidence_status": "source_backed",
       "description": "以植物曲线、拜占庭镶嵌、单线平涂和典雅女性形象为特征的装饰风格，因穆夏海报风靡欧洲而得名。",
       "path": "terms/le-style-mucha.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "term_anchor"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -110920,13 +111030,18 @@
       "evidence_status": "source_backed",
       "description": "意大利对新艺术风格的称呼，强调曲线与植物装饰；与法国“新艺术”、德国“青年风格”等名称并行，是同一运动的地区变体。",
       "path": "terms/stile-liberty.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "term_anchor"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -111280,13 +111395,18 @@
       "evidence_status": "source_backed",
       "description": "19世纪末法国文学与艺术思潮，以象征、隐喻否定现实主义；其神秘倾向渗入新艺术运动的装饰语汇。",
       "path": "terms/symbolism.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "term_anchor"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -118832,13 +118952,18 @@
       "evidence_status": "source_backed",
       "description": "伯格斯塔夫兄弟1896年以两层剪纸设计的歌剧海报，深色为风车磨坊、浅色为骑瘦马的堂吉诃德，是英国新艺术经典。",
       "path": "works/don-quixote-poster.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "representative_work"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -121292,13 +121417,18 @@
       "evidence_status": "source_backed",
       "description": "穆夏1894年圣诞夜仓促为莎拉·伯恩哈特主演的《吉斯蒙达》设计的海报，以拜占庭镶嵌花纹为边框，使其一举成名。",
       "path": "works/gismonda-poster.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.2",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/art-nouveau-poster-language.md",
+          "role": "representative_work"
+        }
+      ],
       "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
     },
     {
@@ -245544,14 +245674,14 @@
       {
         "id": "art-nouveau-poster-language",
         "code": "art-nouveau-poster-language",
-        "title": "新艺术运动海报的视觉语言（Art Nouveau Poster Language）",
-        "name_en": "Art Nouveau Poster Language",
-        "core_question": "新艺术运动海报如何以曲线、装饰与人物形象构造现代商业视觉？",
+        "title": "新艺术运动海报与商业图像（Art Nouveau Posters and Commercial Graphics）",
+        "name_en": "Art Nouveau Posters and Commercial Graphics",
+        "core_question": "新艺术运动如何以曲线、装饰与人物形象构造海报与商业图像？",
         "primary_domain": "history-of-design",
         "primary_dimension": "V",
         "parent_theme": "V.2",
         "secondary_themes": [],
-        "summary": "关注海报的视觉形式与修辞；石印生产归 P.1，广告制度归 D.2。",
+        "summary": "关注海报与商业图像的视觉形式与修辞；石印生产归 P.1，广告制度归 D.2。纯书籍装帧与纯字体设计只在直接参与商业图像语言时纳入。",
         "path": "topics/art-nouveau-poster-language.md"
       },
       {
@@ -245728,10 +245858,10 @@
       "event": 181
     },
     "hierarchy": {
-      "domain_assigned": 0,
-      "dimension_assigned": 0,
-      "theme_assigned": 0,
-      "topic_assigned": 0
+      "domain_assigned": 26,
+      "dimension_assigned": 26,
+      "theme_assigned": 26,
+      "topic_assigned": 26
     },
     "structure_nodes": {
       "domains": 1,

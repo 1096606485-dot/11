@@ -1,0 +1,988 @@
+--- 04-knowledge/units/institutions/g-peignot-typefoundry.md
++++ 04-knowledge/units/institutions/g-peignot-typefoundry.md
+@@ -4,6 +4,18 @@
+ name_original: G. Peignot et Fils
+ language_original: fr
+ type: institution
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: typefoundry
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/institutions/la-maison-japonaise.md
++++ 04-knowledge/units/institutions/la-maison-japonaise.md
+@@ -4,6 +4,18 @@
+ name_original: La Maison Japonaise
+ language_original: fr
+ type: institution
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: shop
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/institutions/la-maison-moderne.md
++++ 04-knowledge/units/institutions/la-maison-moderne.md
+@@ -4,6 +4,18 @@
+ name_original: La Maison Moderne
+ language_original: fr
+ type: institution
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: design-gallery
+ tags:
+@@ -49,14 +61,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/institutions/le-chat-noir.md
++++ 04-knowledge/units/institutions/le-chat-noir.md
+@@ -4,6 +4,18 @@
+ name_original: Le Chat Noir
+ language_original: fr
+ type: institution
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: cabaret
+ tags:
+@@ -93,14 +105,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/persons/emmanuel-orazi.md
++++ 04-knowledge/units/persons/emmanuel-orazi.md
+@@ -4,6 +4,18 @@
+ name_original: Emmanuel Orazi
+ language_original: fr
+ type: person
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_person
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_person
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: poster-designer
+ tags:
+@@ -48,14 +60,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/persons/ethel-reed.md
++++ 04-knowledge/units/persons/ethel-reed.md
+@@ -4,6 +4,18 @@
+ name_original: Ethel Reed
+ language_original: en
+ type: person
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_person
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_person
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: graphic-designer
+ tags:
+@@ -37,14 +49,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/persons/georges-de-feure.md
++++ 04-knowledge/units/persons/georges-de-feure.md
+@@ -4,6 +4,18 @@
+ name_original: Georges De Feure
+ language_original: fr
+ type: person
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_person
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_person
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: designer
+ tags:
+@@ -37,14 +49,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/persons/hans-christiansen.md
++++ 04-knowledge/units/persons/hans-christiansen.md
+@@ -4,6 +4,18 @@
+ name_original: Hans Christiansen
+ language_original: de
+ type: person
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_person
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_person
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: graphic-designer
+ tags:
+@@ -37,14 +49,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/persons/louis-rhead.md
++++ 04-knowledge/units/persons/louis-rhead.md
+@@ -4,6 +4,18 @@
+ name_original: Louis Rhead
+ language_original: en
+ type: person
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_person
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_person
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: graphic-designer
+ tags:
+@@ -48,14 +60,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/persons/paul-berthon.md
++++ 04-knowledge/units/persons/paul-berthon.md
+@@ -4,6 +4,18 @@
+ name_original: Paul Berthon
+ language_original: fr
+ type: person
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_person
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_person
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: poster-designer
+ tags:
+@@ -37,14 +49,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/persons/william-carqueville.md
++++ 04-knowledge/units/persons/william-carqueville.md
+@@ -4,6 +4,18 @@
+ name_original: William Carqueville
+ language_original: en
+ type: person
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: key_person
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: key_person
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: graphic-designer
+ tags:
+@@ -25,14 +37,14 @@
+     chunk_id: null
+ hierarchy_scope_note: 章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/publications/der-bunte-vogel.md
++++ 04-knowledge/units/publications/der-bunte-vogel.md
+@@ -4,6 +4,18 @@
+ name_original: Der Bunte Vogel
+ language_original: de
+ type: publication
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: source_publication
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: source_publication
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: magazine
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/publications/lippincott-magazine.md
++++ 04-knowledge/units/publications/lippincott-magazine.md
+@@ -4,6 +4,18 @@
+ name_original: Lippincott's Magazine
+ language_original: en
+ type: publication
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: source_publication
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: source_publication
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: magazine
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/publications/the-chap-book.md
++++ 04-knowledge/units/publications/the-chap-book.md
+@@ -4,6 +4,18 @@
+ name_original: The Chap Book
+ language_original: en
+ type: publication
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: source_publication
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: source_publication
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: literary-magazine
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/publications/the-inland-printer.md
++++ 04-knowledge/units/publications/the-inland-printer.md
+@@ -4,6 +4,18 @@
+ name_original: The Inland Printer
+ language_original: en
+ type: publication
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: source_publication
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: source_publication
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: trade-magazine
+ tags:
+@@ -26,14 +38,14 @@
+     chunk_id: null
+ hierarchy_scope_note: 章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/publications/the-savoy.md
++++ 04-knowledge/units/publications/the-savoy.md
+@@ -4,6 +4,18 @@
+ name_original: The Savoy
+ language_original: en
+ type: publication
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: source_publication
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: source_publication
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: periodical
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/publications/the-yellow-book.md
++++ 04-knowledge/units/publications/the-yellow-book.md
+@@ -4,6 +4,18 @@
+ name_original: The Yellow Book
+ language_original: en
+ type: publication
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: source_publication
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: source_publication
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: periodical
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/terms/feminine-art.md
++++ 04-knowledge/units/terms/feminine-art.md
+@@ -4,6 +4,18 @@
+ name_original: a feminine art
+ language_original: en
+ type: term
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: style-term
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/terms/historicism.md
++++ 04-knowledge/units/terms/historicism.md
+@@ -4,6 +4,18 @@
+ name_original: Historicism
+ language_original: en
+ type: term
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: design-term
+ tags:
+@@ -25,14 +37,14 @@
+     chunk_id: null
+ hierarchy_scope_note: 章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/terms/japonisme.md
++++ 04-knowledge/units/terms/japonisme.md
+@@ -4,6 +4,18 @@
+ name_original: Japonisme
+ language_original: fr
+ type: term
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: art-movement-term
+ tags:
+@@ -60,14 +72,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/terms/la-belle-epoque.md
++++ 04-knowledge/units/terms/la-belle-epoque.md
+@@ -4,6 +4,18 @@
+ name_original: La Belle Époque
+ language_original: fr
+ type: term
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: period-term
+ tags:
+@@ -38,14 +50,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/terms/le-style-mucha.md
++++ 04-knowledge/units/terms/le-style-mucha.md
+@@ -4,6 +4,18 @@
+ name_original: le style Mucha
+ language_original: fr
+ type: term
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: style-term
+ tags:
+@@ -49,14 +61,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/terms/stile-liberty.md
++++ 04-knowledge/units/terms/stile-liberty.md
+@@ -4,6 +4,18 @@
+ name_original: Stile Liberty
+ language_original: it
+ type: term
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: style-term
+ tags:
+@@ -37,14 +49,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/terms/symbolism.md
++++ 04-knowledge/units/terms/symbolism.md
+@@ -4,6 +4,18 @@
+ name_original: Symbolisme
+ language_original: fr
+ type: term
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: art-movement-term
+ tags:
+@@ -71,14 +83,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/works/don-quixote-poster.md
++++ 04-knowledge/units/works/don-quixote-poster.md
+@@ -4,6 +4,18 @@
+ name_original: Don Quixote
+ language_original: en
+ type: work
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: poster
+ tags:
+@@ -60,14 +72,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述
+--- 04-knowledge/units/works/gismonda-poster.md
++++ 04-knowledge/units/works/gismonda-poster.md
+@@ -4,6 +4,18 @@
+ name_original: Gismonda
+ language_original: fr
+ type: work
++primary_domain: history-of-design
++secondary_domains: []
++primary_dimension: V
++secondary_dimensions: []
++primary_theme: V.2
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/art-nouveau-poster-language.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
+ doc_id: wang-shouzhi-world-graphic-design-ch05
+ sub_type: poster
+ tags:
+@@ -49,14 +61,14 @@
+   relation_source: explicit
+   review_status: evidence_backed_relation
+ created: '2026-11-30'
+-updated: '2026-11-30'
++updated: 2026-12-03
+ confidence: medium
+ consensus: tentative
+ evidence_status: source_backed
+ source_count: 1
+ last_verified: '2026-11-30'
+ review_due: '2027-05-28'
+-version: 1
++version: 2
+ ---
+ 
+ ## 描述

@@ -4,6 +4,18 @@ name_en: Emmanuel Orazi
 name_original: Emmanuel Orazi
 language_original: fr
 type: person
+primary_domain: history-of-design
+secondary_domains: []
+primary_dimension: V
+secondary_dimensions: []
+primary_theme: V.2
+secondary_themes: []
+role_in_theme: key_person
+topic_memberships:
+  - topic: topics/art-nouveau-poster-language.md
+    role: key_person
+    primary: true
+hierarchy_scope_note: "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
 doc_id: wang-shouzhi-world-graphic-design-ch05
 sub_type: poster-designer
 tags:
@@ -48,14 +60,14 @@ relations:
   relation_source: explicit
   review_status: evidence_backed_relation
 created: '2026-11-30'
-updated: '2026-11-30'
+updated: 2026-12-03
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
 source_count: 1
 last_verified: '2026-11-30'
 review_due: '2027-05-28'
-version: 1
+version: 2
 ---
 
 ## 描述

@@ -38,3 +38,12 @@
 - 为兼容 `scripts/apply_topic_memberships.py` 的 `[A-Z]\.\d+` 约束，设计史域代码由 `HD-P/HD-V/HD-I/HD-C` 规范为 `P/V/O/D`，Theme 为 `P.1`–`D.3`。
 - 映射：`HD-P → P`、`HD-V → V`、`HD-I → O`、`HD-C → D`；维度与 Theme 文件同步去掉 `hd-` 前缀。
 - 上文历史记录中的 `HD-*` 为规范化前标识；本批不修改任何知识元、claim、证据或关系。
+
+## 层级挂载试点：V.2 新艺术运动海报与商业图像（2026-12-03）
+
+- 经逐对象语义审查，将 26 个 KU 挂载到 Topic `topics/art-nouveau-poster-language.md`（主 Theme V.2）。
+- 角色分布：key_institution 4、key_person 7、term_anchor 6、historical_context 1、representative_work 2、source_publication 6。
+- 完成五级挂载：26 / 4516；其余 4490 个单元仍待逐对象审查。
+- 工具修复：`apply_topic_memberships.py` 不再把单独的 `hierarchy_scope_note` 占位说明视为既有层级块；新增回归测试。
+- 真实性边界：只新增层级字段与 Topic 成员链接；未修改描述、claim、证据或关系；`git diff` 仅涉及 26 个目标单元。
+- 校验：`hierarchy_stress_test` complete_assignments=26；`audit_repo` 26/4516；内容审计 0；图谱 hierarchy 计数 26。
