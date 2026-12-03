@@ -1,8 +1,11 @@
-# 设计史 Domain 提案（待审议，未物化）
+# 设计史 Domain 提案（已批准 pilot，2026-12-03）
 
-> 现状：`01-domain/domain-registry.md` 只登记了 `information-visualization-history-and-theory` 一个 Domain；
-> A–E 维度与 33 个 Theme 都是为该域配置的。库内 4516 个知识元属于设计史（马格林 3401 + 王受之 1115），
-> 目前**没有任何 Domain/Dimension/Theme/Topic 归属**，结构节点 0/4。
+> 状态更新：2026-12-03 已批准为 `pilot`，并物化 Domain `history-of-design` 与 4 个 Dimension
+> （HD-P/HD-V/HD-I/HD-C）。Theme/Topic 与知识元归属尚未物化。
+>
+> 原始现状：`01-domain/domain-registry.md` 最初只登记了 `information-visualization-history-and-theory`
+> 一个 Domain；A–E 维度与 33 个 Theme 都是为该域配置的。库内 4516 个知识元属于设计史
+> （马格林 3401 + 王受之 1115），此前没有任何 Domain/Dimension/Theme/Topic 归属。
 
 ## 一、为什么不沿用现有 Domain
 

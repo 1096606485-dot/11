@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T19:38:16",
+  "timestamp": "2026-12-03T22:30:44",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -15,13 +15,13 @@
     "total_units": 4516,
     "type_coverage": "8/8",
     "base_type_coverage": "8/8",
-    "structure_node_coverage": "0/4",
+    "structure_node_coverage": "2/4",
     "deprecated_type_drift": 0,
     "hierarchy_version": "missing"
   },
   "structure_node_counts": {
-    "domains": 0,
-    "dimensions": 0,
+    "domains": 1,
+    "dimensions": 4,
     "themes": 0,
     "topics": 0
   },

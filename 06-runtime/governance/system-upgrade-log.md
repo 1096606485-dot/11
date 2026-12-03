@@ -7,3 +7,12 @@
 - 未执行新领域语义适配，未初始化 Git，未启用或验证客户端 Hook。
 - 复制与回归验证结果见交付文件夹的 validation-report.json。
 - 新项目正式运行后在本文件追加其自身升级记录。
+
+## 设计史 Domain pilot 物化（2026-12-03）
+
+- 新增 Domain `history-of-design`（pilot）与 4 个 Dimension：HD-P 生产与技术、HD-V 视觉形式与传达、HD-I 机构与职业、HD-C 流通与消费。
+- 结构节点：domains 1、dimensions 4、themes 0、topics 0；structure_node_coverage 2/4。
+- 登记：`01-domain/domain-registry.md`、`01-domain/dimension-registry.md`；`04-knowledge/structure/DOMAIN-PROPOSAL.md` 状态改为已批准 pilot。
+- 层级版本：`04-knowledge/structure/hierarchy/index.md` v1.0。
+- 未做：Theme/Topic 物化、知识元层级字段回填（0/4516）、外部权威 ID、属性结构化。
+- 校验：`structure_node_type_issues=0`、`hierarchy_structure_issues=0`。

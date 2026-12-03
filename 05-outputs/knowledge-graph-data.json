@@ -245287,8 +245287,75 @@
     }
   ],
   "structure": {
-    "domains": [],
-    "dimensions": [],
+    "domains": [
+      {
+        "id": "history-of-design",
+        "code": "history-of-design",
+        "title": "设计史（History of Design）",
+        "name_en": "History of Design",
+        "core_question": "1750 年以来，造物与图像如何被生产、传播与消费，设计如何在技术与社会条件中形成？",
+        "primary_domain": "",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "纳入 1750 年以来的平面、产品、建筑与展览设计实践，以及塑造这些实践的机构、人物、作品、出版物、术语、程序与事件。排除纯艺术史（绘画、雕塑本体）、没有设计决策的纯技术史，以及当代设计实务操作指南。与既有 `information-visualization-history-and-theory` 域在信息图形、图表、印刷与出版等交叉主题上通过关系连接，不复制知识元。",
+        "path": "domains/history-of-design.md"
+      }
+    ],
+    "dimensions": [
+      {
+        "id": "hd-c-circulation-and-consumption",
+        "code": "HD-C",
+        "title": "流通与消费（Circulation and Consumption）",
+        "name_en": "Circulation and Consumption",
+        "core_question": "广告、杂志、展览与市场如何把设计送达公众并塑造消费？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-C",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注设计进入公共领域的方式：广告、营销、期刊与出版、展览与博物馆、零售与百货公司、大众消费与接受。作品本身的形式与制作分别归入 `HD-V` 与 `HD-P`；本维度只组织其流通、展示与消费语境。",
+        "path": "dimensions/hd-c-circulation-and-consumption.md"
+      },
+      {
+        "id": "hd-i-institutions-and-professions",
+        "code": "HD-I",
+        "title": "机构与职业（Institutions and Professions）",
+        "name_en": "Institutions and Professions",
+        "core_question": "学校、协会、企业与政府项目如何塑造设计职业、规范与知识传承？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-I",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注设计作为职业与制度的历史：设计教育、专业协会、企业设计部门、政府机构、赞助与委托制度、职业身份与伦理。个体设计师的创作归入作品或人物知识元；本维度只组织其职业与制度语境。",
+        "path": "dimensions/hd-i-institutions-and-professions.md"
+      },
+      {
+        "id": "hd-p-production-and-technology",
+        "code": "HD-P",
+        "title": "生产与技术（Production and Technology）",
+        "name_en": "Production and Technology",
+        "core_question": "材料、工艺、印刷与制造技术如何改变设计的可能与边界？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-P",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注设计得以发生的物质与技术条件：材料、工具、印刷与复制技术、制造流程、工业化与标准化。不把没有设计决策的纯工程技术史纳入本维度；技术若只作为背景，应通过关系而非归属表达。",
+        "path": "dimensions/hd-p-production-and-technology.md"
+      },
+      {
+        "id": "hd-v-visual-form-and-communication",
+        "code": "HD-V",
+        "title": "视觉形式与传达（Visual Form and Communication）",
+        "name_en": "Visual Form and Communication",
+        "core_question": "版面、字体、图像与符号如何组织信息、意义与观看方式？",
+        "primary_domain": "history-of-design",
+        "primary_dimension": "HD-V",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "关注设计的视觉语言与传达机制：版面、字体、图像、符号、色彩、构图、风格与修辞。区分“形式作为设计决策”与“形式作为纯艺术表现”；后者只在涉及传达任务时纳入。",
+        "path": "dimensions/hd-v-visual-form-and-communication.md"
+      }
+    ],
     "themes": [],
     "topics": []
   },
@@ -245314,8 +245381,8 @@
       "topic_assigned": 0
     },
     "structure_nodes": {
-      "domains": 0,
-      "dimensions": 0,
+      "domains": 1,
+      "dimensions": 4,
       "themes": 0,
       "topics": 0
     }
