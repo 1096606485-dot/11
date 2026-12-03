@@ -1,6 +1,6 @@
 ---
 node_type: dimension
-dimension_code: HD-V
+dimension_code: V
 title: 视觉形式与传达（Visual Form and Communication）
 name_en: Visual Form and Communication
 primary_domain: history-of-design
@@ -22,4 +22,4 @@ updated: '2026-12-03'
 
 ## 与其他维度的边界
 
-与 `HD-P` 的分界：本维度问“如何被组织为视觉形式”，`HD-P` 问“如何被制造”。与 `HD-C` 的分界：本维度关注形式与传达，`HD-C` 关注流通渠道与消费效果。
+与 `P` 的分界：本维度问“如何被组织为视觉形式”，`P` 问“如何被制造”。与 `D` 的分界：本维度关注形式与传达，`D` 关注流通渠道与消费效果。

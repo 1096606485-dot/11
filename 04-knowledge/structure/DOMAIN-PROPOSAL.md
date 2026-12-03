@@ -1,7 +1,7 @@
 # 设计史 Domain 提案（已批准 pilot，2026-12-03）
 
 > 状态更新：2026-12-03 已批准为 `pilot`，并物化 Domain `history-of-design` 与 4 个 Dimension
-> （HD-P/HD-V/HD-I/HD-C）。Theme/Topic 与知识元归属尚未物化。
+> （P/V/O/D）；12 个 Theme 与 15 个 Topic 已物化。知识元归属尚未回填。
 >
 > 原始现状：`01-domain/domain-registry.md` 最初只登记了 `information-visualization-history-and-theory`
 > 一个 Domain；A–E 维度与 33 个 Theme 都是为该域配置的。库内 4516 个知识元属于设计史

@@ -3,8 +3,8 @@ node_type: topic
 title: 设计师协会与职业化（Designers' Associations and Professionalization）
 name_en: Designers' Associations and Professionalization
 primary_domain: history-of-design
-primary_dimension: HD-I
-parent_theme: HD-I.2
+primary_dimension: O
+parent_theme: O.2
 core_question: '设计师协会、职业团体与展览组织如何推动职业规范、伦理与公共身份？'
 status: pilot
 created: '2026-12-03'
@@ -17,7 +17,7 @@ updated: '2026-12-03'
 
 ## 研究边界
 
-关注职业组织与制度；国家项目与企业赞助归 HD-I.3，教育与课程归 HD-I.1。
+关注职业组织与制度；国家项目与企业赞助归 O.3，教育与课程归 O.1。
 
 ## 候选材料范围（待语义审查）
 

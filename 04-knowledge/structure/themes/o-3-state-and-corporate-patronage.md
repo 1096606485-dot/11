@@ -1,10 +1,10 @@
 ---
 node_type: theme
-theme_code: HD-I.3
+theme_code: O.3
 title: 国家与企业赞助（State and Corporate Patronage）
 name_en: State and Corporate Patronage
 primary_domain: history-of-design
-primary_dimension: HD-I
+primary_dimension: O
 core_question: '政府项目、企业设计部门与赞助制度如何塑造设计议程？'
 status: pilot
 created: '2026-12-03'

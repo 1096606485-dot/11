@@ -58,10 +58,10 @@
 
 | 代码 | 中文 | 英文 | 核心问题 | 状态 |
 |---|---|---|---|---|
-| HD-P | 生产与技术 | Production and Technology | 材料、工艺、印刷与制造技术如何改变设计的可能？ | pilot |
-| HD-V | 视觉形式与传达 | Visual Form and Communication | 版面、字体、图像与符号如何组织信息与意义？ | pilot |
-| HD-I | 机构与职业 | Institutions and Professions | 学校、协会、企业与政府项目如何塑造设计职业？ | pilot |
-| HD-C | 流通与消费 | Circulation and Consumption | 广告、杂志、展览与市场如何送达公众并塑造消费？ | pilot |
+| P | 生产与技术 | Production and Technology | 材料、工艺、印刷与制造技术如何改变设计的可能？ | pilot |
+| V | 视觉形式与传达 | Visual Form and Communication | 版面、字体、图像与符号如何组织信息与意义？ | pilot |
+| O | 机构与职业 | Institutions and Professions | 学校、协会、企业与政府项目如何塑造设计职业？ | pilot |
+| D | 流通与消费 | Circulation and Consumption | 广告、杂志、展览与市场如何送达公众并塑造消费？ | pilot |
 
 说明：四个维度服务于 `history-of-design` 域，代码带 `HD-` 前缀以避免与 A–E 冲突；已物化 12 个 pilot Theme（每维度 3 个），Topic 尚未物化。
 
@@ -69,4 +69,4 @@
 
 - 2026-04-25：建立维度体系成长注册表；确认 5 个 Level 2 维度为当前核心维度集，不再表述为固定上限。
 - 2026-07-16：基于 1,285 个 KU 执行 v6.1 重评；5 个维度继续有效，历史 KU 层级字段挂载转入显式语义队列。
-- 2026-12-03：为设计史 Domain 物化 4 个 pilot 维度（HD-P/HD-V/HD-I/HD-C）。
+- 2026-12-03：为设计史 Domain 物化 4 个 pilot 维度（P/V/O/D）。

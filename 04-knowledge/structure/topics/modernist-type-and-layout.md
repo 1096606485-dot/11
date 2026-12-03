@@ -3,8 +3,8 @@ node_type: topic
 title: 现代主义字体与版面（Modernist Type and Layout）
 name_en: Modernist Type and Layout
 primary_domain: history-of-design
-primary_dimension: HD-V
-parent_theme: HD-V.1
+primary_dimension: V
+parent_theme: V.1
 core_question: '现代主义如何重新定义字体、版面结构与阅读秩序？'
 status: pilot
 created: '2026-12-03'
@@ -17,7 +17,7 @@ updated: '2026-12-03'
 
 ## 研究边界
 
-关注字体与版面的形式决策；印刷工艺归 HD-P.1，教育制度归 HD-I.1。
+关注字体与版面的形式决策；印刷工艺归 P.1，教育制度归 O.1。
 
 ## 候选材料范围（待语义审查）
 

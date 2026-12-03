@@ -3,8 +3,8 @@ node_type: topic
 title: 摄影与照相制版的应用（Photography and Photomechanical Reproduction）
 name_en: Photography and Photomechanical Reproduction
 primary_domain: history-of-design
-primary_dimension: HD-P
-parent_theme: HD-P.3
+primary_dimension: P
+parent_theme: P.3
 core_question: '摄影与照相制版如何进入海报、插图与出版，并改变图像的生产与复制流程？'
 status: pilot
 created: '2026-12-03'

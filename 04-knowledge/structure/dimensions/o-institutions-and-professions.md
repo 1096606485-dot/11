@@ -1,6 +1,6 @@
 ---
 node_type: dimension
-dimension_code: HD-I
+dimension_code: O
 title: 机构与职业（Institutions and Professions）
 name_en: Institutions and Professions
 primary_domain: history-of-design
@@ -22,4 +22,4 @@ updated: '2026-12-03'
 
 ## 与其他维度的边界
 
-与 `HD-C` 的分界：本维度关注生产端的组织与职业，`HD-C` 关注传播与消费端。机构同时承担教育与展览职能时，按主导问题选择一个主维度，另一维度记为辅助归属。
+与 `D` 的分界：本维度关注生产端的组织与职业，`D` 关注传播与消费端。机构同时承担教育与展览职能时，按主导问题选择一个主维度，另一维度记为辅助归属。

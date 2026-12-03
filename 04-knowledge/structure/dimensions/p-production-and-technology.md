@@ -1,6 +1,6 @@
 ---
 node_type: dimension
-dimension_code: HD-P
+dimension_code: P
 title: 生产与技术（Production and Technology）
 name_en: Production and Technology
 primary_domain: history-of-design
@@ -22,4 +22,4 @@ updated: '2026-12-03'
 
 ## 与其他维度的边界
 
-与 `HD-V` 的分界：本维度问“如何被制造”，`HD-V` 问“如何被组织为视觉形式”。同一知识元可同时支持两个维度，但主导航只选一个并记录 `secondary_dimensions`。
+与 `V` 的分界：本维度问“如何被制造”，`V` 问“如何被组织为视觉形式”。同一知识元可同时支持两个维度，但主导航只选一个并记录 `secondary_dimensions`。

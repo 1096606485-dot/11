@@ -1,10 +1,10 @@
 ---
 node_type: theme
-theme_code: HD-V.3
+theme_code: V.3
 title: 信息图形（Information Graphics）
 name_en: Information Graphics
 primary_domain: history-of-design
-primary_dimension: HD-V
+primary_dimension: V
 core_question: '图表、地图、示意图与数据图形如何把信息转成可视形式？'
 status: pilot
 created: '2026-12-03'

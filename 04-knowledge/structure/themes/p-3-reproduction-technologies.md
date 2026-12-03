@@ -1,10 +1,10 @@
 ---
 node_type: theme
-theme_code: HD-P.3
+theme_code: P.3
 title: 复制与再现技术（Reproduction Technologies）
 name_en: Reproduction Technologies
 primary_domain: history-of-design
-primary_dimension: HD-P
+primary_dimension: P
 core_question: '摄影、照相制版、复印与数字复制如何改变图像的生产与流通？'
 status: pilot
 created: '2026-12-03'

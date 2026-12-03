@@ -1,10 +1,10 @@
 ---
 node_type: theme
-theme_code: HD-I.1
+theme_code: O.1
 title: 设计教育（Design Education）
 name_en: Design Education
 primary_domain: history-of-design
-primary_dimension: HD-I
+primary_dimension: O
 core_question: '学校、课程与师徒制如何培养设计师并形成知识传承？'
 status: pilot
 created: '2026-12-03'

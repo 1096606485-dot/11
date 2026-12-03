@@ -1,10 +1,10 @@
 ---
 node_type: theme
-theme_code: HD-P.1
+theme_code: P.1
 title: 印刷与排版（Printing and Typesetting）
 name_en: Printing and Typesetting
 primary_domain: history-of-design
-primary_dimension: HD-P
+primary_dimension: P
 core_question: '印刷技术、字体铸造与排版方式如何塑造设计的生产与传播？'
 status: pilot
 created: '2026-12-03'

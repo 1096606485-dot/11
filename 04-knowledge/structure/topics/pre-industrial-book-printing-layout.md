@@ -3,8 +3,8 @@ node_type: topic
 title: 前工业时代的书籍与印刷版面（Pre-industrial Book and Print Layout）
 name_en: Pre-industrial Book and Print Layout
 primary_domain: history-of-design
-primary_dimension: HD-P
-parent_theme: HD-P.1
+primary_dimension: P
+parent_theme: P.1
 core_question: '活字印刷引入前后，书籍与印刷品的版面如何被组织，谁决定其形式？'
 status: pilot
 created: '2026-12-03'

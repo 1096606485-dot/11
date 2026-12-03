@@ -19,14 +19,14 @@ updated: '2026-12-03'
 
 ## 已物化维度
 
-- `HD-P` 生产与技术（Production and Technology）
-- `HD-V` 视觉形式与传达（Visual Form and Communication）
-- `HD-I` 机构与职业（Institutions and Professions）
-- `HD-C` 流通与消费（Circulation and Consumption）
+- `P` 生产与技术（Production and Technology）
+- `V` 视觉形式与传达（Visual Form and Communication）
+- `O` 机构与职业（Institutions and Professions）
+- `D` 流通与消费（Circulation and Consumption）
 
 ## 待办
 
-Theme 与 Topic 尚未物化；知识元的 `primary_domain`、`primary_dimension`、`primary_theme` 与 `topic_memberships` 尚未回填。本域当前状态为 `pilot`，待 Theme/Topic 试点后再申请晋升。
+Domain、Dimension、Theme、Topic 均已物化；知识元的 `primary_domain`、`primary_dimension`、`primary_theme` 与 `topic_memberships` 尚未回填。本域当前状态为 `pilot`，待知识元挂载试点后再申请晋升。
 
 ## 来源与评估
 

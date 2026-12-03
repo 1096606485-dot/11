@@ -3,8 +3,8 @@ node_type: topic
 title: 广告代理与消费文化（Advertising Agencies and Consumer Culture）
 name_en: Advertising Agencies and Consumer Culture
 primary_domain: history-of-design
-primary_dimension: HD-C
-parent_theme: HD-C.2
+primary_dimension: D
+parent_theme: D.2
 core_question: '广告代理、营销制度与消费市场如何改变平面设计的传播方式与说服策略？'
 status: pilot
 created: '2026-12-03'
@@ -17,7 +17,7 @@ updated: '2026-12-03'
 
 ## 研究边界
 
-关注传播组织与市场机制；海报与广告图像的形式归 HD-V.2，企业赞助归 HD-I.3。
+关注传播组织与市场机制；海报与广告图像的形式归 V.2，企业赞助归 O.3。
 
 ## 候选材料范围（待语义审查）
 

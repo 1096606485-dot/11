@@ -3,8 +3,8 @@ node_type: topic
 title: 石印技术与彩色海报生产（Lithography and Colour Poster Production）
 name_en: Lithography and Colour Poster Production
 primary_domain: history-of-design
-primary_dimension: HD-P
-parent_theme: HD-P.1
+primary_dimension: P
+parent_theme: P.1
 core_question: '石印与彩色石印技术如何使大规模海报生产成为可能，并改变设计师与印刷厂的分工？'
 status: pilot
 created: '2026-12-03'
@@ -17,7 +17,7 @@ updated: '2026-12-03'
 
 ## 研究边界
 
-关注印刷技术与生产组织；海报的视觉形式与修辞归 HD-V.2，市场与广告制度归 HD-C.2。
+关注印刷技术与生产组织；海报的视觉形式与修辞归 V.2，市场与广告制度归 D.2。
 
 ## 候选材料范围（待语义审查）
 

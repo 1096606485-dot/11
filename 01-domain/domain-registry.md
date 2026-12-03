@@ -40,4 +40,4 @@ candidate -> needs_evidence -> ready_for_review -> approved
 | `information-visualization-history-and-theory` | 信息可视化的历史与理论 | active |
 | `history-of-design` | 设计史 | pilot |
 
-`history-of-design` 于 2026-12-03 物化 Domain 与 4 个 Dimension（HD-P/HD-V/HD-I/HD-C），状态为 `pilot`；Theme/Topic 与知识元归属尚未物化。
+`history-of-design` 于 2026-12-03 物化 Domain 与 4 个 Dimension（P/V/O/D），状态为 `pilot`；Theme/Topic 与知识元归属尚未物化。

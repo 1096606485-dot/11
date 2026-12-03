@@ -32,3 +32,9 @@
 - 层级版本：`04-knowledge/structure/hierarchy/index.md` v1.2。
 - 未做：`topic_memberships` 与知识元 `primary_domain`/`primary_dimension`/`primary_theme` 回填（0/4516）；Topic 的理论/实证/文献支撑待评估。
 - 真实性边界：本批只新增结构节点，不修改任何知识元正文、claim、证据或关系；重建图谱前后单元节点与边哈希一致。
+
+## 结构代码规范化（2026-12-03）
+
+- 为兼容 `scripts/apply_topic_memberships.py` 的 `[A-Z]\.\d+` 约束，设计史域代码由 `HD-P/HD-V/HD-I/HD-C` 规范为 `P/V/O/D`，Theme 为 `P.1`–`D.3`。
+- 映射：`HD-P → P`、`HD-V → V`、`HD-I → O`、`HD-C → D`；维度与 Theme 文件同步去掉 `hd-` 前缀。
+- 上文历史记录中的 `HD-*` 为规范化前标识；本批不修改任何知识元、claim、证据或关系。

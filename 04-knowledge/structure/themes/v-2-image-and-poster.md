@@ -1,10 +1,10 @@
 ---
 node_type: theme
-theme_code: HD-V.2
+theme_code: V.2
 title: 图像与海报（Image and Poster）
 name_en: Image and Poster
 primary_domain: history-of-design
-primary_dimension: HD-V
+primary_dimension: V
 core_question: '插图、海报与广告图像如何构造视觉修辞与说服？'
 status: pilot
 created: '2026-12-03'
@@ -13,7 +13,7 @@ updated: '2026-12-03'
 
 ## 研究边界
 
-关注海报、插图、广告图形、视觉隐喻与图像叙事的形式与修辞。摄影技术本身归 HD-P.3；图像的流通与消费效果归 HD-C.2。
+关注海报、插图、广告图形、视觉隐喻与图像叙事的形式与修辞。摄影技术本身归 P.3；图像的流通与消费效果归 D.2。
 
 ## 候选议题方向（Topic 未物化）
 

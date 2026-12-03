@@ -1,10 +1,10 @@
 ---
 node_type: theme
-theme_code: HD-V.1
+theme_code: V.1
 title: 字体与版面（Typography and Layout）
 name_en: Typography and Layout
 primary_domain: history-of-design
-primary_dimension: HD-V
+primary_dimension: V
 core_question: '字体选择、字距行距、网格与版面结构如何组织阅读与意义？'
 status: pilot
 created: '2026-12-03'
@@ -13,7 +13,7 @@ updated: '2026-12-03'
 
 ## 研究边界
 
-关注字体设计、排印、网格、版式与阅读秩序的形式决策。不重复印刷工艺本身（归 HD-P.1）；字体作为商品或企业资产时，通过关系连接机构与流通主题。
+关注字体设计、排印、网格、版式与阅读秩序的形式决策。不重复印刷工艺本身（归 P.1）；字体作为商品或企业资产时，通过关系连接机构与流通主题。
 
 ## 候选议题方向（Topic 未物化）
 

@@ -3,8 +3,8 @@ node_type: topic
 title: 包豪斯与设计教育（Bauhaus and Design Education）
 name_en: Bauhaus and Design Education
 primary_domain: history-of-design
-primary_dimension: HD-I
-parent_theme: HD-I.1
+primary_dimension: O
+parent_theme: O.1
 core_question: '包豪斯的基础课程与工坊制如何重组设计教育，并影响后续设计学校？'
 status: pilot
 created: '2026-12-03'
@@ -17,7 +17,7 @@ updated: '2026-12-03'
 
 ## 研究边界
 
-关注教育制度与教学法；具体字体与版面实验归 HD-V.1，包豪斯作品作为知识元通过关系连接。
+关注教育制度与教学法；具体字体与版面实验归 V.1，包豪斯作品作为知识元通过关系连接。
 
 ## 候选材料范围（待语义审查）
 

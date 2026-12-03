@@ -1,10 +1,10 @@
 ---
 node_type: theme
-theme_code: HD-P.2
+theme_code: P.2
 title: 工业化生产（Industrial Production）
 name_en: Industrial Production
 primary_domain: history-of-design
-primary_dimension: HD-P
+primary_dimension: P
 core_question: '机器制造、标准化与批量生产如何改变产品与平面设计的可能？'
 status: pilot
 created: '2026-12-03'
