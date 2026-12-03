@@ -1,0 +1,450 @@
+[
+ {
+  "slug": "1932-siamese-coup",
+  "type": "event",
+  "title": "1932 年暹罗政变（Siamese Coup of 1932）",
+  "name_en": "Siamese Coup of 1932",
+  "lines": "L308–L308",
+  "desc": "1932 年政变使暹罗由君主专制转为君主立宪，拉玛七世统治延续至 1935 年，教育部随后创办新艺术学校。"
+ },
+ {
+  "slug": "xinhai-revolution-1911",
+  "type": "event",
+  "title": "辛亥革命（Xinhai Revolution, 1911）",
+  "name_en": "Xinhai Revolution",
+  "lines": "L10–L10",
+  "desc": "1911 年孙中山领导的革命运动，推翻清王朝并建立中华民国，袁世凯随后接掌政权。"
+ },
+ {
+  "slug": "boon-rawd-brewery",
+  "type": "institution",
+  "title": "天赐劳德啤酒厂（Boon Rawd Brewery）",
+  "name_en": "Boon Rawd Brewery",
+  "lines": "L322–L322",
+  "desc": "暹罗啤酒厂，生产山嘎啤酒，以红色狮子标志作为当时最具特色的本土品牌图形。"
+ },
+ {
+  "slug": "carl-crow-inc",
+  "type": "institution",
+  "title": "克劳广告公司（Carl Crow Inc.）",
+  "name_en": "Carl Crow Inc.",
+  "lines": "L170–L172",
+  "desc": "卡尔·克劳 1918 年创办的广告公司，服务别克、高露洁、旁氏等美国商家，拥有大型艺术部与广告牌。"
+ },
+ {
+  "slug": "chung-hwa-books",
+  "type": "institution",
+  "title": "中华书局（Zhonghua Books）",
+  "name_en": "Zhonghua Books",
+  "lines": "L182–L182",
+  "desc": "民国上海大型出版社之一，与商务印书馆、世界书局共同掌控出版贸易，购用仿宋体。"
+ },
+ {
+  "slug": "dragon-tiger-company",
+  "type": "institution",
+  "title": "龙虎公司（Dragon and Tiger Company）",
+  "name_en": "Dragon and Tiger Company",
+  "lines": "L162–L162",
+  "desc": "黄楚九把仁丹改名人丹后设立的公司，以龙虎商标与国货标签塑造民族品牌。"
+ },
+ {
+  "slug": "great-world",
+  "type": "institution",
+  "title": "大世界（Great World）",
+  "name_en": "Great World",
+  "lines": "L166–L166",
+  "desc": "黄楚九 1917 年在上海法租界开办的娱乐场，墙面与公告板布满药品广告，体现广告与空间的结合。"
+ },
+ {
+  "slug": "kaiming-book-company",
+  "type": "institution",
+  "title": "开明书店（Kaiming Book Company）",
+  "name_en": "Kaiming Book Company",
+  "lines": "L237–L237",
+  "desc": "上海专业出版社，丰子恺任董事，钱君匋在此成为设计团队核心，出版文学与期刊。"
+ },
+ {
+  "slug": "lu-xun-art-academy",
+  "type": "institution",
+  "title": "鲁迅艺术文学院（Lu Xun Art Academy）",
+  "name_en": "Lu Xun Art Academy",
+  "lines": "L281–L281",
+  "desc": "抗战时期在延安成立的文艺学校，美术系设宣传画、漫画与版画课程，并组织流动木刻团体。"
+ },
+ {
+  "slug": "modern-woodcut-society",
+  "type": "institution",
+  "title": "现代版画会（Modern Woodcut Society）",
+  "name_en": "Modern Woodcut Society",
+  "lines": "L279–L279",
+  "desc": "李桦 1934 年在广州组织的版画团体，出版《现代版画》与《木刻界》，推动新兴木刻运动。"
+ },
+ {
+  "slug": "nanyang-brothers-tobacco",
+  "type": "institution",
+  "title": "南洋兄弟烟草公司（Nanyang Brothers Tobacco Company）",
+  "name_en": "Nanyang Brothers Tobacco Company",
+  "lines": "L127–L127",
+  "desc": "华侨创办的烟草公司，1913 年由香港迁上海，自设艺术部，以本土产品叙事参与国货运动。"
+ },
+ {
+  "slug": "shanghai-academy-of-art",
+  "type": "institution",
+  "title": "上海美术专科学校（Shanghai Academy of Art）",
+  "name_en": "Shanghai Academy of Art",
+  "lines": "L74–L74",
+  "desc": "刘海粟 1912 年创办、1921 年发展为上海最大的美术学校，设手工艺与商业美术课程。"
+ },
+ {
+  "slug": "shanghai-manhua-society",
+  "type": "institution",
+  "title": "上海漫画会（Shanghai Manhua Society）",
+  "name_en": "Shanghai Manhua Society",
+  "lines": "L258–L258",
+  "desc": "1927 年成立的年轻漫画家团体，创办《上海漫画》，推动中国讽刺漫画与连环漫画。"
+ },
+ {
+  "slug": "wing-on-department-store",
+  "type": "institution",
+  "title": "永安百货（Wing On Department Store）",
+  "name_en": "Wing On Department Store",
+  "lines": "L85–L107",
+  "desc": "上海南京路四大百货公司之一，以装饰性高层立面与橱窗、自动扶梯等现代零售技术著称。"
+ },
+ {
+  "slug": "carl-crow",
+  "type": "person",
+  "title": "卡尔·克劳（Carl Crow）",
+  "name_en": "Carl Crow",
+  "lines": "L170–L174",
+  "desc": "美国广告代理商，1918 年在上海创办克劳广告公司，把美国营销策略与中国视觉、语言习惯结合。"
+ },
+ {
+  "slug": "carrie-waara",
+  "type": "person",
+  "title": "嘉里·沃拉（Carrie Waara）",
+  "name_en": "Carrie Waara",
+  "lines": "L80–L190",
+  "desc": "艺术史学者，研究上海画报中的裸体、性与现代化论述。"
+ },
+ {
+  "slug": "chen-zhifo",
+  "type": "person",
+  "title": "陈之佛（Chen Zhifo）",
+  "name_en": "Chen Zhifo",
+  "lines": "L233–L233",
+  "desc": "纺织品设计师出身的平面设计师，东京艺术大学首位外国学生，为商务印书馆设计《东方杂志》等封面并著图案教材。"
+ },
+ {
+  "slug": "chiang-kai-shek",
+  "type": "person",
+  "title": "蒋介石（Chiang Kai-shek）",
+  "name_en": "Chiang Kai-shek",
+  "lines": "L20–L20",
+  "desc": "国民党领导人，1927 年定都南京，主导“南京十年”，发动新生活运动。"
+ },
+ {
+  "slug": "ellen-laing",
+  "type": "person",
+  "title": "梁庄爱伦（Ellen Laing）",
+  "name_en": "Ellen Johnston Laing",
+  "lines": "L119–L170",
+  "desc": "艺术史学者，研究上海月份牌与视觉文化，指出月份牌绘制分工高度专业化。"
+ },
+ {
+  "slug": "feng-zikai",
+  "type": "person",
+  "title": "丰子恺（Feng Zikai）",
+  "name_en": "Feng Zikai",
+  "lines": "L235–L256",
+  "desc": "漫画家与艺术教育家，以简笔水墨评论日常生活，被称为中国漫画创始人，任开明书店董事。"
+ },
+ {
+  "slug": "gao-jianfu",
+  "type": "person",
+  "title": "高剑父（Gao Jianfu）",
+  "name_en": "Gao Jianfu",
+  "lines": "L74–L190",
+  "desc": "岭南画派画家，与高奇峰创办《真相画报》，受孙中山任命主持广东工业美术委员会与学校。"
+ },
+ {
+  "slug": "gao-qifeng",
+  "type": "person",
+  "title": "高奇峰（Gao Qifeng）",
+  "name_en": "Gao Qifeng",
+  "lines": "L188–L190",
+  "desc": "岭南画派画家，《真相画报》编辑与封面设计者，以中西混合图案风格著称。"
+ },
+ {
+  "slug": "huang-chiuju",
+  "type": "person",
+  "title": "黄楚九（Huang Chiuju）",
+  "name_en": "Huang Chiuju",
+  "lines": "L158–L166",
+  "desc": "上海医药与娱乐业企业家，以人丹、龙虎公司与大世界推动本土品牌广告与空间营销。"
+ },
+ {
+  "slug": "lang-jingshan",
+  "type": "person",
+  "title": "郎静山（Lang Jingshan）",
+  "name_en": "Lang Jingshan",
+  "lines": "L205–L262",
+  "desc": "现代摄影先驱，为《美术生活》《上海漫画》等刊物拍摄人像与艺术照片。"
+ },
+ {
+  "slug": "li-shutong",
+  "type": "person",
+  "title": "李叔同（Li Shutong）",
+  "name_en": "Li Shutong",
+  "lines": "L235–L235",
+  "desc": "艺术教育家，曾在东京学习西画，回国后在杭州开设西画课程，早期把平面插画与商业美术引入教学。"
+ },
+ {
+  "slug": "liu-haisu",
+  "type": "person",
+  "title": "刘海粟（Liu Haisu）",
+  "name_en": "Liu Haisu",
+  "lines": "L74–L74",
+  "desc": "留西画家，1912 年创办艺术学校，后发展为上海美术专科学校，设手工艺与商业美术课程。"
+ },
+ {
+  "slug": "lu-shaofei",
+  "type": "person",
+  "title": "鲁少飞（Lu Shaofei）",
+  "name_en": "Lu Shaofei",
+  "lines": "L258–L264",
+  "desc": "漫画家与编辑，上海漫画会创办者之一，主编《时代漫画》，组织大量讽刺漫画创作。"
+ },
+ {
+  "slug": "prajadhipok",
+  "type": "person",
+  "title": "拉玛七世（Prajadhipok / Rama VII）",
+  "name_en": "Prajadhipok",
+  "lines": "L306–L308",
+  "desc": "拉玛六世继任者，1932 年政变后暹罗由君主专制转为君主立宪，其统治延续至 1935 年。"
+ },
+ {
+  "slug": "qian-juntao",
+  "type": "person",
+  "title": "钱君匋（Qian Juntao）",
+  "name_en": "Qian Juntao",
+  "lines": "L235–L239",
+  "desc": "职业平面设计师，受丰子恺影响，任职开明书店，书籍与期刊封面从自然图案转向俄罗斯构成主义。"
+ },
+ {
+  "slug": "saneh-khlaikhlu-an",
+  "type": "person",
+  "title": "萨尼赫·克莱克鲁安（Saneh Khlaikhlu'an）",
+  "name_en": "Saneh Khlaikhlu'an",
+  "lines": "L320–L320",
+  "desc": "暹罗女性杂志封面插画领军者与广告艺术家，作品带有明显西方特征或中国月份牌影响。"
+ },
+ {
+  "slug": "sherman-cochran",
+  "type": "person",
+  "title": "舍曼·科克伦（Sherman Cochran）",
+  "name_en": "Sherman Cochran",
+  "lines": "L94–L158",
+  "desc": "历史学家，研究上海商业文化与中外企业，分析黄楚九的药品广告策略。"
+ },
+ {
+  "slug": "sun-yat-sen",
+  "type": "person",
+  "title": "孙中山（Sun Yat-sen）",
+  "name_en": "Sun Yat-sen",
+  "lines": "L10–L18",
+  "desc": "中国民主革命领袖，领导辛亥革命推翻清王朝，创建国民党并提出三民主义。"
+ },
+ {
+  "slug": "tang-yingwei",
+  "type": "person",
+  "title": "唐英伟（Tang Yingwei）",
+  "name_en": "Tang Yingwei",
+  "lines": "L279–L281",
+  "desc": "年轻版画家，《木刻界》主编，以木刻响应艺术宣传的号召，作品表现示威与解放主题。"
+ },
+ {
+  "slug": "tao-yuanqing",
+  "type": "person",
+  "title": "陶元庆（Tao Yuanqing）",
+  "name_en": "Tao Yuanqing",
+  "lines": "L231–L231",
+  "desc": "画家与封面设计师，1924 年起与鲁迅合作，在杭州国立艺术院教授设计，善用传统纹样与西方技法。"
+ },
+ {
+  "slug": "xie-zhiguang",
+  "type": "person",
+  "title": "谢之光（Xie Zhiguang）",
+  "name_en": "Xie Zhiguang",
+  "lines": "L176–L178",
+  "desc": "克劳广告公司核心中国画家，兼擅报纸广告、月份牌与杂志广告，强调产品与使用者的特色图形。"
+ },
+ {
+  "slug": "ye-lingfeng",
+  "type": "person",
+  "title": "叶灵凤（Ye Lingfeng）",
+  "name_en": "Ye Lingfeng",
+  "lines": "L225–L260",
+  "desc": "作家与插画家，把比亚兹莱的装饰风格带入中国，被称为“中国的比亚兹莱”，任《上海漫画》编辑。"
+ },
+ {
+  "slug": "ye-qianyu",
+  "type": "person",
+  "title": "叶浅予（Ye Qianyu）",
+  "name_en": "Ye Qianyu",
+  "lines": "L258–L262",
+  "desc": "漫画家与插画家，上海漫画会创办者之一，创作中国早期连环漫画《王先生》。"
+ },
+ {
+  "slug": "yuan-shikai",
+  "type": "person",
+  "title": "袁世凯（Yuan Shikai）",
+  "name_en": "Yuan Shikai",
+  "lines": "L10–L20",
+  "desc": "清末北洋军事领袖，接替孙中山出任总统，短暂复辟帝制后于 1916 年去世。"
+ },
+ {
+  "slug": "zhang-guangyu",
+  "type": "person",
+  "title": "张光宇（Zhang Guangyu）",
+  "name_en": "Zhang Guangyu",
+  "lines": "L80–L260",
+  "desc": "上海商业艺术家与漫画家，涉足家具、月份牌、书籍封面与讽刺杂志，1932 年出版《近代工艺美术》。"
+ },
+ {
+  "slug": "nanjing",
+  "type": "place",
+  "title": "南京（Nanjing）",
+  "name_en": "Nanjing",
+  "lines": "L20–L105",
+  "desc": "1927 年国民政府在蒋介石主导下定为首都，1927–1937 年被称为“南京十年”。"
+ },
+ {
+  "slug": "ark-magazine",
+  "type": "publication",
+  "title": "《方舟》（The Ark）",
+  "name_en": "The Ark",
+  "lines": "L209–L213",
+  "desc": "1934 年天津出版的画报，采用德国新字体与照片蒙太奇，1937 年日本侵华后停刊。"
+ },
+ {
+  "slug": "art-life",
+  "type": "publication",
+  "title": "《美术生活》（Art Life）",
+  "name_en": "Art Life",
+  "lines": "L205–L205",
+  "desc": "上海小型印刷公司出版的画报，推广艺术之美并涉技术、工业设计、体育与城市规划，刊郎静山摄影。"
+ },
+ {
+  "slug": "creation-monthly",
+  "type": "publication",
+  "title": "《创造月刊》（Creation Monthly）",
+  "name_en": "Creation Monthly",
+  "lines": "L223–L225",
+  "desc": "创造社刊物，封面采用醒目图形，首次向中国文学界介绍比亚兹莱的装饰风格。"
+ },
+ {
+  "slug": "literature-monthly",
+  "type": "publication",
+  "title": "《文艺月报》（Literature Monthly）",
+  "name_en": "Literature Monthly",
+  "lines": "L239–L239",
+  "desc": "1935 年创刊的文学杂志，钱君匋为第一期设计构成主义风格封面，是其风格转向的代表。"
+ },
+ {
+  "slug": "modern-applied-arts",
+  "type": "publication",
+  "title": "《近代工艺美术》（Modern Applied Arts）",
+  "name_en": "Modern Applied Arts",
+  "lines": "L80–L80",
+  "desc": "张光宇 1932 年出版的工艺美术著作，把柏林、巴黎与维也纳视为新风格发源地。"
+ },
+ {
+  "slug": "modern-sketch",
+  "type": "publication",
+  "title": "《时代漫画》（Modern Sketch）",
+  "name_en": "Modern Sketch",
+  "lines": "L264–L269",
+  "desc": "1930 年代上海讽刺漫画杂志，鲁少飞主编，汇集上海漫画会成员并发表抗战宣传漫画。"
+ },
+ {
+  "slug": "new-youth",
+  "type": "publication",
+  "title": "《新青年》（New Youth）",
+  "name_en": "New Youth",
+  "lines": "L217–L217",
+  "desc": "1915 年创刊的新文化运动核心杂志，传播科学、进步思想，1920 年起成為中共支持者，1926 年停刊。"
+ },
+ {
+  "slug": "pattern-design-course",
+  "type": "publication",
+  "title": "《图案过程》（Pattern Design Course）",
+  "name_en": "Tuan Goucheng",
+  "lines": "L233–L233",
+  "desc": "陈之佛的基础设计教材，1930 年初版并多次再版，用于商业美术与图案教学。"
+ },
+ {
+  "slug": "true-record",
+  "type": "publication",
+  "title": "《真相画报》（The True Record）",
+  "name_en": "The True Record",
+  "lines": "L188–L192",
+  "desc": "1912 年上海十日刊画报，高奇峰、高剑父创办，以彩色封面、漫画与照片叙事开画报先河。"
+ },
+ {
+  "slug": "woodcut-world",
+  "type": "publication",
+  "title": "《木刻界》（Woodcut World）",
+  "name_en": "Woodcut World",
+  "lines": "L279–L281",
+  "desc": "现代版画会 1936 年创办的木刻期刊，唐英伟主编，封面以木刻表现示威与解放主题。"
+ },
+ {
+  "slug": "cheongsam",
+  "type": "term",
+  "title": "旗袍（Cheongsam / Qipao）",
+  "name_en": "Cheongsam",
+  "lines": "L94–L135",
+  "desc": "20 世纪 30 年代上海流行的紧身高领短袖连衣裙，经电影明星与月份牌仕女推动成为现代时尚符号。"
+ },
+ {
+  "slug": "mandarin-duck-and-butterfly-school",
+  "type": "term",
+  "title": "鸳鸯蝴蝶派（Mandarin Duck and Butterfly School）",
+  "name_en": "Mandarin Duck and Butterfly School",
+  "lines": "L221–L221",
+  "desc": "民国最广为人知的通俗文学流派，以言情小说为主，与新文化作家的严肃文学形成对照。"
+ },
+ {
+  "slug": "new-culture-movement",
+  "type": "term",
+  "title": "新文化运动（New Culture Movement）",
+  "name_en": "New Culture Movement",
+  "lines": "L66–L221",
+  "desc": "1915 年后以《新青年》为中心的思想文化运动，提倡白话文、科学、民主与西方艺术思想。"
+ },
+ {
+  "slug": "new-life-movement",
+  "type": "term",
+  "title": "新生活运动（New Life Movement）",
+  "name_en": "New Life Movement",
+  "lines": "L20–L205",
+  "desc": "1934 年蒋介石发起的公民纪律与社会风气运动，提倡纪律、反浪费，并把国货消费纳入公民义务。"
+ },
+ {
+  "slug": "xie-zhiguang-xiangya-ad-1921",
+  "type": "work",
+  "title": "谢之光上海湘雅公司报纸广告（Xie Zhiguang Newspaper Ad, 1921）",
+  "name_en": "Xie Zhiguang Newspaper Ad for Shanghai Xiangya",
+  "lines": "L176–L176",
+  "desc": "谢之光 1921 年为雪花膏、花露水厂商上海湘雅公司设计的报纸广告，以留白与产品瓶组合突破传统。"
+ },
+ {
+  "slug": "zheng-mantuo-dachang-poster-1919",
+  "type": "work",
+  "title": "郑曼陀大昌烟草月份牌（Zheng Mantuo Dachang Tobacco Poster, 1919）",
+  "name_en": "Zheng Mantuo Calendar Poster for Dachang Tobacco",
+  "lines": "L131–L131",
+  "desc": "郑曼陀 1919 年为大昌烟草公司绘制的月份牌，以浴后人物题材与半裸形象体现商业月份牌的情色化手法。"
+ }
+]

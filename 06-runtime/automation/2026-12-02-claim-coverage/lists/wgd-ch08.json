@@ -1,0 +1,530 @@
+[
+ {
+  "slug": "armory-show-1913",
+  "type": "event",
+  "title": "军火库展览（The Armory Show）",
+  "name_en": "The Armory Show",
+  "lines": "L301–L301",
+  "desc": "1913年纽约举办的美国第一次欧洲现代艺术展，虽引发争议，却使现代主义进入美国并改变美国艺术发展途径。"
+ },
+ {
+  "slug": "france-at-war-exhibition-1940",
+  "type": "event",
+  "title": "“战争中的法国”展览（France at War）",
+  "name_en": "France at War",
+  "lines": "L237–L237",
+  "desc": "1940年法国情报服务部在纽约世界博览会举办的展览，由让·卡卢设计，取得很大成功。"
+ },
+ {
+  "slug": "industrial-arts-exhibition-1925",
+  "type": "event",
+  "title": "大都会艺术博物馆工业艺术年展（Industrial Arts Exhibition）",
+  "name_en": "Industrial Arts Exhibition",
+  "lines": "L431–L431",
+  "desc": "纽约大都会艺术博物馆主办的工业艺术年展，美国主流社会借此首次表示对装饰艺术等现代流派的兴趣。"
+ },
+ {
+  "slug": "monte-carlo-rally",
+  "type": "event",
+  "title": "蒙地卡罗汽车大赛（Monte Carlo Rally）",
+  "name_en": "Monte Carlo Rally",
+  "lines": "L293–L293",
+  "desc": "在摩纳哥蒙地卡罗举行的汽车大赛，法尔库西为其设计的宣传海报以高速动感著称。"
+ },
+ {
+  "slug": "vienna-music-and-theatre-festival-1924",
+  "type": "event",
+  "title": "维也纳音乐与戏剧节（Musik- und Theaterfest, 1924）",
+  "name_en": "Vienna Music and Theatre Festival",
+  "lines": "L367–L367",
+  "desc": "1924年在维也纳举办的音乐与戏剧节，宾德为其设计的海报成为奥地利装饰艺术运动发展的里程碑。"
+ },
+ {
+  "slug": "chicago-cubs",
+  "type": "institution",
+  "title": "芝加哥小熊棒球队（Chicago Cubs）",
+  "name_en": "Chicago Cubs",
+  "lines": "L501–L501",
+  "desc": "美国芝加哥职业棒球队，与箭牌口香糖同属一位老板，谢帕德为其设计多幅生动海报与积分卡。"
+ },
+ {
+  "slug": "cluett-peabody",
+  "type": "institution",
+  "title": "克鲁特-皮巴迪公司（Cluett-Peabody & Co.）",
+  "name_en": "Cluett-Peabody & Co.",
+  "lines": "L534–L534",
+  "desc": "美国专营衬衫及配件的公司，其“箭牌”衬衫广告由莱恩德克绘制，创造“箭领人”形象。"
+ },
+ {
+  "slug": "conde-nast-publications",
+  "type": "institution",
+  "title": "康德·纳斯特出版公司（Condé Nast Publications）",
+  "name_en": "Condé Nast Publications",
+  "lines": "L397–L397",
+  "desc": "美国出版公司，出版《时尚》《名利场》《家庭和园林》等杂志，亚加在此主持多份刊物的设计。"
+ },
+ {
+  "slug": "hearst-corporation",
+  "type": "institution",
+  "title": "赫斯特报业（Hearst Corporation）",
+  "name_en": "Hearst Corporation",
+  "lines": "L450–L450",
+  "desc": "美国报业与出版集团，1913年由赫斯特收购《哈珀斯·芭莎》，推动该杂志采用摄影插图。"
+ },
+ {
+  "slug": "itc-fonts",
+  "type": "institution",
+  "title": "ITC字体公司（ITC Fonts）",
+  "name_en": "ITC Fonts",
+  "lines": "L129–L129",
+  "desc": "美国字体公司，发行库提斯多款装饰艺术风格字体，也是其电子字体授权公司之一。"
+ },
+ {
+  "slug": "kellogg-company",
+  "type": "institution",
+  "title": "家乐氏公司（Kellogg）",
+  "name_en": "Kellogg",
+  "lines": "L534–L534",
+  "desc": "美国食品企业，莱恩德克为其玉米片绘制“科洛格孩子”广告人物，在美国广为人知。"
+ },
+ {
+  "slug": "wrigley-company",
+  "type": "institution",
+  "title": "箭牌口香糖公司（Wrigley）",
+  "name_en": "Wrigley",
+  "lines": "L501–L501",
+  "desc": "美国口香糖企业，谢帕德1932—1963年任其艺术总监达30年，其口香糖广告在美国几乎家喻户晓。"
+ },
+ {
+  "slug": "austin-cooper",
+  "type": "person",
+  "title": "奥斯丁·库珀（Austin Cooper）",
+  "name_en": "Austin Cooper",
+  "lines": "L334–L334",
+  "desc": "英国图画现代主义海报设计师，完全采用立体主义绘画语汇，将人物与景物重叠构图，为伦敦地铁与铁路公司创作海报。"
+ },
+ {
+  "slug": "carmel-snow",
+  "type": "person",
+  "title": "卡梅尔·斯诺（Carmel Snow）",
+  "name_en": "Carmel Snow",
+  "lines": "L450–L450",
+  "desc": "美国时尚杂志编辑，1933年被赫斯特聘为《哈珀斯·芭莎》总编，并聘请蒙卡西担任杂志摄影师。"
+ },
+ {
+  "slug": "charles-gesmar",
+  "type": "person",
+  "title": "查尔斯·盖斯玛（Charles Gesmar）",
+  "name_en": "Charles Gesmar",
+  "lines": "L229–L230",
+  "desc": "法国舞台服装与演出海报设计师，生于南锡，为巴黎当红女星设计海报与服装，28岁前病逝，留下大量装饰艺术成果。"
+ },
+ {
+  "slug": "conde-nast",
+  "type": "person",
+  "title": "康德·纳斯特（Condé Nast）",
+  "name_en": "Condé Nast",
+  "lines": "L397–L397",
+  "desc": "美国出版家，康德·纳斯特出版公司总裁，赏识亚加的设计才华并使其主持《时尚》杂志设计。"
+ },
+ {
+  "slug": "dorothy-shepard",
+  "type": "person",
+  "title": "多萝西·谢帕德（Dorothy Shepard）",
+  "name_en": "Dorothy Shepard",
+  "lines": "L528–L528",
+  "desc": "美国平面设计师，奥提斯·谢帕德之妻，与丈夫合作完成风靡全美的箭牌双倍薄荷口香糖广告。"
+ },
+ {
+  "slug": "heinz-schulz-neudamm",
+  "type": "person",
+  "title": "海因茨·舒尔茨-纽达姆（Heinz Schulz-Neudamm）",
+  "name_en": "Heinz Schulz-Neudamm",
+  "lines": "L177–L177",
+  "desc": "德国海报设计师，为乌法电影公司影片《大都会》设计宣传海报，是德国电影海报的重要作者。"
+ },
+ {
+  "slug": "henri-cartier-bresson",
+  "type": "person",
+  "title": "亨利·卡蒂尔-布雷松（Henri Cartier-Bresson）",
+  "name_en": "Henri Cartier-Bresson",
+  "lines": "L427–L427",
+  "desc": "法国摄影师，被布罗多维奇起用为《哈珀斯·芭莎》供稿，是欧洲现代摄影进入美国杂志的重要作者。"
+ },
+ {
+  "slug": "joan-crawford",
+  "type": "person",
+  "title": "琼·克劳馥（Joan Crawford）",
+  "name_en": "Joan Crawford",
+  "lines": "L474–L474",
+  "desc": "美国电影演员，1932年受邀为纽约梅西百货拍摄装饰艺术风格时装照，该服装销售超过50万件。"
+ },
+ {
+  "slug": "joseph-mcknight",
+  "type": "person",
+  "title": "约瑟夫·麦克奈特（Joseph McKnight）",
+  "name_en": "Joseph McKnight",
+  "lines": "L299–L299",
+  "desc": "美国犹他大学任教教授，赞赏考弗的努力与才华，资助他赴芝加哥学习艺术并赴巴黎、欧洲进修。"
+ },
+ {
+  "slug": "juan-balcera",
+  "type": "person",
+  "title": "胡安·巴尔西拉（Juan Balcera）",
+  "name_en": "Juan Balcera",
+  "lines": "L182–L182",
+  "desc": "西班牙海报设计师，1929年为西班牙南部名城塞维利亚设计旅游海报。"
+ },
+ {
+  "slug": "nick-curtis",
+  "type": "person",
+  "title": "尼克·库提斯（Nick Curtis）",
+  "name_en": "Nick Curtis",
+  "lines": "L125–L126",
+  "desc": "美国字体设计师，生于芝加哥，设计约650种装饰艺术风格字体，1997年后转向电子字体，是当代装饰艺术字体的突出代表。"
+ },
+ {
+  "slug": "norman-rockwell",
+  "type": "person",
+  "title": "诺曼·罗克威尔（Norman Rockwell）",
+  "name_en": "Norman Rockwell",
+  "lines": "L536–L536",
+  "desc": "美国插图画家，奉莱恩德克为导师；1977年莱恩德克入选美国插图家协会名人堂时，其影响已被广泛承认。"
+ },
+ {
+  "slug": "otis-shepard",
+  "type": "person",
+  "title": "奥提斯·谢帕德（Otis Shepard）",
+  "name_en": "Otis Shepard",
+  "lines": "L501–L501",
+  "desc": "美国广告设计师，曾赴维也纳随宾德学习，1932—1963年任箭牌口香糖艺术总监达30年，擅长喷笔与简洁留白。"
+ },
+ {
+  "slug": "paul-t-frankl",
+  "type": "person",
+  "title": "保罗·弗兰克尔（Paul T. Frankl）",
+  "name_en": "Paul T. Frankl",
+  "lines": "L49–L49",
+  "desc": "装饰艺术风格设计师，1980年前后设计装饰艺术风格座钟，作品现藏于纽约布鲁克林博物馆。"
+ },
+ {
+  "slug": "plinio-codognato",
+  "type": "person",
+  "title": "普利尼奥·科多纳托（Plinio Codognato）",
+  "name_en": "Plinio Codognato",
+  "lines": "L139–L139",
+  "desc": "意大利海报设计师，1921年为“帕尼扎”帽子公司设计广告，以礼帽适合所有男士为诉求。"
+ },
+ {
+  "slug": "robert-falcucci",
+  "type": "person",
+  "title": "罗伯特·法尔库西（Robert Falcucci）",
+  "name_en": "Robert Falcucci",
+  "lines": "L293–L293",
+  "desc": "法国海报设计师与插图家，生于沙托鲁，曾为雷诺设计汽车广告，以蒙地卡罗汽车大赛海报著称。"
+ },
+ {
+  "slug": "sol-hess",
+  "type": "person",
+  "title": "索尔·赫斯（Sol Hess）",
+  "name_en": "Sol Hess",
+  "lines": "L105–L105",
+  "desc": "美国字体设计师，将本顿设计的百老汇体扩展出小写字母，并开发带装饰线的百老汇字体版本。"
+ },
+ {
+  "slug": "tony-duquette",
+  "type": "person",
+  "title": "托尼·杜奎特（Tony Duquette）",
+  "name_en": "Tony Duquette",
+  "lines": "L469–L469",
+  "desc": "美国室内设计师，1930年代为洛杉矶布洛克百货公司做室内设计，体现装饰艺术风格在商业空间的应用。"
+ },
+ {
+  "slug": "william-randolph-hearst",
+  "type": "person",
+  "title": "威廉·伦道夫·赫斯特（William Randolph Hearst）",
+  "name_en": "William Randolph Hearst",
+  "lines": "L450–L450",
+  "desc": "美国报业巨头，1913年收购《哈珀斯·芭莎》，在其主管下该杂志很早就开始采用摄影插图。"
+ },
+ {
+  "slug": "bordeaux",
+  "type": "place",
+  "title": "波尔多（Bordeaux）",
+  "name_en": "Bordeaux",
+  "lines": "L195–L195",
+  "desc": "法国城市，与巴黎并列为法国装饰艺术平面设计的两个重要中心之一。"
+ },
+ {
+  "slug": "martinsville",
+  "type": "place",
+  "title": "马丁斯维尔（Martinsville）",
+  "name_en": "Martinsville",
+  "lines": "L464–L464",
+  "desc": "美国俄亥俄州城市，平面设计师威廉·艾迪生·德威金斯1880年出生于此。"
+ },
+ {
+  "slug": "montana",
+  "type": "place",
+  "title": "蒙大拿州（Montana）",
+  "name_en": "Montana",
+  "lines": "L297–L297",
+  "desc": "美国西北部州，海报设计师爱德华·麦克奈特·考弗出生于该州。"
+ },
+ {
+  "slug": "art-of-the-poster",
+  "type": "publication",
+  "title": "《海报的艺术》（Art of the Poster）",
+  "name_en": "Art of the Poster",
+  "lines": "L328–L328",
+  "desc": "考弗1924年出版的著作，从历史脉络与美学发展角度界定现代海报艺术，是现代平面设计经典读物。"
+ },
+ {
+  "slug": "fortune-magazine",
+  "type": "publication",
+  "title": "《幸运》（Fortune）",
+  "name_en": "Fortune",
+  "lines": "L431–L431",
+  "desc": "美国主流杂志，与《名利场》《哈珀斯·芭莎》一同在封面与版面采用新的现代设计语汇，推动装饰艺术在美国传播。"
+ },
+ {
+  "slug": "house-and-garden",
+  "type": "publication",
+  "title": "《家庭和园林》（House and Garden）",
+  "name_en": "House and Garden",
+  "lines": "L397–L397",
+  "desc": "美国杂志，亚加到美国后主持其设计工作，采用无饰线体、摄影插图与非对称版面。"
+ },
+ {
+  "slug": "l-intransigeant-newspaper",
+  "type": "publication",
+  "title": "《强势报》（L'Intransigeant）",
+  "name_en": "L'Intransigeant",
+  "lines": "L199–L199",
+  "desc": "巴黎报纸，卡桑德拉1925年为其设计海报，以高声呐喊的女性与放射状电线象征报纸的宣传特性。"
+ },
+ {
+  "slug": "the-daily-herald",
+  "type": "publication",
+  "title": "《每日论坛报》（The Daily Herald）",
+  "name_en": "The Daily Herald",
+  "lines": "L303–L303",
+  "desc": "英国重要报纸，考弗1919年为其设计海报并获得英国设计界一致好评。"
+ },
+ {
+  "slug": "the-saturday-evening-post",
+  "type": "publication",
+  "title": "《星期六晚邮报》（The Saturday Evening Post）",
+  "name_en": "The Saturday Evening Post",
+  "lines": "L530–L530",
+  "desc": "美国杂志，莱恩德克为其绘制322张封面与插图，合作长达44年，使其成为当时的明星杂志。"
+ },
+ {
+  "slug": "art-deco-colour-palette",
+  "type": "term",
+  "title": "装饰艺术色彩计划（Art Deco Colour Palette）",
+  "name_en": "Art Deco Colour Palette",
+  "lines": "L73–L73",
+  "desc": "装饰艺术鲜明强烈的色彩体系，重视鲜红、鲜黄、鲜蓝、橘红等原色以及古铜、金、银等金属色，与典雅的传统配色大相径庭。"
+ },
+ {
+  "slug": "jazz-modernism",
+  "type": "term",
+  "title": "爵士现代主义（Jazz Modernism）",
+  "name_en": "Jazz Modernism",
+  "lines": "L24–L24",
+  "desc": "法国等地对“装饰艺术”的部分称呼，因美国爵士音乐与表演是影响该风格的因素之一；与为大众服务的现代主义立场不同。"
+ },
+ {
+  "slug": "primitivism",
+  "type": "term",
+  "title": "原始主义（Primitivism）",
+  "name_en": "Primitivism",
+  "lines": "L46–L46",
+  "desc": "20世纪初欧洲前卫艺术对非洲、南美洲原始部落艺术的借鉴潮流，其面具的象征性与夸张简练语言影响了设计与装饰艺术。"
+ },
+ {
+  "slug": "a-train-every-90-seconds-poster",
+  "type": "work",
+  "title": "《每90秒一班车》海报（A Train Every 90 Seconds Poster）",
+  "name_en": "A Train Every 90 Seconds Poster",
+  "lines": "L352–L352",
+  "desc": "盖姆斯1937年设计的海报，巧妙呼应伦敦地铁的标志，是英国图画现代主义公共宣传海报的代表。"
+ },
+ {
+  "slug": "abram-games-blood-donor-poster",
+  "type": "work",
+  "title": "献血招募海报（Blood Donor Poster）",
+  "name_en": "Blood Donor Poster",
+  "lines": "L363–L363",
+  "desc": "盖姆斯在二战期间设计的献血号召海报，以大手掌托献血瓶、瓶内士兵三个图形重叠，标题清晰，被视为现代海报经典。"
+ },
+ {
+  "slug": "acier-noir",
+  "type": "work",
+  "title": "阿西尔黑体（Acier Noir）",
+  "name_en": "Acier Noir",
+  "lines": "L103–L103",
+  "desc": "卡桑德拉1936年设计的黑体字体，是其装饰艺术风格字体代表作之一。"
+ },
+ {
+  "slug": "becky-sharp",
+  "type": "work",
+  "title": "《蓓姬·夏普》（Becky Sharp）",
+  "name_en": "Becky Sharp",
+  "lines": "L165–L165",
+  "desc": "1935年问世的第一部彩色故事片，昭示电影艺术日趋成熟，也推动电影海报设计的发展。"
+ },
+ {
+  "slug": "caledonia-typeface",
+  "type": "work",
+  "title": "卡列多尼亚体（Caledonia）",
+  "name_en": "Caledonia",
+  "lines": "L497–L497",
+  "desc": "德威金斯设计的印刷字体，与伊列克特拉体同为当时美国应用最广泛的印刷字体。"
+ },
+ {
+  "slug": "chicago-cubs-scorecard",
+  "type": "work",
+  "title": "芝加哥小熊队积分卡（Chicago Cubs Scorecard）",
+  "name_en": "Chicago Cubs Scorecard",
+  "lines": "L503–L503",
+  "desc": "谢帕德为芝加哥小熊棒球队设计的积分卡，体现其生动明快的体育广告风格。"
+ },
+ {
+  "slug": "chrysler-building",
+  "type": "work",
+  "title": "克莱斯勒大厦（Chrysler Building）",
+  "name_en": "Chrysler Building",
+  "lines": "L56–L57",
+  "desc": "纽约摩天大楼，其室内色彩与图案具有典型装饰艺术风格，又带有流线型特征，常被用作两种风格难以区分的例子。"
+ },
+ {
+  "slug": "cuppa-joe-font",
+  "type": "work",
+  "title": "库帕·卓体（Cuppa Joe）",
+  "name_en": "Cuppa Joe",
+  "lines": "L129–L129",
+  "desc": "库提斯设计的重要装饰艺术风格字体之一，由ITC等字体公司发行。"
+ },
+ {
+  "slug": "daily-herald-poster-1919",
+  "type": "work",
+  "title": "《每日论坛报》海报（Daily Herald Poster, 1919）",
+  "name_en": "Daily Herald Poster",
+  "lines": "L303–L303",
+  "desc": "考弗1919年为英国《每日论坛报》设计的海报，以黄色纵向长方形为底，顶部是立体构成的黑白飞鸟，标题为“早起的鸟儿”。"
+ },
+ {
+  "slug": "electra-typeface",
+  "type": "work",
+  "title": "伊列克特拉体（Electra）",
+  "name_en": "Electra",
+  "lines": "L497–L497",
+  "desc": "德威金斯设计的印刷字体，与卡列多尼亚体同为当时美国应用最广泛的印刷字体。"
+ },
+ {
+  "slug": "metropolis-poster",
+  "type": "work",
+  "title": "《大都会》电影海报（Metropolis Poster）",
+  "name_en": "Metropolis Poster",
+  "lines": "L177–L177",
+  "desc": "舒尔茨-纽达姆为德国乌法电影公司1926年影片《大都会》设计的宣传海报。"
+ },
+ {
+  "slug": "monte-carlo-rally-poster-1921",
+  "type": "work",
+  "title": "蒙地卡罗汽车大赛海报（Monte Carlo Rally Poster, 1921）",
+  "name_en": "Monte Carlo Rally Poster",
+  "lines": "L293–L293",
+  "desc": "法尔库西为“蒙地卡罗汽车大赛”设计的宣传海报，用一条强劲细线渲染高速动感，用色单纯、对比强烈。"
+ },
+ {
+  "slug": "nickelodeon-typeface",
+  "type": "work",
+  "title": "尼克罗德安体（Nickelodeon）",
+  "name_en": "Nickelodeon",
+  "lines": "L127–L127",
+  "desc": "库提斯1969年大学期间设计的第一套字体，标志其字体设计生涯的开端。"
+ },
+ {
+  "slug": "normandie-poster",
+  "type": "work",
+  "title": "“诺曼底号”海报（Normandie Poster）",
+  "name_en": "Normandie Poster",
+  "lines": "L201–L201",
+  "desc": "卡桑德拉1935年为远洋游船“诺曼底号”设计的海报，与北线快车、大西洋号海报同属装饰艺术平面设计经典。"
+ },
+ {
+  "slug": "old-gate-lane-font",
+  "type": "work",
+  "title": "老门巷NF体（Old Gate Lane NF）",
+  "name_en": "Old Gate Lane NF",
+  "lines": "L129–L129",
+  "desc": "库提斯设计的装饰艺术风格字体之一，属于其约650种装饰艺术字体中的代表作品。"
+ },
+ {
+  "slug": "peignot-typeface",
+  "type": "work",
+  "title": "佩尼奥体（Peignot）",
+  "name_en": "Peignot",
+  "lines": "L103–L103",
+  "desc": "卡桑德拉1937年设计的装饰艺术风格字体，由德拜尼与派诺字体铸造厂出品。"
+ },
+ {
+  "slug": "rockefeller-center",
+  "type": "work",
+  "title": "洛克菲勒中心（Rockefeller Center）",
+  "name_en": "Rockefeller Center",
+  "lines": "L9–L9",
+  "desc": "纽约洛克菲勒中心建筑群被视为装饰艺术运动的产物之一，说明该运动涵盖从产品包装到大型建筑的广泛范围。"
+ },
+ {
+  "slug": "salto-pozzanghera-ombrello",
+  "type": "work",
+  "title": "《持伞跃过水坑》摄影（Salto Pozzanghera Ombrello）",
+  "name_en": "Salto Pozzanghera Ombrello",
+  "lines": "L436–L436",
+  "desc": "蒙卡西1943年的摄影作品，以室外抓拍与动态瞬间体现其主观表现与平面构成特色。"
+ },
+ {
+  "slug": "the-jazz-singer",
+  "type": "work",
+  "title": "《爵士歌手》（The Jazz Singer）",
+  "name_en": "The Jazz Singer",
+  "lines": "L165–L165",
+  "desc": "1927年上映的第一部有声电影，登上大银幕标志电影进入有声时代，也使电影海报成为平面设计重要题材。"
+ },
+ {
+  "slug": "touraine-typeface",
+  "type": "work",
+  "title": "图兰体（Touraine）",
+  "name_en": "Touraine",
+  "lines": "L103–L103",
+  "desc": "卡桑德拉1947年设计的字体，与其彼夫体、佩尼奥体同属装饰艺术字体探索。"
+ },
+ {
+  "slug": "vienna-music-and-theatre-festival-poster-1924",
+  "type": "work",
+  "title": "1924年维也纳音乐与戏剧节海报（Vienna Music and Theatre Festival Poster, 1924）",
+  "name_en": "Vienna Music and Theatre Festival Poster",
+  "lines": "L367–L367",
+  "desc": "宾德1924年为维也纳音乐与戏剧节设计的海报，两个吹号艺人完全以立体主义方法分解为三角形，简单明快、主题清晰。"
+ },
+ {
+  "slug": "working-towards-greater-new-york",
+  "type": "work",
+  "title": "《建设大纽约》摄影（Working Towards Greater New York）",
+  "name_en": "Working Towards Greater New York",
+  "lines": "L448–L448",
+  "desc": "蒙卡西1940年的摄影作品，以特殊角度与平面构成表现纽约建设，体现欧洲现代主义摄影的影响。"
+ },
+ {
+  "slug": "wrigley-doublemint-ad",
+  "type": "work",
+  "title": "箭牌双倍薄荷口香糖广告（Wrigley's Doublemint Ad）",
+  "name_en": "Wrigley's Doublemint Ad",
+  "lines": "L528–L528",
+  "desc": "奥提斯·谢帕德与多萝西·谢帕德夫妇合作的箭牌双倍薄荷口香糖广告，风靡全美。"
+ }
+]

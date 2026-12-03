@@ -1,0 +1,378 @@
+[
+ {
+  "slug": "phoenix-settlement-1904",
+  "type": "event",
+  "title": "凤凰住宅（Phoenix Settlement, 1904）",
+  "name_en": "Phoenix Settlement",
+  "lines": "L93–L93",
+  "desc": "甘地 1904 年在南非建立的自我维护社区实验，实践简朴自给生活，后因政治工作离开。"
+ },
+ {
+  "slug": "tolstoy-farm-1910",
+  "type": "event",
+  "title": "托尔斯泰农场（Tolstoy Farm, 1910）",
+  "name_en": "Tolstoy Farm",
+  "lines": "L99–L99",
+  "desc": "甘地 1910 年在约翰内斯堡附近建立的公社，居民自建房屋、烘焙面包、制作凉鞋，以托尔斯泰之名表达精神认同。"
+ },
+ {
+  "slug": "all-india-spinners-association",
+  "type": "institution",
+  "title": "全印度纺织者协会（All-India Spinners Association, 1925）",
+  "name_en": "All-India Spinners Association",
+  "lines": "L101–L101",
+  "desc": "甘地 1925 年成立的纺织协会，在村庄收集与分发纺纱、开设土布商店，试图以手工纺织辅助经济改革。"
+ },
+ {
+  "slug": "asiatic-litho-printing-press",
+  "type": "institution",
+  "title": "亚洲石印局（Asiatic Litho Printing Press, 1915）",
+  "name_en": "Asiatic Litho Printing Press",
+  "lines": "L259–L261",
+  "desc": "关蕙农 1915 年在香港创办的印刷公司，以石印技术印制月份牌与药品包装；鼎盛期每四至五天生产一款新月份牌。"
+ },
+ {
+  "slug": "central-weaving-institute",
+  "type": "institution",
+  "title": "中央纺织学院（Central Weaving Institute）",
+  "name_en": "Central Weaving Institute",
+  "lines": "L57–L57",
+  "desc": "哈弗尔设立的飞梭织造训练中心，训练孟加拉精英青年使用新式织机，体现其印度手工业浪漫主义观点。"
+ },
+ {
+  "slug": "city-tobacco-company-bangalore",
+  "type": "institution",
+  "title": "班加罗尔市烟草公司（City Tobacco Company of Bangalore）",
+  "name_en": "City Tobacco Company of Bangalore",
+  "lines": "L205–L205",
+  "desc": "班加罗尔的烟草企业，生产王公香烟并委托拉维·瓦尔马绘制广告月份牌。"
+ },
+ {
+  "slug": "hindustan-aircraft-1940",
+  "type": "institution",
+  "title": "印度斯坦飞机公司（Hindustan Aircraft, 1940）",
+  "name_en": "Hindustan Aircraft",
+  "lines": "L155–L155",
+  "desc": "沃尔昌德 1940 年成立的飞机制造公司，为印度空军生产飞机；因资金与经验不足将管理权交给英国，独立后国有化。"
+ },
+ {
+  "slug": "indian-aluminium-company",
+  "type": "institution",
+  "title": "印度铝制品公司（Indian Aluminium Company）",
+  "name_en": "Indian Aluminium Company",
+  "lines": "L121–L121",
+  "desc": "由厄德利·诺顿在马德拉斯创立，源自 1898 年查特顿在艺术学校开展的铝制家用容器项目，是印度铝制品工业的先驱。"
+ },
+ {
+  "slug": "indian-industrial-conference",
+  "type": "institution",
+  "title": "印度工业会议（Indian Industrial Conference, 1905）",
+  "name_en": "Indian Industrial Conference",
+  "lines": "L141–L141",
+  "desc": "1905 年接替印度工业协会使命的工业组织，R. C. 达特任第一任主席，成员多为西化印度商人。"
+ },
+ {
+  "slug": "indian-institute-of-architects",
+  "type": "institution",
+  "title": "印度建筑学院（Indian Institute of Architects）",
+  "name_en": "Indian Institute of Architects",
+  "lines": "L89–L89",
+  "desc": "印度建筑师专业组织，1937 年组织孟买梦想家居展览会，希望借此推动现代建筑与室内设计的发展。"
+ },
+ {
+  "slug": "jay-engineering-works",
+  "type": "institution",
+  "title": "杰工程工坊（Jay Engineering Works, 1935）",
+  "name_en": "Jay Engineering Works",
+  "lines": "L145–L145",
+  "desc": "1935 年设于加尔各答的小型工厂，尝试生产缝纫机并以“乌莎”为商标；1938 年由斯里·拉姆接管。"
+ },
+ {
+  "slug": "jj-school-of-art",
+  "type": "institution",
+  "title": "孟买 J.J. 艺术学校（Sir J. J. School of Art）",
+  "name_en": "Sir J. J. School of Art",
+  "lines": "L203–L203",
+  "desc": "孟买艺术学校，以现实主义绘画风格闻名，毗邻电影制片厂，培养了大量商业海报与广告册设计师。"
+ },
+ {
+  "slug": "kowloon-rattan-ware-company",
+  "type": "institution",
+  "title": "九龙藤器公司（Kowloon Rattan Ware Company）",
+  "name_en": "Kowloon Rattan Ware Company",
+  "lines": "L255–L255",
+  "desc": "香港以藤器生产为特色的家具制造商，是香港中小型工厂多样产品的一例。"
+ },
+ {
+  "slug": "linotype-company",
+  "type": "institution",
+  "title": "莱诺铸排机公司（Linotype Company）",
+  "name_en": "Linotype Company",
+  "lines": "L165–L165",
+  "desc": "1935 年向孟加拉人介绍排字机的印刷设备公司；该机直到第二次世界大战之后才实际投入使用。"
+ },
+ {
+  "slug": "paisa-fund-glass-works",
+  "type": "institution",
+  "title": "派萨基金玻璃工坊（Paisa Fund Glass Works, 1908）",
+  "name_en": "Paisa Fund Glass Works",
+  "lines": "L143–L143",
+  "desc": "1908 年设于马哈拉施特拉邦德来冈的玻璃容器工厂，以农民小额投资募集资本并聘用留美化学工程师，衍生多家玻璃厂。"
+ },
+ {
+  "slug": "science-and-industry-education-association",
+  "type": "institution",
+  "title": "科学与工业教育促进协会（Association for the Advancement of Scientific and Industrial Education, 1904）",
+  "name_en": "Association for the Advancement of Scientific and Industrial Education",
+  "lines": "L139–L139",
+  "desc": "1904 年成立的协会，提供奖学金送印度学生赴海外接受技术教育，学成者回国创业。"
+ },
+ {
+  "slug": "tai-ying-steel-window-manufactory",
+  "type": "institution",
+  "title": "泰盈铁窗制造公司（Tai Ying Steel Window Manufactory Company）",
+  "name_en": "Tai Ying Steel Window Manufactory Company",
+  "lines": "L255–L255",
+  "desc": "香港生产铁质家具与铁窗的制造企业，体现香港小型工厂对金属家具的生产能力。"
+ },
+ {
+  "slug": "alfred-chatterton",
+  "type": "person",
+  "title": "阿尔弗雷德·查特顿（Alfred Chatterton, 1866–1958）",
+  "name_en": "Alfred Chatterton",
+  "lines": "L119–L127",
+  "desc": "英国工程师，1888 年到马德拉斯大学工程学院任教，推动中小型工业、铝制容器与制革等技术项目，著《印度工业进化》。"
+ },
+ {
+  "slug": "baburao-painter",
+  "type": "person",
+  "title": "巴伯拉·佩因特（Baburao Painter）",
+  "name_en": "Baburao Painter",
+  "lines": "L227–L231",
+  "desc": "印度电影导演与海报设计师，1924 年绘制《卡利安的珍宝》海报，沿用 19 世纪戏剧海报描绘关键场景的手法。"
+ },
+ {
+  "slug": "d-g-phalke",
+  "type": "person",
+  "title": "D. G. 帕克（D. G. Phalke）",
+  "name_en": "D. G. Phalke",
+  "lines": "L227–L227",
+  "desc": "印度电影先驱，1913 年编导《哈里什昌德拉国王》，1917 年创办印度电影公司；其视觉语言源自拉维·瓦尔马绘画。"
+ },
+ {
+  "slug": "jawaharlal-nehru",
+  "type": "person",
+  "title": "贾瓦拉哈尔·尼赫鲁（Jawaharlal Nehru）",
+  "name_en": "Jawaharlal Nehru",
+  "lines": "L105–L105",
+  "desc": "印度独立后首任总理，将国民大会党成员普遍穿着的土布服装称为“自由的制服”。"
+ },
+ {
+  "slug": "lala-shri-ram",
+  "type": "person",
+  "title": "拉拉·斯里·拉姆（Lala Shri Ram, 1884–1963）",
+  "name_en": "Lala Shri Ram",
+  "lines": "L145–L145",
+  "desc": "印度实业家，1934 年收购孟加拉陶器工坊，1938 年接管杰工程工坊，推动缝纫机与陶瓷生产。"
+ },
+ {
+  "slug": "r-c-dutt",
+  "type": "person",
+  "title": "R. C. 达特（R. C. Dutt）",
+  "name_en": "R. C. Dutt",
+  "lines": "L41–L41",
+  "desc": "印度经济史学家与早期工业化支持者，1902—1904 年完成《印度的经济史》，认为田间或织机劳作所得优于工厂雇佣。"
+ },
+ {
+  "slug": "ramananda-chatterjee",
+  "type": "person",
+  "title": "拉玛南达·查特吉（Ramananda Chatterjee, 1865–1943）",
+  "name_en": "Ramananda Chatterjee",
+  "lines": "L167–L167",
+  "desc": "孟加拉出版人与编辑，1907 年创办《现代评论》，以英文发表民族主义观点。"
+ },
+ {
+  "slug": "satish-chandra-mukherjee",
+  "type": "person",
+  "title": "萨蒂什·钱德拉·穆克吉（Satish Chandra Mukherjee, 1865–1945）",
+  "name_en": "Satish Chandra Mukherjee",
+  "lines": "L43–L43",
+  "desc": "孟加拉民族主义者，《黎明》期刊创办者与主编，通过黎明会办学与研讨会传播国货与自治理念。"
+ },
+ {
+  "slug": "tirthankar-roy",
+  "type": "person",
+  "title": "图桑卡·罗伊（Tirthankar Roy）",
+  "name_en": "Tirthankar Roy",
+  "lines": "L18–L18",
+  "desc": "印度经济史学家，指出本土手工业者面临的海外挑战主要来自纺织业，其次为金属、玻璃、陶器、皮革与木工。"
+ },
+ {
+  "slug": "umaid-singh",
+  "type": "person",
+  "title": "乌美·辛格（Umaid Singh）",
+  "name_en": "Umaid Singh",
+  "lines": "L77–L77",
+  "desc": "焦特布尔王公，偏好现代装饰风格，委托建造乌美巴哈旺宫并聘请诺尔布林设计室内。"
+ },
+ {
+  "slug": "vera-anstey",
+  "type": "person",
+  "title": "维拉·安斯蒂（Vera Anstey）",
+  "name_en": "Vera Anstey",
+  "lines": "L133–L133",
+  "desc": "英国经济学家，1929 年著《印度经济发展状态》，认为印度未完成工业化改革，主张英国式工业政策与技术训练。"
+ },
+ {
+  "slug": "flying-shuttle-loom",
+  "type": "procedure",
+  "title": "飞梭织布机（Flying Shuttle Loom）",
+  "name_en": "Flying Shuttle Loom",
+  "lines": "L57–L57",
+  "desc": "约翰·凯 1733 年发明的织布机，哈弗尔 1902 年引入孟加拉以加快织造；因成本与上层兴趣减退，推广未达预期。"
+ },
+ {
+  "slug": "art-and-swadeshi-1911",
+  "type": "publication",
+  "title": "《艺术与斯瓦黛西》（Art and Swadeshi, 1911）",
+  "name_en": "Art and Swadeshi",
+  "lines": "L67–L67",
+  "desc": "库马拉斯瓦米 1911 年散文集，批评国货商店商品沿用旧审美且价高质次，主张艺术学校以印度传统取代西方模式。"
+ },
+ {
+  "slug": "economic-development-of-india-1929",
+  "type": "publication",
+  "title": "《印度经济发展状态》（The Economic Development of India, 1929）",
+  "name_en": "The Economic Development of India",
+  "lines": "L133–L133",
+  "desc": "安斯蒂 1929 年的印度经济研究，提供有用信息但以殖民者视角书写，主张英国提供经济援助与技术训练。"
+ },
+ {
+  "slug": "economic-history-of-india",
+  "type": "publication",
+  "title": "《印度的经济史》（Economic History of India, 1902–1904）",
+  "name_en": "Economic History of India",
+  "lines": "L41–L41",
+  "desc": "R. C. 达特 1902—1904 年完成的印度经济史著作，质疑工厂体系对印度劳动者的意义，是早期工业化争论的重要文本。"
+ },
+ {
+  "slug": "indian-home-rule-1909",
+  "type": "publication",
+  "title": "《印度自治》（Indian Home Rule / Hind Swaraj, 1909）",
+  "name_en": "Indian Home Rule",
+  "lines": "L93–L93",
+  "desc": "甘地 1909 年以系列文章形式提出的独立理念，批评现代文明对物质与技术的依赖，主张印度自治。"
+ },
+ {
+  "slug": "industrial-evolution-in-india-1912",
+  "type": "publication",
+  "title": "《印度工业进化》（Industrial Evolution in India, 1912）",
+  "name_en": "Industrial Evolution in India",
+  "lines": "L125–L125",
+  "desc": "查特顿 1912 年在马德拉斯出版的论文集，主张以中小型企业实现“人与机器的明智结合”。"
+ },
+ {
+  "slug": "kalyan-magazine",
+  "type": "publication",
+  "title": "《卡利安》（Kalyan）",
+  "name_en": "Kalyan",
+  "lines": "L167–L167",
+  "desc": "在北印度出版、以全英文编辑面向海外印度人的宗教画报，传播宗教意象并触及不识字民众。"
+ },
+ {
+  "slug": "modern-review-1907",
+  "type": "publication",
+  "title": "《现代评论》（Modern Review, 1907）",
+  "name_en": "Modern Review",
+  "lines": "L167–L167",
+  "desc": "拉玛南达·查特吉 1907 年创办的英文画报，推动民族主义观点并吸引全国读者；石印插图后由网版印刷取代。"
+ },
+ {
+  "slug": "chinese-medicine-packaging",
+  "type": "term",
+  "title": "中药包装（Chinese Medicine Packaging）",
+  "name_en": "Chinese Medicine Packaging",
+  "lines": "L263–L265",
+  "desc": "香港中药企业的金属罐、纸盒、玻璃罐与纸袋包装；以创办人照片、商标与简单插图说明用法、身体部位或穴位。"
+ },
+ {
+  "slug": "dhoti",
+  "type": "term",
+  "title": "腰布（Dhoti）",
+  "name_en": "Dhoti",
+  "lines": "L103–L103",
+  "desc": "环绕身体的传统腰布，甘地以土布制成并日常穿着，成为抵制欧洲布料的服饰象征。"
+ },
+ {
+  "slug": "indian-handicraft-sector",
+  "type": "term",
+  "title": "印度手工业（Indian Handicraft Sector）",
+  "name_en": "Indian Handicraft Sector",
+  "lines": "L18–L22",
+  "desc": "印度城乡以铁匠、木匠、陶工等为主体的手工业生产体系；在曼彻斯特棉布与英资工厂冲击下仍延续，城市作坊渐引入有限机械。"
+ },
+ {
+  "slug": "swaraj",
+  "type": "term",
+  "title": "自治（Swaraj）",
+  "name_en": "Swaraj",
+  "lines": "L8–L8",
+  "desc": "印度独立运动的核心政治目标，既指摆脱英国统治，也包含经济与社会自立；1921 年由印度国民大会党正式接受。"
+ },
+ {
+  "slug": "kalyan-khajina-1924",
+  "type": "work",
+  "title": "《卡利安的珍宝》海报（Kalyan Khajina, 1924）",
+  "name_en": "Kalyan Khajina",
+  "lines": "L231–L231",
+  "desc": "巴伯拉·佩因特 1924 年绘制的早期电影海报，描绘希瓦吉国王发现宝藏却见到女性的关键场景，模仿 J.J. 艺校现实主义风格（图 34.08）。"
+ },
+ {
+  "slug": "kodak-manual-1931",
+  "type": "work",
+  "title": "柯达手册（Kodak Manual, 1931）",
+  "name_en": "Kodak Manual",
+  "lines": "L209–L218",
+  "desc": "柯达 1931 年面向印度中产阶级的相机广告手册；画面以持相机的英化印度女性对照耍蛇人与顶罐女性，把后者塑造为异国情调象征（图 34.07）。"
+ },
+ {
+  "slug": "maharaja-cigarettes-calendar-1912",
+  "type": "work",
+  "title": "王公香烟月份牌（Maharaja Cigarettes Calendar, 1912）",
+  "name_en": "Maharaja Cigarettes Calendar",
+  "lines": "L205–L207",
+  "desc": "拉贾·拉维·瓦尔马为班加罗尔市烟草公司绘制的月份牌，以迈索尔王公肖像为画面，对受过教育的印度受众具有温和的民族主义吸引力（图 34.06）。"
+ },
+ {
+  "slug": "railway-station-vendor-cart-1920s",
+  "type": "work",
+  "title": "火车站零售车（Railway Station Vendor Cart, 1920s）",
+  "name_en": "Railway Station Vendor Cart",
+  "lines": "L26–L29",
+  "desc": "印度火车站售卖糖果、雪茄与香烟的有轮小车；木质框架配玻璃板，车厢如置于车轮上的盒子，集合木、金属与玻璃裁切工艺（图 34.01）。"
+ },
+ {
+  "slug": "raja-harishchandra-1913",
+  "type": "work",
+  "title": "《哈里什昌德拉国王》（Raja Harishchandra, 1913）",
+  "name_en": "Raja Harishchandra",
+  "lines": "L227–L227",
+  "desc": "D. G. 帕克 1913 年出品并编导的印度第一部电影，神话戏剧视觉风格取自拉维·瓦尔马的绘画。"
+ },
+ {
+  "slug": "sunlight-soap-poster",
+  "type": "work",
+  "title": "日光牌香皂海报（Sunlight Soap Poster）",
+  "name_en": "Sunlight Soap Poster",
+  "lines": "L201–L201",
+  "desc": "以毗湿奴神与两位配偶为海报主体，把商品与印度神祇形象结合以同时吸引印度与英国受众（彩图 72）。"
+ },
+ {
+  "slug": "umaid-bhawan-palace",
+  "type": "work",
+  "title": "乌美巴哈旺宫（Umaid Bhawan Palace）",
+  "name_en": "Umaid Bhawan Palace",
+  "lines": "L77–L77",
+  "desc": "焦特布尔王宫，结合现代装饰风格与古代印度佛塔形式；室内壁画、玻璃画与马赛克由诺尔布林设计，家具由当地工匠制作。"
+ }
+]

@@ -38,7 +38,7 @@ relations:
   relation_source: explicit
   review_status: evidence_backed_relation
 - relation_type: member_of
-  target: ../institutions/lner.md
+  target: ../institutions/london-and-north-eastern-railway.md
   target_type: institution
   note: A4 机车属 LNER 车队。
   evidence_ref:
@@ -83,7 +83,7 @@ version: 1
 ## 相关知识元
 
 - [奈吉尔·格雷斯利（Nigel Gresley）](../persons/nigel-gresley.md)（创作者：格雷斯利设计 A4 流线型机车。）
-- [伦敦与东北地区铁路公司（LNER）](../institutions/lner.md)（所属：A4 机车属 LNER 车队。）
+- [伦敦与东北地区铁路公司（LNER）](../institutions/london-and-north-eastern-railway.md)（所属：A4 机车属 LNER 车队。）
 
 ## 验证状态
 

@@ -37,7 +37,7 @@ relations:
   relation_source: explicit
   review_status: evidence_backed_relation
 - relation_type: associated_institution
-  target: ../institutions/roycrafters.md
+  target: ../institutions/roycrofters.md
   target_type: institution
   note: 哈伯德在东奥罗拉建立皇家佃农社群。
   evidence_ref:
@@ -82,7 +82,7 @@ version: 1
 ## 相关知识元
 
 - [威廉·莫里斯（William Morris）](../persons/william-morris.md)（influenced_by：哈伯德 1894 年访默顿修道院后转向工艺美术。）
-- [皇家佃农（Roycrofters）](../institutions/roycrafters.md)（关联机构：哈伯德在东奥罗拉建立皇家佃农社群。）
+- [皇家佃农（Roycrofters）](../institutions/roycrofters.md)（关联机构：哈伯德在东奥罗拉建立皇家佃农社群。）
 
 ## 验证状态
 

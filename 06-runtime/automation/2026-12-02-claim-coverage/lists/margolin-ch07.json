@@ -1,0 +1,602 @@
+[
+ {
+  "slug": "1472-portuguese-arrive-congo",
+  "type": "event",
+  "title": "1472 年葡萄牙人抵达刚果（Portuguese Arrive in Kongo, 1472）",
+  "name_en": "Portuguese Arrive in Kongo, 1472",
+  "lines": "L16–L16",
+  "desc": "葡萄牙探险者于 1472 年抵达刚果王国，开启欧洲与西非的早期接触，但直到 1553 年才开始系统性贸易。"
+ },
+ {
+  "slug": "1519-cortes-arrives-mexico",
+  "type": "event",
+  "title": "1519 年科尔蒂斯抵达墨西哥（Cortés Arrives in Mexico, 1519）",
+  "name_en": "Cortés Arrives in Mexico, 1519",
+  "lines": "L58–L58",
+  "desc": "西班牙将领荷南·科尔蒂斯率军于 1519 年抵达墨西哥，两年后攻陷阿兹特克首都特诺奇提特兰。"
+ },
+ {
+  "slug": "1521-fall-of-tenochtitlan",
+  "type": "event",
+  "title": "1521 年特诺奇提特兰陷落（Fall of Tenochtitlan, 1521）",
+  "name_en": "Fall of Tenochtitlan, 1521",
+  "lines": "L58–L64",
+  "desc": "1521 年阿兹特克首都特诺奇提特兰被西班牙人攻陷，阿兹特克帝国灭亡，墨西哥城在废墟上建立。"
+ },
+ {
+  "slug": "1533-conquest-of-inca",
+  "type": "event",
+  "title": "1533 年印加被征服（Conquest of the Inca, 1533）",
+  "name_en": "Conquest of the Inca, 1533",
+  "lines": "L60–L60",
+  "desc": "弗朗西斯科·皮萨罗于 1533 年征服印加帝国，随后西班牙在安第斯地区建立殖民统治。"
+ },
+ {
+  "slug": "1538-first-printing-press-mexico",
+  "type": "event",
+  "title": "1538 年墨西哥第一家印刷所建立（First Printing Press in Mexico, 1538）",
+  "name_en": "First Printing Press in Mexico, 1538",
+  "lines": "L166–L166",
+  "desc": "塞维利亚印刷商胡安·克伦伯格于 1538 年建立墨西哥及新大陆第一家印刷企业，1540 年印出第一部书。"
+ },
+ {
+  "slug": "1592-japanese-invasion-korea",
+  "type": "event",
+  "title": "1592 年日本侵朝（Japanese Invasion of Korea, 1592）",
+  "name_en": "Japanese Invasion of Korea, 1592",
+  "lines": "L484–L505",
+  "desc": "丰臣秀吉于 1592 年发动侵朝战争，日军夺取朝鲜印刷设备与活字，将其献给后阳成天皇并投入日本印刷。"
+ },
+ {
+  "slug": "1607-jamestown-founded",
+  "type": "event",
+  "title": "1607 年詹姆斯敦建立（Jamestown Founded, 1607）",
+  "name_en": "Jamestown Founded, 1607",
+  "lines": "L212–L212",
+  "desc": "1607 年第一批英国殖民者抵达北美，在今弗吉尼亚建立詹姆斯敦，成为英属北美殖民地的最早据点。"
+ },
+ {
+  "slug": "1776-declaration-of-independence",
+  "type": "event",
+  "title": "1776 年《独立宣言》通过（Declaration of Independence, 1776）",
+  "name_en": "Declaration of Independence, 1776",
+  "lines": "L289–L367",
+  "desc": "1776 年 7 月 4 日大陆会议通过《独立宣言》，约翰·当列普在费城印制首版，采用卡斯隆体，成为美国印刷史标志。"
+ },
+ {
+  "slug": "1853-perry-expedition",
+  "type": "event",
+  "title": "1853 年佩里来航（Perry Expedition, 1853）",
+  "name_en": "Perry Expedition, 1853",
+  "lines": "L537–L537",
+  "desc": "美国海军准将马休·佩里 1853 年率四艘军舰抵达日本，1854 年签订《神奈川条约》，结束日本两百余年锁国。"
+ },
+ {
+  "slug": "asante-kingdom",
+  "type": "institution",
+  "title": "阿桑特王国（Asante Kingdom）",
+  "name_en": "Asante Kingdom",
+  "lines": "L37–L54",
+  "desc": "17 世纪控制今加纳中南部大部分地区的西非王国，以库马西为都，是金砝码、织物与宫廷工艺的生产中心。"
+ },
+ {
+  "slug": "british-east-india-company",
+  "type": "institution",
+  "title": "英国东印度公司（British East India Company）",
+  "name_en": "British East India Company",
+  "lines": "L10–L10",
+  "desc": "英国对印度及亚洲贸易的特许公司，在莫卧儿衰落后掌握印度大部分权力，并推动苏拉特造船与印度棉布贸易。"
+ },
+ {
+  "slug": "antonio-de-espinosa",
+  "type": "person",
+  "title": "安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa）",
+  "name_en": "Antonio de Espinosa",
+  "lines": "L168–L168",
+  "desc": "来自塞维利亚的铸字工，被认为是在墨西哥真正制造铅字的第一人，为胡安·帕布洛设计新字样。"
+ },
+ {
+  "slug": "antonio-ricardo",
+  "type": "person",
+  "title": "安东尼奥·里卡多（Antonio Ricardo）",
+  "name_en": "Antonio Ricardo",
+  "lines": "L170–L170",
+  "desc": "意大利都灵印刷商，曾在墨西哥与欧恰特共事，1584 年在秘鲁利马建立南美洲第一家出版社。"
+ },
+ {
+  "slug": "bernardino-de-sahagun",
+  "type": "person",
+  "title": "贝尔纳迪奥·德·萨哈贡（Bernardino de Sahagún）",
+  "name_en": "Bernardino de Sahagún",
+  "lines": "L94–L94",
+  "desc": "方济会修士，用 45 年整理原生墨西哥文化，写成《新西班牙风物通志》，全书含 2,000 余幅当地艺术家绘制的插图。"
+ },
+ {
+  "slug": "chojiro",
+  "type": "person",
+  "title": "朝次郎（Chojiro）",
+  "name_en": "Chojiro",
+  "lines": "L492–L492",
+  "desc": "日本制瓦师出身的陶工，受千利休委托以红、黑陶土制作手造茶碗，创制乐烧并使其烧制技术流传后世。"
+ },
+ {
+  "slug": "felipe-guaman-poma-de-ayala",
+  "type": "person",
+  "title": "菲利佩·古阿曼·波马·德·阿亚拉（Felipe Guaman Poma de Ayala）",
+  "name_en": "Felipe Guaman Poma de Ayala",
+  "lines": "L96–L162",
+  "desc": "秘鲁土著编年史家与绘图者，以西班牙语和盖丘亚语写作《新历史与好政府》，含近 400 幅全页插图，批判西班牙殖民暴行。"
+ },
+ {
+  "slug": "francisco-pizarro",
+  "type": "person",
+  "title": "弗朗西斯科·皮萨罗（Francisco Pizarro）",
+  "name_en": "Francisco Pizarro",
+  "lines": "L60–L60",
+  "desc": "西班牙征服者，1533 年征服印加帝国，推动秘鲁沦为西班牙殖民地。"
+ },
+ {
+  "slug": "hernan-cortes",
+  "type": "person",
+  "title": "荷南·科尔蒂斯（Hernán Cortés）",
+  "name_en": "Hernán Cortés",
+  "lines": "L58–L58",
+  "desc": "西班牙征服者，1519 年率军抵达墨西哥，1521 年攻陷阿兹特克首都特诺奇提特兰。"
+ },
+ {
+  "slug": "hokusai",
+  "type": "person",
+  "title": "葛饰北斋（Hokusai）",
+  "name_en": "Hokusai",
+  "lines": "L527–L527",
+  "desc": "江户时代浮世绘画师，与安藤广重、东洲斋写乐同属 18 世纪中叶彩色木刻版画黄金期的代表艺术家。"
+ },
+ {
+  "slug": "honami-koetsu",
+  "type": "person",
+  "title": "本阿弥光悦（Hon'ami Koetsu）",
+  "name_en": "Hon'ami Koetsu",
+  "lines": "L507–L509",
+  "desc": "日本书法家、茶陶与漆器制作者，与角仓素庵合作在京都嵯峨出版书籍，以书法雕版并负责艺术指导。"
+ },
+ {
+  "slug": "john-campbell",
+  "type": "person",
+  "title": "约翰·坎贝尔（John Campbell）",
+  "name_en": "John Campbell",
+  "lines": "L287–L288",
+  "desc": "波士顿书商与邮政局长，1704 年发行《波士顿新闻通报》，这是北美殖民地第一份稳定发行的报纸。"
+ },
+ {
+  "slug": "john-dunlap",
+  "type": "person",
+  "title": "约翰·当列普（John Dunlap）",
+  "name_en": "John Dunlap",
+  "lines": "L363–L367",
+  "desc": "费城印刷商，1776 年 7 月 4 日印制《独立宣言》首版，即通常所称的邓拉普宽边印刷本。"
+ },
+ {
+  "slug": "li-yu",
+  "type": "person",
+  "title": "李渔（Li Yu）",
+  "name_en": "Li Yu",
+  "lines": "L460–L462",
+  "desc": "明末清初文人、戏曲家与生活美学作者，在《闲情偶寄》中论述室内装饰、家具与实用设计，主张简朴与原创。"
+ },
+ {
+  "slug": "matthew-perry",
+  "type": "person",
+  "title": "马休·佩里（Matthew Perry）",
+  "name_en": "Matthew Perry",
+  "lines": "L537–L537",
+  "desc": "美国海军准将，1853 年率四艘军舰抵达日本，1854 年签订《神奈川条约》，结束日本两百余年锁国。"
+ },
+ {
+  "slug": "oda-nobunaga",
+  "type": "person",
+  "title": "织田信长（Oda Nobunaga）",
+  "name_en": "Oda Nobunaga",
+  "lines": "L472–L474",
+  "desc": "日本战国时代大名，推进统一进程，重整商业与行会制度，并率先将火器用于战争、下令建造铁甲安宅船。"
+ },
+ {
+  "slug": "pedro-ocharte",
+  "type": "person",
+  "title": "佩德罗·欧恰特（Pedro Ocharte）",
+  "name_en": "Pedro Ocharte",
+  "lines": "L168–L169",
+  "desc": "法国印刷商，1549 年前后到墨西哥，1563–1592 年间出版宗教与世俗书籍，并继承克伦伯格—帕布洛印刷传统。"
+ },
+ {
+  "slug": "sen-rikyu",
+  "type": "person",
+  "title": "千利休（Sen Rikyu）",
+  "name_en": "Sen Rikyu",
+  "lines": "L490–L492",
+  "desc": "16 世纪日本茶道大师，为织田信长与丰臣秀吉服务，确立极简、不对称的茶道美学，并委托制作乐烧茶碗。"
+ },
+ {
+  "slug": "tokugawa-ieyasu",
+  "type": "person",
+  "title": "德川家康（Tokugawa Ieyasu）",
+  "name_en": "Tokugawa Ieyasu",
+  "lines": "L507–L509",
+  "desc": "德川幕府创立者，1603 年开启江户幕府；重视印刷，在 1599–1606 年间主持印制大批以中文著作为主的书籍。"
+ },
+ {
+  "slug": "toyotomi-hideyoshi",
+  "type": "person",
+  "title": "丰臣秀吉（Toyotomi Hideyoshi）",
+  "name_en": "Toyotomi Hideyoshi",
+  "lines": "L472–L505",
+  "desc": "日本战国大名，1590 年完成统一，1592 年发动侵朝战争并在战后夺取朝鲜印刷设备与活字。"
+ },
+ {
+  "slug": "william-bradford",
+  "type": "person",
+  "title": "威廉·布拉德福特（William Bradford）",
+  "name_en": "William Bradford",
+  "lines": "L369–L369",
+  "desc": "英国印刷商，1725 年在纽约创办《纽约公报》，是纽约第一家报纸的创立者。"
+ },
+ {
+  "slug": "benin-city",
+  "type": "place",
+  "title": "贝宁城（Benin City）",
+  "name_en": "Benin City",
+  "lines": "L18–L22",
+  "desc": "埃多语贝宁王国的都城，位于今尼日利亚南部，以象牙雕、木雕、黄铜与青铜铸造等宫廷工匠行会闻名。"
+ },
+ {
+  "slug": "boston",
+  "type": "place",
+  "title": "波士顿（Boston）",
+  "name_en": "Boston",
+  "lines": "L287–L288",
+  "desc": "马萨诸塞殖民地的重要港口与印刷中心，18 世纪成为报纸出版与政治讨论的枢纽。"
+ },
+ {
+  "slug": "cuzco",
+  "type": "place",
+  "title": "库斯科（Cuzco）",
+  "name_en": "Cuzco",
+  "lines": "L60–L60",
+  "desc": "印加帝国首都，12 世纪建都，16 世纪成为西班牙殖民统治安第斯地区的重要城市。"
+ },
+ {
+  "slug": "havana",
+  "type": "place",
+  "title": "哈瓦那（Havana）",
+  "name_en": "Havana",
+  "lines": "L176–L176",
+  "desc": "古巴殖民城市，18 世纪出现《哈瓦那公报》与《哈瓦那期刊报》等早期报刊，是加勒比印刷与新闻业节点。"
+ },
+ {
+  "slug": "jamestown",
+  "type": "place",
+  "title": "詹姆斯敦（Jamestown）",
+  "name_en": "Jamestown",
+  "lines": "L212–L212",
+  "desc": "1607 年第一批英国殖民者在今弗吉尼亚建立的定居点，是英属北美殖民地的最早据点之一。"
+ },
+ {
+  "slug": "kumasi",
+  "type": "place",
+  "title": "库马西（Kumasi）",
+  "name_en": "Kumasi",
+  "lines": "L37–L54",
+  "desc": "阿桑特王国首都，城区内设专门工艺作坊区，是金砝码、皇家座椅与宫廷工艺的生产中心。"
+ },
+ {
+  "slug": "kyoto",
+  "type": "place",
+  "title": "京都（Kyoto）",
+  "name_en": "Kyoto",
+  "lines": "L507–L509",
+  "desc": "日本传统都城与宫廷文化中心，17 世纪嵯峨本等精品印刷在京都嵯峨地区出版。"
+ },
+ {
+  "slug": "lima",
+  "type": "place",
+  "title": "利马（Lima）",
+  "name_en": "Lima",
+  "lines": "L170–L170",
+  "desc": "秘鲁殖民城市，1584 年建立南美洲第一家出版社，成为西属南美印刷与出版中心。"
+ },
+ {
+  "slug": "new-york",
+  "type": "place",
+  "title": "纽约（New York）",
+  "name_en": "New York",
+  "lines": "L369–L369",
+  "desc": "英属纽约殖民地城市，18 世纪与波士顿、费城并列为重要印刷中心，1725 年出现第一份报纸《纽约公报》。"
+ },
+ {
+  "slug": "philadelphia",
+  "type": "place",
+  "title": "费城（Philadelphia）",
+  "name_en": "Philadelphia",
+  "lines": "L371–L371",
+  "desc": "宾夕法尼亚殖民地城市，18 世纪成为北美最重要的印刷与出版中心之一，富兰克林与邓拉普均在此经营。"
+ },
+ {
+  "slug": "seto",
+  "type": "place",
+  "title": "濑户（Seto）",
+  "name_en": "Seto",
+  "lines": "L488–L488",
+  "desc": "日本陶瓷重镇，加藤景正 1227 年赴中国学习制瓷后在此设窑，后发展出“日本陶艺六都”之一的濑户烧。"
+ },
+ {
+  "slug": "surat",
+  "type": "place",
+  "title": "苏拉特（Surat）",
+  "name_en": "Surat",
+  "lines": "L420–L422",
+  "desc": "印度古吉拉特邦港口城市，在东印度公司推动下成为造船中心，印度木工在此复制英国船只设计。"
+ },
+ {
+  "slug": "tenochtitlan",
+  "type": "place",
+  "title": "特诺奇提特兰（Tenochtitlan）",
+  "name_en": "Tenochtitlan",
+  "lines": "L58–L64",
+  "desc": "阿兹特克帝国首都，位于特斯科科湖岛上，1521 年被科尔蒂斯攻陷，其后在旧址上建起墨西哥城。"
+ },
+ {
+  "slug": "bronze-casting",
+  "type": "procedure",
+  "title": "青铜铸造（Bronze Casting）",
+  "name_en": "Bronze Casting",
+  "lines": "L20–L22",
+  "desc": "贝宁王国工匠以失蜡法等技术铸造黄铜与青铜器物，用于宫廷仪式用品、头像与装饰，是贝宁工艺文化的核心。"
+ },
+ {
+  "slug": "japanese-sword-forging",
+  "type": "procedure",
+  "title": "日本铸剑（Japanese Sword Forging）",
+  "name_en": "Japanese Sword Forging",
+  "lines": "L480–L484",
+  "desc": "日本铸剑师沿用平安时代炼钢技艺，通过折叠锻打、淬火与研磨制作弯刀；镰仓时代精工剑在战国时代被更实用的打刀取代。"
+ },
+ {
+  "slug": "raku-firing",
+  "type": "procedure",
+  "title": "乐烧烧制（Raku Firing）",
+  "name_en": "Raku Firing",
+  "lines": "L492–L492",
+  "desc": "将手造陶碗高温烧至通红后取出、露天或置容器中冷却的快速烧成法，形成铅光泽与粗犷窑变，由朝次郎创制并传世。"
+ },
+ {
+  "slug": "woodblock-printing",
+  "type": "procedure",
+  "title": "木版印刷（Woodblock Printing）",
+  "name_en": "Woodblock Printing",
+  "lines": "L501–L527",
+  "desc": "在木板上反向雕刻文字或图像、施墨后覆纸刷印的复制技术，广泛用于东亚宗教读物、书籍与浮世绘。"
+ },
+ {
+  "slug": "boston-news-letter",
+  "type": "publication",
+  "title": "《波士顿新闻通报》（Boston News-Letter）",
+  "name_en": "Boston News-Letter",
+  "lines": "L287–L288",
+  "desc": "1704 年由约翰·坎贝尔在波士顿发行的殖民地第一份稳定报纸，单页双面印刷，报头用大号字体。"
+ },
+ {
+  "slug": "general-history-of-the-things-of-new-spain",
+  "type": "publication",
+  "title": "《新西班牙风物通志》（General History of the Things of New Spain）",
+  "name_en": "General History of the Things of New Spain",
+  "lines": "L94–L94",
+  "desc": "萨哈贡用 45 年整理、以西班牙语与纳瓦特尔语写成的民族志手稿，含 2,000 余幅当地艺术家绘制的插图。"
+ },
+ {
+  "slug": "ise-monogatari-1608",
+  "type": "publication",
+  "title": "《伊势物语》（Ise monogatari）",
+  "name_en": "Ise monogatari",
+  "lines": "L509–L530",
+  "desc": "1608 年由本阿弥光悦与角仓素庵在京都嵯峨出版的《伊势物语》，以书法雕版、插图与彩色印刷体现嵯峨本的美学水准。"
+ },
+ {
+  "slug": "new-york-gazette",
+  "type": "publication",
+  "title": "《纽约公报》（New York Gazette）",
+  "name_en": "New York Gazette",
+  "lines": "L369–L369",
+  "desc": "1725 年由威廉·布拉德福特在纽约创办的该市第一份报纸，版面仿效伦敦报纸，字体紧密、少用大标题。"
+ },
+ {
+  "slug": "nueva-coronica-y-buen-gobierno",
+  "type": "publication",
+  "title": "《新历史与好政府》（Nueva corónica y buen gobierno）",
+  "name_en": "Nueva corónica y buen gobierno",
+  "lines": "L96–L162",
+  "desc": "古阿曼·波马·德·阿亚拉约 1615 年完成的插图编年史，以西班牙语与盖丘亚语写作，含近 400 幅全页插图并批判殖民暴行。"
+ },
+ {
+  "slug": "vocabulario-en-lengua-castellana-y-mexicano-1571",
+  "type": "publication",
+  "title": "《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）",
+  "name_en": "Vocabulario en Lengua Castellana y Mexicano",
+  "lines": "L168–L168",
+  "desc": "阿隆索·德·莫利纳 1571 年出版的双语词典，由埃斯皮诺萨印制，标题首字母用罗马体、正文用哥特体。"
+ },
+ {
+  "slug": "xianqing-ouji",
+  "type": "publication",
+  "title": "《闲情偶寄》（Xianqing ouji）",
+  "name_en": "Xianqing ouji",
+  "lines": "L460–L462",
+  "desc": "李渔的笔记体著作，论述室内装饰、家具、园艺与生活美学，主张自然、简朴与原创，批评堆砌奢侈的居室。"
+ },
+ {
+  "slug": "calico",
+  "type": "term",
+  "title": "白棉布（Calico）",
+  "name_en": "Calico",
+  "lines": "L422–L424",
+  "desc": "得名于印度卡利卡特的国产白棉布，经苏拉特出口至非洲、中东、东南亚与英国，1720–1721 年英国因冲击羊毛业而立法禁止进口。"
+ },
+ {
+  "slug": "codex",
+  "type": "term",
+  "title": "古抄本（Codex）",
+  "name_en": "Codex",
+  "lines": "L84–L84",
+  "desc": "美洲土著以折叠书形式制作的带插图手抄本，用象形文字与图像记录社会、宗教与历史，西班牙征服后大量被毁。"
+ },
+ {
+  "slug": "jamdani",
+  "type": "term",
+  "title": "坚达尼（Jamdani）",
+  "name_en": "Jamdani",
+  "lines": "L390–L394",
+  "desc": "孟加拉地区精细的提花棉织物，莫卧儿时期纹样更精致并带波斯风格，是印度向欧洲出口的重要纺织品。"
+ },
+ {
+  "slug": "mon",
+  "type": "term",
+  "title": "家纹（Mon）",
+  "name_en": "Mon",
+  "lines": "L494–L494",
+  "desc": "日本家族或部落的单色圆形纹章，以花、鸟、箭、水轮等图案封缩在圆框内，用于区分身份、器物、旗帜与商号。"
+ },
+ {
+  "slug": "nastaliq",
+  "type": "term",
+  "title": "纳斯塔利字体（Nastaliq）",
+  "name_en": "Nastaliq",
+  "lines": "L392–L392",
+  "desc": "波斯书法体，传说由米尔·阿里创制；莫卧儿宫廷书法家穆罕默德·胡赛因·阿克什米尔常被与米尔·阿里并称。"
+ },
+ {
+  "slug": "oba",
+  "type": "term",
+  "title": "奥巴（Oba）",
+  "name_en": "Oba",
+  "lines": "L18–L18",
+  "desc": "贝宁王国最高政治人物的称号，掌握国家政权、经济与臣民，其宫殿与工匠行会围绕王权组织。"
+ },
+ {
+  "slug": "raku-ware",
+  "type": "term",
+  "title": "乐烧（Raku Ware）",
+  "name_en": "Raku Ware",
+  "lines": "L492–L492",
+  "desc": "朝次郎创制、经千利休推动的日本茶碗风格，以红或黑陶土手造、高温烧至通红后出窑冷却，形成独特铅光泽与粗犷造型。"
+ },
+ {
+  "slug": "ukiyo-e",
+  "type": "term",
+  "title": "浮世绘（Ukiyo-e）",
+  "name_en": "Ukiyo-e",
+  "lines": "L527–L527",
+  "desc": "18 世纪中叶达到黄金期的日本彩色木刻版画，题材包括城市生活、戏剧、美人画与风景，葛饰北斋、安藤广重、东洲斋写乐为代表。"
+ },
+ {
+  "slug": "asante-gold-weights",
+  "type": "work",
+  "title": "阿桑特金砝码（Asante Gold Weights）",
+  "name_en": "Asante Gold Weights",
+  "lines": "L28–L37",
+  "desc": "阿桑特王国用于称量金粉的黃铜砝码，早期为刻几何图案的方形或长方形，18 世纪出现动物、人物与谚语造型。"
+ },
+ {
+  "slug": "asipim-chair",
+  "type": "work",
+  "title": "埃斯皮孟座椅（Asipim Chair）",
+  "name_en": "Asipim Chair",
+  "lines": "L45–L54",
+  "desc": "阿桑特王国特有的皇家座椅，名称含“坚固构造”与“稳定政权”双重含义，可能由葡萄牙肘椅演化而来。"
+ },
+ {
+  "slug": "atakebune",
+  "type": "work",
+  "title": "安宅船（Atakebune）",
+  "name_en": "Atakebune",
+  "lines": "L474–L474",
+  "desc": "日本战国时代的大型战船，1576 年织田信长下令建造六艘铁甲安宅船，装备火炮与大口径步枪，被称为“大铁甲船”。"
+ },
+ {
+  "slug": "headrest",
+  "type": "work",
+  "title": "非洲头枕（African Headrest）",
+  "name_en": "African Headrest",
+  "lines": "L39–L52",
+  "desc": "非洲历史上流行的弧形头枕，兼具宗教／政治功能与保护发型的实用功能，最早可追溯至 11 世纪。"
+ },
+ {
+  "slug": "maya-codex",
+  "type": "work",
+  "title": "玛雅古抄本（Maya Codex）",
+  "name_en": "Maya Codex",
+  "lines": "L84–L90",
+  "desc": "玛雅人用 Huan 纸制作的带插图折叠书，以象形文字与图像记录社会与宗教内容，多毁于西班牙征服者与教士。"
+ },
+ {
+  "slug": "ming-blue-and-white-bowl-1402-1424",
+  "type": "work",
+  "title": "明早期青花碗（Ming Blue-and-White Bowl）",
+  "name_en": "Ming Blue-and-White Bowl",
+  "lines": "L430–L440",
+  "desc": "明永乐时期（1402–1424）的青花碗，以波斯钴蓝釉下彩装饰，体现景德镇青花瓷的成熟与宫廷趣味。"
+ },
+ {
+  "slug": "official-hat-chair",
+  "type": "work",
+  "title": "官帽椅（Official's Hat Chair）",
+  "name_en": "Official's Hat Chair",
+  "lines": "L453–L455",
+  "desc": "明清家具代表作之一，靠背上沿横杆形似明代官员帽翅，强调线条与平面，体现文人简约内敛的审美。"
+ },
+ {
+  "slug": "raku-tea-bowl",
+  "type": "work",
+  "title": "乐烧茶碗（Raku Tea Bowl）",
+  "name_en": "Raku Tea Bowl",
+  "lines": "L492–L492",
+  "desc": "千利休委托制瓦师朝次郎制作的手造茶碗，以红或黑陶土高温烧制、出窑冷却形成铅光泽，体现极简与不对称美学。"
+ },
+ {
+  "slug": "red-seal-ship",
+  "type": "work",
+  "title": "朱印船（Red Seal Ship）",
+  "name_en": "Red Seal Ship",
+  "lines": "L476–L476",
+  "desc": "德川幕府授予朱印、可经营海外贸易的武装商船，结合西方、日本与中国船舶设计，常向暹罗大城府订购。"
+ },
+ {
+  "slug": "sun-stone-1479",
+  "type": "work",
+  "title": "太阳石（Sun Stone）",
+  "name_en": "Sun Stone",
+  "lines": "L64–L64",
+  "desc": "1479 年刻成并陈列于特诺奇提特兰的巨型玄武岩圆盘，中央为太阳神托纳蒂乌面容，周围刻有月份与日期符号。"
+ },
+ {
+  "slug": "uchigatana",
+  "type": "work",
+  "title": "打刀（Uchigatana）",
+  "name_en": "Uchigatana",
+  "lines": "L480–L484",
+  "desc": "战国时代取代太刀的较短佩刀，便于白刃战；后与胁差组成“大小对刀”，成为武士的标准佩刀组合。"
+ },
+ {
+  "slug": "william-and-mary-table-1674",
+  "type": "work",
+  "title": "威廉－玛丽风格雕花桌（William and Mary Carved Table）",
+  "name_en": "William and Mary Carved Table",
+  "lines": "L228–L236",
+  "desc": "约 1674 年的英式雕花桌，代表巴洛克风格在北美殖民地的引入，受意大利与荷兰风格影响。"
+ },
+ {
+  "slug": "windsor-chair-1700-1750",
+  "type": "work",
+  "title": "温莎椅（Windsor Chair）",
+  "name_en": "Windsor Chair",
+  "lines": "L230–L244",
+  "desc": "1700–1750 年间流行于英国乡间与北美殖民地的细轴靠背椅，进入各阶层家庭、酒馆与户外场合，成为美国殖民地风格代表。"
+ }
+]

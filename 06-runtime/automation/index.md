@@ -5,9 +5,9 @@
 
 ## Snapshot
 
-- Batch directories: `3`
-- Files: `159`
-- Size: `9551690` bytes
+- Batch directories: `4`
+- Files: `309`
+- Size: `12996885` bytes
 
 ## Retention Signals
 
@@ -15,11 +15,11 @@
 - Exact duplicate groups: `0`
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
-- Ephemeral residue: `57`
-- R1 provenance: `102` files
+- Ephemeral residue: `106`
+- R1 provenance: `203` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
-- R3 ephemeral residue: `57` files
+- R3 ephemeral residue: `106` files
 - These are capacity signals only; they do not authorize deletion or historical rewrite.
 - [Runtime artifact retention policy](../../.agents/skills/00-coordination/system-upgrade/references/runtime-artifact-retention.md)
 
@@ -28,7 +28,7 @@
 | Theme | Batches | Latest summary |
 |---|---:|---|
 | `relation` | 0 | - |
-| `claim` | 0 | - |
+| `claim` | 1 | [summary](2026-12-02-claim-coverage/summary.md) |
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 0 | - |
@@ -36,6 +36,7 @@
 
 ## Recent Batches (15)
 
+- [2026-12-02-claim-coverage](2026-12-02-claim-coverage/summary.md)
 - [2026-11-29-margolin-fullbook-pilot](2026-11-29-margolin-fullbook-pilot/summary.md)
 - [2026-11-29-margolin-ch07-distill](2026-11-29-margolin-ch07-distill/summary.md)
 

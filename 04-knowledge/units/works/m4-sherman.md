@@ -27,7 +27,7 @@ sources:
 hierarchy_scope_note: 章节标签 vol2-ch37；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
 relations:
 - relation_type: associated_institution
-  target: ../institutions/general-motors-1908.md
+  target: ../institutions/general-motors.md
   target_type: institution
   note: 通用汽车等汽车厂转产坦克与装甲车辆。
   evidence_ref:
@@ -71,7 +71,7 @@ version: 1
 
 ## 相关知识元
 
-- [通用汽车公司（General Motors, 1908）](../institutions/general-motors-1908.md)（关联机构：通用汽车等汽车厂转产坦克与装甲车辆。）
+- [通用汽车公司（General Motors, 1908）](../institutions/general-motors.md)（关联机构：通用汽车等汽车厂转产坦克与装甲车辆。）
 
 ## 验证状态
 

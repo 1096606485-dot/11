@@ -26,7 +26,7 @@ sources:
 hierarchy_scope_note: 章节标签 vol1-ch13；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
 relations:
 - relation_type: associated_institution
-  target: ../institutions/roycrafters.md
+  target: ../institutions/roycrofters.md
   target_type: institution
   note: 亨特为皇家佃农工匠。
   evidence_ref:
@@ -70,7 +70,7 @@ version: 1
 
 ## 相关知识元
 
-- [皇家佃农（Roycrofters）](../institutions/roycrafters.md)（关联机构：亨特为皇家佃农工匠。）
+- [皇家佃农（Roycrofters）](../institutions/roycrofters.md)（关联机构：亨特为皇家佃农工匠。）
 
 ## 验证状态
 

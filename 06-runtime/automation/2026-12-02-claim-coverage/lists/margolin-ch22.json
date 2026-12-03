@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "exposition-internationale-1937",
+  "type": "event",
+  "title": "1937 年巴黎国际博览会（Exposition Internationale, 1937）",
+  "name_en": "Exposition Internationale des Arts et Techniques dans la Vie Moderne",
+  "lines": "L220–L222",
+  "desc": "1937 年巴黎博览会，因大萧条主要由政府出资；SAD 与 UAM 各有展厅，40 多外国馆中苏联馆（艾芬/穆欣娜）与德国馆（斯佩尔）正面相对。"
+ },
+ {
+  "slug": "soiree-coeur-a-barbe-1923",
+  "type": "event",
+  "title": "“带刺的心灵之夜”（Soirée du Cœur à Barbe, 1923）",
+  "name_en": "Soirée du Cœur à Barbe",
+  "lines": "L92–L92",
+  "desc": "查拉组织的达达晚会，扎达尼维奇设计海报，混合文字尺寸、字体与小插图；活动被斗殴与艾吕雅对查拉的身体攻击打乱，加速法国达达的结束。"
+ },
+ {
+  "slug": "air-france",
+  "type": "institution",
+  "title": "法国航空（Air France）",
+  "name_en": "Air France",
+  "lines": "L176–L176",
+  "desc": "1933 年由五家法国航空公司联合组成，后成为法国国家乘用飞机公司，控制遍布欧洲与非洲殖民地的航线。"
+ },
+ {
+  "slug": "compagnie-des-arts-francais",
+  "type": "institution",
+  "title": "法国艺术品公司（Compagnie des Arts Français）",
+  "name_en": "Compagnie des Arts Français",
+  "lines": "L15–L17",
+  "desc": "苏与米尔创办的装饰艺术公司，产品目录上的家具由“博雷尔与萨瓦里”批量制造，业务含家具、纺织品、小物、店面与室内设计。"
+ },
+ {
+  "slug": "la-maitrise",
+  "type": "institution",
+  "title": "拉·迈特瑞斯（La Maîtrise）",
+  "name_en": "La Maîtrise",
+  "lines": "L19–L114",
+  "desc": "拉斐德百货商店的设计工作室，由杜弗莱纳领导，为中产阶级提供室内设计与限量版家具；贝里安曾在此学习并开发家具。"
+ },
+ {
+  "slug": "pomone",
+  "type": "institution",
+  "title": "波莫纳（Pomone）",
+  "name_en": "Pomone",
+  "lines": "L19–L19",
+  "desc": "乐蓬马歇百货公司的设计工作室，由保罗·福洛负责，延续手工艺与传统风格的奢华家居设计。"
+ },
+ {
+  "slug": "primavera",
+  "type": "institution",
+  "title": "普里马韦拉（Primavera）",
+  "name_en": "Primavera",
+  "lines": "L19–L19",
+  "desc": "巴黎春天百货公司的应用艺术工作室，由吉列尔建立，其妻乔森特-吉列尔任美术总监，设计餐厅与卧室用品系列。"
+ },
+ {
+  "slug": "salon-des-arts-menagers",
+  "type": "institution",
+  "title": "家居艺术沙龙（Salon des Arts Ménagers）",
+  "name_en": "Salon des Arts Ménagers",
+  "lines": "L125–L134",
+  "desc": "1923 年成立、独立于 SAD 的年度沙龙，展示批量制造的家居用品与省力设备，面向家庭主妇；1930 年代转向整体家居与工薪阶层公寓。"
+ },
+ {
+  "slug": "albert-speer",
+  "type": "person",
+  "title": "阿尔伯特·斯佩尔（Albert Speer）",
+  "name_en": "Albert Speer",
+  "lines": "L222–L222",
+  "desc": "希特勒的首席建筑师，设计 1937 年巴黎博览会德国展厅，以高耸的新古典主义立面与鹰、卍标志传达纳粹理念。"
+ },
+ {
+  "slug": "alexei-brodovitch",
+  "type": "person",
+  "title": "阿列克谢·布罗多维奇（Alexei Brodovitch）",
+  "name_en": "Alexei Brodovitch",
+  "lines": "L315–L321",
+  "desc": "俄国难民平面设计师，1924 年获海报竞赛奖、1925 年获五枚装饰艺术博览会奖章；1928 年为“奥克斯第三区”设计工作室阿瑟利亚，制作马迪里奥斯目录封面。"
+ },
+ {
+  "slug": "andre-citroen",
+  "type": "person",
+  "title": "安德烈·雪铁龙（André Citroën）",
+  "name_en": "André Citroën",
+  "lines": "L164–L174",
+  "desc": "法国机械工程师与实业家，1912 年参观福特工厂，1919 年推出模仿福特 A 型的雪铁龙 A 型车，可能是欧洲第一辆流水线汽车；7 型车开发致其破产。"
+ },
+ {
+  "slug": "andre-groult",
+  "type": "person",
+  "title": "安德烈·格鲁特（André Groult）",
+  "name_en": "André Groult",
+  "lines": "L29–L32",
+  "desc": "法国家具设计师，为 1925 年博览会“法国大使馆”设计大使夫人卧室，以鲨鱼皮与象牙装饰的五斗橱代表装饰风格较柔和的一面。"
+ },
+ {
+  "slug": "andre-lefebvre",
+  "type": "person",
+  "title": "安德烈·勒费布尔（André Lefebvre）",
+  "name_en": "André Lefebvre",
+  "lines": "L172–L174",
+  "desc": "法国汽车工程师，任雪铁龙 7 型车项目工程师，负责 Traction Avant 的工程；2CV 从飞机吸取理念。"
+ },
+ {
+  "slug": "boris-iofan",
+  "type": "person",
+  "title": "鲍里斯·艾芬（Boris Iofan）",
+  "name_en": "Boris Iofan",
+  "lines": "L222–L222",
+  "desc": "苏联建筑师，设计 1937 年巴黎国际博览会苏联展厅，顶部为穆欣娜的《工人和集体农场的女孩》。"
+ },
+ {
+  "slug": "charles-loupot",
+  "type": "person",
+  "title": "查尔斯·卢波（Charles Loupot）",
+  "name_en": "Charles Loupot",
+  "lines": "L259–L273",
+  "desc": "法国海报设计师，1937 年起为圣·拉斐尔奎宁水创作系列海报，以一红一白、一矮一高的侍者商标形成法国式幽默标志。"
+ },
+ {
+  "slug": "charlotte-perriand",
+  "type": "person",
+  "title": "夏洛特·贝里安（Charlotte Perriand）",
+  "name_en": "Charlotte Perriand",
+  "lines": "L112–L117",
+  "desc": "法国设计师，先在“拉·迈特瑞斯”随杜弗莱纳学习，后加入勒·柯布西耶与让纳雷的工作室，为托内特设计钢管家具，1928 年完成标志性躺椅。"
+ },
+ {
+  "slug": "flaminio-bertoni",
+  "type": "person",
+  "title": "弗拉米尼奥·贝托尼（Flaminio Bertoni）",
+  "name_en": "Flaminio Bertoni",
+  "lines": "L172–L174",
+  "desc": "意大利汽车设计师，1931 年加入雪铁龙，负责 7 型车/Traction Avant 与 2CV 的车身造型。"
+ },
+ {
+  "slug": "jacques-doucet",
+  "type": "person",
+  "title": "雅克·杜塞（Jacques Doucet）",
+  "name_en": "Jacques Doucet",
+  "lines": "L46–L46",
+  "desc": "法国女装设计师与收藏家，是装饰艺术家最活跃的时尚界客户之一，委托格雷设计漆屏与家具，并曾收藏毕加索《亚维农少女》。"
+ },
+ {
+  "slug": "jacques-emile-ruhlmann",
+  "type": "person",
+  "title": "雅克-埃米尔·鲁尔曼（Jacques-Émile Ruhlmann）",
+  "name_en": "Jacques-Émile Ruhlmann",
+  "lines": "L39–L49",
+  "desc": "法国最著名的装饰艺术风格家具工艺家，坚持 18 世纪古典主义，以纤细锥形腿平衡体量；经营家族企业“鲁尔曼和罗兰机构”，公开表示为有钱人设计。"
+ },
+ {
+  "slug": "jean-carlu",
+  "type": "person",
+  "title": "让·卡吕（Jean Carlu）",
+  "name_en": "Jean Carlu",
+  "lines": "L259–L286",
+  "desc": "法国海报设计师，以摩纳哥水族馆与奥迪恩唱片海报采用立体主义手法；1932 年成立“和平平面宣传事务所”，1937 年任巴黎国际博览会公共宣传主管。"
+ },
+ {
+  "slug": "jean-dunand",
+  "type": "person",
+  "title": "让·杜南（Jean Dunand）",
+  "name_en": "Jean Dunand",
+  "lines": "L34–L37",
+  "desc": "瑞士出生的法国漆艺家，先学雕塑，在巴黎随日本漆艺师菅原精造学艺；以几何构成的黑色漆艺吸烟室与蛋壳镶嵌漆瓶著称。"
+ },
+ {
+  "slug": "jean-puiforcat",
+  "type": "person",
+  "title": "让·皮福尔卡（Jean Puiforcat）",
+  "name_en": "Jean Puiforcat",
+  "lines": "L103–L106",
+  "desc": "法国银匠与雕塑家，把几何形态用于水罐、茶具与咖啡具，常将银与水晶、象牙或宝石结合；1930 年代引入黄金分割率。"
+ },
+ {
+  "slug": "joseph-figoni",
+  "type": "person",
+  "title": "约瑟夫·菲戈尼（Joseph Figoni）",
+  "name_en": "Joseph Figoni",
+  "lines": "L146–L146",
+  "desc": "意大利出生、童年移居法国的车身制造商，以弧形背部尾翼、装饰性镀铬格栅、低挡风玻璃与优雅仪表盘著称，被誉为“最伟大的汽车造型师”。"
+ },
+ {
+  "slug": "jules-louis-breton",
+  "type": "person",
+  "title": "朱勒斯-路易斯·布莱顿（Jules-Louis Breton）",
+  "name_en": "Jules-Louis Breton",
+  "lines": "L125–L130",
+  "desc": "法国国家科学与工业研究和发明办公室的创建者与首任总监，1923 年创办家居艺术沙龙，以竞赛与论坛推动家用设备发明。"
+ },
+ {
+  "slug": "louis-sue",
+  "type": "person",
+  "title": "路易·苏（Louis Süe）",
+  "name_en": "Louis Süe",
+  "lines": "L15–L17",
+  "desc": "法国装饰艺术家，与安德烈·米尔共同创办“法国艺术品公司”，先以喷漆灰杨木制作低价家具系列，后转向昂贵家具与殖民地木材镶嵌。"
+ },
+ {
+  "slug": "lucien-vogel",
+  "type": "person",
+  "title": "吕西安·沃格尔（Lucien Vogel）",
+  "name_en": "Lucien Vogel",
+  "lines": "L228–L234",
+  "desc": "法国出版人，经营《Gazette du Bon Ton》，1928 年创办几乎全部依赖照片的新闻周刊《Vu》，为法国第一本此类杂志。"
+ },
+ {
+  "slug": "marcel-bloch",
+  "type": "person",
+  "title": "马塞尔·布洛克（Marcel Bloch）",
+  "name_en": "Marcel Bloch",
+  "lines": "L178–L180",
+  "desc": "法国航空工程师，监督制造“科德龙G3”，与波泰合作开发“伊莱尔”螺旋桨与 SAE4 双座机；1928 年后建立马塞尔·布洛克航空公司，生产 MB80、MB120 等。"
+ },
+ {
+  "slug": "marcel-pourtout",
+  "type": "person",
+  "title": "马塞尔·普尔图（Marcel Pourtout）",
+  "name_en": "Marcel Pourtout",
+  "lines": "L146–L149",
+  "desc": "法国定制车身厂普尔图公司的首席设计师，1934 年设计标致“日食401”的可伸缩硬顶车身，使其从轿车变为跑车。"
+ },
+ {
+  "slug": "maurice-dufrene",
+  "type": "person",
+  "title": "莫里斯·杜弗莱纳（Maurice Dufrène）",
+  "name_en": "Maurice Dufrène",
+  "lines": "L19–L19",
+  "desc": "法国装饰艺术家，领导拉斐德百货商店的“拉·迈特瑞斯”工作室；早年管理迈耶-格雷夫的“拉麦森现代”，为迈耶-格雷夫设计铜器、珠宝与纺织品。"
+ },
+ {
+  "slug": "paul-colin",
+  "type": "person",
+  "title": "保罗·柯林（Paul Colin）",
+  "name_en": "Paul Colin",
+  "lines": "L259–L286",
+  "desc": "法国海报设计师，擅长音乐厅与夜总会演员海报，描绘约瑟芬·贝克；开办海报学校，培养维尔莫与勒平等下一代。"
+ },
+ {
+  "slug": "paul-follot",
+  "type": "person",
+  "title": "保罗·福洛（Paul Follot）",
+  "name_en": "Paul Follot",
+  "lines": "L19–L19",
+  "desc": "法国装饰艺术家，负责乐蓬马歇百货公司的“波莫纳”工作室，并为迈耶-格雷夫设计铜器、珠宝和纺织品。"
+ },
+ {
+  "slug": "paul-iribe",
+  "type": "person",
+  "title": "保罗·艾里布（Paul Iribe）",
+  "name_en": "Paul Iribe",
+  "lines": "L200–L200",
+  "desc": "法国艺术家与设计师，1931 年发表《利润与损失》，称机器摧毁法国装饰艺术，呼吁回归手工艺，并把选择概括为“标准化和个性化”。"
+ },
+ {
+  "slug": "pierre-patout",
+  "type": "person",
+  "title": "皮埃尔·帕图（Pierre Patout）",
+  "name_en": "Pierre Patout",
+  "lines": "L39–L42",
+  "desc": "法国建筑师，设计 1925 年博览会“收藏家之家”，以弧线与直线造型的平衡替代新艺术运动；后与帕孔设计诺曼底号等候厅。"
+ },
+ {
+  "slug": "raoul-dautry",
+  "type": "person",
+  "title": "拉乌尔·多特里（Raoul Dautry）",
+  "name_en": "Raoul Dautry",
+  "lines": "L140–L142",
+  "desc": "法国火车工程师，1926 年委托帕孔监督铁路机车、客车车厢与车站设计，并聘请卡桑德拉等海报设计师宣传铁路。"
+ },
+ {
+  "slug": "sophie-taeuber-arp",
+  "type": "person",
+  "title": "索菲·陶伯-阿尔普（Sophie Taeuber-Arp）",
+  "name_en": "Sophie Taeuber-Arp",
+  "lines": "L61–L63",
+  "desc": "艺术家与设计师，在黎明宫项目中设计点心店、茶室以及私密的“黎明宫酒吧”。"
+ },
+ {
+  "slug": "sugawara-seizo",
+  "type": "person",
+  "title": "菅原精造（Sugawara Seizō）",
+  "name_en": "Sugawara Seizō",
+  "lines": "L34–L51",
+  "desc": "日本漆艺师，在巴黎传授漆艺，杜南与格雷都曾随其学习。"
+ },
+ {
+  "slug": "l-art-decoratif-d-aujourd-hui-1925",
+  "type": "publication",
+  "title": "《今日装饰艺术》（L'Art décoratif d'aujourd'hui, 1925）",
+  "name_en": "L'Art décoratif d'aujourd'hui",
+  "lines": "L108–L108",
+  "desc": "勒·柯布西耶 1925 年出版的文集，收录《新精神》论文，把建筑论争延伸到家具与产品设计，赞扬文件柜、卷盖书桌与爱马仕皮革制品。"
+ },
+ {
+  "slug": "l-esprit-nouveau",
+  "type": "publication",
+  "title": "《新精神》杂志（L'Esprit Nouveau, 1920）",
+  "name_en": "L'Esprit Nouveau",
+  "lines": "L69–L71",
+  "desc": "勒·柯布西耶、奥泽方与德尔梅 1920 年创办的杂志，赞颂立方体、圆锥、球体等纯粹形式，第 4 期刊出《纯粹主义》一文。"
+ },
+ {
+  "slug": "vu-magazine",
+  "type": "publication",
+  "title": "《Vu》杂志（Vu, 1928）",
+  "name_en": "Vu",
+  "lines": "L234–L251",
+  "desc": "沃格尔 1928 年创办的新闻周刊，几乎全部依赖照片，为法国第一本此类杂志；1933 年封面“他胜利了！”成为图像新闻代表。"
+ },
+ {
+  "slug": "retour-a-l-ordre",
+  "type": "term",
+  "title": "回归秩序（Retour à l'ordre）",
+  "name_en": "Retour à l'ordre",
+  "lines": "L13–L13",
+  "desc": "一战后法国反对新艺术运动繁复装饰、提倡源自古典主义与理性主义的节制品质的运动，被视为法国特质的核心。"
+ },
+ {
+  "slug": "citroen-type-c",
+  "type": "work",
+  "title": "雪铁龙 C 型车（Citroën Type C, 1921）",
+  "name_en": "Citroën Type C",
+  "lines": "L164–L170",
+  "desc": "1921 年推出的雪铁龙小型两座车，莫雅哥设计、萨洛蒙负责制造，面向女性市场，以易驾驶为卖点；因黄色与尖尾被称为“小柠檬”“母鸡的后背”。"
+ },
+ {
+  "slug": "citrohan-house-1922",
+  "type": "work",
+  "title": "雪铁龙住宅（Maison Citrohan, 1922）",
+  "name_en": "Maison Citrohan",
+  "lines": "L69–L69",
+  "desc": "勒·柯布西耶 1922 年秋季沙龙展出的标准住宅单元，成为其标准化居住单元的起点。"
+ },
+ {
+  "slug": "dunand-egg-shell-vase-1923",
+  "type": "work",
+  "title": "蛋壳漆艺花瓶（Eggshell Lacquer Vase, 1923–1924）",
+  "name_en": "Eggshell Lacquer Vase",
+  "lines": "L34–L37",
+  "desc": "杜南在镀铜花瓶上施漆，并把碎蛋壳嵌入漆面形成装饰图案的漆艺作品。"
+ },
+ {
+  "slug": "groult-commode-1925",
+  "type": "work",
+  "title": "鲨鱼五斗橱（Sharkskin Commode, 1925）",
+  "name_en": "Sharkskin Commode",
+  "lines": "L29–L32",
+  "desc": "格鲁特为 1925 年博览会法国大使馆大使夫人卧室设计的五斗橱，覆鲨鱼皮并点缀象牙，代表装饰风格较柔和的一面。"
+ },
+ {
+  "slug": "ruhlmann-sideboard-1919",
+  "type": "work",
+  "title": "战车橱柜（Chariot Sideboard, 1919）",
+  "name_en": "Chariot Sideboard",
+  "lines": "L44–L49",
+  "desc": "鲁尔曼 1919 年秋季沙龙展出的梯形餐具柜，乌木面板镶小块象牙，柜顶细线与希腊战车图像构成装饰。"
+ }
+]

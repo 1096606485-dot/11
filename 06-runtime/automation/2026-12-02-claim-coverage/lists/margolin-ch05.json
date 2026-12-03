@@ -1,0 +1,274 @@
+[
+ {
+  "slug": "heian-period",
+  "type": "event",
+  "title": "平安时代（Heian Period）",
+  "name_en": "Heian Period",
+  "lines": "L100–L100",
+  "desc": "794年迁都平安京（今京都）后以朝廷为中心的高雅贵族文化时期；结束年代来源未载。"
+ },
+ {
+  "slug": "chandela-dynasty",
+  "type": "institution",
+  "title": "昌德拉王朝（Chandela Dynasty）",
+  "name_en": "Chandela Dynasty",
+  "lines": "L126–L126",
+  "desc": "印度中部王朝，以克久拉霍为首都，建立80余座印度教与耆那教寺庙。"
+ },
+ {
+  "slug": "delhi-sultanate",
+  "type": "institution",
+  "title": "德里苏丹国（Delhi Sultanate）",
+  "name_en": "Delhi Sultanate",
+  "lines": "L128–L128",
+  "desc": "约1206年土耳其人与阿富汗人入侵印度北部后建立，开启印度与穆斯林文化融合时期。"
+ },
+ {
+  "slug": "gupta-dynasty",
+  "type": "institution",
+  "title": "笈多王朝（Gupta Dynasty）",
+  "name_en": "Gupta Dynasty",
+  "lines": "L124–L124",
+  "desc": "320—500年印度古典时期王朝，艺术、哲学与文学繁荣，但工艺记载稀少。"
+ },
+ {
+  "slug": "han-dynasty",
+  "type": "institution",
+  "title": "汉朝（Han Dynasty）",
+  "name_en": "Han Dynasty",
+  "lines": "L27–L27",
+  "desc": "公元前206—公元220年的王朝；官营漆器工场分工明确，也广泛使用胸带马具等发明。"
+ },
+ {
+  "slug": "empress-koken",
+  "type": "person",
+  "title": "孝谦天皇（Empress Kōken）",
+  "name_en": "Empress Kōken",
+  "lines": "L102–L102",
+  "desc": "764年下令将雕版佛经微型卷轴置于木塔、分发全国寺庙供奉；原文英文拼写“Shotuku”疑为 OCR 讹误。"
+ },
+ {
+  "slug": "huang-tingjian",
+  "type": "person",
+  "title": "黄庭坚（Huang Tingjian）",
+  "name_en": "Huang Tingjian",
+  "lines": "L90–L90",
+  "desc": "宋代书法家、画家与诗人；主张书法是自我表达的媒介，1095年书《廉颇蔺相如列传》。"
+ },
+ {
+  "slug": "joseph-needham",
+  "type": "person",
+  "title": "李约瑟（Joseph Needham）",
+  "name_en": "Joseph Needham",
+  "lines": "L67–L67",
+  "desc": "科学史家；认为1162—1183年间宋海军建造了大量不同大小的明轮船，有的单侧就有十一个桨轮。"
+ },
+ {
+  "slug": "kublai-khan",
+  "type": "person",
+  "title": "忽必烈（Kublai Khan）",
+  "name_en": "Kublai Khan",
+  "lines": "L41–L41",
+  "desc": "蒙古可汗，1279年灭南宋并建立元朝，结束宋朝统治。"
+ },
+ {
+  "slug": "minamoto-yoritomo",
+  "type": "person",
+  "title": "源赖朝（Minamoto Yoritomo）",
+  "name_en": "Minamoto Yoritomo",
+  "lines": "L106–L106",
+  "desc": "在长期部落战争中获胜后，于镰仓建立军事政府。"
+ },
+ {
+  "slug": "ono-michikaze",
+  "type": "person",
+  "title": "小野道风（Ono Michikaze）",
+  "name_en": "Ono Michikaze",
+  "lines": "L120–L120",
+  "desc": "894—966年官员、诗人与书法家，日本新书法风格创始人；与藤原佐理、藤原行成并称“三迹”。"
+ },
+ {
+  "slug": "sei-shonagon",
+  "type": "person",
+  "title": "清少纳言（Sei Shonagon）",
+  "name_en": "Sei Shonagon",
+  "lines": "L118–L118",
+  "desc": "平安时代宫廷女官，《枕草子》作者。"
+ },
+ {
+  "slug": "shen-kuo",
+  "type": "person",
+  "title": "沈括（Shen Kuo）",
+  "name_en": "Shen Kuo",
+  "lines": "L83–L83",
+  "desc": "宋代科学家与官员，1088年《梦溪笔谈》记载毕昇胶泥活字。"
+ },
+ {
+  "slug": "zhang-xu",
+  "type": "person",
+  "title": "张旭（Zhang Xu）",
+  "name_en": "Zhang Xu",
+  "lines": "L81–L81",
+  "desc": "唐玄宗时期官员，以草书著称，被誉为饮中八仙之一；风格据说受舞者启发。"
+ },
+ {
+  "slug": "china",
+  "type": "place",
+  "title": "中国（China）",
+  "name_en": "China",
+  "lines": "L15–L15",
+  "desc": "本章东亚文明的核心区域；秦、汉、宋等王朝在此发展批量生产、印刷、陶瓷与火药技术。"
+ },
+ {
+  "slug": "igbo-ukwu",
+  "type": "place",
+  "title": "伊博乌科渥（Igbo-Ukwu）",
+  "name_en": "Igbo-Ukwu",
+  "lines": "L151–L151",
+  "desc": "尼日利亚东南部遗址；9世纪青铜铸造兴盛，出土黄铜、青铜与铁制工艺品。"
+ },
+ {
+  "slug": "monte-alban",
+  "type": "place",
+  "title": "阿尔班山（Monte Albán）",
+  "name_en": "Monte Albán",
+  "lines": "L179–L179",
+  "desc": "萨巴特克文化中心与仪式区域，公元前500—前200年为最早繁荣期；石碑上有未破译文字。"
+ },
+ {
+  "slug": "qin-emperor-mausoleum",
+  "type": "place",
+  "title": "秦始皇陵（Qin Emperor's Mausoleum）",
+  "name_en": "Qin Emperor's Mausoleum",
+  "lines": "L19–L19",
+  "desc": "位于陕西西安的秦始皇陵，出土数千件兵马俑，是秦代官窑组织生产的直接证据。"
+ },
+ {
+  "slug": "curved-shaft-plow",
+  "type": "procedure",
+  "title": "曲辕犁（Curved-Shaft Plow）",
+  "name_en": "Curved-Shaft Plow",
+  "lines": "L59–L59",
+  "desc": "唐代发明、宋代改良的犁具；铁犁专用于开垦荒地，并附短厚刀片切断芦苇与根茎。"
+ },
+ {
+  "slug": "igbo-lost-wax-casting",
+  "type": "procedure",
+  "title": "伊博族脱蜡铸造（Igbo Lost-Wax Casting）",
+  "name_en": "Igbo Lost-Wax Casting",
+  "lines": "L151–L154",
+  "desc": "以蜡模制壳、熔蜡后浇铸金属的工艺；伊博乌科渥青铜器即以此法制作。"
+ },
+ {
+  "slug": "dream-pool-essays",
+  "type": "publication",
+  "title": "《梦溪笔谈》（Dream Pool Essays）",
+  "name_en": "Dream Pool Essays",
+  "lines": "L83–L83",
+  "desc": "沈括1088年成书，记载毕昇胶泥活字等科技信息。"
+ },
+ {
+  "slug": "bantu",
+  "type": "term",
+  "title": "班图人（Bantu）",
+  "name_en": "Bantu",
+  "lines": "L175–L175",
+  "desc": "继承铁器时代技术、从非洲中部缓慢南迁的族群，定居赞比亚、津巴布韦与南非，约1050年建立早期钢铁厂。"
+ },
+ {
+  "slug": "damascus-steel",
+  "type": "term",
+  "title": "大马士革钢（Damascus Steel）",
+  "name_en": "Damascus Steel",
+  "lines": "L134–L134",
+  "desc": "印度自公元200年已能生产的优质钢，用于匕首与钢刃剑，远销欧洲、中国与阿拉伯世界。"
+ },
+ {
+  "slug": "han-lacquerware",
+  "type": "term",
+  "title": "汉代漆器（Han Lacquerware）",
+  "name_en": "Han Lacquerware",
+  "lines": "L27–L27",
+  "desc": "汉代由朝廷控制工场生产的奢侈品，工匠分工包括漆匠、轮金工、画家与抛光工。"
+ },
+ {
+  "slug": "maya-civilization",
+  "type": "term",
+  "title": "玛雅文明（Maya Civilization）",
+  "name_en": "Maya Civilization",
+  "lines": "L191–L191",
+  "desc": "墨西哥南部与中美洲的文明，公元前250—公元900年达鼎盛；有复杂历法与中美洲最先进文字系统。"
+ },
+ {
+  "slug": "maya-script",
+  "type": "term",
+  "title": "玛雅文字（Maya Script）",
+  "name_en": "Maya Script",
+  "lines": "L191–L191",
+  "desc": "由代表玛雅语言符号组成的象形文字系统，见于彩绘花瓶、插图书籍、石碑与壁画。"
+ },
+ {
+  "slug": "nok-culture",
+  "type": "term",
+  "title": "诺克文化（Nok Culture）",
+  "name_en": "Nok Culture",
+  "lines": "L149–L149",
+  "desc": "非洲西部公元前1000—公元500年的文化，以陶俑与早期铁器著称，被认为是撒哈拉以南第一批陶俑生产者。"
+ },
+ {
+  "slug": "woodland-period",
+  "type": "term",
+  "title": "林地时期（Woodland Period）",
+  "name_en": "Woodland Period",
+  "lines": "L203–L203",
+  "desc": "北美公元前1000—公元1000年的时期；出现农业定居点与广泛贸易网络，但工具生产发展缓慢。"
+ },
+ {
+  "slug": "zapotec-culture",
+  "type": "term",
+  "title": "萨巴特克文化（Zapotec Culture）",
+  "name_en": "Zapotec Culture",
+  "lines": "L179–L179",
+  "desc": "起源于瓦哈卡山谷的早期中美洲文化，中心为阿尔班山；以人形瓮棺与中美洲最早文字系统之一著称。"
+ },
+ {
+  "slug": "cizhou-pillow",
+  "type": "work",
+  "title": "磁州窑瓷枕（Cizhou Ware Pillow）",
+  "name_en": "Cizhou Ware Pillow",
+  "lines": "L57–L57",
+  "desc": "北宋磁州窑瓷枕，常绘不寻常图案，并有树叶或动物造型，被认为能传递所表现物象的品质（图5.03）。"
+ },
+ {
+  "slug": "igbo-ukwu-bronzes",
+  "type": "work",
+  "title": "伊博乌科渥青铜器（Igbo-Ukwu Bronzes）",
+  "name_en": "Igbo-Ukwu Bronzes",
+  "lines": "L151–L154",
+  "desc": "9世纪脱蜡铸造的黄铜/青铜器皿，包括盆、碗、刀、剑与统治者坟墓随葬品（图5.08）。"
+ },
+ {
+  "slug": "junk-ship",
+  "type": "work",
+  "title": "中式帆船（Junk Ship）",
+  "name_en": "Junk Ship",
+  "lines": "L33–L33",
+  "desc": "方形船尾、平底船体与可向内转向的帆，适合狂风暴雨海区航行；汉代以后持续改良，明代舰队规模可达400艘（图5.02）。"
+ },
+ {
+  "slug": "lianpo-linxiangru-liezhuan",
+  "type": "work",
+  "title": "《廉颇蔺相如列传》（Lianpo Linxiangru Liezhuan）",
+  "name_en": "Biographies of Lian Po and Lin Xiangru",
+  "lines": "L90–L90",
+  "desc": "黄庭坚1095年所书近60英尺长卷，近1200字，述战国赵国两名官员的竞争，被解读为北宋党争隐喻。"
+ },
+ {
+  "slug": "zapotec-urn",
+  "type": "work",
+  "title": "萨巴特克瓮棺（Zapotec Urn）",
+  "name_en": "Zapotec Urn",
+  "lines": "L179–L179",
+  "desc": "萨巴特克陶工制造的动物与拟人形瓮棺，描绘祖先而非神（图5.09）。"
+ }
+]

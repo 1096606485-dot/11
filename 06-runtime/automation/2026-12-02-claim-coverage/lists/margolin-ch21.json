@@ -1,0 +1,338 @@
+[
+ {
+  "slug": "1923-hyperinflation",
+  "type": "event",
+  "title": "1923 年恶性通货膨胀（Hyperinflation 1923）",
+  "name_en": "Hyperinflation 1923",
+  "lines": "L13–L13",
+  "desc": "1923 年德国食物与能源短缺，赔款压力与通胀使面包价格在数小时内上涨 40 至 50 倍。"
+ },
+ {
+  "slug": "1929-barcelona-pavilion",
+  "type": "event",
+  "title": "1929 年巴塞罗那博览会德国馆（Barcelona Pavilion 1929）",
+  "name_en": "Barcelona Pavilion 1929",
+  "lines": "L350–L350",
+  "desc": "1929 年巴塞罗那国际博览会的德国馆，米斯设计，并配置镀铬金属条框架、皮革坐垫的巴塞罗那椅与玻璃咖啡桌。"
+ },
+ {
+  "slug": "dawes-plan-1924",
+  "type": "event",
+  "title": "道威斯计划（Dawes Plan, 1924）",
+  "name_en": "Dawes Plan",
+  "lines": "L13–L13",
+  "desc": "1924 年制定的赔款支付计划，稳定德国金融并引入美国短期贷款，使德国生产在 1927 年恢复到 1913 年水平。"
+ },
+ {
+  "slug": "erste-internationale-dada-messe",
+  "type": "event",
+  "title": "第一国际达达展（First International Dada Fair）",
+  "name_en": "First International Dada Fair",
+  "lines": "L68–L68",
+  "desc": "1920 年夏柏林达达运动的高潮展览，以画作、物品与标语宣告“艺术终结”，施力希特的猪头军服作品悬挂于天花板。"
+ },
+ {
+  "slug": "arbeitsrat-fur-kunst",
+  "type": "institution",
+  "title": "艺术委员会（Arbeitsrat fur Kunst）",
+  "name_en": "Arbeitsrat fur Kunst",
+  "lines": "L21–L21",
+  "desc": "战后出现的左翼艺术与建筑家团体，反感工业设计，试图营造具有前工业社会特征的理想世界。"
+ },
+ {
+  "slug": "buchergilde-gutenberg",
+  "type": "institution",
+  "title": "古腾堡读书俱乐部（Buchergilde Gutenberg）",
+  "name_en": "Buchergilde Gutenberg",
+  "lines": "L462–L462",
+  "desc": "1924 年成立的左倾读书俱乐部，面向大众提供廉价书籍，与社会民主党关系密切。"
+ },
+ {
+  "slug": "bucherkreis",
+  "type": "institution",
+  "title": "图书行会（Bucherkreis）",
+  "name_en": "Bucherkreis",
+  "lines": "L462–L462",
+  "desc": "1924 年成立的左倾图书协会，奇肖尔德为其设计具有强烈版式效果与特定书脊标志的封面。"
+ },
+ {
+  "slug": "bund-der-deutschen-gebrauchsgraphiker",
+  "type": "institution",
+  "title": "德国广告艺术协会（Bund der Deutschen Gebrauchsgraphiker）",
+  "name_en": "Bund der Deutschen Gebrauchsgraphiker",
+  "lines": "L368–L368",
+  "desc": "1919 年成立的德国商业艺术家专业组织，其会员构成魏玛商业艺术的主体。"
+ },
+ {
+  "slug": "internationale-arbeiterhilfe",
+  "type": "institution",
+  "title": "国际工人救济组织（Internationale Arbeiterhilfe）",
+  "name_en": "Internationale Arbeiterhilfe",
+  "lines": "L474–L474",
+  "desc": "1921 年明岑贝格受列宁之托成立、援助俄国饥荒并扩展为左翼宣传网络的组织，下辖出版社、电影公司与期刊。"
+ },
+ {
+  "slug": "novembergruppe",
+  "type": "institution",
+  "title": "十一月学社（November Group）",
+  "name_en": "November Group",
+  "lines": "L21–L21",
+  "desc": "激进艺术组织，与艺术委员会并列，对工业设计无比反感并向往手工/前工业社会。"
+ },
+ {
+  "slug": "sozialdemokratische-partei-deutschlands",
+  "type": "institution",
+  "title": "德国社会民主党（Social Democratic Party of Germany）",
+  "name_en": "Social Democratic Party of Germany",
+  "lines": "L7–L7",
+  "desc": "1918 年 11 月 9 日宣布德国为共和国并主导魏玛宪法制定的政党，是魏玛联合政府与海报宣传的核心组织者。"
+ },
+ {
+  "slug": "spartacus-league",
+  "type": "institution",
+  "title": "斯巴达克斯联盟（Spartacus League）",
+  "name_en": "Spartacus League",
+  "lines": "L7–L7",
+  "desc": "德国极左革命组织，1918–1919 年在柏林发动暴动，被社会民主党政府与自由军团镇压。"
+ },
+ {
+  "slug": "bruno-taut",
+  "type": "person",
+  "title": "布朗诺·陶特（Bruno Taut）",
+  "name_en": "Bruno Taut",
+  "lines": "L25–L25",
+  "desc": "德国建筑师，工作者协会创建者之一，1919–1920 年制造联盟成员，著《阿尔卑斯山的建筑》《城市的解散》，设计柏林布里茨住宅。"
+ },
+ {
+  "slug": "edmund-rumpler",
+  "type": "person",
+  "title": "爱德蒙·仑普勒（Edmund Rumpler）",
+  "name_en": "Edmund Rumpler",
+  "lines": "L197–L197",
+  "desc": "维也纳航空工程师，1921 年柏林汽车展展出“泪滴车”，把飞机空气动力学惯例转用于汽车车身。"
+ },
+ {
+  "slug": "fritz-helmuth-ehmcke",
+  "type": "person",
+  "title": "弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）",
+  "name_en": "Fritz Hellmut Ehmcke",
+  "lines": "L385–L385",
+  "desc": "德国商业艺术家与教师，在传统哥特体与现代字母之间折中，1928 年科隆出版社展中负责图像与公众设计。"
+ },
+ {
+  "slug": "georg-muche",
+  "type": "person",
+  "title": "乔格·穆赫（Georg Muche）",
+  "name_en": "Georg Muche",
+  "lines": "L131–L131",
+  "desc": "包豪斯编织工作室形式导师，曾协助伊顿基础课，设计 1923 年包豪斯展览的霍恩街住宅。"
+ },
+ {
+  "slug": "gerhard-marcks",
+  "type": "person",
+  "title": "格哈德·马克斯（Gerhard Marcks）",
+  "name_en": "Gerhard Marcks",
+  "lines": "L129–L129",
+  "desc": "表现主义雕塑家，包豪斯陶器工作室形式导师，后任哈雷艺术和设计学院校长，与瓦根菲尔德设计辛特拉咖啡壶。"
+ },
+ {
+  "slug": "gunta-stolzl",
+  "type": "person",
+  "title": "根塔·斯托尔兹（Gunta Stolzl）",
+  "name_en": "Gunta Stolzl",
+  "lines": "L251–L251",
+  "desc": "1927 年初取代穆赫管理包豪斯纺织工作室，推动机器化生产的新材料与纺织训练，使包豪斯设计进入纺织业界。"
+ },
+ {
+  "slug": "hans-polzig",
+  "type": "person",
+  "title": "汉斯·波尔兹格（Hans Poelzig）",
+  "name_en": "Hans Poelzig",
+  "lines": "L19–L19",
+  "desc": "德国建筑师，1919 年任德意志制造联盟主席，在联盟演讲中区分工业生产与手工艺术，认为只有艺术家与手工业者能制造真正有价值的物品。"
+ },
+ {
+  "slug": "karl-jucker",
+  "type": "person",
+  "title": "卡尔·雅各布·尤克尔（Karl Jacob Jucker）",
+  "name_en": "Karl Jacob Jucker",
+  "lines": "L141–L141",
+  "desc": "包豪斯金属工作室学生，与华根菲尔德合作设计可移动式包豪斯台灯。"
+ },
+ {
+  "slug": "kurt-schwitters",
+  "type": "person",
+  "title": "库尔特·施维特斯（Kurt Schwitters）",
+  "name_en": "Kurt Schwitters",
+  "lines": "L86–L86",
+  "desc": "汉诺威艺术家，以废纸拼贴发起“墨茨”单人运动，出版《墨茨》杂志并经营墨茨广告中心，为百利金等客户设计。"
+ },
+ {
+  "slug": "lilly-reich",
+  "type": "person",
+  "title": "丽丽·莱许（Lilly Reich）",
+  "name_en": "Lilly Reich",
+  "lines": "L283–L283",
+  "desc": "室内建筑师，1932 年起掌管包豪斯室内设计学院并主管纺织工作室，关注家庭可负担家具。"
+ },
+ {
+  "slug": "lyonel-feininger",
+  "type": "person",
+  "title": "里奥奈尔·法宁格（Lyonel Feininger）",
+  "name_en": "Lyonel Feininger",
+  "lines": "L111–L111",
+  "desc": "包豪斯教员，为 1919 年包豪斯宣言创作木刻封面《社会主义大教堂》。"
+ },
+ {
+  "slug": "marguerite-friedlander-wildenhain",
+  "type": "person",
+  "title": "玛格丽特·弗里德兰德-维尔登海恩（Marguerite Friedlander-Wildenhain）",
+  "name_en": "Marguerite Friedlander-Wildenhain",
+  "lines": "L188–L188",
+  "desc": "包豪斯陶器工作室学生，后为柏林皇家瓷厂设计哈雷系列茶具，是魏玛现代陶瓷生产的代表设计师。"
+ },
+ {
+  "slug": "marianne-brandt",
+  "type": "person",
+  "title": "玛瑞安·布兰德（Marianne Brandt）",
+  "name_en": "Marianne Brandt",
+  "lines": "L139–L139",
+  "desc": "包豪斯金属工作室唯一的女性，以圆环、半球等几何形体设计茶壶、水罐、果盘与康登台灯。"
+ },
+ {
+  "slug": "max-burchartz",
+  "type": "person",
+  "title": "马克斯·布肖茨（Max Burchartz）",
+  "name_en": "Max Burchartz",
+  "lines": "L429–L431",
+  "desc": "画家与平面设计师，与肯尼斯创办德国第一个现代图像设计工作室“广告构造”（WERBEBAU），后任教于埃森福克旺学校。"
+ },
+ {
+  "slug": "oskar-schlemmer",
+  "type": "person",
+  "title": "奥斯卡·施莱默（Oskar Schlemmer）",
+  "name_en": "Oskar Schlemmer",
+  "lines": "L131–L131",
+  "desc": "包豪斯教员，1922 年创作环绕校名的人物侧面头像校徽，1923 年起主持剧场工作室。"
+ },
+ {
+  "slug": "paul-tiersch",
+  "type": "person",
+  "title": "保罗·泰尔施（Paul Tiersch）",
+  "name_en": "Paul Tiersch",
+  "lines": "L291–L291",
+  "desc": "哈雷艺术和设计学院创办者，以大型艺术项目与可生产工业原型的工作室实现制造联盟理念。"
+ },
+ {
+  "slug": "richard-huelsenbeck",
+  "type": "person",
+  "title": "理查德·胡尔森贝克（Richard Huelsenbeck）",
+  "name_en": "Richard Huelsenbeck",
+  "lines": "L35–L35",
+  "desc": "1917 年初从苏黎世回到柏林，把“达达”之名带入德国，并加入柏林达达俱乐部。"
+ },
+ {
+  "slug": "wieland-herzfelde",
+  "type": "person",
+  "title": "维兰特·赫兹菲尔德（Wieland Herzfelde）",
+  "name_en": "Wieland Herzfelde",
+  "lines": "L35–L35",
+  "desc": "马利克出版社创办人，发行《新青年》等左翼出版物，是柏林达达与共产主义出版网络的组织者。"
+ },
+ {
+  "slug": "wilhelm-wagenfeld",
+  "type": "person",
+  "title": "威廉·华根菲尔德（Wilhelm Wagenfeld）",
+  "name_en": "Wilhelm Wagenfeld",
+  "lines": "L141–L141",
+  "desc": "包豪斯金属工作室学生，与尤克尔设计环形底座、管状灯柱与半球灯罩的台灯，后为耶钠玻璃厂与肖特公司设计器皿。"
+ },
+ {
+  "slug": "berlin",
+  "type": "place",
+  "title": "柏林（Berlin）",
+  "name_en": "Berlin",
+  "lines": "L35–L35",
+  "desc": "德国首都，柏林达达、商业艺术、左翼出版与画报编辑活动的中心。"
+ },
+ {
+  "slug": "germany",
+  "type": "place",
+  "title": "德国（Germany）",
+  "name_en": "Germany",
+  "lines": "L7–L7",
+  "desc": "魏玛共和国（1918–1933）所在国家，本章设计制度、工业与出版网络的地理范围。"
+ },
+ {
+  "slug": "stuttgart",
+  "type": "place",
+  "title": "斯图加特（Stuttgart）",
+  "name_en": "Stuttgart",
+  "lines": "L331–L331",
+  "desc": "德国城市，1927 年魏森霍夫国际建筑展所在地，也是施内克与艺术学院所在城市。"
+ },
+ {
+  "slug": "weimar",
+  "type": "place",
+  "title": "魏玛（Weimar）",
+  "name_en": "Weimar",
+  "lines": "L9–L9",
+  "desc": "德国小城，1919 年国民议会在此制定魏玛宪法，包豪斯也于同年在此建校。"
+ },
+ {
+  "slug": "bauhausbucher",
+  "type": "publication",
+  "title": "包豪斯丛书（Bauhausbucher）",
+  "name_en": "Bauhausbucher",
+  "lines": "L267–L267",
+  "desc": "格罗皮乌斯与莫霍利编辑的包豪斯系列丛书，计划 50 本、实际出版 14 本，包括克利《写生教学》、康定斯基《点线面》与莫霍利《绘画摄影电影》。"
+ },
+ {
+  "slug": "bauhaus-building-dessau-1926",
+  "type": "work",
+  "title": "德绍包豪斯校舍（Bauhaus Building Dessau, 1926）",
+  "name_en": "Bauhaus Building Dessau",
+  "lines": "L235–L235",
+  "desc": "格罗皮乌斯设计的德绍校舍，1926 年完工，以走廊划分功能分区，工作室翼面覆盖玻璃幕墙，外墙有拜耳设计的巨型校名。"
+ },
+ {
+  "slug": "haus-am-horn-1923",
+  "type": "work",
+  "title": "霍恩街住宅（Haus am Horn, 1923）",
+  "name_en": "Haus am Horn",
+  "lines": "L160–L160",
+  "desc": "1923 年包豪斯展的样板住宅，穆赫设计、迈耶协助，使用最新材料与厨房设备，集中展示各工作室家具与灯具。"
+ },
+ {
+  "slug": "jucker-wagenfeld-lamp-1924",
+  "type": "work",
+  "title": "包豪斯台灯（Bauhaus Lamp, 1924）",
+  "name_en": "Bauhaus Lamp",
+  "lines": "L141–L141",
+  "desc": "尤克尔与华根菲尔德合作的可移动台灯，以环形金属底座、管状灯柱与半球状灯罩组成经典几何形态。"
+ },
+ {
+  "slug": "kandem-lamp-1928",
+  "type": "work",
+  "title": "康登台灯（Kandem Lamp, 1928）",
+  "name_en": "Kandem Lamp",
+  "lines": "L243–L243",
+  "desc": "布兰德在金属工作室设计的床头灯，由莱比锡康汀·马修公司生产，灯罩与底座间可旋转支架能自由调节照射角度。"
+ },
+ {
+  "slug": "opel-tree-frog-1924",
+  "type": "work",
+  "title": "欧宝“树蛙”（Opel Tree Frog, 1924）",
+  "name_en": "Opel Tree Frog",
+  "lines": "L205–L205",
+  "desc": "欧宝 1924 年生产的绿色双座敞篷车，是德国第一款按福特方式流水线生产的大众汽车，产十万辆后售价不足六年前一半。"
+ },
+ {
+  "slug": "wassily-chair-1925",
+  "type": "work",
+  "title": "瓦西里椅（Wassily Chair, 1925）",
+  "name_en": "Wassily Chair",
+  "lines": "L239–L239",
+  "desc": "布劳耶为康定斯基设计的镀镍钢管椅，最初以织物、后以皮革作椅面与靠背，通过柏林“标准家具”公司进入市场。"
+ }
+]

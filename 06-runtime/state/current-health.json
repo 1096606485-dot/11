@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T17:14:38",
+  "timestamp": "2026-12-03T17:20:58",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -195,17 +195,17 @@
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 710,
-    "claims_with_source": 710,
-    "claims_with_source_span": 710,
+    "total_claims": 2804,
+    "claims_with_source": 2804,
+    "claims_with_source_span": 2804,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 710,
-    "claims_with_statement_en": 710
+    "claims_with_supported_by": 2804,
+    "claims_with_statement_en": 2804
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 9661,
-    "explicit_relations_with_evidence": 9661
+    "explicit_relations": 14750,
+    "explicit_relations_with_evidence": 14750
   },
   "source_hash": {
     "total_sources": 49,
@@ -650,11 +650,35 @@
     ]
   },
   "rule_drift": {
-    "findings": 47,
+    "findings": 68,
     "details": [
       {
         "issue": "script_not_in_settings",
+        "script": "scripts/audit_evidence_registry.py"
+      },
+      {
+        "issue": "script_not_in_settings",
         "script": "scripts/build_chapter_index.py"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/build_evidence_registry.py"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/build_quality_report.py"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/build_unit_index.py"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/check_claims.py"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/list_uncovered_units.py"
       },
       {
         "issue": "verification_log_scope_unclear",
@@ -741,6 +765,46 @@
       },
       {
         "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/unit-index.csv"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/unit-index.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/units/event.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/units/institution.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/units/person.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/units/place.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/units/procedure.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/units/publication.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/units/term.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/units/work.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
         "path": "05-outputs/index/wgd/chapter-index.md"
       },
       {
@@ -785,6 +849,14 @@
       },
       {
         "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/wgd/chapters/ch11.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/wgd/chapters/ch12.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
         "path": "05-outputs/knowledge-graph-2d-data.js"
       },
       {
@@ -810,6 +882,18 @@
       {
         "issue": "output_artifact_unregistered",
         "path": "05-outputs/knowledge-graph.html"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/reports/dedupe-candidates.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/reports/quality-report.json"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/reports/quality-report.md"
       },
       {
         "issue": "output_artifact_unregistered",
@@ -840,11 +924,11 @@
         "file": "06-runtime/automation/index.md",
         "declared": {
           "directories": 3,
-          "files": 155
+          "files": 159
         },
         "actual": {
-          "directories": 3,
-          "files": 159
+          "directories": 4,
+          "files": 309
         }
       },
       {
@@ -926,12 +1010,12 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 12934,
-    "explicit_relation_count": 9661,
+    "relation_index_total": 18023,
+    "explicit_relation_count": 14750,
     "inferred_relation_count": 3273,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
-    "weak_evidence_count": 8446,
+    "weak_evidence_count": 8455,
     "needs_evidence_count": 0,
     "relation_type_coverage": "51/67"
   },
@@ -943,11 +1027,11 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 159,
-    "r1_provenance": 102,
+    "files": 309,
+    "r1_provenance": 203,
     "r2_validated": 0,
     "review_required": 0,
-    "ephemeral_residue": 57,
+    "ephemeral_residue": 106,
     "duplicate_capacity_signal": 0,
     "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
   },
@@ -1001,33 +1085,15 @@
       "source_backed": 4516
     },
     "isolated_units": {
-      "count": 318,
+      "count": 7,
       "sample": [
-        "events/1388-anti-pollution-act.md",
-        "events/1472-portuguese-arrive-congo.md",
-        "events/1923-hyperinflation.md",
-        "events/1930-munich-avant-garde-poster-exhibition.md",
-        "events/crusades.md",
-        "events/dawes-plan-1924.md",
-        "events/fdip-1974.md",
-        "events/federal-project-number-one.md",
-        "events/industrial-arts-exhibition-1925.md",
-        "events/select-committee-1835-1836.md",
-        "institutions/air-france.md",
-        "institutions/bki.md",
-        "institutions/buchergilde-gutenberg.md",
-        "institutions/bucherkreis.md",
-        "institutions/dobrolet.md",
-        "institutions/fiskars.md",
-        "institutions/german-customs-union.md",
-        "institutions/hearst-corporation.md",
-        "institutions/liverpool-academy-of-art.md",
-        "institutions/minton.md",
-        "institutions/mosdrev.md",
-        "institutions/norsk-brukskunst.md",
-        "institutions/ohrbach-s.md",
-        "institutions/pan-american-airways.md",
-        "institutions/pirelli.md"
+        "persons/aristide-bruant.md",
+        "persons/charles-verneau.md",
+        "persons/ernest-meissonier.md",
+        "persons/joan-crawford.md",
+        "persons/tony-duquette.md",
+        "places/bordeaux.md",
+        "procedures/photocollage.md"
       ]
     },
     "candidate_debt": {
@@ -1080,7 +1146,7 @@
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
-    "cross_type_same_name": 1,
+    "cross_type_same_name": 0,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -1089,6 +1155,6 @@
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
     "total_files": 4516,
-    "total_findings": 1
+    "total_findings": 0
   }
 }

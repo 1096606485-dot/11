@@ -1,0 +1,346 @@
+[
+ {
+  "slug": "aiga-1914",
+  "type": "institution",
+  "title": "美国平面设计协会（AIGA, 1914）",
+  "name_en": "American Institute of Graphic Arts (AIGA)",
+  "lines": "L631–L631",
+  "desc": "1914 年纽约成立的美国平面设计专业组织，通过出版、排版与国内外印刷艺术展提升字体艺术水平。"
+ },
+ {
+  "slug": "cadillac-automobile-company",
+  "type": "institution",
+  "title": "凯迪拉克汽车公司（Cadillac Automobile Company）",
+  "name_en": "Cadillac Automobile Company",
+  "lines": "L83–L83",
+  "desc": "由亨利·福特公司重组而来，在利兰主持下采用标准配件提高生产效率，1908 年并入通用汽车。"
+ },
+ {
+  "slug": "design-and-industries-association-1915",
+  "type": "institution",
+  "title": "设计与产业协会（Design and Industries Association, 1915）",
+  "name_en": "Design and Industries Association (DIA)",
+  "lines": "L340–L342",
+  "desc": "1915 年成立的英国设计组织，以“适用性”为座右铭，推动朴素、诚信、平价的日常商品。"
+ },
+ {
+  "slug": "dresdner-werkstaetten",
+  "type": "institution",
+  "title": "德累斯顿工作室（Dresdner Werkstätten）",
+  "name_en": "Dresdner Werkstätten",
+  "lines": "L142–L142",
+  "desc": "卡尔·施密特创办的家具工场，聘优秀设计师并以机械化生产廉价优质家具与家用产品。"
+ },
+ {
+  "slug": "dryad-handicrafts",
+  "type": "institution",
+  "title": "德律阿得斯手工艺公司（Dryad Handicrafts）",
+  "name_en": "Dryad Handicrafts",
+  "lines": "L325–L327",
+  "desc": "哈利·皮奇 1907 年创办的藤家具公司，以诚实材料与轻便耐用的现代藤设计行销英国与殖民地。"
+ },
+ {
+  "slug": "electrolux",
+  "type": "institution",
+  "title": "伊莱克斯公司（Electrolux）",
+  "name_en": "Electrolux",
+  "lines": "L453–L453",
+  "desc": "瑞典电器公司，1912 年推出阿克塞尔·温纳·格伦发明的第一台真空清洁机“力士1号”。"
+ },
+ {
+  "slug": "ibm",
+  "type": "institution",
+  "title": "国际商业机器公司（IBM）",
+  "name_en": "International Business Machines (IBM)",
+  "lines": "L485–L487",
+  "desc": "1911 年由时间记录、磅秤与制表机公司合并为计算制表记录公司，1924 年正式命名为 IBM。"
+ },
+ {
+  "slug": "michelin",
+  "type": "institution",
+  "title": "米其林公司（Michelin）",
+  "name_en": "Michelin",
+  "lines": "L47–L51",
+  "desc": "法国橡胶与轮胎企业，米其林兄弟推广汽车充气轮胎，并出版道路指南与地图。"
+ },
+ {
+  "slug": "nebiolo-foundry",
+  "type": "institution",
+  "title": "内比奥罗铸造厂（Nebiolo Foundry）",
+  "name_en": "Nebiolo Foundry",
+  "lines": "L435–L435",
+  "desc": "都灵铸字厂，1911 年据拉特多尔特 1476 年字母表创制威尼斯体，并铸人文字体与鲁诺体。"
+ },
+ {
+  "slug": "omega-workshops",
+  "type": "institution",
+  "title": "欧米茄工坊（Omega Workshops）",
+  "name_en": "Omega Workshops",
+  "lines": "L329–L338",
+  "desc": "罗杰·弗莱 1913 年在伦敦创办的装饰艺术工坊，由格兰特与贝尔指导，以野兽派色彩设计纺织品与家居。"
+ },
+ {
+  "slug": "panhard-levassor",
+  "type": "institution",
+  "title": "潘哈德－勒瓦索尔公司（Panhard-Levassor）",
+  "name_en": "Panhard-Levassor",
+  "lines": "L37–L37",
+  "desc": "法国机械制造商，为标致等提供发动机并率先采用发动机前置、后轮驱动的布局。"
+ },
+ {
+  "slug": "putilov-company",
+  "type": "institution",
+  "title": "普梯洛夫公司（Putilov Company）",
+  "name_en": "Putilov Company",
+  "lines": "L463–L463",
+  "desc": "圣彼得堡重工企业，以克虏伯为原型，设计机车、铁路车辆与轻型火炮，1903 年后转为主要火炮供应商。"
+ },
+ {
+  "slug": "renault",
+  "type": "institution",
+  "title": "雷诺公司（Renault）",
+  "name_en": "Renault",
+  "lines": "L57–L57",
+  "desc": "法国汽车制造商，制造了第一辆全封闭驾驶室的“小轿车”（coupé），后改进为四座车厢。"
+ },
+ {
+  "slug": "steglitzer-werkstatt",
+  "type": "institution",
+  "title": "Steglitzer 工作坊（Steglitzer Werkstatt）",
+  "name_en": "Steglitzer Werkstatt",
+  "lines": "L240–L240",
+  "desc": "艾姆克、贝尔维与克莱肯斯 1900 年在柏林创立的工作坊，以排版为基础设计小图像与商业印刷品。"
+ },
+ {
+  "slug": "alberto-santos-dumont",
+  "type": "person",
+  "title": "阿尔贝托·桑托斯－杜蒙特（Alberto Santos-Dumont）",
+  "name_en": "Alberto Santos-Dumont",
+  "lines": "L114–L114",
+  "desc": "巴西发明家，在巴黎试验充氦飞艇，1906 年成功制造欧洲第一架飞机。"
+ },
+ {
+  "slug": "armand-peugeot",
+  "type": "person",
+  "title": "阿尔芒·标致（Armand Peugeot）",
+  "name_en": "Armand Peugeot",
+  "lines": "L37–L37",
+  "desc": "法国五金与自行车企业家，1889 年开始生产小型动力车，使标致成为早期法国汽车主力。"
+ },
+ {
+  "slug": "christine-frederick",
+  "type": "person",
+  "title": "克里斯汀·弗雷德里克（Christine Frederick）",
+  "name_en": "Christine Frederick",
+  "lines": "L495–L503",
+  "desc": "美国家政学家，把科学管理用于家务，1915 年《家务工程》提出标准厨房与省力设备方案。"
+ },
+ {
+  "slug": "duryea-brothers",
+  "type": "person",
+  "title": "杜里埃兄弟（Charles and Frank Duryea）",
+  "name_en": "Duryea Brothers",
+  "lines": "L71–L71",
+  "desc": "美国自行车机械师兄弟，1893 年研制出美国第一台燃油驱动机动车，结构多取自马车与自行车。"
+ },
+ {
+  "slug": "emil-rudolf-weiss",
+  "type": "person",
+  "title": "埃米尔·鲁道夫·韦斯（Emil Rudolf Weiss）",
+  "name_en": "Emil Rudolf Weiss",
+  "lines": "L263–L265",
+  "desc": "德国印刷专家、书法家与字体设计师，1908 年起设计铅字，1913 年由鲍尔公司发布 Weiss-Fraktur。"
+ },
+ {
+  "slug": "ettore-bugatti",
+  "type": "person",
+  "title": "埃托雷·布加蒂（Ettore Bugatti）",
+  "name_en": "Ettore Bugatti",
+  "lines": "L59–L59",
+  "desc": "意大利裔汽车设计师，1909 年创办公司，1911 年制造革命性赛车，兼产机床与铁路车辆。"
+ },
+ {
+  "slug": "fritz-hellmuth-ehmcke",
+  "type": "person",
+  "title": "弗里茨·海尔姆斯·艾姆克（Fritz Hellmuth Ehmcke）",
+  "name_en": "Fritz Hellmuth Ehmcke",
+  "lines": "L240–L242",
+  "desc": "德国图形与字体设计师，1900 年参与创立 Steglitzer 工作坊，后为制造联盟设计标识与海报。"
+ },
+ {
+  "slug": "giovanni-agnelli",
+  "type": "person",
+  "title": "乔瓦尼·阿涅利（Giovanni Agnelli）",
+  "name_en": "Giovanni Agnelli",
+  "lines": "L59–L59",
+  "desc": "菲亚特公司创始人，1899 年在都灵创办公司并推动意大利汽车工业发展。"
+ },
+ {
+  "slug": "gottlieb-daimler",
+  "type": "person",
+  "title": "戈特利布·戴姆勒（Gottlieb Daimler）",
+  "name_en": "Gottlieb Daimler",
+  "lines": "L31–L31",
+  "desc": "德国工程师，与迈巴赫完善小型高速内燃机，1885 年造出摩托车并于次年改装四轮机动车。"
+ },
+ {
+  "slug": "henry-leland",
+  "type": "person",
+  "title": "亨利·利兰（Henry Leland）",
+  "name_en": "Henry Leland",
+  "lines": "L83–L83",
+  "desc": "美国工程师，主持凯迪拉克并引入标准配件，使汽车制造从手工走向机械化生产。"
+ },
+ {
+  "slug": "herman-hollerith",
+  "type": "person",
+  "title": "赫尔曼·霍尔瑞斯（Herman Hollerith）",
+  "name_en": "Herman Hollerith",
+  "lines": "L485–L485",
+  "desc": "美国发明家，1881 年设计打孔卡与电动制表机，使十年人口普查工作量可在一年内完成。"
+ },
+ {
+  "slug": "karl-benz",
+  "type": "person",
+  "title": "卡尔·本茨（Karl Benz）",
+  "name_en": "Karl Benz",
+  "lines": "L31–L33",
+  "desc": "德国工程师，1886 年设计制造三轮汽油汽车并取得专利，被视为汽油动力汽车生产的奠基者。"
+ },
+ {
+  "slug": "karl-schmidt",
+  "type": "person",
+  "title": "卡尔·施密特（Karl Schmidt）",
+  "name_en": "Karl Schmidt",
+  "lines": "L142–L142",
+  "desc": "德累斯顿工作室创始人，以先进机械为大众市场生产廉价优质家具，并参与制造联盟组织设计。"
+ },
+ {
+  "slug": "louis-bleriot",
+  "type": "person",
+  "title": "路易·布莱里奥（Louis Blériot）",
+  "name_en": "Louis Blériot",
+  "lines": "L116–L116",
+  "desc": "法国飞行家，1909 年飞越英吉利海峡，推动欧洲航空器发展。"
+ },
+ {
+  "slug": "ranson-olds",
+  "type": "person",
+  "title": "兰塞姆·奥茨（Ransom Olds）",
+  "name_en": "Ransom Olds",
+  "lines": "L69–L77",
+  "desc": "美国汽车企业家，最先开发低价汽车以开拓大众市场，并设计奥斯莫比曲面仪表盘。"
+ },
+ {
+  "slug": "roger-fry",
+  "type": "person",
+  "title": "罗杰·弗莱（Roger Fry）",
+  "name_en": "Roger Fry",
+  "lines": "L329–L338",
+  "desc": "英国艺术评论家，1913 年创办欧米茄工坊，把法国后印象派与野兽派色彩引入英国装饰艺术。"
+ },
+ {
+  "slug": "sergei-witte",
+  "type": "person",
+  "title": "谢尔盖·维特（Sergei Witte）",
+  "name_en": "Sergei Witte",
+  "lines": "L461–L461",
+  "desc": "俄国财政部长，19 世纪 80 年代推动外资进入矿业、铁路、钢铁与石油，是俄国工业化主要推动者。"
+ },
+ {
+  "slug": "wilhelm-deffke",
+  "type": "person",
+  "title": "威廉·F. 德法克（Wilhelm F. Deffke）",
+  "name_en": "Wilhelm F. Deffke",
+  "lines": "L251–L255",
+  "desc": "德国商业艺术家，1909–1910 年在贝伦斯工作室工作，以简洁有力的商标与企业标识设计著称。"
+ },
+ {
+  "slug": "wright-brothers",
+  "type": "person",
+  "title": "莱特兄弟（Wilbur and Orville Wright）",
+  "name_en": "Wright Brothers",
+  "lines": "L108–L116",
+  "desc": "美国自行车机械师兄弟，经 200 余次风洞试验设计出第一架动力飞机，1903 年试飞成功。"
+ },
+ {
+  "slug": "das-plakat",
+  "type": "publication",
+  "title": "《海报》（Das Plakat）",
+  "name_en": "Das Plakat",
+  "lines": "L200–L238",
+  "desc": "汉斯·萨克斯 1910 年创办的德国海报与商业艺术月刊，推动功能性图形与商业设计师职业化。"
+ },
+ {
+  "slug": "inkunabula-typeface-1911",
+  "type": "term",
+  "title": "威尼斯体（Inkunabula, 1911）",
+  "name_en": "Inkunabula",
+  "lines": "L435–L435",
+  "desc": "内比奥罗铸造厂 1911 年据 1476 年拉特多尔特威尼斯字母表设计的古典风格字体（图17.23）。"
+ },
+ {
+  "slug": "weiss-fraktur",
+  "type": "term",
+  "title": "Weiss-Fraktur 字体（Weiss-Fraktur, 1913）",
+  "name_en": "Weiss-Fraktur",
+  "lines": "L263–L265",
+  "desc": "韦斯将罗马字母明晰性与德文活字结合的字体，1913 年由鲍尔公司发布（图17.16）。"
+ },
+ {
+  "slug": "benz-patent-motorwagen-1886",
+  "type": "work",
+  "title": "本茨专利机动车（Benz Patent-Motorwagen, 1886）",
+  "name_en": "Benz Patent-Motorwagen",
+  "lines": "L27–L33",
+  "desc": "本茨 1886 年制造的三轮汽油动力汽车，被视为第一辆实用的内燃机汽车（图17.01）。"
+ },
+ {
+  "slug": "duryea-motor-wagon-1893",
+  "type": "work",
+  "title": "杜里埃机动车（Duryea Motor Wagon, 1893）",
+  "name_en": "Duryea Motor Wagon",
+  "lines": "L71–L75",
+  "desc": "杜里埃兄弟 1893 年制造的美国第一台汽油动力车，在折叠马车上装内燃机并采用舵柄操控（图17.05）。"
+ },
+ {
+  "slug": "maison-cubiste-1912",
+  "type": "work",
+  "title": "立体派宅院（Maison Cubiste, 1912）",
+  "name_en": "Maison Cubiste",
+  "lines": "L311–L311",
+  "desc": "1912 年秋季沙龙展出的全尺寸立体派宅院，由安德烈·马尔领头、12 位艺术家协作，外观与室内形成折中。"
+ },
+ {
+  "slug": "michelin-man-1898",
+  "type": "work",
+  "title": "米其林人（Bibendum / Michelin Man, 1898）",
+  "name_en": "Michelin Man (Bibendum)",
+  "lines": "L51–L51",
+  "desc": "米其林公司 1898 年委托马吕斯·罗西永（O'Galop）设计的轮胎人商标，源自轮胎堆叠人形的展示。"
+ },
+ {
+  "slug": "oldsmobile-curved-dash-1901",
+  "type": "work",
+  "title": "奥斯莫比曲面仪表盘（Oldsmobile Curved Dash, 1901）",
+  "name_en": "Oldsmobile Curved Dash",
+  "lines": "L77–L77",
+  "desc": "奥茨借鉴雪橇与马车原理设计的曲面仪表盘汽车，1901–1905 年应用于生产。"
+ },
+ {
+  "slug": "rolls-royce-silver-ghost-1907",
+  "type": "work",
+  "title": "劳斯莱斯“银魂”（Rolls-Royce Silver Ghost, 1907）",
+  "name_en": "Rolls-Royce Silver Ghost",
+  "lines": "L59–L65",
+  "desc": "亨利·罗伊斯 1907 年制造的豪华轿车，以小批量持续生产至 1925 年（图17.04）。"
+ },
+ {
+  "slug": "wright-flyer-1903",
+  "type": "work",
+  "title": "莱特飞行者（Wright Flyer, 1903）",
+  "name_en": "Wright Flyer",
+  "lines": "L108–L112",
+  "desc": "莱特兄弟 1903 年试飞成功的动力飞机，双翼与扩张翼尖用于捕捉气流（图17.07）。"
+ }
+]

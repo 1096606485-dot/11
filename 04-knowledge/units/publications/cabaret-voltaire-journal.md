@@ -1,6 +1,6 @@
 ---
-title: 《伏尔泰酒馆》（Cabaret Voltaire）
-name_en: Cabaret Voltaire
+title: 《伏尔泰酒馆》杂志（Cabaret Voltaire journal）
+name_en: Cabaret Voltaire journal
 name_original: Cabaret Voltaire
 language_original: de
 disambiguation: 类型消歧：刊物 vs 同名机构

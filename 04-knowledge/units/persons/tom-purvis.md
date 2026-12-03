@@ -25,7 +25,7 @@ sources:
 hierarchy_scope_note: 章节标签 vol2-ch23；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
 relations:
 - relation_type: associated_institution
-  target: ../institutions/lner.md
+  target: ../institutions/london-and-north-eastern-railway.md
   target_type: institution
   note: 珀维斯为 LNER 设计招贴。
   evidence_ref:
@@ -91,7 +91,7 @@ version: 1
 
 ## 相关知识元
 
-- [伦敦与东北地区铁路公司（LNER）](../institutions/lner.md)（关联机构：珀维斯为 LNER 设计招贴。）
+- [伦敦与东北地区铁路公司（LNER）](../institutions/london-and-north-eastern-railway.md)（关联机构：珀维斯为 LNER 设计招贴。）
 - [贝格斯塔夫兄弟（Beggarstaff Brothers）](../institutions/beggarstaff-brothers.md)（influenced_by：珀维斯继承巴格斯大夫的设计技法。）
 - [路德维希·霍尔维恩（Ludwig Hohlwein）](../persons/ludwig-hohlwein.md)（influenced_by：珀维斯人物与霍尔维恩海报关系密切。）
 

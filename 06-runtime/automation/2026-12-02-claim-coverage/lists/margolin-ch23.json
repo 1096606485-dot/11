@@ -1,0 +1,426 @@
+[
+ {
+  "slug": "1933-dorland-hall-exhibition",
+  "type": "event",
+  "title": "1933 年多兰大厅英国工业艺术展（Dorland Hall Exhibition）",
+  "name_en": "Dorland Hall Exhibition",
+  "lines": "L85–L85",
+  "desc": "戈雷尔报告推动下在伦敦多兰大厅举办的大型英国工业艺术展，聚焦室内艺术，展示希尔、希玛耶夫与科茨等作品。"
+ },
+ {
+  "slug": "1935-british-art-in-industry-exhibition",
+  "type": "event",
+  "title": "1935 年“工业中的英国艺术”展（British Art in Industry）",
+  "name_en": "British Art in Industry",
+  "lines": "L85–L85",
+  "desc": "1935 年在伦敦柏林顿宫举行、由皇家艺术研究院与皇家艺术学会赞助的展览，评论认为作品独特但部分构思欠佳。"
+ },
+ {
+  "slug": "gordon-russell-ltd",
+  "type": "institution",
+  "title": "戈登拉塞尔有限责任公司（Gordon Russell Ltd.）",
+  "name_en": "Gordon Russell Ltd.",
+  "lines": "L21–L29",
+  "desc": "1929 年成立的英国家具公司，延续莫里斯商号的定制模式，生产简洁现代的木家具与墨菲收音机盒。"
+ },
+ {
+  "slug": "imperial-airways",
+  "type": "institution",
+  "title": "帝国航空公司（Imperial Airways）",
+  "name_en": "Imperial Airways",
+  "lines": "L249–L255",
+  "desc": "1924 年成立的英国国有航空公司，经营欧洲、非洲、中东与澳大利亚航线，1939 年并入英国海外航空公司（BOAC）。"
+ },
+ {
+  "slug": "industrial-design-partnership",
+  "type": "institution",
+  "title": "工业设计公司（Industrial Design Partnership）",
+  "name_en": "Industrial Design Partnership",
+  "lines": "L17–L19",
+  "desc": "1921 年由格雷等合伙创立、初名巴西特-格雷的伦敦多功能设计工作室，1935 年改组为工业设计公司，布莱克加盟。"
+ },
+ {
+  "slug": "society-of-industrial-artists",
+  "type": "institution",
+  "title": "工业艺术协会（Society of Industrial Artists）",
+  "name_en": "Society of Industrial Artists",
+  "lines": "L17–L17",
+  "desc": "1930 年由八位设计师组建的专业协会，以设计理念与职业化对抗制造商对设计的漠视，格雷为发起人之一。"
+ },
+ {
+  "slug": "w-s-crawford",
+  "type": "institution",
+  "title": "W.S. 克劳福德广告公司（W. S. Crawford Ltd.）",
+  "name_en": "W. S. Crawford Ltd.",
+  "lines": "L319–L321",
+  "desc": "伦敦主要广告代理之一，在柏林设办公室，哈文登任艺术主任，代理克莱斯勒、Eno、辛普森等客户。"
+ },
+ {
+  "slug": "waring-and-gillow",
+  "type": "institution",
+  "title": "华林&吉洛公司（Waring & Gillow）",
+  "name_en": "Waring & Gillow",
+  "lines": "L65–L65",
+  "desc": "伦敦家具制造商，为轮船、酒店、使馆与私人供应昂贵家具，1928 年设现代艺术工作室并由希玛耶夫主持。"
+ },
+ {
+  "slug": "abram-games",
+  "type": "person",
+  "title": "艾布拉姆·盖姆斯（Abram Games）",
+  "name_en": "Abram Games",
+  "lines": "L353–L353",
+  "desc": "英国设计师，青年时以喷枪实验，1930 年代在招贴中发展概念式意象，后为邮政总局等公共机构设计。"
+ },
+ {
+  "slug": "ashley-havinden",
+  "type": "person",
+  "title": "艾希莉·哈文登（Ashley Havinden）",
+  "name_en": "Ashley Havinden",
+  "lines": "L133–L321",
+  "desc": "平面设计师，1922 年入职 W.S. 克劳福德并任艺术主任，设计克莱斯勒、Eno、辛普森·皮卡迪利等企业与包装形象。"
+ },
+ {
+  "slug": "beatrice-warde",
+  "type": "person",
+  "title": "比阿特莉斯·沃德（Beatrice Warde）",
+  "name_en": "Beatrice Warde",
+  "lines": "L315–L315",
+  "desc": "美国印刷学者，1927 年起编辑《蒙纳纪事》，1929 年任蒙纳外宣经理，1932 年以《水晶高脚杯》论好印刷的透明性。"
+ },
+ {
+  "slug": "christian-barman",
+  "type": "person",
+  "title": "克里斯汀·巴曼（Christian Barman）",
+  "name_en": "Christian Barman",
+  "lines": "L149–L149",
+  "desc": "建筑师与工业设计师，设计流线型 HMV 电熨斗，将加热线圈封入瓷质主体并整合把手。"
+ },
+ {
+  "slug": "clarice-cliff",
+  "type": "person",
+  "title": "克拉里斯·克利夫（Clarice Cliff）",
+  "name_en": "Clarice Cliff",
+  "lines": "L129–L129",
+  "desc": "陶瓷设计师，1928 年起为纽波特陶器厂设计“传奇器具”，以角度形状与生动色彩著称，1930 年代初任艺术总监。"
+ },
+ {
+  "slug": "edgar-ainsworth",
+  "type": "person",
+  "title": "埃德加·安斯沃思（Edgar Ainsworth）",
+  "name_en": "Edgar Ainsworth",
+  "lines": "L9–L202",
+  "desc": "画家与商业艺术家，为帝国营销管理局、壳牌与帝国航空绘制招贴，善用纽拉特式图形说明服务设施。"
+ },
+ {
+  "slug": "enid-marx",
+  "type": "person",
+  "title": "伊妮德·马克思（Enid Marx）",
+  "name_en": "Enid Marx",
+  "lines": "L51–L137",
+  "desc": "纺织设计师，设计家具装饰织物与图案，受皮克委托为伦敦交通全部车辆设计抽象织物。"
+ },
+ {
+  "slug": "george-carwardine",
+  "type": "person",
+  "title": "乔治·卡沃丹（George Carwardine）",
+  "name_en": "George Carwardine",
+  "lines": "L151–L151",
+  "desc": "汽车工程师，研究汽车悬挂弹簧，1932 年发明可自由定位的安格泡灯。"
+ },
+ {
+  "slug": "gerald-summers",
+  "type": "person",
+  "title": "杰拉尔德·萨莫斯（Gerald Summers）",
+  "name_en": "Gerald Summers",
+  "lines": "L111–L111",
+  "desc": "家具设计师，1929 年成立简易家具公司，1934 年以单件弯曲胶合板制成曲线沙发椅，雕塑性高于实用性。"
+ },
+ {
+  "slug": "gordon-russell",
+  "type": "person",
+  "title": "戈登·拉塞尔（Gordon Russell）",
+  "name_en": "Gordon Russell",
+  "lines": "L21–L23",
+  "desc": "家具设计师与制造商，1923 年前后开始设计家具，1929 年成立戈登拉塞尔公司，从乡村工艺美术转向简洁现代形式。"
+ },
+ {
+  "slug": "hans-schleger",
+  "type": "person",
+  "title": "汉斯·施莱格（Hans Schleger）",
+  "name_en": "Hans Schleger",
+  "lines": "L43–L347",
+  "desc": "德国出生的平面设计师，曾在纽约、芝加哥与克劳福德德国办公部工作，后移民英国，参与伦敦地铁与公共招贴。"
+ },
+ {
+  "slug": "herbert-austin",
+  "type": "person",
+  "title": "赫伯特·奥斯丁（Herbert Austin）",
+  "name_en": "Herbert Austin",
+  "lines": "L183–L183",
+  "desc": "英国汽车制造商，1905 年建厂，一战期间生产军事装备，1922 年与埃奇推出小型车“奥斯丁 7”。"
+ },
+ {
+  "slug": "herbert-read",
+  "type": "person",
+  "title": "赫伯特·里德（Herbert Read）",
+  "name_en": "Herbert Read",
+  "lines": "L161–L161",
+  "desc": "诗人与艺术评论家，机器美学的热情支持者，1934 年《艺术与工业》主张抽象艺术是机器产品的最佳灵感来源。"
+ },
+ {
+  "slug": "jack-pritchard",
+  "type": "person",
+  "title": "杰克·普里查德（Jack Pritchard）",
+  "name_en": "Jack Pritchard",
+  "lines": "L93–L95",
+  "desc": "Venesta 胶合板公司市场经理，1933 年与科茨成立 Isokon，推动朗街公寓与现代家具生产。"
+ },
+ {
+  "slug": "john-grierson",
+  "type": "person",
+  "title": "约翰·格里尔逊（John Grierson）",
+  "name_en": "John Grierson",
+  "lines": "L5–L5",
+  "desc": "纪录片导演与制片人，负责帝国营销管理局影视部，探索纪录电影的新形式。"
+ },
+ {
+  "slug": "keith-murray",
+  "type": "person",
+  "title": "基思·莫里（Keith Murray）",
+  "name_en": "Keith Murray",
+  "lines": "L121–L127",
+  "desc": "建筑师转行的自由设计师，为史蒂文森&威廉姆斯设计玻璃、为威治伍德设计陶瓷，以“流畅设计形式”结合英国传统。"
+ },
+ {
+  "slug": "marianne-straub",
+  "type": "person",
+  "title": "玛丽安·斯特劳布（Marianne Straub）",
+  "name_en": "Marianne Straub",
+  "lines": "L51–L137",
+  "desc": "纺织设计师，早年为戈登拉塞尔公司设计织物，后任赫利俄斯首席设计师，以动力织机推进现代织物设计。"
+ },
+ {
+  "slug": "marion-dorn",
+  "type": "person",
+  "title": "马里恩·多恩（Marion Dorn）",
+  "name_en": "Marion Dorn",
+  "lines": "L51–L131",
+  "desc": "美国出生的纺织与地毯设计师，与丈夫考福尔在巴黎引入抽象豪华地毯，后为伦敦交通车辆与克拉里奇酒店设计。"
+ },
+ {
+  "slug": "milner-gray",
+  "type": "person",
+  "title": "米尔纳·格雷（Milner Gray）",
+  "name_en": "Milner Gray",
+  "lines": "L17–L19",
+  "desc": "工业设计师，1930 年工业艺术协会发起人之一，合伙创立巴西特-格雷，1935 年改组为工业设计公司。"
+ },
+ {
+  "slug": "misha-black",
+  "type": "person",
+  "title": "米沙·布莱克（Misha Black）",
+  "name_en": "Misha Black",
+  "lines": "L17–L17",
+  "desc": "工业设计师，1935 年前后加盟工业设计公司，参与包装、陶瓷、收音机盒与展示设计。"
+ },
+ {
+  "slug": "nigel-gresley",
+  "type": "person",
+  "title": "奈吉尔·格雷斯利（Nigel Gresley）",
+  "name_en": "Nigel Gresley",
+  "lines": "L206–L215",
+  "desc": "LNER 首席机械工程师，设计“太平洋号”A1/A2/A3 与流线型 A4 机车，1935 年 A4 以“银禧”命名。"
+ },
+ {
+  "slug": "philip-morton-shand",
+  "type": "person",
+  "title": "菲利普·莫顿·尚德（Philip Morton Shand）",
+  "name_en": "Philip Morton Shand",
+  "lines": "L115–L117",
+  "desc": "建筑师与批评家，工业设计协会活跃分子，1934 年与邦弗瑞成立芬玛公司销售阿尔托家具。"
+ },
+ {
+  "slug": "r-d-russell",
+  "type": "person",
+  "title": "R.D. 拉塞尔（R. D. Russell）",
+  "name_en": "R. D. Russell",
+  "lines": "L29–L29",
+  "desc": "戈登·拉塞尔之兄，1930 年为墨菲收音机公司设计木质收音机盒，以朴素表面与几何形体著称。"
+ },
+ {
+  "slug": "stanley-edge",
+  "type": "person",
+  "title": "斯坦利·埃奇（Stanley Edge）",
+  "name_en": "Stanley Edge",
+  "lines": "L183–L183",
+  "desc": "年轻汽车设计师，与赫伯特·奥斯丁共同设计 1922 年“奥斯丁 7”，以小型四座游览车打开大众市场。"
+ },
+ {
+  "slug": "susie-cooper",
+  "type": "person",
+  "title": "苏西·库珀（Susie Cooper）",
+  "name_en": "Susie Cooper",
+  "lines": "L129–L255",
+  "desc": "陶瓷设计师，1929 年自建陶瓷厂，以平版印刷纹饰的彩色器皿著称，并为帝国航空设计碗碟。"
+ },
+ {
+  "slug": "theyre-lee-elliott",
+  "type": "person",
+  "title": "李-艾略特（Theyre Lee-Elliott）",
+  "name_en": "Theyre Lee-Elliott",
+  "lines": "L265–L265",
+  "desc": "艺术家与设计师，为帝国航空设计快速飞鸟的企业标志，受考福尔 1917 年《每日前锋报》有棱角飞鸟影响。"
+ },
+ {
+  "slug": "tom-purvis",
+  "type": "person",
+  "title": "汤姆·珀维斯（Tom Purvis）",
+  "name_en": "Tom Purvis",
+  "lines": "L221–L223",
+  "desc": "招贴艺术家，为 LNER 设计《东海愉悦》等系列，以单调色彩、想象力与吉布斯体文字著称，受霍尔维恩影响。"
+ },
+ {
+  "slug": "w-o-bentley",
+  "type": "person",
+  "title": "W.O. 宾利（W. O. Bentley）",
+  "name_en": "W. O. Bentley",
+  "lines": "L173–L173",
+  "desc": "英国工程师与汽车制造商，1920 年代初建厂生产宾利汽车，兼作游览车与赛车，1931 年被劳斯莱斯收购。"
+ },
+ {
+  "slug": "william-crawford",
+  "type": "person",
+  "title": "威廉·克劳福德（William Crawford）",
+  "name_en": "William Crawford",
+  "lines": "L7–L7",
+  "desc": "英国广告代理商 W.S. 克劳福德公司负责人，帝国营销管理局顾问并主持公众委员会，1931 年主持“英国大采购”活动。"
+ },
+ {
+  "slug": "william-lyons",
+  "type": "person",
+  "title": "威廉·里昂斯（William Lyons）",
+  "name_en": "William Lyons",
+  "lines": "L177–L177",
+  "desc": "捷豹汽车创始人，1922 年与沃姆斯利创立燕子边车公司，1931 年推出 SS1 跑车，1930 年代中期启用捷豹之名。"
+ },
+ {
+  "slug": "william-morris-car-maker",
+  "type": "person",
+  "title": "威廉·莫里斯（汽车制造商，William Morris）",
+  "name_en": "William Morris (car maker)",
+  "lines": "L179–L181",
+  "desc": "英国汽车制造商（与工艺美术运动创始人同名），由自行车转产汽车，1913 年推出“牛津”，1924 年成为英国最大汽车制造商。"
+ },
+ {
+  "slug": "william-walmsley",
+  "type": "person",
+  "title": "威廉·沃姆斯利（William Walmsley）",
+  "name_en": "William Walmsley",
+  "lines": "L177–L177",
+  "desc": "捷豹前身燕子边车公司的共同创始人，最初生产摩托车与双轮马车，以铝制“齐柏林”边车著称。"
+ },
+ {
+  "slug": "functional-fitness",
+  "type": "term",
+  "title": "功能适用性（Functional Fitness）",
+  "name_en": "Functional Fitness",
+  "lines": "L81–L81",
+  "desc": "工业设计协会与皮克反复强调的设计标准：形式应适合功能与使用，而非追逐风格，成为英国政府推广优秀设计的基础。"
+ },
+ {
+  "slug": "a4-silver-jubilee-1936",
+  "type": "work",
+  "title": "A4“银禧”流线型机车（A4 Silver Jubilee, 1936）",
+  "name_en": "A4 Silver Jubilee",
+  "lines": "L208–L215",
+  "desc": "格雷斯利设计的 A4 流线型蒸汽机车，1935 年为乔治五世登基纪念发布，瘦长圆柱锅炉与低烟道呈现现代轮廓。"
+ },
+ {
+  "slug": "anglepoise-lamp-1932",
+  "type": "work",
+  "title": "安格泡灯（Anglepoise Lamp, 1932）",
+  "name_en": "Anglepoise Lamp",
+  "lines": "L142–L151",
+  "desc": "卡沃丹 1932 年发明的弹簧平衡工作灯，可自由移动并固定位置，广泛用于办公室、工厂、医院与家庭。"
+ },
+ {
+  "slug": "austin-7-1922",
+  "type": "work",
+  "title": "“奥斯丁 7”汽车（Austin Seven, 1922）",
+  "name_en": "Austin Seven",
+  "lines": "L183–L188",
+  "desc": "奥斯丁与埃奇 1922 年设计的小型四座游览车，价格与尺寸适合低收入家庭，在欧洲大众市场胜过福特 T 型。"
+ },
+ {
+  "slug": "breuer-isokon-long-chair-1936",
+  "type": "work",
+  "title": "Isokon 斜躺长椅（Isokon Long Chair, 1936）",
+  "name_en": "Isokon Long Chair",
+  "lines": "L103–L108",
+  "desc": "布鲁尔为 Isokon 设计的胶合板悬臂长椅，以铝制模型试验后定型，被视为英国战间期最好的现代家具之一。"
+ },
+ {
+  "slug": "chrysler-65-poster-1929",
+  "type": "work",
+  "title": "《脱帽向新克莱斯勒 65 致敬》海报（Chrysler 65 Poster, 1929）",
+  "name_en": "Hats Off to the New Chrysler 65",
+  "lines": "L325–L331",
+  "desc": "哈文登 1929 年为克莱斯勒设计的德国版海报，以插图与抽象手法描绘汽车，是克劳福德公司欧洲市场策划的一部分。"
+ },
+ {
+  "slug": "ekco-ad65-1934",
+  "type": "work",
+  "title": "红犀牛 AD65 收音机（EKCO AD65, 1934）",
+  "name_en": "EKCO AD65",
+  "lines": "L139–L147",
+  "desc": "威尔斯·科茨为 EKCO 设计的圆形收音机，1934 年首版以胡桃木或黑色人造树胶制成，简化小部件以降低成本。"
+ },
+ {
+  "slug": "gordon-russell-bookshelf",
+  "type": "work",
+  "title": "戈登·拉塞尔书架（Gordon Russell Bookcase）",
+  "name_en": "Gordon Russell Bookcase",
+  "lines": "L21–L26",
+  "desc": "戈登拉塞尔公司 1930 年代的书架，线条光洁、表面素净，体现从乡村工艺向机器生产形式的过渡。"
+ },
+ {
+  "slug": "kauffer-power-poster-1931",
+  "type": "work",
+  "title": "《动力，伦敦地铁的神经中枢》海报（Power, 1931）",
+  "name_en": "Power: The Nerve Centre of London's Underground",
+  "lines": "L37–L41",
+  "desc": "考福尔 1931 年为伦敦地铁设计的海报，以旋转圆盘中伸出的前臂与握闪电的拳头隐喻动力，而非叙事。"
+ },
+ {
+  "slug": "murphy-radio-cabinet-1930",
+  "type": "work",
+  "title": "墨菲收音机盒（Murphy Radio Cabinet, 1930）",
+  "name_en": "Murphy Radio Cabinet",
+  "lines": "L29–L34",
+  "desc": "R.D. 拉塞尔 1930 年为墨菲收音机公司设计的木质机盒，以朴素表面与几何形状从桌型过渡到支柱型。"
+ },
+ {
+  "slug": "pel-sp4b-chair",
+  "type": "work",
+  "title": "P.E.L. SP4B 扶手椅（SP4B Armchair）",
+  "name_en": "SP4B Armchair",
+  "lines": "L71–L71",
+  "desc": "伯纳德 1931—1933 年为 P.E.L. 设计的钢管软椅，以绿色人造皮软垫与钢管框架支撑，改良传统扶手椅。"
+ },
+ {
+  "slug": "summers-plywood-lounge-chair-1934",
+  "type": "work",
+  "title": "萨莫斯胶合板沙发椅（Plywood Lounge Chair, 1934）",
+  "name_en": "Plywood Lounge Chair",
+  "lines": "L111–L111",
+  "desc": "萨莫斯 1934 年以单件弯曲胶合板制成的沙发椅，曲线优美但雕塑性胜于实用性，未获广泛市场。"
+ },
+ {
+  "slug": "wedgwood-beer-mug-1934",
+  "type": "work",
+  "title": "威治伍德啤酒陶杯（Wedgwood Beer Mug, 1934）",
+  "name_en": "Wedgwood Beer Mug",
+  "lines": "L124–L127",
+  "desc": "基思·莫里 1934 年为威治伍德设计的陶瓷啤酒杯，以现代简洁线条唤起都铎乡村酒馆的怀旧感。"
+ }
+]

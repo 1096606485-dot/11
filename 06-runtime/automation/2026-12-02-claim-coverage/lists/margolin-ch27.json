@@ -1,0 +1,114 @@
+[
+ {
+  "slug": "alfa-romeo",
+  "type": "institution",
+  "title": "阿尔法·罗密欧（Alfa Romeo）",
+  "name_en": "Alfa Romeo",
+  "lines": "L273–L273",
+  "desc": "意大利汽车公司，Vittorio Jano 设计 P2 赛车与 6C 系列。"
+ },
+ {
+  "slug": "lancia",
+  "type": "institution",
+  "title": "兰吉雅公司（Lancia）",
+  "name_en": "Lancia",
+  "lines": "L269–L271",
+  "desc": "1907 年成立的意大利汽车公司，1937 年推出 Aprilia 轿跑车。"
+ },
+ {
+  "slug": "moto-guzzi",
+  "type": "institution",
+  "title": "古奇摩托公司（Moto Guzzi）",
+  "name_en": "Moto Guzzi",
+  "lines": "L277–L277",
+  "desc": "1921 年成立的意大利摩托车公司，Carlo Guzzi 设计技术集成与合理造型的摩托车。"
+ },
+ {
+  "slug": "battista-pinin-farina",
+  "type": "person",
+  "title": "巴蒂斯塔·平尼·法拉利（Battista Pinin Farina）",
+  "name_en": "Battista Pinin Farina",
+  "lines": "L271–L271",
+  "desc": "车身制造公司创始人，为 Lancia Aprilia 等设计圆润空气动力学车身。"
+ },
+ {
+  "slug": "dante-giacosa",
+  "type": "person",
+  "title": "丹特·吉奥科萨（Dante Giacosa）",
+  "name_en": "Dante Giacosa",
+  "lines": "L264–L264",
+  "desc": "菲亚特工程师，设计 Fiat 500“Topolino”的造型与发动机。"
+ },
+ {
+  "slug": "vittorio-jano",
+  "type": "person",
+  "title": "维托里奥·亚诺（Vittorio Jano）",
+  "name_en": "Vittorio Jano",
+  "lines": "L273–L273",
+  "desc": "阿尔法·罗密欧主要设计师，设计 P2 赛车、6C 1750 与 6C 2300。"
+ },
+ {
+  "slug": "bologna",
+  "type": "place",
+  "title": "博洛尼亚（Bologna）",
+  "name_en": "Bologna",
+  "lines": "L309–L309",
+  "desc": "意大利城市，马戈广告工作室所在地，连接多位商业海报艺术家。"
+ },
+ {
+  "slug": "genoa",
+  "type": "place",
+  "title": "热那亚（Genoa）",
+  "name_en": "Genoa",
+  "lines": "L277–L277",
+  "desc": "意大利西北港口城市，古奇摩托与意大利造船/邮轮设计的重要地点。"
+ },
+ {
+  "slug": "ivrea",
+  "type": "place",
+  "title": "伊夫雷亚（Ivrea）",
+  "name_en": "Ivrea",
+  "lines": "L239–L239",
+  "desc": "意大利北部小镇，奥利维蒂工厂与理想工厂社区所在地。"
+ },
+ {
+  "slug": "turin",
+  "type": "place",
+  "title": "都灵（Turin）",
+  "name_en": "Turin",
+  "lines": "L255–L255",
+  "desc": "意大利北部工业城市，菲亚特总部与 Lingotto 工厂所在地。"
+ },
+ {
+  "slug": "lancia-aprilia-1937",
+  "type": "work",
+  "title": "兰吉雅 Aprilia（Lancia Aprilia, 1937）",
+  "name_en": "Lancia Aprilia",
+  "lines": "L269–L271",
+  "desc": "1937 年推出的 Lancia Aprilia 轿跑车，车身由 Pinin Farina 设计，圆润空气动力学造型。"
+ },
+ {
+  "slug": "magazzini-renaissance-poster",
+  "type": "work",
+  "title": "“文艺复兴”商场海报（La Rinascente Poster）",
+  "name_en": "La Rinascente Poster",
+  "lines": "L311–L316",
+  "desc": "杜多维奇为米兰百货“文艺复兴”商场设计的系列海报，描绘富裕中产阶级的消费生活。"
+ },
+ {
+  "slug": "olivetti-mpi-1932",
+  "type": "work",
+  "title": "奥利维蒂 MPI 打字机（Olivetti MPI, 1932）",
+  "name_en": "Olivetti MPI",
+  "lines": "L241–L243",
+  "desc": "奥利维蒂首款便携打字机，外壳首次与机械结构分离，为后续便携机奠定基础。"
+ },
+ {
+  "slug": "olivetti-studio-42-1935",
+  "type": "work",
+  "title": "奥利维蒂 Studio 42 打字机（Studio 42, 1935）",
+  "name_en": "Studio 42",
+  "lines": "L245–L245",
+  "desc": "1935 年销售的奥利维蒂打字机，打破方正垂直造型，提供多种颜色，兼顾家庭与办公室。"
+ }
+]

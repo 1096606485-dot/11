@@ -1,0 +1,402 @@
+[
+ {
+  "slug": "berlin-conference-1884",
+  "type": "event",
+  "title": "柏林会议（Berlin Conference）",
+  "name_en": "Berlin Conference",
+  "lines": "L9–L11",
+  "desc": "1884 年由俾斯麦主持的欧洲列强会议，确定瓜分非洲大陆的基本规则，为殖民边界与资源掠夺奠定框架。"
+ },
+ {
+  "slug": "casablanca-franco-moroccan-fair-1915",
+  "type": "event",
+  "title": "卡萨布兰卡法国-摩洛哥展览会（Casablanca Franco-Moroccan Fair, 1915）",
+  "name_en": "Casablanca Franco-Moroccan Fair",
+  "lines": "L168–L168",
+  "desc": "利奥泰 1915 年举办的展览会，以独立展馆展示摩洛哥各地区地毯、镶嵌木、雕刻家具与银首饰，为法国产品打开市场。"
+ },
+ {
+  "slug": "african-national-congress",
+  "type": "institution",
+  "title": "非洲国民大会（African National Congress）",
+  "name_en": "African National Congress",
+  "lines": "L231–L231",
+  "desc": "1912 年成立的南非原住民国民大会（SANNC），1923 年更名非洲国民大会，抵抗种族歧视并为黑人争取权益。"
+ },
+ {
+  "slug": "compagnie-francaise-afrique-occidentale",
+  "type": "institution",
+  "title": "法国西非公司（Compagnie Française de l'Afrique Occidentale）",
+  "name_en": "Compagnie Française de l'Afrique Occidentale",
+  "lines": "L59–L65",
+  "desc": "法国西非大型贸易公司，与联合非洲公司、西非贸易公司共同垄断西非与欧洲贸易，并拥有自己的分销网络。"
+ },
+ {
+  "slug": "lever-brothers",
+  "type": "institution",
+  "title": "利弗兄弟公司（Lever Brothers）",
+  "name_en": "Lever Brothers",
+  "lines": "L124–L124",
+  "desc": "英国肥皂与日用消费品公司，在西非获取棕榈油加工特许权，并反对资助非洲本地炼油发明。"
+ },
+ {
+  "slug": "libyan-tourism-hotel-association",
+  "type": "institution",
+  "title": "利比亚旅游业与酒店协会（Libyan Tourism and Hotel Association, ETAL）",
+  "name_en": "Libyan Tourism and Hotel Association",
+  "lines": "L217–L219",
+  "desc": "1935 年成立的意大利殖民旅游机构，控制酒店、路线与宣传出版物，通过照片蒙太奇与平面设计塑造“真实”利比亚体验。"
+ },
+ {
+  "slug": "muslim-school-indigenous-arts-crafts",
+  "type": "institution",
+  "title": "穆斯林本土艺术和手工艺学校（Muslim School of Indigenous Arts and Crafts）",
+  "name_en": "Muslim School of Indigenous Arts and Crafts",
+  "lines": "L215–L217",
+  "desc": "巴尔博 1935 年创立的工艺学校，设妇女专区，为苏克穆西尔手工区生产瓷砖，并按法西斯社团主义模式组织工艺生产。"
+ },
+ {
+  "slug": "ohlange-institute",
+  "type": "institution",
+  "title": "欧兰芝研究所（Ohlange Institute）",
+  "name_en": "Ohlange Institute",
+  "lines": "L233–L235",
+  "desc": "杜比 1901 年将祖鲁基督教工业学校改名而成的工业学校，设制鞋、制衣、木工、汽车机械、农业与新闻专业，模仿塔斯克基学院。"
+ },
+ {
+  "slug": "royal-niger-company",
+  "type": "institution",
+  "title": "皇家尼日尔公司（Royal Niger Company）",
+  "name_en": "Royal Niger Company",
+  "lines": "L59–L59",
+  "desc": "19 世纪末获英国政府特许经营西非进出口贸易的公司，后被大型贸易公司收购整合。"
+ },
+ {
+  "slug": "adeline-apena",
+  "type": "person",
+  "title": "艾德琳·厄派纳（Adeline Apena）",
+  "name_en": "Adeline Apena",
+  "lines": "L63–L63",
+  "desc": "研究尼日利亚殖民时期商业与企业家精神的历史学者，记录进口商品如何使本地消费者产生依赖。"
+ },
+ {
+  "slug": "allidina-visram",
+  "type": "person",
+  "title": "阿里迪纳·卫斯兰（Allidina Visram）",
+  "name_en": "Allidina Visram",
+  "lines": "L118–L118",
+  "desc": "东非印度商人，1901 年起为乌干达铁路建设者供货，并向乌干达城镇扩展商店、制革厂、锯木厂、轧棉厂与家具厂。"
+ },
+ {
+  "slug": "anthony-hopkins",
+  "type": "person",
+  "title": "安东尼·霍普金斯（Anthony Hopkins）",
+  "name_en": "Anthony Hopkins",
+  "lines": "L69–L69",
+  "desc": "经济史学家，认为非洲手工业并未被进口商品简单淘汰，而因本地供应、特殊品质与技术适应而延续。"
+ },
+ {
+  "slug": "arsene-alexandre",
+  "type": "person",
+  "title": "亚森·亚历山大（Arsène Alexandre）",
+  "name_en": "Arsène Alexandre",
+  "lines": "L158–L158",
+  "desc": "巴黎艺术评论家，受杰拉德委托调查阿尔及利亚本土艺术，认为传统学徒制效率低于学院教学，主张以法国方法重组作坊培训。"
+ },
+ {
+  "slug": "charles-celestin-jonnart",
+  "type": "person",
+  "title": "查尔斯-塞勒斯汀·杰拉德（Charles-Célestin Jonnart）",
+  "name_en": "Charles-Célestin Jonnart",
+  "lines": "L156–L160",
+  "desc": "1900 年任阿尔及利亚总督，制定工艺工业计划，委托瓦尚与亚历山大调查本土艺术，并成立本土艺术办公室。"
+ },
+ {
+  "slug": "h-v-meyerowitz",
+  "type": "person",
+  "title": "H. V. 迈耶罗维茨（H. V. Meyerowitz）",
+  "name_en": "H. V. Meyerowitz",
+  "lines": "L108–L114",
+  "desc": "在柏林应用艺术学校研究木雕的德国人，1937 年任阿奇莫塔学院艺术与手工艺主管，创建以本地技艺为基础的课程并筹办研究所。"
+ },
+ {
+  "slug": "haile-selassie",
+  "type": "person",
+  "title": "海尔·塞拉西（Haile Selassie）",
+  "name_en": "Haile Selassie",
+  "lines": "L308–L308",
+  "desc": "1916–1930 年摄政、后为埃塞俄比亚皇帝，1923 年在皇宫创办摄政王出版社（后更名“光与和平”），出版报纸、宗教书与官方文件。"
+ },
+ {
+  "slug": "hamid-irbouh",
+  "type": "person",
+  "title": "哈米德·伊尔布（Hamid Irbouh）",
+  "name_en": "Hamid Irbouh",
+  "lines": "L156–L174",
+  "desc": "艺术史学者，《殖民主义服务艺术》作者，研究摩洛哥法国艺术教育与本土工艺工业办事处的运作。"
+ },
+ {
+  "slug": "harry-davis",
+  "type": "person",
+  "title": "哈里·戴维斯（Harry Davis）",
+  "name_en": "Harry Davis",
+  "lines": "L112–L112",
+  "desc": "英国陶艺家，曾与伯纳德·利奇共事，受聘阿奇莫塔学院研究陶瓷生产，1942 年回英前帮助创办瓷砖与釉陶企业。"
+ },
+ {
+  "slug": "hugo-dalesi",
+  "type": "person",
+  "title": "雨果·阿莱西（Hugo d'Alesi）",
+  "name_en": "Hugo d'Alesi",
+  "lines": "L378–L378",
+  "desc": "以欧洲旅行海报闻名的艺术家，为 C.G.T. 创作阿尔及尔湾海报，画面中女性几乎被布尔卡包裹。"
+ },
+ {
+  "slug": "ibrahim-njoya",
+  "type": "person",
+  "title": "易卜拉欣·恩乔亚国王（Ibrahim Njoya）",
+  "name_en": "Ibrahim Njoya",
+  "lines": "L314–L316",
+  "desc": "喀麦隆巴姆穆王国国王，与大臣创制“SHü-mom”书写系统，记录历史手稿、日历与行政档案，并命艺术家配图。"
+ },
+ {
+  "slug": "italo-balbo",
+  "type": "person",
+  "title": "伊塔洛·巴尔博（Italo Balbo）",
+  "name_en": "Italo Balbo",
+  "lines": "L213–L217",
+  "desc": "1933 年后任的黎波里塔尼亚与昔兰尼加总督，延续巴多利奥的本土工业改善，1935 年创办穆斯林本土工艺学校并推动旅游。"
+ },
+ {
+  "slug": "j-b-danquah",
+  "type": "person",
+  "title": "J. B. 丹卡（J. B. Danquah）",
+  "name_en": "J. B. Danquah",
+  "lines": "L146–L146",
+  "desc": "黄金海岸律师与报纸编辑，1943 年出版《自助和扩张》，主张非洲人制造并购买自己的商品、掌握进口销售。"
+ },
+ {
+  "slug": "jacques-majorelle",
+  "type": "person",
+  "title": "雅屈埃·马若雷勒（Jacques Majorelle）",
+  "name_en": "Jacques Majorelle",
+  "lines": "L389–L389",
+  "desc": "新艺术家具设计师路易斯·马若雷勒之子，长期居马拉喀什，为北非旅游创作绘画与海报，并推动利奥泰治下的本土艺术。"
+ },
+ {
+  "slug": "joao-dos-santos-albasani",
+  "type": "person",
+  "title": "桑托斯·阿尔帕萨尼（João dos Santos Albasani）",
+  "name_en": "João dos Santos Albasani",
+  "lines": "L346–L346",
+  "desc": "莫桑比克记者，1908 年创办《非洲：幽默插图年鉴》，以政治漫画批评葡萄牙政府，1918 年又创办《非洲之声》。"
+ },
+ {
+  "slug": "john-langalibalele-dube",
+  "type": "person",
+  "title": "约翰·杜比（John Langalibalele Dube）",
+  "name_en": "John Langalibalele Dube",
+  "lines": "L233–L235",
+  "desc": "祖鲁教育家与政治家，SANNC 首任主席，创办祖鲁基督教工业学校（后改名欧兰芝研究所），模仿塔斯克基学院推行工业教育。"
+ },
+ {
+  "slug": "john-tengo-jabavu",
+  "type": "person",
+  "title": "约翰·坦恩格·伽巴乌（John Tengo Jabavu）",
+  "name_en": "John Tengo Jabavu",
+  "lines": "L322–L322",
+  "desc": "南非政治家与教育家，1884 年创办科萨语《非洲的观点》，这是第一份由黑人掌管与撰写的报纸。"
+ },
+ {
+  "slug": "louise-jefferson",
+  "type": "person",
+  "title": "路易丝·杰斐逊（Louise E. Jefferson）",
+  "name_en": "Louise E. Jefferson",
+  "lines": "L78–L80",
+  "desc": "研究者，区分黄金海岸森林中制作独木舟的木匠与岸边装饰船体的设计人员，并记录船桨与渔矛装饰。"
+ },
+ {
+  "slug": "marcus-garvey",
+  "type": "person",
+  "title": "马库斯·加维（Marcus Garvey）",
+  "name_en": "Marcus Garvey",
+  "lines": "L140–L142",
+  "desc": "牙买加裔黑人领袖，1917 年赴纽约，倡导以企业与贸易实现民族伟大，创办黑人之星航线、通用印刷厂与《黑人世界》。"
+ },
+ {
+  "slug": "maurice-romberg",
+  "type": "person",
+  "title": "莫里斯·罗姆伯格（Maurice Romberg）",
+  "name_en": "Maurice Romberg",
+  "lines": "L383–L385",
+  "desc": "海报艺术家，描绘摩洛哥苏丹前往菲斯清真寺，并在画面加入豪华旅游车与游客，推广经马赛的摩洛哥旅游。"
+ },
+ {
+  "slug": "menelik-ii",
+  "type": "person",
+  "title": "莫纳利克二世（Menelik II）",
+  "name_en": "Menelik II",
+  "lines": "L306–L306",
+  "desc": "埃塞俄比亚皇帝，1911 年建立政府出版社，推动桥梁、公路、电报、国家银行与西式学校等现代化项目。"
+ },
+ {
+  "slug": "michael-cardew",
+  "type": "person",
+  "title": "迈克尔·卡迪尤（Michael Cardew）",
+  "name_en": "Michael Cardew",
+  "lines": "L112–L114",
+  "desc": "英国陶艺家，接续戴维斯扩大阿奇莫塔陶器生产，制作乳胶收集碗、绝缘设备与可可研究所用赤陶盆。"
+ },
+ {
+  "slug": "roger-benjamin",
+  "type": "person",
+  "title": "罗杰·本杰明（Roger Benjamin）",
+  "name_en": "Roger Benjamin",
+  "lines": "L156–L172",
+  "desc": "艺术史学家，《东方主义美学》作者，研究法国北非的工艺政策与里卡德地毯目录的出口导向。"
+ },
+ {
+  "slug": "roger-broders",
+  "type": "person",
+  "title": "罗杰·布罗代尔（Roger Broders）",
+  "name_en": "Roger Broders",
+  "lines": "L395–L395",
+  "desc": "两次大战间法国旅游海报首要设计师之一，定期为 P.L.M. 工作，以叙事性场景描绘里维埃拉与北非目的地。"
+ },
+ {
+  "slug": "saki-mafundikwa",
+  "type": "person",
+  "title": "萨奇·马弗恩迪克瓦（Saki Mafundikwa）",
+  "name_en": "Saki Mafundikwa",
+  "lines": "L312–L312",
+  "desc": "设计师与学者，《非洲字母表》作者，记录非洲音节表与书写系统，并比较恩乔亚手稿与印度圣经。"
+ },
+ {
+  "slug": "samuel-crowther",
+  "type": "person",
+  "title": "塞缪尔·克罗塞（Samuel Crowther）",
+  "name_en": "Samuel Crowther",
+  "lines": "L302–L304",
+  "desc": "被释放的奴隶、传教士，在翻译圣经时用罗马字母书写约鲁巴语，使约鲁巴语获得书写形式。"
+ },
+ {
+  "slug": "solomon-plaatje",
+  "type": "person",
+  "title": "所罗门·普拉特耶（Solomon Tshekisho Plaatje）",
+  "name_en": "Solomon Tshekisho Plaatje",
+  "lines": "L324–L326",
+  "desc": "南非作家、编辑与政治家，通晓至少七种语言，创办贝专纳印刷厂，编辑《贝邱瓦纳人公报》等，并任 SANNC 首任秘书长。"
+ },
+ {
+  "slug": "thomas-christopher-falck",
+  "type": "person",
+  "title": "托马斯·克里斯托弗·法尔克（Thomas Christopher Falck）",
+  "name_en": "Thomas Christopher Falck",
+  "lines": "L252–L252",
+  "desc": "19 世纪开普敦金属匠，以黄铜、铁与铜制作咖啡壶、茶壶、水壶、耐热锅与熨斗，其咖啡壶装饰华丽。"
+ },
+ {
+  "slug": "w-essuman-gwira",
+  "type": "person",
+  "title": "W. 安苏明·维拉（W. Essuman Gwira）",
+  "name_en": "W. Essuman Gwira",
+  "lines": "L124–L130",
+  "desc": "黄金海岸政府农业部门雇员，1912 年发明价格低廉、易操作的小型棕榈油加工机，但英国政府拒绝资助。"
+ },
+ {
+  "slug": "william-lever",
+  "type": "person",
+  "title": "威廉·利华（William Lever）",
+  "name_en": "William Lever",
+  "lines": "L67–L67",
+  "desc": "英国肥皂制造商，1922 年前后在拉各斯开设明码标价商店，试图复制英国伍尔沃思模式，但因不适应当地市场而关闭。"
+ },
+ {
+  "slug": "winifried-tete-ansa",
+  "type": "person",
+  "title": "温弗里德·特特-恩萨（Winifried Tete-Ansa）",
+  "name_en": "Winifried Tete-Ansa",
+  "lines": "L144–L144",
+  "desc": "黄金海岸商人，1920 年英属西非国民议会经济自立项目的推动者，参与创办银行、西非联合制造与美国贸易公司。"
+ },
+ {
+  "slug": "afrikan-alphabets",
+  "type": "publication",
+  "title": "《非洲字母表》（Afrikan Alphabets）",
+  "name_en": "Afrikan Alphabets",
+  "lines": "L312–L312",
+  "desc": "马弗恩迪克瓦关于非洲书写历史的开创性著作，是本章非洲音节表与文字信息的主要依据。"
+ },
+ {
+  "slug": "claridade",
+  "type": "publication",
+  "title": "《光》（Claridade）",
+  "name_en": "Claridade",
+  "lines": "L346–L346",
+  "desc": "1936 年佛得角创刊的现代主义文学杂志，吸收西方先锋派排版经验，封面以字号/粗细层次与手绘标题建立现代佛得角文学。"
+ },
+ {
+  "slug": "self-help-and-expansion",
+  "type": "publication",
+  "title": "《自助和扩张》（Self-Help and Expansion）",
+  "name_en": "Self-Help and Expansion",
+  "lines": "L146–L146",
+  "desc": "丹卡 1943 年的小册子，强烈主张黄金海岸工业化、建立生产者与消费者合作社以保留商业利润。"
+ },
+ {
+  "slug": "ge-ez-script",
+  "type": "term",
+  "title": "古埃塞俄比亚文字（Ge'ez Script）",
+  "name_en": "Ge'ez Script",
+  "lines": "L288–L288",
+  "desc": "埃塞俄比亚古老书写系统，在阿姆哈拉语作为口头语数世纪后成为书写方式，用于宗教与官方文本。"
+ },
+ {
+  "slug": "kano-cloth",
+  "type": "term",
+  "title": "卡诺布（Kano Cloth）",
+  "name_en": "Kano Cloth",
+  "lines": "L122–L122",
+  "desc": "尼日利亚卡诺地区以白/彩色棉纱织成的耐用布料，因质量精良受欧洲侨民欢迎，出口英国甚至超过本土产品。"
+ },
+ {
+  "slug": "shu-mom",
+  "type": "term",
+  "title": "SHü-mom 书写系统（Shü-mom）",
+  "name_en": "Shü-mom",
+  "lines": "L316–L316",
+  "desc": "巴姆穆国王恩乔亚创制的书写系统，用于历史手稿、日历与行政记录，其图文配合被比作欧洲中世纪手稿传统。"
+ },
+ {
+  "slug": "cape-ox-wagon",
+  "type": "work",
+  "title": "开普牛车（Cape Ox-Wagon）",
+  "name_en": "Cape Ox-Wagon",
+  "lines": "L241–L248",
+  "desc": "1835 年大迁徙使用的牛拉车，以不同木材制造、车轮包铁圈，司机坐无遮挡木椅，后部货区覆帆布。"
+ },
+ {
+  "slug": "chaka-textile-label",
+  "type": "work",
+  "title": "“查卡”棉包标签（Chaka Cotton Label）",
+  "name_en": "Chaka Cotton Label",
+  "lines": "L362–L362",
+  "desc": "20 世纪 20 年代出口棉布标签，描绘手执盾牌的祖鲁武士“查卡”，盾牌图案取自进口英国面料，把非洲历史人物转为商品符号。"
+ },
+ {
+  "slug": "essuman-gwira-oil-press",
+  "type": "work",
+  "title": "维拉棕榈油加工机（Essuman Gwira Palm-Oil Press）",
+  "name_en": "Essuman Gwira Palm-Oil Press",
+  "lines": "L124–L130",
+  "desc": "维拉 1912 年发明的小型棕榈油压榨机，以低成本、易生产与操作简单为特点，被视为非洲本地发明能力的体现。"
+ },
+ {
+  "slug": "falck-coffee-urn",
+  "type": "work",
+  "title": "法尔克咖啡壶（Falck Coffee Urn）",
+  "name_en": "Falck Coffee Urn",
+  "lines": "L252–L252",
+  "desc": "托马斯·克里斯托弗·法尔克制作的咖啡壶，造型独特、手柄华丽，是开普金属工艺的代表器物。"
+ }
+]

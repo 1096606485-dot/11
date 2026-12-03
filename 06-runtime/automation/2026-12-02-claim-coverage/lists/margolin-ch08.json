@@ -1,0 +1,370 @@
+[
+ {
+  "slug": "french-industrial-exposition-1798",
+  "type": "event",
+  "title": "法国第一届官方工业博览会（French Industrial Exposition, 1798）",
+  "name_en": "French Industrial Exposition of 1798",
+  "lines": "L521–L521",
+  "desc": "1798 年法国举办的第一届官方工业博览会，建造“工业圣殿”并设设计与工艺评审团奖项。"
+ },
+ {
+  "slug": "liverpool-manchester-railway-1829",
+  "type": "event",
+  "title": "利物浦－曼彻斯特铁路竞赛（Liverpool and Manchester Railway Trial, 1829）",
+  "name_en": "Liverpool and Manchester Railway Trial",
+  "lines": "L31–L31",
+  "desc": "1829 年利物浦－曼彻斯特铁路的机车竞赛，“火箭号”以每小时 36 英里获胜。"
+ },
+ {
+  "slug": "stockton-darlington-railway-1825",
+  "type": "event",
+  "title": "斯托克顿－达灵顿铁路通车（Stockton and Darlington Railway, 1825）",
+  "name_en": "Stockton and Darlington Railway",
+  "lines": "L31–L31",
+  "desc": "1825 年通车的世界上第一条货运和客运铁路，由皮斯资助、史蒂芬孙参与。"
+ },
+ {
+  "slug": "sevres-porcelain-factory",
+  "type": "institution",
+  "title": "塞佛尔陶瓷厂（Sèvres Porcelain Manufactory）",
+  "name_en": "Sèvres Porcelain Manufactory",
+  "lines": "L507–L507",
+  "desc": "凡尔赛附近的法国皇家陶瓷厂，1753 年归路易十五所有，在蓬巴杜夫人赞助下成为欧洲龙头瓷器厂。"
+ },
+ {
+  "slug": "adam-smith",
+  "type": "person",
+  "title": "亚当·斯密（Adam Smith）",
+  "name_en": "Adam Smith",
+  "lines": "L19–L19",
+  "desc": "英国政治经济学家，1776 年《国富论》把自由市场论述为资本主义新经济体系的核心。"
+ },
+ {
+  "slug": "charles-stanhope",
+  "type": "person",
+  "title": "查尔斯·斯坦霍普勋爵（Lord Charles Stanhope）",
+  "name_en": "Charles Stanhope",
+  "lines": "L489–L489",
+  "desc": "英国勋爵与发明家，1799 年以铸铁零件制造斯坦霍普印刷机，可印双倍大小纸张并以拉杆操作。"
+ },
+ {
+  "slug": "cyrus-mccormick",
+  "type": "person",
+  "title": "赛勒斯·麦克尔米克（Cyrus McCormick）",
+  "name_en": "Cyrus McCormick",
+  "lines": "L643–L643",
+  "desc": "美国发明家与企业家，1834 年为收割机申请专利，1847 年在芝加哥设厂并以广告、展览与保单促销。"
+ },
+ {
+  "slug": "dmitri-vinogradov",
+  "type": "person",
+  "title": "德米特里·维诺格拉多夫（Dmitri Vinogradov）",
+  "name_en": "Dmitri Vinogradov",
+  "lines": "L590–L590",
+  "desc": "俄国科学家，1749 年成功建成帝国瓷器工厂并开始生产瓷器。"
+ },
+ {
+  "slug": "francois-ambroise-didot",
+  "type": "person",
+  "title": "弗朗西斯·安布鲁瓦兹·迪多（François-Ambroise Didot）",
+  "name_en": "François-Ambroise Didot",
+  "lines": "L547–L547",
+  "desc": "迪多家族印刷与铸字业者，引入光滑编织纸并改良富尼尔的点制系统，使字号可以点测量。"
+ },
+ {
+  "slug": "friedrich-koenig",
+  "type": "person",
+  "title": "弗雷德里希·康尼格（Friedrich Koenig）",
+  "name_en": "Friedrich Koenig",
+  "lines": "L491–L491",
+  "desc": "德国印刷匠，1804 年到伦敦，1814 年制成蒸汽滚筒印刷机，《泰晤士报》借此扩大发行。"
+ },
+ {
+  "slug": "george-cruikshank",
+  "type": "person",
+  "title": "乔治·克鲁克山（George Cruikshank）",
+  "name_en": "George Cruikshank",
+  "lines": "L385–L385",
+  "desc": "英国插画师，以讽刺漫画与狄更斯小说插图闻名，绘制了沃伦鞋油的“概念型”广告。"
+ },
+ {
+  "slug": "giambattista-bodoni",
+  "type": "person",
+  "title": "贾巴蒂斯塔·博多尼（Giambattista Bodoni）",
+  "name_en": "Giambattista Bodoni",
+  "lines": "L577–L577",
+  "desc": "意大利印刷商与字体设计师，管理帕尔玛公爵皇家出版社，设计约 300 种字体，以 1790 年前后同名字体最著名。"
+ },
+ {
+  "slug": "james-hargreaves",
+  "type": "person",
+  "title": "詹姆斯·哈格里夫斯（James Hargreaves）",
+  "name_en": "James Hargreaves",
+  "lines": "L15–L15",
+  "desc": "英国发明家，1764 年发明珍妮纺纱机，使一名工人可完成此前数人的工作。"
+ },
+ {
+  "slug": "john-baskerville",
+  "type": "person",
+  "title": "约翰·巴斯克维尔（John Baskerville）",
+  "name_en": "John Baskerville",
+  "lines": "L107–L107",
+  "desc": "伯明翰印刷商与字体设计师，改良高光白纸与浓黑墨水，以简洁版面出版维吉尔诗集与剑桥《圣经》。"
+ },
+ {
+  "slug": "justus-erich-walbaum",
+  "type": "person",
+  "title": "贾斯特斯·埃里希·瓦尔鲍姆（Justus Erich Walbaum）",
+  "name_en": "Justus Erich Walbaum",
+  "lines": "L571–L571",
+  "desc": "德国铸字工，设计庄重的瓦尔鲍姆罗马体（约 1803）与 1828 年前的德文尖角体。"
+ },
+ {
+  "slug": "louis-rene-luce",
+  "type": "person",
+  "title": "路易斯·勒内·吕斯（Louis René Luce）",
+  "name_en": "Louis René Luce",
+  "lines": "L535–L535",
+  "desc": "法国皇家凸模雕刻工，为皇室印刷局设计更细长的罗马字体，形成“诗歌体”，1771 年记录于《论新式排版》。"
+ },
+ {
+  "slug": "nicolas-joseph-cugnot",
+  "type": "person",
+  "title": "尼古拉斯·约瑟夫·古诺（Nicolas-Joseph Cugnot）",
+  "name_en": "Nicolas-Joseph Cugnot",
+  "lines": "L523–L523",
+  "desc": "法国军事工程师，1769 与 1770 年制造用于牵引火炮的蒸汽三轮车，被视为第一辆真正机动车。"
+ },
+ {
+  "slug": "nikolai-pimenov",
+  "type": "person",
+  "title": "尼古拉·皮姆诺夫（Nikolai Pimenov）",
+  "name_en": "Nikolai Pimenov",
+  "lines": "L592–L592",
+  "desc": "俄国雕塑家，1809 至 1831 年任皇家瓷器工厂铸模车间主管，设计古里耶夫西餐具。"
+ },
+ {
+  "slug": "pierre-simon-fournier",
+  "type": "person",
+  "title": "皮埃尔·西蒙·富尼尔·勒·热纳（Pierre Simon Fournier le Jeune）",
+  "name_en": "Pierre Simon Fournier",
+  "lines": "L541–L541",
+  "desc": "法国字体与装饰设计师，统一字号大小标准（点制），1764 年出版《排版指南》。"
+ },
+ {
+  "slug": "richard-arkwright",
+  "type": "person",
+  "title": "理查德·阿克莱特（Richard Arkwright）",
+  "name_en": "Richard Arkwright",
+  "lines": "L15–L15",
+  "desc": "英国纺织业者，推广水力纺纱机并以多家工厂供应纺织品，在纺织行业占据龙头地位。"
+ },
+ {
+  "slug": "richard-trewithick",
+  "type": "person",
+  "title": "理查德·特里维西克（Richard Trevithick）",
+  "name_en": "Richard Trevithick",
+  "lines": "L23–L23",
+  "desc": "英国发明家，几乎未受正规教育，却以高压蒸汽造出更小更轻的引擎，1803 年建成世界第一台铁路蒸汽机车。"
+ },
+ {
+  "slug": "robert-fulton",
+  "type": "person",
+  "title": "罗伯特·富尔顿（Robert Fulton）",
+  "name_en": "Robert Fulton",
+  "lines": "L657–L657",
+  "desc": "美国艺术家与发明家，1807 年设计第一艘商用蒸汽轮船“克莱蒙特号”，采用瓦特与博尔顿制造的大型蒸汽机。"
+ },
+ {
+  "slug": "thomas-bewick",
+  "type": "person",
+  "title": "托马斯·比威克（Thomas Bewick）",
+  "name_en": "Thomas Bewick",
+  "lines": "L115–L115",
+  "desc": "纽卡斯尔制版工与插画师，复兴木刻雕版并以“白线”技法制作精细书籍插图。"
+ },
+ {
+  "slug": "thomas-newcomen",
+  "type": "person",
+  "title": "托马斯·纽克曼（Thomas Newcomen）",
+  "name_en": "Thomas Newcomen",
+  "lines": "L13–L13",
+  "desc": "英国发明家，制造原始抽水机，后经瓦特改良为性能更好的蒸汽机。"
+ },
+ {
+  "slug": "william-dunlap",
+  "type": "person",
+  "title": "威廉·邓拉普（William Dunlap）",
+  "name_en": "William Dunlap",
+  "lines": "L667–L667",
+  "desc": "美国作家与画家，1834 年出版《美国设计艺术的起源与发展史》，主张画师、雕塑师、雕刻师与建筑师应认识机械艺术。"
+ },
+ {
+  "slug": "william-hogarth",
+  "type": "person",
+  "title": "威廉·荷加斯（William Hogarth）",
+  "name_en": "William Hogarth",
+  "lines": "L389–L389",
+  "desc": "英国画家与版画家，商店传单雕刻工中的佼佼者，代表作《浪子回头》系列；早年在金属雕版术学徒。"
+ },
+ {
+  "slug": "william-shipley",
+  "type": "person",
+  "title": "威廉·希普利（William Shipley）",
+  "name_en": "William Shipley",
+  "lines": "L35–L35",
+  "desc": "英国艺术组织者，1754 年组织成立英国艺术协会，以奖励新点子的方式孵化发明，并创办绘画学校。"
+ },
+ {
+  "slug": "birmingham",
+  "type": "place",
+  "title": "伯明翰（Birmingham）",
+  "name_en": "Birmingham",
+  "lines": "L71–L71",
+  "desc": "英国金属“小玩意儿”生产中心，博尔顿的工厂与巴斯克维尔的印刷事业所在地。"
+ },
+ {
+  "slug": "coalbrookdale",
+  "type": "place",
+  "title": "煤溪谷（Coalbrookdale）",
+  "name_en": "Coalbrookdale",
+  "lines": "L7–L7",
+  "desc": "什罗普郡的铁工业谷地，达比 1709 年在此以焦炭炼铁。"
+ },
+ {
+  "slug": "parma",
+  "type": "place",
+  "title": "帕尔玛（Parma）",
+  "name_en": "Parma",
+  "lines": "L577–L577",
+  "desc": "意大利城市，帕尔玛公爵皇家出版社所在地，博多尼在此负责官方文件与书籍印刷。"
+ },
+ {
+  "slug": "steam-cylinder-press",
+  "type": "procedure",
+  "title": "蒸汽滚筒印刷（Steam Cylinder Printing）",
+  "name_en": "Steam Cylinder Printing",
+  "lines": "L491–L491",
+  "desc": "以蒸汽驱动圆筒滚动、使平板活字均匀受墨的印刷流程，1814 年康尼格用于《泰晤士报》，每小时约一千份。"
+ },
+ {
+  "slug": "baskerville-virgil-1757",
+  "type": "publication",
+  "title": "维吉尔诗集（Bucolica / Georgica / Aeneis, 1757）",
+  "name_en": "Virgil: Bucolica, Georgica, Aeneis",
+  "lines": "L111–L111",
+  "desc": "巴斯克维尔 1757 年在伯明翰刊印的维吉尔诗集，中轴两侧均匀排版并留出超常空白，体现其现代书籍设计。"
+ },
+ {
+  "slug": "gentleman-cabinet-makers-director-1754",
+  "type": "publication",
+  "title": "《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director, 1754）",
+  "name_en": "Gentleman and Cabinet-Maker's Director",
+  "lines": "L69–L69",
+  "desc": "齐本德尔 1754 年发表的家具宣传册，向公众介绍数百件风格各异的本土家具，并在欧洲大陆形成时尚潮流。"
+ },
+ {
+  "slug": "hepplewhite-guide-1788",
+  "type": "publication",
+  "title": "《木匠与家具商指南》（The Cabinet-Maker and Upholsterer's Guide, 1788）",
+  "name_en": "The Cabinet-Maker and Upholsterer's Guide",
+  "lines": "L69–L69",
+  "desc": "赫波怀特 1788 年出版的家具图册，与谢拉顿的绘图册一同推广新古典主义风格。"
+ },
+ {
+  "slug": "history-arts-of-design-us-1834",
+  "type": "publication",
+  "title": "《美国设计艺术的起源与发展史》（History of the Rise and Progress of the Arts of Design in the United States, 1834）",
+  "name_en": "History of the Rise and Progress of the Arts of Design in the United States",
+  "lines": "L667–L667",
+  "desc": "邓拉普 1834 年出版的美国设计史著作，把设计定义建立在机械艺术与美学融合的关系上。"
+ },
+ {
+  "slug": "history-british-birds-1797",
+  "type": "publication",
+  "title": "《英国鸟类史》（History of British Birds, 1797/1804）",
+  "name_en": "History of British Birds",
+  "lines": "L366–L366",
+  "desc": "比威克 1797 年与 1804 年出版的两卷鸟类图志，以木刻雕版插图著名；图 8.09 为其中“麻鹂”。"
+ },
+ {
+  "slug": "manual-typographique-1764",
+  "type": "publication",
+  "title": "《排版指南》（Manuel Typographique, 1764）",
+  "name_en": "Manuel Typographique",
+  "lines": "L541–L541",
+  "desc": "富尼尔 1764 年出版的排版著作，原计划四卷，作者仅完成前两卷。"
+ },
+ {
+  "slug": "manuale-tipografico-1818",
+  "type": "publication",
+  "title": "《排版指南》（Manuale Tipografico, 1818）",
+  "name_en": "Manuale Tipografico",
+  "lines": "L579–L579",
+  "desc": "博多尼去世后由遗孀与员工于 1818 年出版的两卷本字体样本，书名致敬富尼尔的《排版指南》。"
+ },
+ {
+  "slug": "sheraton-drawing-book-1793",
+  "type": "publication",
+  "title": "《木匠与家具商绘图册》（Cabinet-Maker and Upholsterer's Drawing Book, 1793–1794）",
+  "name_en": "Cabinet-Maker and Upholsterer's Drawing Book",
+  "lines": "L69–L69",
+  "desc": "托马斯·谢拉顿 1793 至 1794 年出版的四卷家具图册，推广新古典主义风格。"
+ },
+ {
+  "slug": "chinoiserie",
+  "type": "term",
+  "title": "中国风（Chinoiserie）",
+  "name_en": "Chinoiserie",
+  "lines": "L63–L63",
+  "desc": "欧洲家具与装饰中借用中国生活、建筑元素与龙图像的风格，常被简化为老套符号加在英式家具上。"
+ },
+ {
+  "slug": "ormolu",
+  "type": "term",
+  "title": "仿金镀金工艺（Ormolu）",
+  "name_en": "Ormolu",
+  "lines": "L75–L75",
+  "desc": "将青铜或黄铜等廉价金属外层镀上金与水银混合物的工艺，博尔顿率先在英国大规模用于装饰底座。"
+ },
+ {
+  "slug": "point-system",
+  "type": "term",
+  "title": "点制系统（Point System）",
+  "name_en": "Point System",
+  "lines": "L541–L541",
+  "desc": "以“点”统一字体字号度量的系统，富尼尔首倡、迪多改良，后为世界各地铸字工人采用。"
+ },
+ {
+  "slug": "clermont-1807",
+  "type": "work",
+  "title": "“克莱蒙特号”（Clermont, 1807）",
+  "name_en": "Clermont",
+  "lines": "L657–L657",
+  "desc": "富尔顿 1807 年设计的蒸汽轮船，两侧明轮、瓦特-博尔顿蒸汽机，从纽约到奥尔巴尼用 32 小时。"
+ },
+ {
+  "slug": "mccormick-reaper-1834",
+  "type": "work",
+  "title": "麦克尔米克谷物收割机（McCormick Reaper, 1834）",
+  "name_en": "McCormick Reaper",
+  "lines": "L643–L643",
+  "desc": "麦克尔米克 1834 年取得专利的谷物收割机，节省大量劳动力，1847 年芝加哥工厂首年售出 800 台。"
+ },
+ {
+  "slug": "penydaren-locomotive",
+  "type": "work",
+  "title": "潘尼达伦蒸汽机车（Penydaren Locomotive, 1803）",
+  "name_en": "Penydaren Locomotive",
+  "lines": "L23–L23",
+  "desc": "特里维西克 1803 年在南威尔士潘尼达伦铁矿场建造的机车，第二年牵引 10 吨铁与 70 名乘客行驶十英里。"
+ },
+ {
+  "slug": "spinning-jenny-1764",
+  "type": "work",
+  "title": "珍妮纺纱机（Spinning Jenny, 1764）",
+  "name_en": "Spinning Jenny",
+  "lines": "L15–L15",
+  "desc": "哈格里夫斯 1764 年发明的多纺锤纺纱机，不需机械动力即可让一名工人完成数人的工作。"
+ }
+]

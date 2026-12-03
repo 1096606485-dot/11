@@ -1,0 +1,683 @@
+# 机构（679）
+
+> 类型 `institution`；按标题排序。
+
+- [BO 商店（BO）](../../../04-knowledge/units/institutions/bo-store.md) · BO — 马格林 · 3 关系
+- [Baltars 瓷器工坊（Baltars）](../../../04-knowledge/units/institutions/baltars.md) · Baltars — 马格林 · 0 关系
+- [Estridentista 出版社（Ediciones Estridentistas）](../../../04-knowledge/units/institutions/ediciones-estridentistas.md) · Ediciones Estridentistas — 马格林 · 1 关系
+- [H. 阿普曼公司（H. Upmann）](../../../04-knowledge/units/institutions/upmann.md) · H. Upmann — 马格林 · 1 关系
+- [ITC字体公司（ITC Fonts）](../../../04-knowledge/units/institutions/itc-fonts.md) · ITC Fonts — 王受之 · 0 关系
+- [Isokon 股份有限公司（Isokon Ltd.）](../../../04-knowledge/units/institutions/isokon.md) · Isokon Ltd. — 马格林 · 4 关系
+- [J. & L. 罗伯麦公司（J. & L. Lobmeyr）](../../../04-knowledge/units/institutions/j-l-lobmeyr.md) · J. & L. Lobmeyr — 马格林 · 2 关系
+- [N.W. 艾耶父子广告公司（N. W. Ayer & Son）](../../../04-knowledge/units/institutions/n-w-ayer-and-son.md) · N. W. Ayer & Son — 马格林 · 0 关系
+- [NKF 企业（NKF）](../../../04-knowledge/units/institutions/nkf.md) · NKF — 王受之 · 1 关系
+- [Orion 电气公司（Orion）](../../../04-knowledge/units/institutions/orion-electric.md) · Orion — 马格林 · 1 关系
+- [Paos 设计事务所（Paos）](../../../04-knowledge/units/institutions/paos.md) · Paos — 王受之 · 2 关系
+- [Steglitzer 工作坊（Steglitzer Werkstatt）](../../../04-knowledge/units/institutions/steglitzer-werkstatt.md) · Steglitzer Werkstatt — 马格林 · 0 关系
+- [W. G. 阿姆斯特朗公司（W. G. Armstrong & Company）](../../../04-knowledge/units/institutions/wg-armstrong.md) · W. G. Armstrong & Company — 马格林 · 0 关系
+- [W.S. 克劳福德广告公司（W. S. Crawford Ltd.）](../../../04-knowledge/units/institutions/w-s-crawford.md) · W. S. Crawford Ltd. — 马格林 · 1 关系
+- [“光与和平”出版社（Berhanena Salam）](../../../04-knowledge/units/institutions/berhanena-salam.md) · Berhanena Salam — 马格林 · 1 关系
+- [“和谐”工坊（Ład）](../../../04-knowledge/units/institutions/lad-cooperative.md) · Ład Cooperative — 马格林 · 2 关系
+- [《现在》协会（Praesens）](../../../04-knowledge/units/institutions/praesens-group.md) · Praesens — 马格林 · 1 关系
+- [七人会（Seven Men Society）](../../../04-knowledge/units/institutions/shichinin-no-kai.md) · Seven Men Society — 马格林 · 2 关系
+- [三菱财阀（Mitsubishi Zaibatsu）](../../../04-knowledge/units/institutions/mitsubishi-zaibatsu.md) · Mitsubishi Zaibatsu — 马格林 · 2 关系
+- [三越百货店（Mitsukoshi Department Store）](../../../04-knowledge/units/institutions/mitsukoshi-department-store.md) · Mitsukoshi — 马格林 · 2 关系
+- [上海漫画会（Shanghai Manhua Society）](../../../04-knowledge/units/institutions/shanghai-manhua-society.md) · Shanghai Manhua Society — 马格林 · 1 关系
+- [上海美术专科学校（Shanghai Academy of Art）](../../../04-knowledge/units/institutions/shanghai-academy-of-art.md) · Shanghai Academy of Art — 马格林 · 1 关系
+- [世纪行会（Century Guild）](../../../04-knowledge/units/institutions/century-guild.md) · Century Guild — 马格林 · 2 关系
+- [丘纳德公司（Cunard Line）](../../../04-knowledge/units/institutions/cunard.md) · Cunard Line — 马格林 · 1 关系
+- [东京高等工艺学校（Tokyo Higher School of Arts and Technology）](../../../04-knowledge/units/institutions/tokyo-higher-school-arts-technology.md) · Tokyo Higher School of Arts and Technology — 马格林 · 1 关系
+- [东印度卷烟厂（East India Cigarette Manufacturing Co.）](../../../04-knowledge/units/institutions/east-india-cigarette-manufacturing-co.md) · East India Cigarette Manufacturing Co. — 马格林 · 1 关系
+- [东孟加拉铁路公司（East Bengal Railway）](../../../04-knowledge/units/institutions/east-bengal-railway.md) · East Bengal Railway — 马格林 · 2 关系
+- [东方广告社团（Société Orientale de Publicité）](../../../04-knowledge/units/institutions/societe-orientale-de-publicite.md) · Société Orientale de Publicité — 马格林 · 1 关系
+- [东方织毯公司（Oriental Carpet Company）](../../../04-knowledge/units/institutions/oriental-carpet-company.md) · Oriental Carpet Company — 马格林 · 1 关系
+- [中华书局（Zhonghua Books）](../../../04-knowledge/units/institutions/chung-hwa-books.md) · Zhonghua Books — 马格林 · 1 关系
+- [中华国货维持会（National Goods Maintenance Society）](../../../04-knowledge/units/institutions/national-goods-maintenance-society.md) · National Goods Maintenance Society — 马格林 · 1 关系
+- [中国制造商协会（Chinese Manufacturers Association, 1934）](../../../04-knowledge/units/institutions/chinese-manufacturers-association.md) · Chinese Manufacturers Association — 马格林 · 1 关系
+- [中央工艺美术学校（Central School of Arts and Crafts）](../../../04-knowledge/units/institutions/central-school-of-arts-and-crafts.md) · Central School of Arts and Crafts — 马格林 · 1 关系
+- [中央纺织学院（Central Weaving Institute）](../../../04-knowledge/units/institutions/central-weaving-institute.md) · Central Weaving Institute — 马格林 · 1 关系
+- [中央航空水动力研究院（TsAGI）](../../../04-knowledge/units/institutions/tsagi.md) · TsAGI — 马格林 · 1 关系
+- [丹弗印刷厂（Doves Press）](../../../04-knowledge/units/institutions/doves-press.md) · Doves Press — 马格林 · 3 关系
+- [丹麦国家博物馆（Danish National Museum）](../../../04-knowledge/units/institutions/danish-national-museum.md) · Danish National Museum — 马格林 · 1 关系
+- [丹麦工艺品与设计协会（Landsforeningen Dansk Kunsthaandvaerk）](../../../04-knowledge/units/institutions/dansk-kunsthaandvaerk.md) · Landsforeningen Dansk Kunsthaandvaerk — 马格林 · 1 关系
+- [乌尔姆设计学院（Ulm School of Design）](../../../04-knowledge/units/institutions/ulm-school-of-design.md) · Ulm School of Design — 王受之 · 2 关系
+- [乌拉圭国立工艺美术学院（Escuela Nacional de Artes y Oficios, Uruguay）](../../../04-knowledge/units/institutions/escuela-nacional-de-artes-y-oficios-uruguay.md) · Escuela Nacional de Artes y Oficios (Uruguay) — 马格林 · 2 关系
+- [乌拉圭美术圈（Círculo de Bellas Artes, Uruguay）](../../../04-knowledge/units/institutions/circulo-de-bellas-artes-uruguay.md) · Círculo de Bellas Artes (Uruguay) — 马格林 · 1 关系
+- [乐山印刷所（Merrymount Press）](../../../04-knowledge/units/institutions/merrymount-press.md) · Merrymount Press — 马格林 · 0 关系
+- [乔纳伊陶瓷公司（Zsolnay）](../../../04-knowledge/units/institutions/zsolnay-factory.md) · Zsolnay — 马格林 · 0 关系
+- [九龙藤器公司（Kowloon Rattan Ware Company）](../../../04-knowledge/units/institutions/kowloon-rattan-ware-company.md) · Kowloon Rattan Ware Company — 马格林 · 1 关系
+- [乡村字体铸造厂（Village Letter Foundry）](../../../04-knowledge/units/institutions/village-letter-foundry.md) · Village Letter Foundry — 王受之 · 1 关系
+- [二十人（Les Vingt）](../../../04-knowledge/units/institutions/les-vingt.md) · Les Vingt — 马格林 · 2 关系
+- [亚洲石印局（Asiatic Litho Printing Press, 1915）](../../../04-knowledge/units/institutions/asiatic-litho-printing-press.md) · Asiatic Litho Printing Press — 马格林 · 3 关系
+- [人民教育委员会（Narkompros）](../../../04-knowledge/units/institutions/people-commissariat-enlightenment.md) · Narkompros — 马格林 · 1 关系
+- [伊拉格尼出版公司（Eragny Press）](../../../04-knowledge/units/institutions/eragny-press.md) · Eragny Press — 王受之 · 2 关系
+- [伊朗国家银行（Bank Melli）](../../../04-knowledge/units/institutions/bank-melli.md) · Bank Melli — 马格林 · 1 关系
+- [伊特鲁里亚工厂（Etruria Pottery）](../../../04-knowledge/units/institutions/etruria-pottery.md) · Etruria Pottery — 马格林 · 2 关系
+- [伊莱克斯公司（Electrolux）](../../../04-knowledge/units/institutions/electrolux.md) · Electrolux — 马格林 · 1 关系
+- [伊顿公司（Eaton's）](../../../04-knowledge/units/institutions/eatons.md) · Eaton's — 马格林 · 1 关系
+- [伊顿学校（Itten School）](../../../04-knowledge/units/institutions/itten-schule.md) · Itten School — 马格林 · 2 关系
+- [伏尔泰酒馆（Cabaret Voltaire）](../../../04-knowledge/units/institutions/cabaret-voltaire.md) · Cabaret Voltaire — 马格林 · 3 关系
+- [休金和希思公司（Hukin & Heath）](../../../04-knowledge/units/institutions/hukin-heath.md) · Hukin & Heath — 马格林 · 0 关系
+- [伦敦交通博物馆（London Transport Museum）](../../../04-knowledge/units/institutions/london-transport-museum.md) · London Transport Museum — 王受之 · 2 关系
+- [伦敦及东北铁路（LNER）](../../../04-knowledge/units/institutions/london-and-north-eastern-railway.md) · London and North Eastern Railway — 王受之 · 0 关系
+- [伦敦地铁（London Underground）](../../../04-knowledge/units/institutions/london-underground.md) · London Underground — 王受之 · 1 关系
+- [伦敦旅客委员会（London Passenger Transport Board）](../../../04-knowledge/units/institutions/london-passenger-transport-board.md) · London Passenger Transport Board — 马格林 · 5 关系
+- [佛罗伦萨画师行会（Florentine Painters' Guild）](../../../04-knowledge/units/institutions/florentine-painters-guild.md) · Florentine Painters' Guild — 马格林 · 1 关系
+- [俄国芭蕾舞团（Ballets Russes）](../../../04-knowledge/units/institutions/ballets-russes.md) · Ballets Russes — 王受之 · 2 关系
+- [俄罗斯电报局（ROSTA）](../../../04-knowledge/units/institutions/rosta.md) · ROSTA — 王受之 · 5 关系
+- [信息部（Ministry of Information）](../../../04-knowledge/units/institutions/ministry-of-information.md) · Ministry of Information — 马格林 · 0 关系
+- [倍特力公司（Pirelli）](../../../04-knowledge/units/institutions/pirelli.md) · Pirelli — 马格林 · 0 关系
+- [倭马亚王朝（Umayyad Caliphate）](../../../04-knowledge/units/institutions/umayyad-caliphate.md) · Umayyad Caliphate — 马格林 · 0 关系
+- [克伯格印刷所（Koberger Printing House）](../../../04-knowledge/units/institutions/koberger-printing-house.md) · Koberger Printing House — 马格林 · 1 关系
+- [克兰布鲁克艺术学院（Cranbrook Academy of Art）](../../../04-knowledge/units/institutions/cranbrook-academy.md) · Cranbrook Academy of Art — 马格林 · 3 关系
+- [克劳广告公司（Carl Crow Inc.）](../../../04-knowledge/units/institutions/carl-crow-inc.md) · Carl Crow Inc. — 马格林 · 1 关系
+- [克拉科夫工作坊（Warsztaty Krakowskie）](../../../04-knowledge/units/institutions/warsztaty-krakowskie.md) · Kraków Workshops — 马格林 · 1 关系
+- [克林斯波字体铸造厂（Klingspor Foundry）](../../../04-knowledge/units/institutions/klingspor-foundry.md) · Klingspor Foundry — 王受之 · 1 关系
+- [克林斯波字体铸造厂（Klingspor Type Foundry）](../../../04-knowledge/units/institutions/klingspor-type-foundry.md) · Klingspor Type Foundry — 王受之 · 2 关系
+- [克虏伯公司（Krupp）](../../../04-knowledge/units/institutions/krupp.md) · Krupp — 马格林 · 1 关系
+- [克里伯斯石印公司（Krebs Lithographing Company）](../../../04-knowledge/units/institutions/krebs-lithographing-company.md) · Krebs Lithographing Company — 王受之 · 2 关系
+- [克鲁特-皮巴迪公司（Cluett-Peabody & Co.）](../../../04-knowledge/units/institutions/cluett-peabody.md) · Cluett-Peabody & Co. — 王受之 · 0 关系
+- [全俄无产阶级建筑师联盟（VOPRA）](../../../04-knowledge/units/institutions/vopra.md) · VOPRA — 王受之 · 0 关系
+- [全印度纺织者协会（All-India Spinners Association, 1925）](../../../04-knowledge/units/institutions/all-india-spinners-association.md) · All-India Spinners Association — 马格林 · 2 关系
+- [全艺术行会（Guild of All Arts）](../../../04-knowledge/units/institutions/guild-of-all-arts.md) · Guild of All Arts — 马格林 · 2 关系
+- [公众政治教育中央委员会（Glavpolitprosvet）](../../../04-knowledge/units/institutions/glavpolitprosvet.md) · Glavpolitprosvet — 马格林 · 1 关系
+- [公共事业振兴署（Works Progress Administration）](../../../04-knowledge/units/institutions/works-progress-administration.md) · Works Progress Administration — 王受之 · 2 关系
+- [公共信息委员会（Committee on Public Information）](../../../04-knowledge/units/institutions/committee-on-public-information.md) · Committee on Public Information — 马格林 · 0 关系
+- [公共教育部（SEP）](../../../04-knowledge/units/institutions/secretaria-de-educacion-publica.md) · Secretaría de Educación Pública — 马格林 · 1 关系
+- [兰吉雅公司（Lancia）](../../../04-knowledge/units/institutions/lancia.md) · Lancia — 马格林 · 1 关系
+- [兰德·麦克奈利出版公司（Rand McNally）](../../../04-knowledge/units/institutions/rand-mcnally.md) · Rand McNally — 王受之 · 2 关系
+- [兰登出版公司（Random House）](../../../04-knowledge/units/institutions/random-house.md) · Random House — 王受之 · 1 关系
+- [内比奥罗铸造厂（Nebiolo Foundry）](../../../04-knowledge/units/institutions/nebiolo-foundry.md) · Nebiolo Foundry — 马格林 · 1 关系
+- [凡·贝克专利秤公司（Van Berkel）](../../../04-knowledge/units/institutions/van-berkel.md) · Van Berkel — 王受之 · 1 关系
+- [凤凰铸铁厂（Phoenix Foundry）](../../../04-knowledge/units/institutions/phoenix-foundry.md) · Phoenix Foundry — 马格林 · 1 关系
+- [凯姆斯科特出版社（Kelmscott Press）](../../../04-knowledge/units/institutions/kelmscott-press.md) · Kelmscott Press — 马格林 · 1 关系
+- [凯迪拉克汽车公司（Cadillac Automobile Company）](../../../04-knowledge/units/institutions/cadillac-automobile-company.md) · Cadillac Automobile Company — 马格林 · 2 关系
+- [切玛耶夫-盖斯玛设计公司（Chermayeff & Geismar Associates）](../../../04-knowledge/units/institutions/chermayeff-geismar-associates.md) · Chermayeff & Geismar Associates — 王受之 · 1 关系
+- [列克拉玛·麦查诺广告公司（Roklama Mechano）](../../../04-knowledge/units/institutions/roklama-mechano.md) · Roklama Mechano — 王受之 · 1 关系
+- [利伯提公司（Liberty & Co.）](../../../04-knowledge/units/institutions/liberty-and-co.md) · Liberty & Co. — 马格林 · 2 关系
+- [利弗兄弟公司（Lever Brothers）](../../../04-knowledge/units/institutions/lever-brothers.md) · Lever Brothers — 马格林 · 0 关系
+- [利比亚旅游业与酒店协会（Libyan Tourism and Hotel Association, ETAL）](../../../04-knowledge/units/institutions/libyan-tourism-hotel-association.md) · Libyan Tourism and Hotel Association — 马格林 · 1 关系
+- [利物浦艺术学院（Liverpool Academy of Art）](../../../04-knowledge/units/institutions/liverpool-academy-of-art.md) · Liverpool Academy of Art — 王受之 · 0 关系
+- [加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）](../../../04-knowledge/units/institutions/calcutta-mechanics-institution.md) · Calcutta Mechanics' Institution and School of Arts — 马格林 · 1 关系
+- [加尔各答艺术学校（Calcutta School of Art）](../../../04-knowledge/units/institutions/calcutta-school-of-art.md) · Calcutta School of Art — 马格林 · 1 关系
+- [加尔各答艺术工作室（Calcutta Art Studio）](../../../04-knowledge/units/institutions/calcutta-art-studio.md) · Calcutta Art Studio — 马格林 · 2 关系
+- [加拿大国家展览（Canadian National Exhibition）](../../../04-knowledge/units/institutions/canadian-national-exhibition.md) · Canadian National Exhibition — 马格林 · 1 关系
+- [加拿大国家铁路公司（Canadian National Railways, CNR）](../../../04-knowledge/units/institutions/canadian-national-railways.md) · Canadian National Railways — 马格林 · 1 关系
+- [加拿大太平洋铁路公司（Canadian Pacific Railway, CPR）](../../../04-knowledge/units/institutions/canadian-pacific-railway.md) · Canadian Pacific Railway — 马格林 · 3 关系
+- [加拿大妇女艺术协会（Women's Art Association of Canada）](../../../04-knowledge/units/institutions/women-s-art-association-of-canada.md) · Women's Art Association of Canada — 马格林 · 2 关系
+- [加拿大手工艺品行会（Canadian Handicrafts Guild）](../../../04-knowledge/units/institutions/canadian-handicrafts-guild.md) · Canadian Handicrafts Guild — 马格林 · 2 关系
+- [加拿大车轮与马达公司（Canadian Cycle and Motor Company, CCM）](../../../04-knowledge/units/institutions/canadian-cycle-and-motor.md) · Canadian Cycle and Motor Company — 马格林 · 1 关系
+- [加拿大飞机有限公司（Canadian Aeroplanes Ltd）](../../../04-knowledge/units/institutions/canadian-aeroplanes-ltd.md) · Canadian Aeroplanes Ltd — 马格林 · 1 关系
+- [加纳帝国（Ghana Empire）](../../../04-knowledge/units/institutions/ghana-empire.md) · Ghana Empire — 马格林 · 1 关系
+- [包豪斯（Bauhaus）](../../../04-knowledge/units/institutions/bauhaus.md) · Bauhaus — 马格林 · 6 关系
+- [匈牙利制造联盟（Magyar Műhely-Szövetség）](../../../04-knowledge/units/institutions/hungarian-werkbund.md) · Hungarian Werkbund — 马格林 · 1 关系
+- [北斗（De Ploeg）](../../../04-knowledge/units/institutions/de-ploeg.md) · De Ploeg — 王受之 · 0 关系
+- [十一月学社（November Group）](../../../04-knowledge/units/institutions/novembergruppe.md) · November Group — 马格林 · 1 关系
+- [华南钢铁厂（South China Iron Works）](../../../04-knowledge/units/institutions/south-china-iron-works.md) · South China Iron Works — 马格林 · 1 关系
+- [华林&吉洛公司（Waring & Gillow）](../../../04-knowledge/units/institutions/waring-and-gillow.md) · Waring & Gillow — 马格林 · 1 关系
+- [南方集团（Grupo Austral）](../../../04-knowledge/units/institutions/grupo-austral.md) · Grupo Austral — 马格林 · 3 关系
+- [南洋兄弟烟草公司（Nanyang Brothers Tobacco Company）](../../../04-knowledge/units/institutions/nanyang-brothers-tobacco.md) · Nanyang Brothers Tobacco Company — 马格林 · 1 关系
+- [南满洲铁道（South Manchuria Railway）](../../../04-knowledge/units/institutions/south-manchuria-railway.md) · South Manchuria Railway — 马格林 · 1 关系
+- [南肯辛顿博物馆（South Kensington Museum）](../../../04-knowledge/units/institutions/south-kensington-museum.md) · South Kensington Museum — 马格林 · 1 关系
+- [南锡学派（École de Nancy）](../../../04-knowledge/units/institutions/ecole-de-nancy.md) · École de Nancy — 马格林 · 1 关系
+- [博西格机车厂（Borsig Locomotive Works）](../../../04-knowledge/units/institutions/borsig-locomotive-factory.md) · Borsig Locomotive Works — 马格林 · 1 关系
+- [卡克斯顿出版社（Caxton Press）](../../../04-knowledge/units/institutions/caxton-press.md) · Caxton Press — 马格林 · 1 关系
+- [卡尔金斯&霍尔登广告公司（Calkins & Holden）](../../../04-knowledge/units/institutions/calkins-holden.md) · Calkins & Holden — 马格林 · 1 关系
+- [卡扎尔王朝（Qajar Persia）](../../../04-knowledge/units/institutions/qajar-persia.md) · Qajar Persia — 马格林 · 1 关系
+- [卡莫尼剧院（Kamerny Theater）](../../../04-knowledge/units/institutions/kamerny-theater.md) · Kamerny Theater — 马格林 · 1 关系
+- [卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger）](../../../04-knowledge/units/institutions/casa-de-juan-cromberger.md) · Casa de Juan Cromberger — 马格林 · 2 关系
+- [卡萨布兰卡美术学院（Casablanca School of Fine Arts）](../../../04-knowledge/units/institutions/casablanca-school-fine-arts.md) · Casablanca School of Fine Arts — 马格林 · 1 关系
+- [印度国民大会党（Indian National Congress）](../../../04-knowledge/units/institutions/indian-national-congress.md) · Indian National Congress — 马格林 · 1 关系
+- [印度工业会议（Indian Industrial Conference, 1905）](../../../04-knowledge/units/institutions/indian-industrial-conference.md) · Indian Industrial Conference — 马格林 · 3 关系
+- [印度工业协会（Indian Industrial Association）](../../../04-knowledge/units/institutions/indian-industrial-association.md) · Indian Industrial Association — 马格林 · 2 关系
+- [印度工业委员会（Indian Industrial Commission, 1916）](../../../04-knowledge/units/institutions/indian-industrial-commission-1916.md) · Indian Industrial Commission — 马格林 · 1 关系
+- [印度建筑学院（Indian Institute of Architects）](../../../04-knowledge/units/institutions/indian-institute-of-architects.md) · Indian Institute of Architects — 马格林 · 1 关系
+- [印度斯坦汽车有限公司（Hindustan Motors, 1942）](../../../04-knowledge/units/institutions/hindustan-motors-1942.md) · Hindustan Motors — 马格林 · 2 关系
+- [印度斯坦飞机公司（Hindustan Aircraft, 1940）](../../../04-knowledge/units/institutions/hindustan-aircraft-1940.md) · Hindustan Aircraft — 马格林 · 1 关系
+- [印度铝制品公司（Indian Aluminium Company）](../../../04-knowledge/units/institutions/indian-aluminium-company.md) · Indian Aluminium Company — 马格林 · 3 关系
+- [古奇摩托公司（Moto Guzzi）](../../../04-knowledge/units/institutions/moto-guzzi.md) · Moto Guzzi — 马格林 · 1 关系
+- [古姆百货公司（GUM）](../../../04-knowledge/units/institutions/gum.md) · GUM — 马格林 · 1 关系
+- [古斯塔夫斯贝里陶瓷厂（Gustavsberg Porcelain Factory）](../../../04-knowledge/units/institutions/gustavsberg-porcelain.md) · Gustavsberg Porcelain Factory — 马格林 · 1 关系
+- [古腾堡读书俱乐部（Buchergilde Gutenberg）](../../../04-knowledge/units/institutions/buchergilde-gutenberg.md) · Buchergilde Gutenberg — 马格林 · 0 关系
+- [史密斯与朱利叶斯工作室（Smith & Julius Studios）](../../../04-knowledge/units/institutions/smith-and-julius-studios.md) · Smith & Julius Studios — 马格林 · 2 关系
+- [吉吉艺术与工业学校（Sir J. J. School of Art and Industry）](../../../04-knowledge/units/institutions/sir-jj-school-of-art.md) · Sir J. J. School of Art and Industry — 马格林 · 1 关系
+- [哈斯铸字厂（Haas Type Foundry）](../../../04-knowledge/units/institutions/haas-type-foundry.md) · Haas Type Foundry — 王受之 · 0 关系
+- [哈珀兄弟公司（Harper & Brothers）](../../../04-knowledge/units/institutions/harper-and-brothers.md) · Harper & Brothers — 马格林 · 1 关系
+- [哈雷艺术和设计学院（Burg Giebichenstein）](../../../04-knowledge/units/institutions/burg-giebichenstein.md) · Burg Giebichenstein — 马格林 · 1 关系
+- [哥伦比亚唱片公司（Columbia Records）](../../../04-knowledge/units/institutions/columbia-records.md) · Columbia Records — 王受之 · 1 关系
+- [哥伦比亚广播系统（Columbia Broadcasting System）](../../../04-knowledge/units/institutions/columbia-broadcasting-system.md) · Columbia Broadcasting System — 王受之 · 1 关系
+- [哥白林厂（Gobelins）](../../../04-knowledge/units/institutions/gobelins.md) · Gobelins — 马格林 · 1 关系
+- [商务印书馆（Commercial Press）](../../../04-knowledge/units/institutions/commercial-press.md) · Commercial Press — 马格林 · 1 关系
+- [国家收银机公司（National Cash Register Company）](../../../04-knowledge/units/institutions/national-cash-register.md) · National Cash Register Company — 马格林 · 1 关系
+- [国家航空制造工厂（TNCA）](../../../04-knowledge/units/institutions/talleres-nacionales-de-construcciones-aeronauticas.md) · Talleres Nacionales de Construcciones Aeronáuticas — 马格林 · 1 关系
+- [国家航空航天公司（CNNA）](../../../04-knowledge/units/institutions/companhia-nacional-de-navegacao-aerea.md) · Companhia Nacional de Navegação Aérea — 马格林 · 0 关系
+- [国民经济最高委员会（Vesenkha）](../../../04-knowledge/units/institutions/vesenkha.md) · Vesenkha — 马格林 · 1 关系
+- [国立德辛学校（École Nationale de Dessin）](../../../04-knowledge/units/institutions/ecole-nationale-de-dessin.md) · École Nationale de Dessin — 王受之 · 2 关系
+- [国立美术学院（National Academy of Art, Hangzhou）](../../../04-knowledge/units/institutions/national-academy-of-art-hangzhou.md) · National Academy of Art — 马格林 · 2 关系
+- [国际商业机器公司（IBM）](../../../04-knowledge/units/institutions/ibm.md) · International Business Machines (IBM) — 马格林 · 1 关系
+- [国际工人救济组织（Internationale Arbeiterhilfe）](../../../04-knowledge/units/institutions/internationale-arbeiterhilfe.md) · Internationale Arbeiterhilfe — 马格林 · 1 关系
+- [图书行会（Bucherkreis）](../../../04-knowledge/units/institutions/bucherkreis.md) · Bucherkreis — 马格林 · 0 关系
+- [图形统计公司（Pictorial Statistics, Inc.）](../../../04-knowledge/units/institutions/pictorial-statistics-inc.md) · Pictorial Statistics, Inc. — 王受之 · 1 关系
+- [图波列夫实验设计局（Tupolev Design Bureau）](../../../04-knowledge/units/institutions/tupolev-design-bureau.md) · Tupolev Design Bureau — 马格林 · 2 关系
+- [圆顶清真寺陶瓷（Dome of the Rock Potteries）](../../../04-knowledge/units/institutions/dome-of-the-rock-poterries.md) · Dome of the Rock Potteries — 马格林 · 1 关系
+- [土耳其共和国国家铁路（Turkish State Railways）](../../../04-knowledge/units/institutions/turkish-state-railways.md) · Turkish State Railways — 马格林 · 1 关系
+- [圣保罗艺术与贸易学院（Liceu de Artes e Ofícios de São Paulo）](../../../04-knowledge/units/institutions/liceu-de-artes-e-oficios-de-sao-paulo.md) · Liceu de Artes e Ofícios de São Paulo — 马格林 · 1 关系
+- [坦慕尼协会（Tammany Hall）](../../../04-knowledge/units/institutions/tammany-hall.md) · Tammany Hall — 王受之 · 1 关系
+- [埃及国家铁路（Egyptian State Railways）](../../../04-knowledge/units/institutions/egyptian-state-railways.md) · Egyptian State Railways — 马格林 · 1 关系
+- [埃及纺纱织造公司（Misr Spinning and Weaving Company）](../../../04-knowledge/units/institutions/misr-spinning-weaving.md) · Misr Spinning and Weaving Company — 马格林 · 1 关系
+- [埃及航空公司（Misr Airlines）](../../../04-knowledge/units/institutions/misr-airlines.md) · Misr Airlines — 马格林 · 2 关系
+- [埃及银行（Misr Bank）](../../../04-knowledge/units/institutions/misr-bank.md) · Misr Bank — 马格林 · 3 关系
+- [基建（De Opbouw）](../../../04-knowledge/units/institutions/de-opbouw.md) · De Opbouw — 马格林 · 0 关系
+- [塔伊托·奥伊（Taito Oy）](../../../04-knowledge/units/institutions/taito-oy.md) · Taito Oy — 马格林 · 0 关系
+- [塔塔钢铁公司（Tata Iron and Steel Company, 1907）](../../../04-knowledge/units/institutions/tata-iron-and-steel-company.md) · Tata Iron and Steel Company — 马格林 · 2 关系
+- [塔斯基吉师范与工业学院（Tuskegee Institute）](../../../04-knowledge/units/institutions/tuskegee-institute.md) · Tuskegee Institute — 马格林 · 0 关系
+- [塔斯窗口海报工作室（TASS Window Poster Studio）](../../../04-knowledge/units/institutions/tass-window-poster-studio.md) · TASS Window Poster Studio — 王受之 · 6 关系
+- [塔特拉（Tatra）](../../../04-knowledge/units/institutions/tatra-works.md) · Tatra — 马格林 · 1 关系
+- [塞佛尔陶瓷厂（Sèvres Porcelain Manufactory）](../../../04-knowledge/units/institutions/sevres-porcelain-factory.md) · Sèvres Porcelain Manufactory — 马格林 · 1 关系
+- [塞尔柱帝国（Seljuk Empire）](../../../04-knowledge/units/institutions/seljuk-empire.md) · Seljuk Empire — 马格林 · 0 关系
+- [墨西哥书籍艺术学院（Escuela Mexicana de las Artes del Libro）](../../../04-knowledge/units/institutions/escuela-mexicana-de-las-artes-del-libro.md) · Escuela Mexicana de las Artes del Libro — 马格林 · 1 关系
+- [墨西哥石油公司（PEMEX）](../../../04-knowledge/units/institutions/pemex.md) · PEMEX — 马格林 · 2 关系
+- [墨西哥邮票及证券印刷厂（TIEV）](../../../04-knowledge/units/institutions/talleres-de-impresion-de-estampillas-y-valores.md) · Talleres de Impresión de Estampillas y Valores — 马格林 · 1 关系
+- [壳牌公司（Shell-Mex）](../../../04-knowledge/units/institutions/shell-mex.md) · Shell-Mex — 马格林 · 0 关系
+- [多伦多刻版公司（Toronto Engraving Company）](../../../04-knowledge/units/institutions/toronto-engraving-company.md) · Toronto Engraving Company — 马格林 · 3 关系
+- [多伦多平版印刷公司（Toronto Lithographing Company）](../../../04-knowledge/units/institutions/toronto-lithographing-company.md) · Toronto Lithographing Company — 马格林 · 2 关系
+- [多伦多艺术学生联盟（Toronto Art Students' League）](../../../04-knowledge/units/institutions/toronto-art-students-league.md) · Toronto Art Students' League — 马格林 · 2 关系
+- [多形体出版社（Polytype Press）](../../../04-knowledge/units/institutions/polytype-press.md) · Polytype Press — 王受之 · 0 关系
+- [多波勒特（Dobrolet）](../../../04-knowledge/units/institutions/dobrolet.md) · Dobrolet — 马格林 · 0 关系
+- [大世界（Great World）](../../../04-knowledge/units/institutions/great-world.md) · Great World — 马格林 · 1 关系
+- [大众图形工作室（TGP）](../../../04-knowledge/units/institutions/taller-de-grafica-popular.md) · Taller de Gráfica Popular — 马格林 · 2 关系
+- [大众汽车（Volkswagen）](../../../04-knowledge/units/institutions/volkswagen.md) · Volkswagen — 马格林 · 1 关系
+- [大政翼赞会（Imperial Rule Assistance Association, IRAA）](../../../04-knowledge/units/institutions/imperial-rule-assistance-association.md) · Imperial Rule Assistance Association — 马格林 · 1 关系
+- [大教堂营造团队（Cathedral Workshop）](../../../04-knowledge/units/institutions/cathedral-workshop.md) · Cathedral Workshop — 马格林 · 0 关系
+- [大英博物馆（British Museum）](../../../04-knowledge/units/institutions/british-museum.md) · British Museum — 马格林 · 1 关系
+- [大西部铁路公司（Great Western Railway, Canada）](../../../04-knowledge/units/institutions/great-western-railway-canada.md) · Great Western Railway — 马格林 · 1 关系
+- [大通曼哈顿银行（Chase Manhattan Bank）](../../../04-knowledge/units/institutions/chase-manhattan-bank.md) · Chase Manhattan Bank — 王受之 · 0 关系
+- [大隆铁工厂（Ta-lung Machinery Works）](../../../04-knowledge/units/institutions/ta-lung-machinery-works.md) · Ta-lung Machinery Works — 马格林 · 2 关系
+- [天主教出版社（L'Imprimerie Catholique）](../../../04-knowledge/units/institutions/imprimerie-catholique.md) · L'Imprimerie Catholique — 马格林 · 1 关系
+- [天赐劳德啤酒厂（Boon Rawd Brewery）](../../../04-knowledge/units/institutions/boon-rawd-brewery.md) · Boon Rawd Brewery — 马格林 · 1 关系
+- [奇斯维克出版社（Chiswick Press）](../../../04-knowledge/units/institutions/chiswick-press.md) · Chiswick Press — 王受之 · 1 关系
+- [奈舍制椅厂（Nässjö Chair Factory）](../../../04-knowledge/units/institutions/nassjo-chair-factory.md) · Nässjö Chair Factory — 马格林 · 1 关系
+- [奥列佛玻璃厂（Orrefors Glassworks）](../../../04-knowledge/units/institutions/orrefors-glassworks.md) · Orrefors Glassworks — 马格林 · 0 关系
+- [奥利维蒂公司（Olivetti & Company）](../../../04-knowledge/units/institutions/olivetti.md) · Olivetti & Company — 马格林 · 1 关系
+- [奥利维蒂开发与公共实务部（Olivetti Development Office）](../../../04-knowledge/units/institutions/olivetti-development-office.md) · Olivetti Development and Public Relations Office — 马格林 · 0 关系
+- [奥地利艺术与工业博物馆（Austrian Museum of Art and Industry）](../../../04-knowledge/units/institutions/austrian-museum-applied-arts.md) · Austrian Museum of Art and Industry — 马格林 · 2 关系
+- [奥塔哥艺术学校（Otago School of Art）](../../../04-knowledge/units/institutions/otago-school-of-art.md) · Otago School of Art — 马格林 · 1 关系
+- [奥斯曼帝国（Ottoman Empire）](../../../04-knowledge/units/institutions/ottoman-empire.md) · Ottoman Empire — 马格林 · 1 关系
+- [奥赫巴赫百货公司（Ohrbach's）](../../../04-knowledge/units/institutions/ohrbach-s.md) · Ohrbach's — 王受之 · 0 关系
+- [女子设计学校（Female School of Design）](../../../04-knowledge/units/institutions/female-school-of-design.md) · Female School of Design — 马格林 · 1 关系
+- [委内瑞拉美术圈（Círculo de Bellas Artes, Venezuela）](../../../04-knowledge/units/institutions/circulo-de-bellas-artes-venezuela.md) · Círculo de Bellas Artes (Venezuela) — 马格林 · 1 关系
+- [威尼斯军械厂（Venetian Arsenal）](../../../04-knowledge/units/institutions/venetian-arsenal.md) · Venetian Arsenal — 马格林 · 1 关系
+- [威廉·莫里斯协会（William Morris Society）](../../../04-knowledge/units/institutions/william-morris-society.md) · William Morris Society — 王受之 · 1 关系
+- [孟买 J.J. 艺术学校（Sir J. J. School of Art）](../../../04-knowledge/units/institutions/jj-school-of-art.md) · Sir J. J. School of Art — 马格林 · 1 关系
+- [孟买、巴罗达与印度中央铁路公司（Bombay, Baroda and Central India Railway）](../../../04-knowledge/units/institutions/bombay-baroda-central-india-railway.md) · Bombay, Baroda and Central India Railway — 马格林 · 2 关系
+- [安萨尔多厂（Ansaldo）](../../../04-knowledge/units/institutions/ansaldo.md) · Ansaldo — 马格林 · 0 关系
+- [宋朝海军（Song Navy）](../../../04-knowledge/units/institutions/song-navy.md) · Song Navy — 马格林 · 2 关系
+- [宋朝（Song Dynasty）](../../../04-knowledge/units/institutions/song-dynasty.md) · Song Dynasty — 马格林 · 1 关系
+- [定窑（Ding Kiln）](../../../04-knowledge/units/institutions/ding-kiln.md) · Ding Kiln — 马格林 · 2 关系
+- [实用家具有限责任公司（Practical Equipment Ltd.）](../../../04-knowledge/units/institutions/practical-equipment-ltd.md) · Practical Equipment Ltd. — 马格林 · 1 关系
+- [实用家具设计小组（Utility Design Panel）](../../../04-knowledge/units/institutions/utility-design-panel.md) · Utility Design Panel — 马格林 · 1 关系
+- [家乐氏公司（Kellogg）](../../../04-knowledge/units/institutions/kellogg-company.md) · Kellogg — 王受之 · 0 关系
+- [家具学院（École du Meuble）](../../../04-knowledge/units/institutions/ecole-du-meuble.md) · École du Meuble — 马格林 · 2 关系
+- [家居艺术沙龙（Salon des Arts Ménagers）](../../../04-knowledge/units/institutions/salon-des-arts-menagers.md) · Salon des Arts Ménagers — 马格林 · 1 关系
+- [密尔顿陶瓷厂（Milton Pottery）](../../../04-knowledge/units/institutions/milton-pottery.md) · Milton Pottery — 马格林 · 1 关系
+- [少数民族集团（Grupo Minorista）](../../../04-knowledge/units/institutions/grupo-minorista.md) · Grupo Minorista — 马格林 · 1 关系
+- [尤尼玛克设计公司（Unimark）](../../../04-knowledge/units/institutions/unimark.md) · Unimark — 王受之 · 2 关系
+- [岗茨公司（Ganz & Company）](../../../04-knowledge/units/institutions/ganz-company.md) · Ganz & Company — 马格林 · 1 关系
+- [岭南硬件制造公司（Lingnan Hardware Manufactory）](../../../04-knowledge/units/institutions/lingnan-hardware-manufactory.md) · Lingnan Hardware Manufactory — 马格林 · 1 关系
+- [崇真会（Basel Mission）](../../../04-knowledge/units/institutions/basel-mission.md) · Basel Mission — 马格林 · 1 关系
+- [工业促进协会（Sociedad de Fomento Fabril, SFF）](../../../04-knowledge/units/institutions/sociedad-de-fomento-fabril.md) · Sociedad de Fomento Fabril — 马格林 · 1 关系
+- [工业化艺术工厂 UP（UP）](../../../04-knowledge/units/institutions/up-industrial-art-factory.md) · UP — 马格林 · 1 关系
+- [工业艺术协会（BKI）](../../../04-knowledge/units/institutions/bki.md) · BKI — 马格林 · 0 关系
+- [工业艺术协会（Society of Industrial Artists）](../../../04-knowledge/units/institutions/society-of-industrial-artists.md) · Society of Industrial Artists — 马格林 · 0 关系
+- [工业艺术研究所（Industrial Arts Research Institute）](../../../04-knowledge/units/institutions/industrial-arts-research-institute.md) · Industrial Arts Research Institute — 马格林 · 1 关系
+- [工业设计公司（Industrial Design Partnership）](../../../04-knowledge/units/institutions/industrial-design-partnership.md) · Industrial Design Partnership — 马格林 · 1 关系
+- [工业设计协会（Design and Industries Association）](../../../04-knowledge/units/institutions/design-and-industries-association.md) · Design and Industries Association — 马格林 · 1 关系
+- [工人住房合作社（Hogar Obrero Cooperativa）](../../../04-knowledge/units/institutions/hogar-obrero-cooperativa.md) · Hogar Obrero Cooperativa — 马格林 · 2 关系
+- [工作大学（Universidad del Trabajo）](../../../04-knowledge/units/institutions/universidad-del-trabajo.md) · Universidad del Trabajo — 马格林 · 1 关系
+- [工商部（Department of Commerce and Industry, 1905）](../../../04-knowledge/units/institutions/department-commerce-industry-1905.md) · Department of Commerce and Industry — 马格林 · 2 关系
+- [工艺和工业艺术协会（VANK）](../../../04-knowledge/units/institutions/vank.md) · VANK — 马格林 · 0 关系
+- [工艺美术研究所（Craft Research Institute）](../../../04-knowledge/units/institutions/craft-research-institute.md) · Craft Research Institute — 马格林 · 3 关系
+- [左翼艺术阵线（LEF）](../../../04-knowledge/units/institutions/left-front-of-the-arts.md) · Leftist Art Front — 王受之 · 3 关系
+- [巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）](../../../04-knowledge/units/institutions/bayerischer-kunstgewerbeverein.md) · Bayerischer Kunstgewerbeverein — 马格林 · 2 关系
+- [巴塔鞋业（Baťa Shoe Works）](../../../04-knowledge/units/institutions/bata-shoe-works.md) · Baťa Shoe Works — 马格林 · 1 关系
+- [巴塞尔设计学院（Schule für Gestaltung Basel）](../../../04-knowledge/units/institutions/basel-school-of-design.md) · Schule für Gestaltung Basel — 王受之 · 0 关系
+- [市立行会艺术学校（City and Guilds Art School）](../../../04-knowledge/units/institutions/city-and-guilds-art-school.md) · City and Guilds Art School — 王受之 · 2 关系
+- [布尔什维克党（Bolshevik Party）](../../../04-knowledge/units/institutions/bolshevik-party.md) · Bolshevik Party — 马格林 · 0 关系
+- [布拉奇印刷所（Bulaq Press）](../../../04-knowledge/units/institutions/bulaq-press.md) · Bulaq Press — 马格林 · 2 关系
+- [布拉格出版社合作工坊（Družstevní práce）](../../../04-knowledge/units/institutions/druzstevni-prace.md) · Družstevní práce — 马格林 · 0 关系
+- [布拉格艺术协会（Prague Artistic Workshops）](../../../04-knowledge/units/institutions/prague-artistic-workshops.md) · Prague Artistic Workshops — 马格林 · 2 关系
+- [布拉格艺术工作坊（Prague Art Workshops, PUD）](../../../04-knowledge/units/institutions/prague-art-workshops.md) · Prague Art Workshops — 马格林 · 0 关系
+- [布拉迪斯拉发应用艺术学院（School of Applied Arts, Bratislava）](../../../04-knowledge/units/institutions/bratislava-school-applied-arts.md) · School of Applied Arts, Bratislava — 马格林 · 0 关系
+- [布福德公司（Bufford's Lithograph）](../../../04-knowledge/units/institutions/bufford-company.md) · Bufford's Lithograph — 王受之 · 2 关系
+- [布达佩斯应用艺术博物馆（Budapest Museum of Applied Art）](../../../04-knowledge/units/institutions/budapest-museum-applied-arts.md) · Budapest Museum of Applied Art — 马格林 · 2 关系
+- [布雷达公司（Breda）](../../../04-knowledge/units/institutions/breda.md) · Breda — 马格林 · 1 关系
+- [帕尔-贝尔公司（Pal-Bell）](../../../04-knowledge/units/institutions/pal-bell.md) · Pal-Bell — 马格林 · 2 关系
+- [帕森设计学院（Parsons School of Design）](../../../04-knowledge/units/institutions/parsons-school-of-design.md) · Parsons School of Design — 王受之 · 0 关系
+- [帝国工程学院（Kōbu Daigakkō）](../../../04-knowledge/units/institutions/kobu-daigakko.md) · Imperial College of Engineering — 马格林 · 1 关系
+- [帝国瓷器工厂（Imperial Porcelain Factory）](../../../04-knowledge/units/institutions/imperial-porcelain-factory.md) · Imperial Porcelain Factory — 马格林 · 2 关系
+- [帝国航空公司（Imperial Airways）](../../../04-knowledge/units/institutions/imperial-airways.md) · Imperial Airways — 马格林 · 1 关系
+- [帝国营销管理局（Empire Marketing Board）](../../../04-knowledge/units/institutions/empire-marketing-board.md) · Empire Marketing Board — 马格林 · 2 关系
+- [并木制作所（Namiki Manufacturing Company）](../../../04-knowledge/units/institutions/namiki-pen-company.md) · Namiki Manufacturing Company — 马格林 · 2 关系
+- [库伯联盟学院（Cooper Union）](../../../04-knowledge/units/institutions/cooper-union.md) · Cooper Union — 马格林 · 1 关系
+- [库克雷尼克塞（Kukryniksy）](../../../04-knowledge/units/institutions/kukryniksy.md) · Kukryniksy — 马格林 · 2 关系
+- [康德·纳斯特出版公司（Condé Nast Publications）](../../../04-knowledge/units/institutions/conde-nast-publications.md) · Condé Nast Publications — 王受之 · 1 关系
+- [开明书店（Kaiming Book Company）](../../../04-knowledge/units/institutions/kaiming-book-company.md) · Kaiming Book Company — 马格林 · 1 关系
+- [弗兰克·霍姆插图学校（Frank Holme School of Illustration）](../../../04-knowledge/units/institutions/frank-holme-school-of-illustration.md) · Frank Holme School of Illustration — 王受之 · 2 关系
+- [弗罗本印刷所（Froben Press）](../../../04-knowledge/units/institutions/froben-press.md) · Froben Press — 马格林 · 1 关系
+- [当代服装作坊（Workshop on Contemporary Dress）](../../../04-knowledge/units/institutions/workshop-contemporary-dress.md) · Workshop on Contemporary Dress — 马格林 · 1 关系
+- [德兰士瓦陶瓷工作室（Transvaal Ceramic Studio）](../../../04-knowledge/units/institutions/transvaal-ceramic-studio.md) · Transvaal Ceramic Studio — 马格林 · 2 关系
+- [德国军需与军备部（Reich Ministry of Armaments and War Production）](../../../04-knowledge/units/institutions/reichs-armaments-ministry.md) · Reich Ministry of Armaments and War Production — 马格林 · 2 关系
+- [德国广告艺术协会（Bund der Deutschen Gebrauchsgraphiker）](../../../04-knowledge/units/institutions/bund-der-deutschen-gebrauchsgraphiker.md) · Bund der Deutschen Gebrauchsgraphiker — 马格林 · 0 关系
+- [德国应用艺术协会（Deutsche Kunstgewerbeverein）](../../../04-knowledge/units/institutions/deutsche-kunstgewerbeverein.md) · Deutsche Kunstgewerbeverein — 马格林 · 0 关系
+- [德国汉莎航空公司（Deutsche Lufthansa）](../../../04-knowledge/units/institutions/deutsche-lufthansa.md) · Deutsche Lufthansa — 王受之 · 1 关系
+- [德国社会民主党（Social Democratic Party of Germany）](../../../04-knowledge/units/institutions/sozialdemokratische-partei-deutschlands.md) · Social Democratic Party of Germany — 马格林 · 1 关系
+- [德国通用电力公司（AEG）](../../../04-knowledge/units/institutions/aeg.md) · Allgemeine Elektricitäts-Gesellschaft (AEG) — 马格林 · 1 关系
+- [德夫采勒（Devětsil）](../../../04-knowledge/units/institutions/devetsil.md) · Devětsil — 马格林 · 1 关系
+- [德川幕府（Tokugawa Shogunate）](../../../04-knowledge/units/institutions/tokugawa-shogunate.md) · Tokugawa Shogunate — 马格林 · 0 关系
+- [德布尼佩贡铸字工厂（Deberny & Peignot）](../../../04-knowledge/units/institutions/deberny-peignot.md) · Deberny & Peignot — 王受之 · 0 关系
+- [德律阿得斯手工艺公司（Dryad Handicrafts）](../../../04-knowledge/units/institutions/dryad-handicrafts.md) · Dryad Handicrafts — 马格林 · 1 关系
+- [德意志关税同盟（German Customs Union）](../../../04-knowledge/units/institutions/german-customs-union.md) · German Customs Union — 马格林 · 0 关系
+- [德意志制造联盟（Deutscher Werkbund）](../../../04-knowledge/units/institutions/deutsche-werkbund.md) · Deutscher Werkbund — 马格林 · 7 关系
+- [德特吉茨儿童出版部（Detgiz）](../../../04-knowledge/units/institutions/detgiz.md) · Detgiz — 马格林 · 1 关系
+- [德累斯顿工作室（Dresdner Werkstätten）](../../../04-knowledge/units/institutions/dresdner-werkstaetten.md) · Dresdner Werkstätten — 马格林 · 1 关系
+- [德贝尔尼和佩尼奥公司（Deberny et Peignot）](../../../04-knowledge/units/institutions/deberny-et-peignot.md) · Deberny et Peignot — 马格林 · 0 关系
+- [德里苏丹国（Delhi Sultanate）](../../../04-knowledge/units/institutions/delhi-sultanate.md) · Delhi Sultanate — 马格林 · 1 关系
+- [德霍玛（Dehomag）](../../../04-knowledge/units/institutions/dehomag.md) · Dehomag — 马格林 · 3 关系
+- [总工会（Histadrut）](../../../04-knowledge/units/institutions/histadrut.md) · Histadrut — 马格林 · 1 关系
+- [总理汽车有限公司（Premier Automobiles, 1944）](../../../04-knowledge/units/institutions/premier-automobiles-1944.md) · Premier Automobiles — 马格林 · 2 关系
+- [恺加王朝（Qajar Dynasty）](../../../04-knowledge/units/institutions/qajar-dynasty.md) · Qajar Dynasty — 马格林 · 1 关系
+- [惠特科姆和图穆兹公司（Whitcombe and Tombs）](../../../04-knowledge/units/institutions/whitcombe-and-tombs.md) · Whitcombe and Tombs — 马格林 · 1 关系
+- [慕拉诺玻璃工坊（Murano Glassworks）](../../../04-knowledge/units/institutions/murano-glassworks.md) · Murano Glassworks — 马格林 · 1 关系
+- [慕黑学校（Műhely）](../../../04-knowledge/units/institutions/muhely-school.md) · Műhely — 马格林 · 1 关系
+- [戈斯基诺影业（Goskino）](../../../04-knowledge/units/institutions/goskino.md) · Goskino — 马格林 · 1 关系
+- [戈斯达特出版社（Gosizdat）](../../../04-knowledge/units/institutions/gosizdat.md) · Gosizdat — 马格林 · 1 关系
+- [戈登拉塞尔有限责任公司（Gordon Russell Ltd.）](../../../04-knowledge/units/institutions/gordon-russell-ltd.md) · Gordon Russell Ltd. — 马格林 · 0 关系
+- [战时广告委员会（War Advertising Council）](../../../04-knowledge/units/institutions/war-advertising-council.md) · War Advertising Council — 王受之 · 1 关系
+- [战时生产委员会（War Production Board, WPB）](../../../04-knowledge/units/institutions/war-production-board.md) · War Production Board — 马格林 · 0 关系
+- [战略服务办公室视觉呈现部门（OSS Visual Presentation Branch）](../../../04-knowledge/units/institutions/oss-visual-presentation-branch.md) · OSS Visual Presentation Branch — 马格林 · 2 关系
+- [战略服务办公室（Office of Strategic Services, OSS）](../../../04-knowledge/units/institutions/office-of-strategic-services.md) · Office of Strategic Services — 马格林 · 0 关系
+- [戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）](../../../04-knowledge/units/institutions/de-beers.md) · De Beers Consolidated Mines Ltd. — 马格林 · 2 关系
+- [房子和花园工作室（Haus & Garten）](../../../04-knowledge/units/institutions/haus-und-garten.md) · Haus & Garten — 马格林 · 2 关系
+- [手工业行会（Craft Guild）](../../../04-knowledge/units/institutions/craft-guild.md) · Craft Guild — 马格林 · 1 关系
+- [手工艺术工作室联合会（Vereinigte Werkstätten）](../../../04-knowledge/units/institutions/vereinigte-werkstatten.md) · Vereinigte Werkstätten für Kunst im Handwerk — 马格林 · 0 关系
+- [手工艺行会与学校（Guild and School of Handicraft）](../../../04-knowledge/units/institutions/guild-and-school-of-handicraft.md) · Guild and School of Handicraft — 马格林 · 2 关系
+- [手艺人工坊（Craftsman Workshops）](../../../04-knowledge/units/institutions/craftsman-workshops.md) · Craftsman Workshops — 马格林 · 1 关系
+- [才艺人协会（Ehl-i-Hiref）](../../../04-knowledge/units/institutions/ehl-i-hiref.md) · Ehl-i-Hiref — 马格林 · 1 关系
+- [托尼特公司（Thonet）](../../../04-knowledge/units/institutions/tonet.md) · Thonet — 马格林 · 3 关系
+- [托德机构（Organisation Todt）](../../../04-knowledge/units/institutions/organization-todt.md) · Organisation Todt — 马格林 · 3 关系
+- [托普哈内铸造厂（Tophane Foundry）](../../../04-knowledge/units/institutions/tophane-foundry.md) · Tophane Foundry — 马格林 · 1 关系
+- [托比家具公司（Tobey Furniture Company）](../../../04-knowledge/units/institutions/tobey-furniture-company.md) · Tobey Furniture Company — 马格林 · 2 关系
+- [技工、画家及雕塑家联盟（SOTPE）](../../../04-knowledge/units/institutions/sindicato-de-obreros-tecnicos-pintores-y-escultores.md) · Sindicato de Obreros Técnicos, Pintores y Escultores — 马格林 · 2 关系
+- [拉·迈特瑞斯（La Maîtrise）](../../../04-knowledge/units/institutions/la-maitrise.md) · La Maîtrise — 马格林 · 0 关系
+- [拉合尔梅奥艺术学院（Mayo School of Arts, Lahore）](../../../04-knowledge/units/institutions/mayo-school-of-arts-lahore.md) · Mayo School of Arts — 马格林 · 1 关系
+- [拉维·瓦尔玛出版社（Ravi Varma Press）](../../../04-knowledge/units/institutions/ravi-varma-press.md) · Ravi Varma Press — 马格林 · 2 关系
+- [招募委员会（Parliamentary Recruiting Committee）](../../../04-knowledge/units/institutions/parliamentary-recruiting-committee.md) · Parliamentary Recruiting Committee — 马格林 · 0 关系
+- [拜占庭帝国（Byzantine Empire）](../../../04-knowledge/units/institutions/byzantine-empire.md) · Byzantine Empire — 马格林 · 6 关系
+- [挪威工艺和设计协会（Landsforbundet Norsk Brukskunst）](../../../04-knowledge/units/institutions/norsk-brukskunst.md) · Landsforbundet Norsk Brukskunst — 马格林 · 0 关系
+- [捷克斯洛伐克工艺美术协会（Svaz československého díla）](../../../04-knowledge/units/institutions/czechoslovak-arts-and-crafts-association.md) · Czechoslovak Arts and Crafts Association — 马格林 · 2 关系
+- [插画家协会（Society of Illustrators）](../../../04-knowledge/units/institutions/society-of-illustrators.md) · Society of Illustrators — 马格林 · 0 关系
+- [改革组（Transformation Team）](../../../04-knowledge/units/institutions/transformation-team.md) · Transformation Team — 王受之 · 3 关系
+- [斋浦尔博物馆（Jaipur Museum）](../../../04-knowledge/units/institutions/jaipur-museum.md) · Jaipur Museum — 马格林 · 3 关系
+- [斋浦尔艺术学校（Jaipur School of Art）](../../../04-knowledge/units/institutions/jaipur-school-of-art.md) · Jaipur School of Art — 马格林 · 2 关系
+- [斯坦伯工厂（D. Stempel AG）](../../../04-knowledge/units/institutions/d-stempel-ag.md) · D. Stempel AG — 王受之 · 0 关系
+- [斯塔里与萨顿公司（Starley & Sutton）](../../../04-knowledge/units/institutions/starley-sutton.md) · Starley & Sutton — 马格林 · 1 关系
+- [斯多克曼百货公司（Stockmann）](../../../04-knowledge/units/institutions/stockmann.md) · Stockmann — 马格林 · 0 关系
+- [斯巴达克斯联盟（Spartacus League）](../../../04-knowledge/units/institutions/spartacus-league.md) · Spartacus League — 马格林 · 1 关系
+- [斯库拉和奇瑟姆公司（Scoullar and Chisholm）](../../../04-knowledge/units/institutions/scoullar-and-chisholm.md) · Scoullar and Chisholm — 马格林 · 1 关系
+- [斯托罗布里奇石印公司（Strobridge Lithographing Company）](../../../04-knowledge/units/institutions/strobridge-lithographing-company.md) · Strobridge Lithographing Company — 王受之 · 2 关系
+- [斯柯达厂（Škoda Works）](../../../04-knowledge/units/institutions/skoda-works.md) · Škoda Works — 马格林 · 1 关系
+- [斯泰因公司（L. Stein and Company）](../../../04-knowledge/units/institutions/l-stein-and-company.md) · L. Stein and Company — 马格林 · 1 关系
+- [斯维特目录服务公司（Sweet's Catalog Service）](../../../04-knowledge/units/institutions/sweets-catalog-service.md) · Sweet's Catalog Service — 王受之 · 1 关系
+- [斯通和金博尔公司（Stone & Kimball）](../../../04-knowledge/units/institutions/stone-and-kimball.md) · Stone & Kimball — 马格林 · 1 关系
+- [新建筑师协会（ASNOVA）](../../../04-knowledge/units/institutions/asnova.md) · ASNOVA — 王受之 · 0 关系
+- [新方向出版社（New Directions）](../../../04-knowledge/units/institutions/new-directions.md) · New Directions — 王受之 · 0 关系
+- [新月出版公司（Dar al-Hilal）](../../../04-knowledge/units/institutions/dar-al-hilal.md) · Dar al-Hilal — 马格林 · 1 关系
+- [新法兰克福（The New Frankfurt）](../../../04-knowledge/units/institutions/neue-frankfurt.md) · The New Frankfurt — 马格林 · 2 关系
+- [新艺术之家（L'Art Nouveau）](../../../04-knowledge/units/institutions/lart-nouveau-gallery.md) · L'Art Nouveau — 马格林 · 1 关系
+- [新艺术拥护者（UNOVIS）](../../../04-knowledge/units/institutions/unovis.md) · UNOVIS — 马格林 · 1 关系
+- [新贝扎雷工艺美术学校（New Bezalel Academy of Arts and Crafts）](../../../04-knowledge/units/institutions/new-bezalel-academy.md) · New Bezalel Academy of Arts and Crafts — 马格林 · 2 关系
+- [新闻与宣传自治部（DAPP）](../../../04-knowledge/units/institutions/departamento-autonomo-de-prensa-y-publicidad.md) · Departamento Autónomo de Prensa y Publicidad — 马格林 · 1 关系
+- [新闻宣传部（DIP）](../../../04-knowledge/units/institutions/departamento-de-imprensa-e-propaganda.md) · Departamento de Imprensa e Propaganda — 马格林 · 2 关系
+- [施耐德公司（Schneider et Cie）](../../../04-knowledge/units/institutions/schneider-et-cie.md) · Schneider et Cie — 马格林 · 3 关系
+- [无相会（Mukei Group）](../../../04-knowledge/units/institutions/mukei-group.md) · Mukei Group — 马格林 · 1 关系
+- [日本之家（La Maison Japonaise）](../../../04-knowledge/units/institutions/la-maison-japonaise.md) · La Maison Japonaise — 王受之 · 1 关系
+- [日本工房（Japan Studio）](../../../04-knowledge/units/institutions/japan-studio.md) · Japan Studio — 马格林 · 2 关系
+- [日本耶稣会印刷所（Jesuit Press in Japan）](../../../04-knowledge/units/institutions/jesuit-press-japan.md) · Jesuit Press in Japan — 马格林 · 2 关系
+- [日本邮船（Nippon Yusen Kaisha）](../../../04-knowledge/units/institutions/nippon-yusen-kaisha.md) · Nippon Yusen Kaisha — 马格林 · 1 关系
+- [昌德拉王朝（Chandela Dynasty）](../../../04-knowledge/units/institutions/chandela-dynasty.md) · Chandela Dynasty — 马格林 · 1 关系
+- [明晰出版社（Editorial Claridad）](../../../04-knowledge/units/institutions/editorial-claridad.md) · Editorial Claridad — 马格林 · 1 关系
+- [明顿（Minton）](../../../04-knowledge/units/institutions/minton.md) · Minton — 马格林 · 0 关系
+- [普拉丁印刷所（Plantin Press）](../../../04-knowledge/units/institutions/plantin-press.md) · Plantin Press — 马格林 · 1 关系
+- [普拉特学院（Pratt Institute）](../../../04-knowledge/units/institutions/pratt-institute.md) · Pratt Institute — 王受之 · 0 关系
+- [普朗公司（L. Prang & Company）](../../../04-knowledge/units/institutions/prang-and-company.md) · L. Prang & Company — 王受之 · 3 关系
+- [普梯洛夫公司（Putilov Company）](../../../04-knowledge/units/institutions/putilov-company.md) · Putilov Company — 马格林 · 1 关系
+- [普渡大学（Purdue University）](../../../04-knowledge/units/institutions/purdue-university.md) · Purdue University — 王受之 · 1 关系
+- [普里马韦拉（Primavera）](../../../04-knowledge/units/institutions/primavera.md) · Primavera — 马格林 · 0 关系
+- [智利大学应用艺术学院（Escuela de Artes Aplicadas, Universidad de Chile）](../../../04-knowledge/units/institutions/escuela-de-artes-aplicadas-chile.md) · Escuela de Artes Aplicadas, Universidad de Chile — 马格林 · 5 关系
+- [智利工人联合会（Federación Obrera de Chile, FOCh）](../../../04-knowledge/units/institutions/federacion-obrera-de-chile.md) · Federación Obrera de Chile — 马格林 · 1 关系
+- [智利经济发展局（Corporación de Fomento de la Producción, CORFO）](../../../04-knowledge/units/institutions/corfo.md) · Corporación de Fomento de la Producción — 马格林 · 3 关系
+- [暹罗艺术部（Siamese Arts Department）](../../../04-knowledge/units/institutions/siamese-arts-department.md) · Siamese Arts Department — 马格林 · 1 关系
+- [朝鲜印刷处（Korean Printing Office）](../../../04-knowledge/units/institutions/korean-printing-office.md) · Korean Printing Office — 马格林 · 1 关系
+- [本土应用艺术政府办公室（Ufficio Governativo delle Arti Applicate Indigene）](../../../04-knowledge/units/institutions/ufficio-governativo-arte-applicate-indigene.md) · Ufficio Governativo delle Arti Applicate Indigene — 马格林 · 1 关系
+- [本土艺术办公室（Office des Arts Indigènes）](../../../04-knowledge/units/institutions/native-arts-office-algeria.md) · Office des Arts Indigènes — 马格林 · 1 关系
+- [本笃会（Benedictine Order）](../../../04-knowledge/units/institutions/benedictine-order.md) · Benedictine Order — 马格林 · 0 关系
+- [本霍夫铸字公司（H. Berthold AG）](../../../04-knowledge/units/institutions/h-berthold-ag.md) · H. Berthold AG — 王受之 · 0 关系
+- [朱罗王朝（Chola Dynasty）](../../../04-knowledge/units/institutions/chola-dynasty.md) · Chola Dynasty — 马格林 · 2 关系
+- [李塔拉玻璃厂（Iittala）](../../../04-knowledge/units/institutions/iittala.md) · Iittala — 马格林 · 0 关系
+- [杜塞尔多夫艺术学院（Kunstakademie Düsseldorf）](../../../04-knowledge/units/institutions/dusseldorf-art-academy.md) · Kunstakademie Düsseldorf — 王受之 · 1 关系
+- [杜洛斯公司（Duros）](../../../04-knowledge/units/institutions/duros-furniture.md) · Duros — 马格林 · 1 关系
+- [杰工程工坊（Jay Engineering Works, 1935）](../../../04-knowledge/units/institutions/jay-engineering-works.md) · Jay Engineering Works — 马格林 · 2 关系
+- [松奇诺印刷所（Soncino Press）](../../../04-knowledge/units/institutions/soncino-press.md) · Soncino Press — 马格林 · 0 关系
+- [林顿艺术学院（Linton Art School）](../../../04-knowledge/units/institutions/linton-art-school.md) · Linton Art School — 马格林 · 2 关系
+- [果阿印刷厂（Goa Printing Press）](../../../04-knowledge/units/institutions/goa-printing-press.md) · Goa Printing Press — 马格林 · 2 关系
+- [柯塔巴科（Coltabaco）](../../../04-knowledge/units/institutions/coltabaco.md) · Coltabaco — 马格林 · 2 关系
+- [柯林斯出版公司（Collins）](../../../04-knowledge/units/institutions/collins-publishers.md) · Collins — 王受之 · 1 关系
+- [柯特耶尔（Coltejer）](../../../04-knowledge/units/institutions/coltejer.md) · Coltejer — 马格林 · 1 关系
+- [柯里尔和艾伍兹公司（Currier and Ives）](../../../04-knowledge/units/institutions/currier-and-ives.md) · Currier and Ives — 马格林 · 1 关系
+- [柴思印刷所（Imprimerie Chaix）](../../../04-knowledge/units/institutions/imprimerie-chaix.md) · Imprimerie Chaix — 马格林 · 1 关系
+- [标致公司（Peugeot）](../../../04-knowledge/units/institutions/peugeot.md) · Peugeot — 马格林 · 0 关系
+- [格伦费尔使命组织（Grenfell Mission）](../../../04-knowledge/units/institutions/grenfell-mission.md) · Grenfell Mission — 马格林 · 1 关系
+- [格布鲁德·索耐特公司（Gebrüder Thonet）](../../../04-knowledge/units/institutions/gebruder-thonet.md) · Gebrüder Thonet — 马格林 · 2 关系
+- [格拉斯哥四人（Glasgow Four）](../../../04-knowledge/units/institutions/glasgow-four.md) · Glasgow Four — 马格林 · 1 关系
+- [格拉斯哥男孩（Glasgow Boys）](../../../04-knowledge/units/institutions/glasgow-boys.md) · Glasgow Boys — 王受之 · 0 关系
+- [格拉斯哥艺术学院（Glasgow School of Art）](../../../04-knowledge/units/institutions/glasgow-school-of-art.md) · Glasgow School of Art — 马格林 · 1 关系
+- [格拉斯哥艺术画廊与凯尔温格罗夫博物馆（Glasgow Art Gallery and Kelvingrove Museum）](../../../04-knowledge/units/institutions/glasgow-art-gallery-kelvingrove.md) · Glasgow Art Gallery and Kelvingrove Museum — 王受之 · 1 关系
+- [格拉菲斯公司（Graphis Inc.）](../../../04-knowledge/units/institutions/graphis-inc.md) · Graphis Inc. — 王受之 · 1 关系
+- [格拉西公司（Companhia Grassi）](../../../04-knowledge/units/institutions/companhia-grassi.md) · Companhia Grassi — 马格林 · 1 关系
+- [桥社（Die Brücke）](../../../04-knowledge/units/institutions/die-brucke.md) · Die Brücke — 马格林 · 3 关系
+- [梅蒂奇出版社（Medici Press, Rome）](../../../04-knowledge/units/institutions/medici-press-rome.md) · Medici Press — 马格林 · 1 关系
+- [梅蒂奇家族（House of Medici）](../../../04-knowledge/units/institutions/house-of-medici.md) · House of Medici — 马格林 · 1 关系
+- [梅西-哈里斯公司（Massey-Harris）](../../../04-knowledge/units/institutions/massey-harris.md) · Massey-Harris — 马格林 · 2 关系
+- [欧兰芝研究所（Ohlange Institute）](../../../04-knowledge/units/institutions/ohlange-institute.md) · Ohlange Institute — 马格林 · 2 关系
+- [欧米茄工坊（Omega Workshops）](../../../04-knowledge/units/institutions/omega-workshops.md) · Omega Workshops — 马格林 · 2 关系
+- [永安百货（Wing On Department Store）](../../../04-knowledge/units/institutions/wing-on-department-store.md) · Wing On Department Store — 马格林 · 1 关系
+- [汉密尔顿制造公司（Hamilton Manufacturing Company）](../../../04-knowledge/units/institutions/hamilton-manufacturing-company.md) · Hamilton Manufacturing Company — 马格林 · 1 关系
+- [汉朝（Han Dynasty）](../../../04-knowledge/units/institutions/han-dynasty.md) · Han Dynasty — 马格林 · 1 关系
+- [江南制造局（Jiangnan Arsenal）](../../../04-knowledge/units/institutions/jiangnan-arsenal.md) · Jiangnan Arsenal — 马格林 · 1 关系
+- [汤森·加利克公司（Tonson Garlick Company）](../../../04-knowledge/units/institutions/tonson-garlick.md) · Tonson Garlick Company — 马格林 · 1 关系
+- [沙米尔兄弟工作室（Shamir Brothers Studio）](../../../04-knowledge/units/institutions/shamir-brothers.md) · Shamir Brothers Studio — 马格林 · 2 关系
+- [河畔印刷所（Riverside Press）](../../../04-knowledge/units/institutions/riverside-press.md) · Riverside Press — 马格林 · 0 关系
+- [河边印刷公司（Riverside Print Company）](../../../04-knowledge/units/institutions/riverside-print-company.md) · Riverside Print Company — 王受之 · 1 关系
+- [法国东印度公司（French East India Company）](../../../04-knowledge/units/institutions/french-east-india-company.md) · French East India Company — 马格林 · 1 关系
+- [法国皇家印刷局（Royal Printing Office）](../../../04-knowledge/units/institutions/royal-printing-office.md) · Royal Printing Office — 马格林 · 0 关系
+- [法国航空（Air France）](../../../04-knowledge/units/institutions/air-france.md) · Air France — 马格林 · 0 关系
+- [法国艺术品公司（Compagnie des Arts Français）](../../../04-knowledge/units/institutions/compagnie-des-arts-francais.md) · Compagnie des Arts Français — 马格林 · 0 关系
+- [法国西非公司（Compagnie Française de l'Afrique Occidentale）](../../../04-knowledge/units/institutions/compagnie-francaise-afrique-occidentale.md) · Compagnie Française de l'Afrique Occidentale — 马格林 · 1 关系
+- [泛美航空公司（Pan American Airways）](../../../04-knowledge/units/institutions/pan-american-airways.md) · Pan American Airways — 马格林 · 0 关系
+- [波士顿工艺美术协会（Boston Society of Arts and Crafts）](../../../04-knowledge/units/institutions/boston-society-of-arts-and-crafts.md) · Boston Society of Arts and Crafts — 王受之 · 1 关系
+- [波斯帝国（Persian Empire）](../../../04-knowledge/units/institutions/persian-empire.md) · Persian Empire — 马格林 · 2 关系
+- [波斯格伦德瓷器厂（Porsgrund Porcelain Factory）](../../../04-knowledge/units/institutions/porsgrund-porcelain.md) · Porsgrund Porcelain Factory — 马格林 · 0 关系
+- [波斯现代化大学（Dar al-Fonun）](../../../04-knowledge/units/institutions/dar-al-fonun.md) · Dar al-Fonun — 马格林 · 1 关系
+- [波莫纳（Pomone）](../../../04-knowledge/units/institutions/pomone.md) · Pomone — 马格林 · 0 关系
+- [泰晤士钢铁与造船公司（Thames Ironworks and Shipbuilding Company）](../../../04-knowledge/units/institutions/thames-ironworks.md) · Thames Ironworks and Shipbuilding Company — 马格林 · 1 关系
+- [泰盈铁窗制造公司（Tai Ying Steel Window Manufactory Company）](../../../04-knowledge/units/institutions/tai-ying-steel-window-manufactory.md) · Tai Ying Steel Window Manufactory Company — 马格林 · 1 关系
+- [洛兹亚纺织（Lodzia）](../../../04-knowledge/units/institutions/lodzia-textiles.md) · Lodzia — 马格林 · 1 关系
+- [洛萨达出版社（Editorial Losada）](../../../04-knowledge/units/institutions/editorial-losada.md) · Editorial Losada — 马格林 · 1 关系
+- [派萨基金玻璃工坊（Paisa Fund Glass Works, 1908）](../../../04-knowledge/units/institutions/paisa-fund-glass-works.md) · Paisa Fund Glass Works — 马格林 · 1 关系
+- [海军部杂项武器发展董事局（DMWD）](../../../04-knowledge/units/institutions/dmwd.md) · Department of Miscellaneous Weapons Development — 马格林 · 1 关系
+- [海报之友协会（Poster Friends Association）](../../../04-knowledge/units/institutions/poster-friends-association.md) · Poster Friends Association — 马格林 · 0 关系
+- [海牙皇家艺术学院（Royal Academy in the Hague）](../../../04-knowledge/units/institutions/royal-academy-the-hague.md) · Royal Academy in the Hague — 王受之 · 0 关系
+- [清朝（Qing Dynasty）](../../../04-knowledge/units/institutions/qing-dynasty.md) · Qing Dynasty — 马格林 · 1 关系
+- [温特劳布广告公司（Weintraub Advertising Agency）](../../../04-knowledge/units/institutions/weintraub-advertising.md) · Weintraub Advertising Agency — 王受之 · 0 关系
+- [潘哈德－勒瓦索尔公司（Panhard-Levassor）](../../../04-knowledge/units/institutions/panhard-levassor.md) · Panhard-Levassor — 马格林 · 1 关系
+- [澳大利亚制造优先联盟（Australian Made Preference League）](../../../04-knowledge/units/institutions/australian-made-preference-league.md) · Australian Made Preference League — 马格林 · 1 关系
+- [澳大利亚国家旅游协会（Australian National Travel Association）](../../../04-knowledge/units/institutions/anta.md) · Australian National Travel Association — 马格林 · 2 关系
+- [澳大拉西亚无线电联合公司（Amalgamated Wireless Australasia）](../../../04-knowledge/units/institutions/awa.md) · Amalgamated Wireless Australasia — 马格林 · 1 关系
+- [爱立信公司（L. M. Ericsson & Co.）](../../../04-knowledge/units/institutions/lm-ericsson.md) · L. M. Ericsson & Co. — 马格林 · 2 关系
+- [牛津大学出版社（Oxford University Press）](../../../04-knowledge/units/institutions/oxford-university-press.md) · Oxford University Press — 马格林 · 1 关系
+- [牛津大学（University of Oxford）](../../../04-knowledge/units/institutions/university-of-oxford.md) · University of Oxford — 王受之 · 1 关系
+- [特克舒特犁公司（Cockshutt Plow Company）](../../../04-knowledge/units/institutions/cockshutt-plow-company.md) · Cockshutt Plow Company — 马格林 · 1 关系
+- [特别行动处（Special Operations Executive, SOE）](../../../04-knowledge/units/institutions/special-operations-executive.md) · Special Operations Executive — 马格林 · 1 关系
+- [犹太人商业艺术家联盟（Association of Jewish Commercial Artists）](../../../04-knowledge/units/institutions/association-jewish-commercial-artists.md) · Association of Jewish Commercial Artists — 马格林 · 3 关系
+- [猪仔自助超市（Piggly Wiggly, 1916）](../../../04-knowledge/units/institutions/piggly-wiggly-1916.md) · Piggly Wiggly — 马格林 · 1 关系
+- [环加拿大航空（Trans-Canada Airlines）](../../../04-knowledge/units/institutions/trans-canada-airlines.md) · Trans-Canada Airlines — 马格林 · 2 关系
+- [环球书店（Livraria do Globo）](../../../04-knowledge/units/institutions/livraria-do-globo.md) · Livraria do Globo — 马格林 · 1 关系
+- [现代之家（La Maison Moderne）](../../../04-knowledge/units/institutions/la-maison-moderne.md) · La Maison Moderne — 王受之 · 2 关系
+- [现代建筑师联盟（OSA）](../../../04-knowledge/units/institutions/osa.md) · OSA — 王受之 · 1 关系
+- [现代版画会（Modern Woodcut Society）](../../../04-knowledge/units/institutions/modern-woodcut-society.md) · Modern Woodcut Society — 马格林 · 0 关系
+- [现代艺术博物馆（Museum of Modern Art）](../../../04-knowledge/units/institutions/museum-of-modern-art.md) · Museum of Modern Art — 马格林 · 1 关系
+- [现代艺术家联盟（Union des Artistes Modernes）](../../../04-knowledge/units/institutions/union-des-artistes-modernes.md) · Union des Artistes Modernes — 马格林 · 2 关系
+- [珀斯托博恩（Postobón）](../../../04-knowledge/units/institutions/postobon.md) · Postobón — 马格林 · 2 关系
+- [班加罗尔市烟草公司（City Tobacco Company of Bangalore）](../../../04-knowledge/units/institutions/city-tobacco-company-bangalore.md) · City Tobacco Company of Bangalore — 马格林 · 1 关系
+- [瑞典手工艺与设计协会（Svenska Slöjdföreningen）](../../../04-knowledge/units/institutions/svenska-slojdforeningen.md) · Svenska Slöjdföreningen — 马格林 · 4 关系
+- [瑞典锡（Svenskt Tenn）](../../../04-knowledge/units/institutions/svenskt-tenn.md) · Svenskt Tenn — 马格林 · 1 关系
+- [瑞士国家旅游局（Swiss National Tourist Office）](../../../04-knowledge/units/institutions/swiss-national-tourist-office.md) · Swiss National Tourist Office — 王受之 · 1 关系
+- [瑟德纳欧百货公司（Sednaoui Department Store）](../../../04-knowledge/units/institutions/sednaoui-department-store.md) · Sednaoui Department Store — 马格林 · 1 关系
+- [瓦加斯广告（Vargas Publicidad）](../../../04-knowledge/units/institutions/vargas-publicidad.md) · Vargas Publicidad — 马格林 · 1 关系
+- [瓦加斯活版印刷（Tipografía Vargas）](../../../04-knowledge/units/institutions/tipografia-vargas.md) · Tipografía Vargas — 马格林 · 2 关系
+- [瓦尔出版公司（Vale Press）](../../../04-knowledge/units/institutions/vale-press.md) · Vale Press — 王受之 · 1 关系
+- [瓦拉赫兄弟公司（Wallach Brothers）](../../../04-knowledge/units/institutions/wallach-brothers.md) · Wallach Brothers — 马格林 · 1 关系
+- [百利金公司（Pelikan）](../../../04-knowledge/units/institutions/pelikan.md) · Pelikan — 王受之 · 1 关系
+- [皇家印刷所（Imprensa Régia）](../../../04-knowledge/units/institutions/imprensa-regia.md) · Imprensa Régia — 马格林 · 2 关系
+- [皇家尼日尔公司（Royal Niger Company）](../../../04-knowledge/units/institutions/royal-niger-company.md) · Royal Niger Company — 马格林 · 1 关系
+- [皇家海军工程学校（Naval Engineers School, 1773）](../../../04-knowledge/units/institutions/naval-engineers-school-1773.md) · Naval Engineers School — 马格林 · 1 关系
+- [皇家艺术学院（Royal College of Art）](../../../04-knowledge/units/institutions/royal-college-of-art.md) · Royal College of Art — 马格林 · 1 关系
+- [皮内特-拉普拉特学校（École Pinet-Laprade）](../../../04-knowledge/units/institutions/ecole-pinet-laprade.md) · École Pinet-Laprade — 马格林 · 0 关系
+- [皮尔斯肥皂公司（Pears Soap）](../../../04-knowledge/units/institutions/pears-soap.md) · Pears Soap — 马格林 · 0 关系
+- [皮格诺·弗列尔铸字公司（G. Peignot et Fils Typefoundry）](../../../04-knowledge/units/institutions/g-peignot-typefoundry.md) · G. Peignot et Fils Typefoundry — 王受之 · 1 关系
+- [盆卡拉-莫斯特公司（Penkala-Moster）](../../../04-knowledge/units/institutions/penkala-moster.md) · Penkala-Moster — 马格林 · 1 关系
+- [磁州窑（Cizhou Kiln）](../../../04-knowledge/units/institutions/cizhou-kiln.md) · Cizhou Kiln — 马格林 · 2 关系
+- [社会与经济博物馆（Museum of Society and Economy）](../../../04-knowledge/units/institutions/museum-of-society-and-economy.md) · Museum of Society and Economy — 王受之 · 1 关系
+- [社会主义工人党（Partido Obrero Socialista, POS）](../../../04-knowledge/units/institutions/partido-obrero-socialista.md) · Partido Obrero Socialista — 马格林 · 2 关系
+- [福克飞机公司（Fokker）](../../../04-knowledge/units/institutions/fokker.md) · Fokker — 马格林 · 1 关系
+- [福尔日·圣-莫里斯（Forges St.-Maurice）](../../../04-knowledge/units/institutions/forges-st-maurice.md) · Forges St.-Maurice — 马格林 · 1 关系
+- [福州船政学堂（Fuzhou Naval School）](../../../04-knowledge/units/institutions/fuzhou-naval-school.md) · Fuzhou Naval School — 马格林 · 1 关系
+- [福特汽车公司（Ford Motor Company）](../../../04-knowledge/units/institutions/ford-motor-company.md) · Ford Motor Company — 马格林 · 1 关系
+- [科利尔和比尔（Collier & Beale）](../../../04-knowledge/units/institutions/collier-and-beale.md) · Collier & Beale — 马格林 · 1 关系
+- [科堡车辆厂（Cobourg Car Works）](../../../04-knowledge/units/institutions/cobourg-car-works.md) · Cobourg Car Works — 马格林 · 2 关系
+- [科学与工业教育促进协会（Association for the Advancement of Scientific and Industrial Education, 1904）](../../../04-knowledge/units/institutions/science-and-industry-education-association.md) · Association for the Advancement of Scientific and Industrial Education — 马格林 · 1 关系
+- [科学研究与发展局（Office of Scientific Research and Development, OSRD）](../../../04-knowledge/units/institutions/osrd.md) · Office of Scientific Research and Development — 马格林 · 1 关系
+- [科斯塔玻璃厂（Kosta Glassworks）](../../../04-knowledge/units/institutions/kosta-glassworks.md) · Kosta Glassworks — 马格林 · 1 关系
+- [秦朝（Qin Dynasty）](../../../04-knowledge/units/institutions/qin-dynasty.md) · Qin Dynasty — 马格林 · 1 关系
+- [穆斯林最高委员会（Supreme Muslim Council）](../../../04-knowledge/units/institutions/supreme-muslim-council.md) · Supreme Muslim Council — 马格林 · 1 关系
+- [穆斯林本土艺术和手工艺学校（Muslim School of Indigenous Arts and Crafts）](../../../04-knowledge/units/institutions/muslim-school-indigenous-arts-crafts.md) · Muslim School of Indigenous Arts and Crafts — 马格林 · 1 关系
+- [空中实验协会（Aerial Experiment Association）](../../../04-knowledge/units/institutions/aerial-experiment-association.md) · Aerial Experiment Association — 马格林 · 2 关系
+- [笈多王朝（Gupta Dynasty）](../../../04-knowledge/units/institutions/gupta-dynasty.md) · Gupta Dynasty — 马格林 · 1 关系
+- [符腾堡金属制品厂（WMF）](../../../04-knowledge/units/institutions/wmf.md) · Württembergische Metallwarenfabrik — 马格林 · 0 关系
+- [第九站（Station IX）](../../../04-knowledge/units/institutions/station-ix.md) · Station IX — 马格林 · 1 关系
+- [箭牌口香糖公司（Wrigley）](../../../04-knowledge/units/institutions/wrigley-company.md) · Wrigley — 王受之 · 0 关系
+- [米兰理工大学（Politecnico di Milano）](../../../04-knowledge/units/institutions/politecnico-milano.md) · Politecnico di Milano — 马格林 · 2 关系
+- [米兰艺术与手工艺激励协会（Società d'Incoraggiamento per le Arti e Mestieri di Milano）](../../../04-knowledge/units/institutions/societa-incoraggiamento.md) · Società d'Incoraggiamento per le Arti e Mestieri di Milano — 马格林 · 2 关系
+- [米其林公司（Michelin）](../../../04-knowledge/units/institutions/michelin.md) · Michelin — 马格林 · 1 关系
+- [索基诺（Sovkino）](../../../04-knowledge/units/institutions/sovkino.md) · Sovkino — 马格林 · 1 关系
+- [红军（Red Army）](../../../04-knowledge/units/institutions/red-army.md) · Red Army — 马格林 · 0 关系
+- [纽约艺术指导俱乐部（Art Directors' Club）](../../../04-knowledge/units/institutions/art-directors-club.md) · Art Directors' Club — 王受之 · 1 关系
+- [纽黑文铁路公司（New Haven Railroad）](../../../04-knowledge/units/institutions/new-haven-railroad.md) · New Haven Railroad — 王受之 · 1 关系
+- [绘画宣传部（Division of Pictorial Publicity）](../../../04-knowledge/units/institutions/division-of-pictorial-publicity.md) · Division of Pictorial Publicity — 马格林 · 0 关系
+- [维也纳分离派（Vienna Secession）](../../../04-knowledge/units/institutions/vienna-secession.md) · Vienna Secession — 马格林 · 1 关系
+- [维也纳创造性艺术家协会（Viennese Creative Artists' Association）](../../../04-knowledge/units/institutions/vienna-creative-artists-association.md) · Viennese Creative Artists' Association — 王受之 · 1 关系
+- [维也纳工作室（Wiener Werkstätte）](../../../04-knowledge/units/institutions/wiener-werkstatte.md) · Wiener Werkstätte — 马格林 · 2 关系
+- [维也纳应用艺术学校（Vienna School of Applied Arts）](../../../04-knowledge/units/institutions/vienna-school-of-applied-arts.md) · Vienna School of Applied Arts — 王受之 · 3 关系
+- [维克斯父子公司（Vickers, Sons & Company）](../../../04-knowledge/units/institutions/vickers.md) · Vickers, Sons & Company — 马格林 · 0 关系
+- [维塞特出版社（Wayside Press）](../../../04-knowledge/units/institutions/wayside-press.md) · Wayside Press — 王受之 · 1 关系
+- [维多利亚和阿尔伯特博物馆（Victoria and Albert Museum）](../../../04-knowledge/units/institutions/victoria-and-albert-museum.md) · Victoria and Albert Museum — 马格林 · 1 关系
+- [维特伯斯克艺术学院（Vitebsk Art Institute）](../../../04-knowledge/units/institutions/vitebsk-art-institute.md) · Vitebsk Art Institute — 马格林 · 1 关系
+- [编辑文化出版社（Editorial Cultura）](../../../04-knowledge/units/institutions/editorial-cultura.md) · Editorial Cultura — 马格林 · 1 关系
+- [编辑精英出版社（Editorial Elite）](../../../04-knowledge/units/institutions/editorial-elite.md) · Editorial Elite — 马格林 · 2 关系
+- [缮写室（Scriptorium）](../../../04-knowledge/units/institutions/scriptorium.md) · Scriptorium — 马格林 · 1 关系
+- [罗克洛夫特公司（Roycrofters）](../../../04-knowledge/units/institutions/roycrofters.md) · Roycrofters — 王受之 · 2 关系
+- [罗尚公司（Rouchon）](../../../04-knowledge/units/institutions/rouchon-company.md) · Rouchon — 王受之 · 2 关系
+- [罗蒙诺索夫瓷器厂（Lomonosov Factory）](../../../04-knowledge/units/institutions/lomonosov-factory.md) · Lomonosov Factory — 马格林 · 1 关系
+- [罗马军队（Roman Army）](../../../04-knowledge/units/institutions/roman-army.md) · Roman Army — 马格林 · 1 关系
+- [罗马帝国（Roman Empire）](../../../04-knowledge/units/institutions/roman-empire.md) · Roman Empire — 马格林 · 2 关系
+- [美丽家装（Krásná jizba）](../../../04-knowledge/units/institutions/krasna-jizba.md) · Krásná jizba — 马格林 · 1 关系
+- [美国出版社（American Mission Press）](../../../04-knowledge/units/institutions/american-mission-press.md) · American Mission Press — 马格林 · 1 关系
+- [美国国家公园服务局（National Park Service）](../../../04-knowledge/units/institutions/national-park-service.md) · National Park Service — 王受之 · 1 关系
+- [美国字体铸造公司（American Type Founders, 1892）](../../../04-knowledge/units/institutions/american-type-founders-1892.md) · American Type Founders (ATF) — 马格林 · 1 关系
+- [美国平面设计协会（AIGA, 1914）](../../../04-knowledge/units/institutions/aiga-1914.md) · American Institute of Graphic Arts (AIGA) — 马格林 · 1 关系
+- [美国战争信息办公室（Office of War Information）](../../../04-knowledge/units/institutions/office-of-war-information.md) · Office of War Information — 王受之 · 2 关系
+- [美国电话电报公司（AT&T）](../../../04-knowledge/units/institutions/at-t.md) · AT&T — 王受之 · 0 关系
+- [美国联邦交通部（US Department of Transportation）](../../../04-knowledge/units/institutions/us-department-of-transportation.md) · US Department of Transportation — 王受之 · 0 关系
+- [美国联邦工程署（Federal Works Agency）](../../../04-knowledge/units/institutions/federal-works-agency.md) · Federal Works Agency — 王受之 · 2 关系
+- [美国航空航天管理局（NASA）](../../../04-knowledge/units/institutions/nasa.md) · NASA — 王受之 · 0 关系
+- [美国装饰艺术和手工艺联合会（AUDAC）](../../../04-knowledge/units/institutions/audac.md) · American Union of Decorative Artists and Craftsmen — 马格林 · 1 关系
+- [美国设计师画廊（American Designer's Gallery）](../../../04-knowledge/units/institutions/american-designers-gallery.md) · American Designer's Gallery — 马格林 · 1 关系
+- [美国设计索引（Index of American Design）](../../../04-knowledge/units/institutions/index-of-american-design.md) · Index of American Design — 王受之 · 1 关系
+- [美国铸字公司（American Type Founders, ATF）](../../../04-knowledge/units/institutions/american-type-founders.md) · American Type Founders — 马格林 · 2 关系
+- [美国集装箱公司（Container Corporation of America）](../../../04-knowledge/units/institutions/container-corporation-of-america.md) · Container Corporation of America — 王受之 · 1 关系
+- [美孚石油公司（Mobil）](../../../04-knowledge/units/institutions/mobil-oil.md) · Mobil Oil — 王受之 · 1 关系
+- [美术、雕塑与建筑的结合体（Zhivskul'ptarkh）](../../../04-knowledge/units/institutions/zhivskulptarkh.md) · Zhivskul'ptarkh — 马格林 · 0 关系
+- [考斯梅克有限公司（Kosmic Co.）](../../../04-knowledge/units/institutions/kosmic-co.md) · Kosmic Co. — 马格林 · 2 关系
+- [耶路撒冷支持社团（Pro-Jerusalem Society）](../../../04-knowledge/units/institutions/pro-jerusalem-society.md) · Pro-Jerusalem Society — 马格林 · 2 关系
+- [耶鲁大学艺术学院（Yale University School of Art）](../../../04-knowledge/units/institutions/yale-school-of-art.md) · Yale University School of Art — 王受之 · 1 关系
+- [耶鲁大学（Yale University）](../../../04-knowledge/units/institutions/yale-university.md) · Yale University — 王受之 · 1 关系
+- [联合艺术协会（Combined Arts Society）](../../../04-knowledge/units/institutions/combined-arts-society.md) · Combined Arts Society — 王受之 · 1 关系
+- [联合非洲公司（United Africa Company）](../../../04-knowledge/units/institutions/united-africa-company.md) · United Africa Company — 马格林 · 0 关系
+- [联邦艺术项目（Federal Art Project）](../../../04-knowledge/units/institutions/federal-art-project.md) · Federal Art Project — 王受之 · 1 关系
+- [联邦飞机公司（Commonwealth Aircraft Corporation）](../../../04-knowledge/units/institutions/commonwealth-aircraft-corporation.md) · Commonwealth Aircraft Corporation — 马格林 · 1 关系
+- [自由美学（La Libre Esthétique）](../../../04-knowledge/units/institutions/libre-esthetique.md) · La Libre Esthétique — 马格林 · 1 关系
+- [自由艺术工作室（SVOMAS）](../../../04-knowledge/units/institutions/svomas.md) · SVOMAS — 马格林 · 0 关系
+- [舒马赫与阿特林格公司（Schumacher & Ettlinger）](../../../04-knowledge/units/institutions/schumacher-and-ettlinger.md) · Schumacher & Ettlinger — 王受之 · 2 关系
+- [艺术与制造特选委员会（Select Committee on Arts and Manufactures）](../../../04-knowledge/units/institutions/select-committee-arts-manufactures.md) · Select Committee on Arts and Manufactures — 马格林 · 1 关系
+- [艺术与手工艺展览协会（Arts and Crafts Exhibition Society）](../../../04-knowledge/units/institutions/arts-and-crafts-exhibition-society.md) · Arts and Crafts Exhibition Society — 马格林 · 3 关系
+- [艺术世界（World of Art）](../../../04-knowledge/units/institutions/world-of-art.md) · World of Art — 马格林 · 0 关系
+- [艺术及贸易预科学校（Escuela Preparatoria de Artes y Oficios）](../../../04-knowledge/units/institutions/escuela-preparatoria-artes-y-oficios.md) · Escuela Preparatoria de Artes y Oficios — 马格林 · 1 关系
+- [艺术委员会（Arbeitsrat fur Kunst）](../../../04-knowledge/units/institutions/arbeitsrat-fur-kunst.md) · Arbeitsrat fur Kunst — 马格林 · 1 关系
+- [艺术家-装饰家协会（Société des Artistes Décorateurs）](../../../04-knowledge/units/institutions/societe-des-artistes-decorateurs.md) · Société des Artistes Décorateurs — 马格林 · 1 关系
+- [艺术家联盟（Associated Artists）](../../../04-knowledge/units/institutions/associated-artists.md) · Associated Artists — 马格林 · 2 关系
+- [艺术工作者协会（Art Workers' Guild）](../../../04-knowledge/units/institutions/art-workers-guild.md) · Art Workers' Guild — 马格林 · 1 关系
+- [艺术文化学院（INKhUK）](../../../04-knowledge/units/institutions/inkhuk.md) · INKhUK — 马格林 · 1 关系
+- [艾什德尼印刷厂（Ashendene Press）](../../../04-knowledge/units/institutions/ashendene-press.md) · Ashendene Press — 马格林 · 0 关系
+- [艾塞克斯府印刷厂（Essex House Press）](../../../04-knowledge/units/institutions/essex-house-press.md) · Essex House Press — 马格林 · 2 关系
+- [艾尔塞维尔出版社（Elzevir Press）](../../../04-knowledge/units/institutions/elzevir-press.md) · Elzevir Press — 马格林 · 1 关系
+- [艾泰尔（Artěl）](../../../04-knowledge/units/institutions/artel.md) · Artěl — 马格林 · 1 关系
+- [芝加哥小熊棒球队（Chicago Cubs）](../../../04-knowledge/units/institutions/chicago-cubs.md) · Chicago Cubs — 王受之 · 0 关系
+- [芝加哥建筑学派（Chicago School of Architecture）](../../../04-knowledge/units/institutions/chicago-school-of-architecture.md) · Chicago School of Architecture — 王受之 · 2 关系
+- [芝加哥新包豪斯（New Bauhaus, Chicago）](../../../04-knowledge/units/institutions/new-bauhaus-chicago.md) · New Bauhaus — 马格林 · 3 关系
+- [芬兰工艺品和设计协会（Konstflitföreningen i Finland）](../../../04-knowledge/units/institutions/konstflitforeningen.md) · Konstflitföreningen i Finland — 马格林 · 1 关系
+- [花王肥皂（Kao Soap）](../../../04-knowledge/units/institutions/kao-soap.md) · Kao Soap — 马格林 · 1 关系
+- [苏比亚克本尼迪克特修道院（Benedictine Monastery of Subiaco）](../../../04-knowledge/units/institutions/benedictine-monastery-subiaco.md) · Benedictine Monastery of Subiaco — 马格林 · 1 关系
+- [苏美尔银行（Sumerbank）](../../../04-knowledge/units/institutions/sumerbank.md) · Sumerbank — 马格林 · 1 关系
+- [苏联艺术家联盟（Union of Soviet Artists）](../../../04-knowledge/units/institutions/union-of-soviet-artists.md) · Union of Soviet Artists — 王受之 · 0 关系
+- [苏黎世应用艺术学院（Kunstgewerbeschule Zurich）](../../../04-knowledge/units/institutions/zurich-school-of-applied-arts.md) · Kunstgewerbeschule Zurich — 王受之 · 0 关系
+- [苏黎世联邦理工学院（Zurich Polytechnic）](../../../04-knowledge/units/institutions/zurich-polytechnic.md) · Zurich Polytechnic — 马格林 · 1 关系
+- [英国东印度公司（British East India Company）](../../../04-knowledge/units/institutions/british-east-india-company.md) · British East India Company — 马格林 · 0 关系
+- [英国供应部（Ministry of Supply, MOS）](../../../04-knowledge/units/institutions/ministry-of-supply.md) · Ministry of Supply — 马格林 · 2 关系
+- [英国军队（British Army）](../../../04-knowledge/units/institutions/british-army.md) · British Army — 马格林 · 3 关系
+- [英国广播公司（British Broadcasting Corporation）](../../../04-knowledge/units/institutions/bbc.md) · British Broadcasting Corporation — 马格林 · 1 关系
+- [英国战时宣传部（War Propaganda Bureau）](../../../04-knowledge/units/institutions/british-war-propaganda-bureau.md) · War Propaganda Bureau — 马格林 · 0 关系
+- [英国王室工坊（English Royal Workshops）](../../../04-knowledge/units/institutions/english-royal-workshops.md) · English Royal Workshops — 马格林 · 1 关系
+- [英国皇家学会（Royal Academy）](../../../04-knowledge/units/institutions/royal-academy.md) · Royal Academy — 王受之 · 2 关系
+- [英国皇家空军（Royal Air Force, RAF）](../../../04-knowledge/units/institutions/royal-air-force.md) · Royal Air Force — 马格林 · 0 关系
+- [英国艺术协会（Society of Arts）](../../../04-knowledge/units/institutions/society-of-arts.md) · Society of Arts — 马格林 · 1 关系
+- [英美烟草公司（British American Tobacco）](../../../04-knowledge/units/institutions/british-american-tobacco.md) · British American Tobacco — 马格林 · 2 关系
+- [荷兰东印度公司（Dutch East India Company）](../../../04-knowledge/units/institutions/dutch-east-india-company.md) · Dutch East India Company — 马格林 · 1 关系
+- [荷兰邮政电话电报公司（Dutch PTT）](../../../04-knowledge/units/institutions/dutch-ptt.md) · Dutch PTT — 王受之 · 1 关系
+- [莫卧儿宫廷工坊（Mughal Court Workshops）](../../../04-knowledge/units/institutions/mughal-court-workshops.md) · Mughal Court Workshops — 马格林 · 1 关系
+- [莫吉亚铁路公司（Companhia Mogiana de Estradas de Ferro）](../../../04-knowledge/units/institutions/companhia-mogiana-de-estradas-de-ferro.md) · Companhia Mogiana de Estradas de Ferro — 马格林 · 1 关系
+- [莫塞普罗姆（Mosselprom）](../../../04-knowledge/units/institutions/mosselprom.md) · Mosselprom — 马格林 · 1 关系
+- [莫斯科木材国营机构（Mosdrev）](../../../04-knowledge/units/institutions/mosdrev.md) · Mosdrev — 马格林 · 0 关系
+- [莫斯科高等艺术暨技术学院（Vkhutemas）](../../../04-knowledge/units/institutions/vkhutemas.md) · Vkhutemas — 马格林 · 1 关系
+- [莫里斯·皮埃尔公司（Morris Pereet Fils）](../../../04-knowledge/units/institutions/morris-pereet-fils.md) · Morris Pereet Fils — 王受之 · 1 关系
+- [莫里斯公司（Morris & Co.）](../../../04-knowledge/units/institutions/morris-and-co.md) · Morris & Co. — 马格林 · 1 关系
+- [莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）](../../../04-knowledge/units/institutions/morris-marshall-faulkner.md) · Morris, Marshall, Faulkner & Co. — 马格林 · 2 关系
+- [莱尔丹玻璃公司（Leerdam）](../../../04-knowledge/units/institutions/leerdam.md) · Leerdam — 马格林 · 1 关系
+- [莱比锡学院（Leipzig Academy）](../../../04-knowledge/units/institutions/leipzig-academy.md) · Leipzig Academy — 王受之 · 1 关系
+- [莱诺铸排机公司（Linotype Company）](../../../04-knowledge/units/institutions/linotype-company.md) · Linotype Company — 马格林 · 1 关系
+- [菲亚特公司（Fabbrica Italiana Automobili Torino）](../../../04-knowledge/units/institutions/fiat.md) · Fabbrica Italiana Automobili Torino (Fiat) — 马格林 · 1 关系
+- [菲斯卡厂（Fiskars）](../../../04-knowledge/units/institutions/fiskars.md) · Fiskars — 马格林 · 0 关系
+- [萨默利艺术产品公司（Summerly's Art Manufactures）](../../../04-knowledge/units/institutions/summerly-art-manufactures.md) · Summerly's Art Manufactures — 马格林 · 1 关系
+- [葛德乐艺术家聚居地（Gödöllő Colony）](../../../04-knowledge/units/institutions/godollo-colony.md) · Gödöllő Artists' Colony — 马格林 · 0 关系
+- [蒙哥马利·沃德百货公司（Montgomery Ward）](../../../04-knowledge/units/institutions/montgomery-ward.md) · Montgomery Ward — 马格林 · 2 关系
+- [蒙纳公司（Monotype Corporation）](../../../04-knowledge/units/institutions/monotype-corporation.md) · Monotype Corporation — 马格林 · 1 关系
+- [蓬马歇百货（Le Bon Marché）](../../../04-knowledge/units/institutions/bon-marche.md) · Le Bon Marché — 马格林 · 3 关系
+- [蜿蜒出版社（Editorial Zig-Zag）](../../../04-knowledge/units/institutions/editorial-zig-zag.md) · Editorial Zig-Zag — 马格林 · 2 关系
+- [西多会（Cistercian Order）](../../../04-knowledge/units/institutions/cistercian-order.md) · Cistercian Order — 马格林 · 2 关系
+- [西沃工作室（Silver Studio）](../../../04-knowledge/units/institutions/silver-studio.md) · Silver Studio — 马格林 · 2 关系
+- [西门子-哈尔斯克公司（Siemens & Halske）](../../../04-knowledge/units/institutions/siemens-halske.md) · Siemens & Halske — 马格林 · 2 关系
+- [詹姆斯·迪克森公司（James Dixon & Sons）](../../../04-knowledge/units/institutions/james-dixon-sons.md) · James Dixon & Sons — 马格林 · 0 关系
+- [詹谢普尔技术学院（Jamshedpur Technical Institute, 1921）](../../../04-knowledge/units/institutions/jamshedpur-technical-institute.md) · Jamshedpur Technical Institute — 马格林 · 2 关系
+- [设计与产业协会（Design and Industries Association, 1915）](../../../04-knowledge/units/institutions/design-and-industries-association-1915.md) · Design and Industries Association (DIA) — 马格林 · 1 关系
+- [设计学校（Schools of Design）](../../../04-knowledge/units/institutions/schools-of-design.md) · Schools of Design — 马格林 · 1 关系
+- [设计研究院（Design Research Unit, DRU）](../../../04-knowledge/units/institutions/design-research-unit.md) · Design Research Unit — 马格林 · 2 关系
+- [诺尔公司（Knoll）](../../../04-knowledge/units/institutions/knoll.md) · Knoll — 王受之 · 1 关系
+- [贝扎雷艺术与手工艺学校（Bezalel School of Arts and Crafts）](../../../04-knowledge/units/institutions/bezalel-school-of-arts-and-crafts.md) · Bezalel School of Arts and Crafts — 马格林 · 3 关系
+- [贝托尔字体铸造厂（Berthold Foundry）](../../../04-knowledge/units/institutions/berthold-foundry.md) · Berthold Foundry — 王受之 · 0 关系
+- [贝格斯塔夫兄弟（Beggarstaff Brothers）](../../../04-knowledge/units/institutions/beggarstaff-brothers.md) · Beggarstaff Brothers — 马格林 · 0 关系
+- [费城女性艺术与设计学院（Philadelphia School of Design for Women）](../../../04-knowledge/units/institutions/philadelphia-school-of-design-for-women.md) · Philadelphia School of Design for Women — 马格林 · 1 关系
+- [资生堂（Shiseido）](../../../04-knowledge/units/institutions/shiseido.md) · Shiseido — 马格林 · 1 关系
+- [赛兰普传教出版社（Serampore Mission Press）](../../../04-knowledge/units/institutions/serampore-mission-press.md) · Serampore Mission Press — 马格林 · 2 关系
+- [赫克拉电气有限公司（Hecla Electric Pty Ltd）](../../../04-knowledge/units/institutions/hecla-electric.md) · Hecla Electric Pty Ltd — 马格林 · 1 关系
+- [赫尔曼·米勒家具公司（Herman Miller）](../../../04-knowledge/units/institutions/herman-miller.md) · Herman Miller — 马格林 · 1 关系
+- [赫拉特书法与细密画学院（Herat School）](../../../04-knowledge/units/institutions/herakh-school.md) · Herat School — 马格林 · 2 关系
+- [赫斯特报业（Hearst Corporation）](../../../04-knowledge/units/institutions/hearst-corporation.md) · Hearst Corporation — 王受之 · 0 关系
+- [赫梯银行（Etibank）](../../../04-knowledge/units/institutions/etibank.md) · Etibank — 马格林 · 1 关系
+- [赫特兄弟装饰公司（Herter Brothers）](../../../04-knowledge/units/institutions/herter-brothers.md) · Herter Brothers — 马格林 · 2 关系
+- [跨大西洋总公司（Compagnie Générale Transatlantique）](../../../04-knowledge/units/institutions/compagnie-generale-transatlantique.md) · Compagnie Générale Transatlantique — 马格林 · 1 关系
+- [辛格公司（Singer Manufacturing Company）](../../../04-knowledge/units/institutions/singer-manufacturing-company.md) · Singer Manufacturing Company — 马格林 · 0 关系
+- [达姆施塔特艺术家领地（Künstler-Kolonie）](../../../04-knowledge/units/institutions/kunstler-kolonie-darmstadt.md) · Künstler-Kolonie Darmstadt — 马格林 · 0 关系
+- [迪金森铸字公司（Dickinson Type Foundry）](../../../04-knowledge/units/institutions/dickinson-type-foundry.md) · Dickinson Type Foundry — 王受之 · 1 关系
+- [通用汽车公司（General Motors）](../../../04-knowledge/units/institutions/general-motors.md) · General Motors — 马格林 · 1 关系
+- [邓肯和弗雷泽公司（Duncan & Fraser）](../../../04-knowledge/units/institutions/duncan-and-fraser.md) · Duncan & Fraser — 马格林 · 1 关系
+- [金工系（Metfak）](../../../04-knowledge/units/institutions/metfak.md) · Metfak — 马格林 · 0 关系
+- [金木系（Dermetfak）](../../../04-knowledge/units/institutions/dermetfak.md) · Dermetfak — 马格林 · 0 关系
+- [金泽工业学校（Kanazawa Industrial School）](../../../04-knowledge/units/institutions/kanazawa-industrial-school.md) · Kanazawa Industrial School — 马格林 · 1 关系
+- [金鹰出版社（Golden Eagle Press）](../../../04-knowledge/units/institutions/golden-eagle-press.md) · Golden Eagle Press — 王受之 · 0 关系
+- [钧窑（Jun Kiln）](../../../04-knowledge/units/institutions/jun-kiln.md) · Jun Kiln — 马格林 · 2 关系
+- [铁路工作室（Railways Studios）](../../../04-knowledge/units/institutions/railways-studios.md) · Railways Studios — 马格林 · 2 关系
+- [镰仓幕府（Kamakura Shogunate）](../../../04-knowledge/units/institutions/kamakura-shogunate.md) · Kamakura Shogunate — 马格林 · 2 关系
+- [阿勒玛那文化组织（Liga Pro-Cultura Alemana）](../../../04-knowledge/units/institutions/liga-pro-cultura-alemana.md) · Liga Pro-Cultura Alemana — 马格林 · 1 关系
+- [阿多诺（Ornamo）](../../../04-knowledge/units/institutions/ornamo.md) · Ornamo — 马格林 · 1 关系
+- [阿奇莫塔学院（Achimota College）](../../../04-knowledge/units/institutions/achimota-college.md) · Achimota College — 马格林 · 0 关系
+- [阿姆斯特丹学派（Amsterdam School）](../../../04-knowledge/units/institutions/amsterdam-school.md) · Amsterdam School — 马格林 · 1 关系
+- [阿姆斯特丹市立博物馆（Stedelijk Museum Amsterdam）](../../../04-knowledge/units/institutions/stedelijk-museum-amsterdam.md) · Stedelijk Museum Amsterdam — 王受之 · 1 关系
+- [阿尔丁出版社（Aldine Press）](../../../04-knowledge/units/institutions/aldine-press.md) · Aldine Press — 马格林 · 1 关系
+- [阿尔帕戈塔斯股份公司（Alpargatas S.A.）](../../../04-knowledge/units/institutions/alpargatas.md) · Alpargatas S.A. — 马格林 · 2 关系
+- [阿尔法·罗密欧（Alfa Romeo）](../../../04-knowledge/units/institutions/alfa-romeo.md) · Alfa Romeo — 马格林 · 1 关系
+- [阿尔泰克（Artek）](../../../04-knowledge/units/institutions/artek.md) · Artek — 马格林 · 3 关系
+- [阿德勒与苏利文建筑设计事务所（Adler & Sullivan）](../../../04-knowledge/units/institutions/adler-sullivan-firm.md) · Adler & Sullivan — 王受之 · 2 关系
+- [阿拉伯公司（Arabia）](../../../04-knowledge/units/institutions/arabia-porcelain.md) · Arabia — 马格林 · 0 关系
+- [阿拉伯语言研究院（Arabic Language Academy）](../../../04-knowledge/units/institutions/arabic-language-academy.md) · Arabic Language Academy — 马格林 · 1 关系
+- [阿拔斯王朝（Abbasid Dynasty）](../../../04-knowledge/units/institutions/abbasid-dynasty.md) · Abbasid Dynasty — 马格林 · 1 关系
+- [阿斯彭研究所（The Aspen Institute）](../../../04-knowledge/units/institutions/aspen-institute.md) · The Aspen Institute — 王受之 · 2 关系
+- [阿普约翰药品公司（The Upjohn Pharmaceutical Company）](../../../04-knowledge/units/institutions/upjohn-company.md) · The Upjohn Pharmaceutical Company — 王受之 · 1 关系
+- [阿桑特王国（Asante Kingdom）](../../../04-knowledge/units/institutions/asante-kingdom.md) · Asante Kingdom — 马格林 · 1 关系
+- [阿波利克公司（Ambrico）](../../../04-knowledge/units/institutions/ambrico.md) · Ambrico — 马格林 · 1 关系
+- [阿莫工厂（AMO Factory）](../../../04-knowledge/units/institutions/amo-factory.md) · AMO Factory — 马格林 · 0 关系
+- [雅克玛公司（Jacqmar）](../../../04-knowledge/units/institutions/jacqmar.md) · Jacqmar — 马格林 · 1 关系
+- [雅典艺术学院（Athens School of Arts）](../../../04-knowledge/units/institutions/athens-school-of-arts.md) · Athens School of Arts — 马格林 · 2 关系
+- [雕塑与建筑的结合体（Sinskul'ptarkh）](../../../04-knowledge/units/institutions/sintskulptarkh.md) · Sinskul'ptarkh — 马格林 · 0 关系
+- [雪铁龙公司（Citroën）](../../../04-knowledge/units/institutions/citroen.md) · Citroën — 马格林 · 1 关系
+- [雷克拉姆电影（Reklam）](../../../04-knowledge/units/institutions/reklam.md) · Reklam — 马格林 · 1 关系
+- [雷兹诺切斯特（Rezinotrest）](../../../04-knowledge/units/institutions/rezinotrest.md) · Rezinotrest — 马格林 · 0 关系
+- [雷诺公司（Renault）](../../../04-knowledge/units/institutions/renault.md) · Renault — 马格林 · 0 关系
+- [震颤派（Shakers）](../../../04-knowledge/units/institutions/shakers.md) · Shakers — 马格林 · 1 关系
+- [霍尔顿车身制造公司（Holden's Motor Body Builders）](../../../04-knowledge/units/institutions/holden-motor-body-builders.md) · Holden's Motor Body Builders — 马格林 · 1 关系
+- [霍尔馆（Hull-House）](../../../04-knowledge/units/institutions/hull-house.md) · Hull-House — 马格林 · 2 关系
+- [霍尼曼与凯柏事务所（Honeyman & Keppie）](../../../04-knowledge/units/institutions/honeyman-keppie.md) · Honeyman & Keppie — 王受之 · 1 关系
+- [霍恩印刷公司（A. Hoen and Company）](../../../04-knowledge/units/institutions/a-hoen-and-company.md) · A. Hoen and Company — 王受之 · 1 关系
+- [霍顿·米夫林公司（Houghton Mifflin Company）](../../../04-knowledge/units/institutions/houghton-mifflin-company.md) · Houghton Mifflin Company — 王受之 · 1 关系
+- [青骑士社（The Blue Rider）](../../../04-knowledge/units/institutions/blaue-reiter.md) · The Blue Rider — 马格林 · 2 关系
+- [非洲国民大会（African National Congress）](../../../04-knowledge/units/institutions/african-national-congress.md) · African National Congress — 马格林 · 1 关系
+- [革命艺术家和作家联盟（LEAR）](../../../04-knowledge/units/institutions/liga-de-escritores-y-artistas-revolucionarios.md) · Liga de Escritores y Artistas Revolucionarios — 马格林 · 2 关系
+- [韦罗基奥工坊（Verrocchio Workshop）](../../../04-knowledge/units/institutions/verrocchio-workshop.md) · Verrocchio Workshop — 马格林 · 1 关系
+- [飞利浦公司（Philips）](../../../04-knowledge/units/institutions/philips.md) · Philips — 马格林 · 1 关系
+- [马丁工作室（Atelier Martine）](../../../04-knowledge/units/institutions/atelier-martine.md) · Atelier Martine — 马格林 · 1 关系
+- [马什曼兄弟公司（Marshman Brothers）](../../../04-knowledge/units/institutions/marshman-brothers.md) · Marshman Brothers — 马格林 · 1 关系
+- [马克凯拉-史密斯-约旦铸字公司（MacKellar, Smiths & Jordan）](../../../04-knowledge/units/institutions/mackellar-smiths-jordan-foundry.md) · MacKellar, Smiths & Jordan — 王受之 · 2 关系
+- [马克西姆斯广告公司（Maxim's）](../../../04-knowledge/units/institutions/maxims-advertising.md) · Maxim's — 马格林 · 1 关系
+- [马凯雷雷学院（Makerere College）](../../../04-knowledge/units/institutions/makerere-college.md) · Makerere College — 马格林 · 1 关系
+- [马利克出版社（Malik-Verlag）](../../../04-knowledge/units/institutions/malik-verlag.md) · Malik-Verlag — 马格林 · 1 关系
+- [马德拉斯工业部（Madras Department of Industries）](../../../04-knowledge/units/institutions/madras-industry-department.md) · Madras Department of Industries — 马格林 · 2 关系
+- [马德拉斯艺术学校（Madras School of Art）](../../../04-knowledge/units/institutions/madras-school-of-art.md) · Madras School of Art — 马格林 · 1 关系
+- [马戈工作室（Studio Maga）](../../../04-knowledge/units/institutions/maga-studio.md) · Studio Maga — 马格林 · 1 关系
+- [马沃（Mavo）](../../../04-knowledge/units/institutions/mavo-group.md) · Mavo — 马格林 · 1 关系
+- [马里帝国（Mali Empire）](../../../04-knowledge/units/institutions/mali-empire.md) · Mali Empire — 马格林 · 1 关系
+- [高岛屋百货（Takashimaya）](../../../04-knowledge/units/institutions/takashimaya.md) · Takashimaya — 马格林 · 2 关系
+- [高等艺术工艺学院（Vkhutein）](../../../04-knowledge/units/institutions/vkhutein.md) · Vkhutein — 马格林 · 0 关系
+- [魁北克省家居艺术学院（École Provinciale des Arts Domestiques）](../../../04-knowledge/units/institutions/ecole-provinciale-des-arts-domestiques.md) · École Provinciale des Arts Domestiques — 马格林 · 1 关系
+- [魏玛工艺与实用美术学校（Weimar School of Arts and Crafts）](../../../04-knowledge/units/institutions/weimar-school-of-arts-and-crafts.md) · Weimar School of Arts and Crafts — 王受之 · 3 关系
+- [魏玛美术学院（Weimar Academy of Fine Art）](../../../04-knowledge/units/institutions/weimar-academy-of-fine-art.md) · Weimar Academy of Fine Art — 王受之 · 1 关系
+- [鲁克伍德陶瓷厂（Rookwood Pottery）](../../../04-knowledge/units/institutions/rookswood-pottery.md) · Rookwood Pottery — 马格林 · 2 关系
+- [鲁特马（Luterma）](../../../04-knowledge/units/institutions/luterma.md) · Luterma — 马格林 · 0 关系
+- [鲁登道夫残疾人基金（Luddendorf Fund）](../../../04-knowledge/units/institutions/luddendorf-fund.md) · Luddendorf Fund — 马格林 · 1 关系
+- [鲁迅艺术文学院（Lu Xun Art Academy）](../../../04-knowledge/units/institutions/lu-xun-art-academy.md) · Lu Xun Art Academy — 马格林 · 0 关系
+- [麻省理工学院设计服务办公室（MIT Design Services Office）](../../../04-knowledge/units/institutions/mit-design-services-office.md) · MIT Design Services Office — 王受之 · 0 关系
+- [麻省理工学院辐射实验室（MIT Radiation Laboratory）](../../../04-knowledge/units/institutions/mit-radiation-laboratory.md) · MIT Radiation Laboratory — 马格林 · 1 关系
+- [黎巴嫩艺术贸易学校（École Libanaise des Arts et Métiers）](../../../04-knowledge/units/institutions/ecole-libanaise-des-arts-et-metiers.md) · École Libanaise des Arts et Métiers — 马格林 · 1 关系
+- [黎曼学校（Riemann School）](../../../04-knowledge/units/institutions/riemann-schule.md) · Riemann School — 马格林 · 1 关系
+- [黑山大学（Black Mountain College）](../../../04-knowledge/units/institutions/black-mountain-college.md) · Black Mountain College — 王受之 · 1 关系
+- [黑猫夜总会（Le Chat Noir）](../../../04-knowledge/units/institutions/le-chat-noir.md) · Le Chat Noir — 王受之 · 6 关系
+- [默根特勒整行铸排机公司（Mergenthaler Linotype Company）](../../../04-knowledge/units/institutions/mergenthaler-linotype.md) · Mergenthaler Linotype Company — 马格林 · 2 关系
+- [龙泉窑（Longquan Kiln）](../../../04-knowledge/units/institutions/longquan-kiln.md) · Longquan Kiln — 马格林 · 2 关系
+- [龙虎公司（Dragon and Tiger Company）](../../../04-knowledge/units/institutions/dragon-tiger-company.md) · Dragon and Tiger Company — 马格林 · 1 关系

@@ -1,0 +1,338 @@
+[
+ {
+  "slug": "british-crown-rule-india-1858",
+  "type": "event",
+  "title": "英国王室对印度的统治（British Crown Rule in India, 1858）",
+  "name_en": "British Crown Rule in India",
+  "lines": "L25–L31",
+  "desc": "1857 年兵变后英国于 1858–1859 年建立对印度次大陆的完全统治，兼有直接干政与通过公国统治者治理。"
+ },
+ {
+  "slug": "bombay-baroda-central-india-railway",
+  "type": "institution",
+  "title": "孟买、巴罗达与印度中央铁路公司（Bombay, Baroda and Central India Railway）",
+  "name_en": "Bombay, Baroda and Central India Railway",
+  "lines": "L37–L37",
+  "desc": "孟买、巴罗达与印度中央铁路公司，1860 年在阿姆罗利旧工场制造双层三等车厢。"
+ },
+ {
+  "slug": "calcutta-mechanics-institution",
+  "type": "institution",
+  "title": "加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）",
+  "name_en": "Calcutta Mechanics' Institution and School of Arts",
+  "lines": "L61–L61",
+  "desc": "1839 年由弗雷德里克·柯本创立的加尔各答力学研究所和艺术学校。"
+ },
+ {
+  "slug": "de-beers",
+  "type": "institution",
+  "title": "戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）",
+  "name_en": "De Beers Consolidated Mines Ltd.",
+  "lines": "L183–L183",
+  "desc": "戴比尔斯联合矿业有限公司，1891 年钻石产量占世界总产量 90%。"
+ },
+ {
+  "slug": "indian-industrial-association",
+  "type": "institution",
+  "title": "印度工业协会（Indian Industrial Association）",
+  "name_en": "Indian Industrial Association",
+  "lines": "L103–L103",
+  "desc": "1891 年工业会议后成立的印度工业协会，举办公益讲座、试验新工艺并通过会展促进工业化。"
+ },
+ {
+  "slug": "jaipur-museum",
+  "type": "institution",
+  "title": "斋浦尔博物馆（Jaipur Museum）",
+  "name_en": "Jaipur Museum",
+  "lines": "L84–L84",
+  "desc": "1887 年亨得利与斋浦尔王公合办的公共博物馆，延续展览藏品陈列。"
+ },
+ {
+  "slug": "jaipur-school-of-art",
+  "type": "institution",
+  "title": "斋浦尔艺术学校（Jaipur School of Art）",
+  "name_en": "Jaipur School of Art",
+  "lines": "L80–L80",
+  "desc": "1866 年创办的斋浦尔艺术学校，教授木工、金工、柯夫塔加莉镶嵌、蓝陶、刺绣与钟表制造。"
+ },
+ {
+  "slug": "madras-school-of-art",
+  "type": "institution",
+  "title": "马德拉斯艺术学校（Madras School of Art）",
+  "name_en": "Madras School of Art",
+  "lines": "L61–L61",
+  "desc": "1850 年亨特创办的艺术学校，次年增设工业学校，为本地工业供应瓦片、砖块与赤陶装饰。"
+ },
+ {
+  "slug": "albert-pieter-hahn",
+  "type": "person",
+  "title": "艾伯特·彼特·哈恩（Albert Pieter Hahn）",
+  "name_en": "Albert Pieter Hahn",
+  "lines": "L219–L219",
+  "desc": "荷兰海报艺术家，为 1914 年三宝垄殖民地博览会设计海报，描绘蜡染拱门下的当地女性。"
+ },
+ {
+  "slug": "alexander-hunter",
+  "type": "person",
+  "title": "亚历山大·亨特（Alexander Hunter）",
+  "name_en": "Alexander Hunter",
+  "lines": "L61–L61",
+  "desc": "马德拉斯艺术学校与工业学校创办者，自费经营并以手工艺教学为核心。"
+ },
+ {
+  "slug": "bhai-ram-singh",
+  "type": "person",
+  "title": "拜·朗姆·孙（Bhai Ram Singh）",
+  "name_en": "Bhai Ram Singh",
+  "lines": "L67–L67",
+  "desc": "吉卜林的杰出学生，木雕师与建筑师，1903–1913 年任梅奥艺术学院校长。"
+ },
+ {
+  "slug": "cecil-rhodes",
+  "type": "person",
+  "title": "塞西尔·罗兹（Cecil Rhodes）",
+  "name_en": "Cecil Rhodes",
+  "lines": "L183–L183",
+  "desc": "英国企业家，戴比尔斯联合矿业公司联合创始人，1891 年该公司钻石产量占世界 90%。"
+ },
+ {
+  "slug": "chulalongkorn",
+  "type": "person",
+  "title": "朱拉隆功国王（Chulalongkorn）",
+  "name_en": "Chulalongkorn",
+  "lines": "L232–L234",
+  "desc": "暹罗国王，统治期间教材大量印刷，封面朴实、插图多为木版黑白，1907 年出现早期漫画。"
+ },
+ {
+  "slug": "dalhousie",
+  "type": "person",
+  "title": "达尔豪西勋爵（Lord Dalhousie）",
+  "name_en": "Lord Dalhousie",
+  "lines": "L33–L33",
+  "desc": "印度总督（任期 1848–1856），推动印度次大陆铁路建设。"
+ },
+ {
+  "slug": "g-v-joshi",
+  "type": "person",
+  "title": "G. V. 乔什（G. V. Joshi）",
+  "name_en": "G. V. Joshi",
+  "lines": "L101–L101",
+  "desc": "英国经济剥削的主要批评家，响应拉内德并为本土服饰纺纱织线。"
+ },
+ {
+  "slug": "jamsetji-jijibhai",
+  "type": "person",
+  "title": "贾舍吉·吉吉拜（Jamsetji Jijibhai）",
+  "name_en": "Jamsetji Jijibhai",
+  "lines": "L63–L63",
+  "desc": "印度实业家，资助创办吉吉艺术与工业学校，曾任 1851 年博览会印度会场筛选组成员。"
+ },
+ {
+  "slug": "john-forbes-royle",
+  "type": "person",
+  "title": "约翰·福布斯·罗耶尔（John Forbes Royle）",
+  "name_en": "John Forbes Royle",
+  "lines": "L23–L23",
+  "desc": "东印度公司植物学家，负责协调国际展览中的印度展区并组织 1851 年博览会印度会场。"
+ },
+ {
+  "slug": "kashinath-mistry",
+  "type": "person",
+  "title": "克斯纳什·米斯特里（Kashinath Mistry）",
+  "name_en": "Kashinath Mistry",
+  "lines": "L119–L121",
+  "desc": "孟加拉雕刻师，1817 年为加尔各答学校图书协会科学课本制作铜版画，并雇用其他雕刻师。"
+ },
+ {
+  "slug": "paul-doumer",
+  "type": "person",
+  "title": "保罗·杜梅（Paul Doumer）",
+  "name_en": "Paul Doumer",
+  "lines": "L207–L207",
+  "desc": "法国印度支那总督（1897–1902），征收重税、引入法国工程师修建铁路公路运河桥梁。"
+ },
+ {
+  "slug": "pramathanath-bose",
+  "type": "person",
+  "title": "帕拉马森纳·博斯（Pramathanath Bose）",
+  "name_en": "Pramathanath Bose",
+  "lines": "L103–L103",
+  "desc": "孟加拉地质学家，1886 年小册子呼吁技术教育、独立科研机构与工业社会，提出“科学工业”术语。"
+ },
+ {
+  "slug": "richard-jordan-gatling",
+  "type": "person",
+  "title": "理查德·乔丹·加特林（Richard Jordan Gatling）",
+  "name_en": "Richard Jordan Gatling",
+  "lines": "L160–L160",
+  "desc": "美国发明家，1862 年获加特林机枪专利。"
+ },
+ {
+  "slug": "sawai-madho-singh-ii",
+  "type": "person",
+  "title": "沙哇依·玛德侯·辛格二世（Sawai Madho Singh II）",
+  "name_en": "Sawai Madho Singh II",
+  "lines": "L80–L80",
+  "desc": "斋浦尔王公，创办公共事业部与艺术学校，并资助 1883 年斋浦尔展览。"
+ },
+ {
+  "slug": "thomas-holbein-hendley",
+  "type": "person",
+  "title": "托马斯·霍尔本·亨得利（Thomas Holbein Hendley）",
+  "name_en": "Thomas Holbein Hendley",
+  "lines": "L84–L84",
+  "desc": "英国医生与行政官员，1883 年斋浦尔展览负责人，并与王公合办斋浦尔博物馆。"
+ },
+ {
+  "slug": "william-carey",
+  "type": "person",
+  "title": "威廉·克里（William Carey）",
+  "name_en": "William Carey",
+  "lines": "L115–L117",
+  "desc": "英国浸礼会传教士，创办赛兰普传教出版社，翻译并出版孟加拉文《马太福音》与语法书。"
+ },
+ {
+  "slug": "bangkok",
+  "type": "place",
+  "title": "曼谷（Bangkok）",
+  "name_en": "Bangkok",
+  "lines": "L228–L228",
+  "desc": "暹罗首都，19 世纪中叶由小村庄发展为 40 多万人口的商业贸易中心。"
+ },
+ {
+  "slug": "bombay",
+  "type": "place",
+  "title": "孟买（Bombay）",
+  "name_en": "Bombay",
+  "lines": "L63–L63",
+  "desc": "印度西部港口城市，吉吉艺术与工业学校及拉维·瓦尔玛出版社所在地。"
+ },
+ {
+  "slug": "calcutta",
+  "type": "place",
+  "title": "加尔各答（Calcutta）",
+  "name_en": "Calcutta",
+  "lines": "L61–L61",
+  "desc": "孟加拉首府与 19 世纪印度出版、艺术教育和印刷业中心。"
+ },
+ {
+  "slug": "dutch-east-indies",
+  "type": "place",
+  "title": "荷属东印度群岛（Dutch East Indies）",
+  "name_en": "Dutch East Indies",
+  "lines": "L213–L219",
+  "desc": "荷兰在东南亚的殖民地，包括爪哇、苏门答腊等群岛，19 世纪以耕作制度与种植园经济被纳入殖民体系。"
+ },
+ {
+  "slug": "french-indochina",
+  "type": "place",
+  "title": "法属印度支那（French Indochina）",
+  "name_en": "French Indochina",
+  "lines": "L205–L207",
+  "desc": "法国 1887 年将越南、柬埔寨与老挝并入的印度支那联邦。"
+ },
+ {
+  "slug": "jaipur",
+  "type": "place",
+  "title": "斋浦尔（Jaipur）",
+  "name_en": "Jaipur",
+  "lines": "L80–L80",
+  "desc": "拉贾斯坦邦半独立公国都城，设有斋浦尔艺术学校与 1883 年斋浦尔展览。"
+ },
+ {
+  "slug": "lahore",
+  "type": "place",
+  "title": "拉合尔（Lahore）",
+  "name_en": "Lahore",
+  "lines": "L65–L65",
+  "desc": "旁遮普城市，梅奥艺术学院所在地，吉卜林在此推行本土工艺教学。"
+ },
+ {
+  "slug": "madras",
+  "type": "place",
+  "title": "马德拉斯（Madras）",
+  "name_en": "Madras",
+  "lines": "L61–L61",
+  "desc": "印度东南部港口城市，亨特在此创办艺术学校与工业学校。"
+ },
+ {
+  "slug": "thai-chromolithograph",
+  "type": "procedure",
+  "title": "暹罗彩色平版印刷（Siamese Chromolithography）",
+  "name_en": "Siamese Chromolithography",
+  "lines": "L234–L234",
+  "desc": "19 世纪 90 年代在暹罗广泛流通的彩色平版印刷佛像画工艺。"
+ },
+ {
+  "slug": "delhi-sketchbook",
+  "type": "publication",
+  "title": "《德里速写集》（Delhi Sketchbook）",
+  "name_en": "Delhi Sketchbook",
+  "lines": "L125–L125",
+  "desc": "1850–1854 年的《德里速写集》，模仿英国木偶戏的幽默杂志，封面与插图参照伦敦模式。"
+ },
+ {
+  "slug": "journal-of-indian-art-and-industry",
+  "type": "publication",
+  "title": "《印度艺术与工业周刊》（Journal of Indian Art and Industry）",
+  "name_en": "Journal of Indian Art and Industry",
+  "lines": "L69–L69",
+  "desc": "1886 年伦敦出版的印度手工艺学术期刊，吉卜林创刊并主编。"
+ },
+ {
+  "slug": "science-industries",
+  "type": "term",
+  "title": "科学工业（Science-industries）",
+  "name_en": "Science-industries",
+  "lines": "L103–L103",
+  "desc": "博斯提出的“科学工业”术语，涵盖纺织、制革、玻璃制造与冶金。"
+ },
+ {
+  "slug": "wayang-kulit",
+  "type": "term",
+  "title": "哇扬皮影（Wayang Kulit）",
+  "name_en": "Wayang Kulit",
+  "lines": "L217–L217",
+  "desc": "爪哇哇扬戏的皮革皮影，代表当地手工艺的最高水平。"
+ },
+ {
+  "slug": "chocolat-poulain-siam-card",
+  "type": "work",
+  "title": "普兰巧克力暹罗交易卡（Chocolat Poulain Siam Trade Card）",
+  "name_en": "Chocolat Poulain Siam trade card",
+  "lines": "L234–L243",
+  "desc": "法国普兰巧克力公司以朱拉隆功国王及家人为主题的彩色平版印刷交易卡，约 1868 年。"
+ },
+ {
+  "slug": "folies-bergere-zulu-troupe-poster-1878",
+  "type": "work",
+  "title": "女神游乐厅祖鲁剧团海报（Folies-Bergère Zulu Troupe Poster, 1878）",
+  "name_en": "Folies-Bergère Zulu troupe poster",
+  "lines": "L199–L199",
+  "desc": "谢雷特 1878 年为女神游乐厅设计的海报，描绘祖鲁战士剧团身着缠腰布与羽毛头巾挥舞长矛盾牌。"
+ },
+ {
+  "slug": "gatling-gun",
+  "type": "work",
+  "title": "加特林机枪（Gatling Gun）",
+  "name_en": "Gatling Gun",
+  "lines": "L160–L160",
+  "desc": "加特林 1862 年获专利的多管机枪，早期 6 管、后期 10 管，每分钟可发射 320 发。"
+ },
+ {
+  "slug": "gwalior-gate",
+  "type": "work",
+  "title": "瓜廖尔大门（Gwalior Gateway, 1886）",
+  "name_en": "Gwalior Gateway",
+  "lines": "L86–L91",
+  "desc": "从印度运至 1886 年伦敦展会的瓜廖尔大门石刻，用作宫殿分会场入口，混合印度教与穆斯林纹样。"
+ },
+ {
+  "slug": "indian-double-decker-carriage-1860",
+  "type": "work",
+  "title": "双层三等车厢（Double-decker Third-class Carriage, 1860）",
+  "name_en": "Double-decker Third-class Carriage",
+  "lines": "L37–L39",
+  "desc": "1860 年孟买、巴罗达与印度中央铁路公司制造的双层三等车厢，两侧可完全打开并设遮阳篷。"
+ }
+]

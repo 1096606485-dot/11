@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "blaue-reiter",
+  "type": "institution",
+  "title": "青骑士社（The Blue Rider）",
+  "name_en": "The Blue Rider",
+  "lines": "L46–L46",
+  "desc": "慕尼黑艺术家组织，康定斯基为核心，1912 年《青骑士年历》汇集表现主义与抽象绘画的实验。"
+ },
+ {
+  "slug": "prague-artistic-workshops",
+  "type": "institution",
+  "title": "布拉格艺术协会（Prague Artistic Workshops）",
+  "name_en": "Prague Artistic Workshops",
+  "lines": "L181–L181",
+  "desc": "1912 年由贾尼亚克、古卡尔、乔乔升等创立的设计协会，把立体主义切面用于家具、陶瓷、钟表与建筑装饰。"
+ },
+ {
+  "slug": "antonio-sant-elia",
+  "type": "person",
+  "title": "安东尼奥·圣埃利亚（Antonio Sant'Elia）",
+  "name_en": "Antonio Sant'Elia",
+  "lines": "L378–L378",
+  "desc": "意大利建筑师，由马里内蒂引入未来主义，设想以工业结构、电梯与交通设施构成未来城市。"
+ },
+ {
+  "slug": "ardengo-soffici",
+  "type": "person",
+  "title": "阿尔登格·索菲奇（Ardengo Soffici）",
+  "name_en": "Ardengo Soffici",
+  "lines": "L401–L416",
+  "desc": "意大利诗人/艺术家，与帕皮尼创办《拉谢巴》，以较克制的排版文字创作《在车站的自助餐》等视觉诗。"
+ },
+ {
+  "slug": "blaise-cendrars",
+  "type": "person",
+  "title": "布莱斯·桑德拉尔（Blaise Cendrars）",
+  "name_en": "Blaise Cendrars",
+  "lines": "L73–L88",
+  "desc": "法国诗人，与索尼娅·德拉奈-特克合作《跨西伯利亚和法国小珍妮的散文》，以并行文本与色彩叙述旅行。"
+ },
+ {
+  "slug": "c-r-w-nevinson",
+  "type": "person",
+  "title": "C.R.W. 内文森（C. R. W. Nevinson）",
+  "name_en": "C. R. W. Nevinson",
+  "lines": "L461–L461",
+  "desc": "英国画家，受马里内蒂影响转为未来主义，并为刘易斯的杂志建议“爆炸”刊名。"
+ },
+ {
+  "slug": "david-burliuk",
+  "type": "person",
+  "title": "大卫·波里克（David Burliuk）",
+  "name_en": "David Burliuk",
+  "lines": "L434–L457",
+  "desc": "俄国画家、评论家，“海琳斯”团体成员；革命后经日本移居美国。"
+ },
+ {
+  "slug": "erich-heckel",
+  "type": "person",
+  "title": "埃里希·黑克尔（Erich Heckel）",
+  "name_en": "Erich Heckel",
+  "lines": "L33–L42",
+  "desc": "德国画家，桥社创始成员，为期刊与书籍设计木刻标题页和插图。"
+ },
+ {
+  "slug": "ezra-pound",
+  "type": "person",
+  "title": "埃兹拉·庞德（Ezra Pound）",
+  "name_en": "Ezra Pound",
+  "lines": "L461–L461",
+  "desc": "美国诗人，旅居伦敦，从“漩涡”概念为旋涡主义命名并推动该运动。"
+ },
+ {
+  "slug": "fernand-leger",
+  "type": "person",
+  "title": "费尔南德·莱热（Fernand Léger）",
+  "name_en": "Fernand Léger",
+  "lines": "L66–L73",
+  "desc": "法国画家，以可辨识的当代生活题材、丰富色彩与海报式构图发展综合立体主义。"
+ },
+ {
+  "slug": "francesco-cangiullo",
+  "type": "person",
+  "title": "弗朗切斯科·坎吉洛（Francesco Cangiullo）",
+  "name_en": "Francesco Cangiullo",
+  "lines": "L408–L408",
+  "desc": "意大利未来主义诗人，以“自由词图像”把字母组合成舞者与运动形态，发展无文字照片式的视觉诗。"
+ },
+ {
+  "slug": "giacomo-balla",
+  "type": "person",
+  "title": "贾科莫·巴拉（Giacomo Balla）",
+  "name_en": "Giacomo Balla",
+  "lines": "L374–L376",
+  "desc": "意大利未来主义画家，后专注服装与家具，主张动态形状、激进图案、强烈色彩与不断变化的风格。"
+ },
+ {
+  "slug": "hans-arp",
+  "type": "person",
+  "title": "汉斯·爱坡（Hans Arp）",
+  "name_en": "Hans Arp",
+  "lines": "L486–L488",
+  "desc": "德法艺术家，苏黎世达达成员，为《伏尔泰酒馆》制作金箔木刻并参与拼贴与浮雕实验。"
+ },
+ {
+  "slug": "josef-gocar",
+  "type": "person",
+  "title": "约瑟夫·古卡尔（Josef Gočár）",
+  "name_en": "Josef Gočár",
+  "lines": "L179–L181",
+  "desc": "捷克建筑师，布拉格立体主义建筑与装饰艺术的重要实践者，1912 年参与创立布拉格艺术协会。"
+ },
+ {
+  "slug": "juan-gris",
+  "type": "person",
+  "title": "胡安·格里斯（Juan Gris）",
+  "name_en": "Juan Gris",
+  "lines": "L66–L66",
+  "desc": "西班牙画家，综合立体主义代表，把物体片段嵌入整齐分布的线性构图。"
+ },
+ {
+  "slug": "karl-schmidt-rottluff",
+  "type": "person",
+  "title": "卡尔·施密特-劳特劳夫（Karl Schmidt-Rottluff）",
+  "name_en": "Karl Schmidt-Rottluff",
+  "lines": "L33–L33",
+  "desc": "德国画家，桥社创始成员之一，参与该团体的木刻与表现主义版面实验。"
+ },
+ {
+  "slug": "marcel-janco",
+  "type": "person",
+  "title": "马塞尔·简科（Marcel Janco）",
+  "name_en": "Marcel Janco",
+  "lines": "L486–L505",
+  "desc": "罗马尼亚艺术家，苏黎世达达成员，为《安替比林先生》与达达展览制作木刻封面/海报。"
+ },
+ {
+  "slug": "mikhail-larionov",
+  "type": "person",
+  "title": "米哈伊尔·拉里奥诺夫（Mikhail Larionov）",
+  "name_en": "Mikhail Larionov",
+  "lines": "L432–L438",
+  "desc": "俄国画家，与贡查诺娃发起辐射主义，参与俄国未来主义书籍与展览。"
+ },
+ {
+  "slug": "paul-cezanne",
+  "type": "person",
+  "title": "保罗·塞尚（Paul Cézanne）",
+  "name_en": "Paul Cézanne",
+  "lines": "L9–L15",
+  "desc": "法国画家，以平色与结构处理颠覆主体与技巧的关系，为毕加索、布拉克的立体主义铺路。"
+ },
+ {
+  "slug": "paul-gauguin",
+  "type": "person",
+  "title": "保罗·高更（Paul Gauguin）",
+  "name_en": "Paul Gauguin",
+  "lines": "L15–L33",
+  "desc": "法国画家，赴塔希提并重拾木版画，以粗刻与原始主义情感影响桥社与表现主义。"
+ },
+ {
+  "slug": "pavel-janak",
+  "type": "person",
+  "title": "帕维尔·贾尼亚克（Pavel Janák）",
+  "name_en": "Pavel Janák",
+  "lines": "L179–L181",
+  "desc": "捷克建筑师，主张家具兼具实用与精神/艺术性质，1912 年参与创立布拉格艺术协会。"
+ },
+ {
+  "slug": "pierre-albert-birot",
+  "type": "person",
+  "title": "皮埃尔·阿尔伯特-比罗特（Pierre Albert-Birot）",
+  "name_en": "Pierre Albert-Birot",
+  "lines": "L99–L99",
+  "desc": "法国诗人、出版人，1916–1919 年主办《SIC》，推广图像诗、“诗歌海报”与实验排版。"
+ },
+ {
+  "slug": "umberto-boccioni",
+  "type": "person",
+  "title": "翁贝托·薄邱尼（Umberto Boccioni）",
+  "name_en": "Umberto Boccioni",
+  "lines": "L374–L422",
+  "desc": "意大利未来主义画家/雕塑家，被马里内蒂招募，其抽象雕塑《拳头》后来成为未来主义文具标志的基础。"
+ },
+ {
+  "slug": "vasily-kamensky",
+  "type": "person",
+  "title": "瓦西里·卡门斯基（Vasily Kamensky）",
+  "name_en": "Vasily Kamensky",
+  "lines": "L453–L453",
+  "desc": "俄国未来主义诗人，发明“钢筋混凝土的诗”，以箱形框架与不规则线在页面上组织文字。"
+ },
+ {
+  "slug": "dresden",
+  "type": "place",
+  "title": "德累斯顿（Dresden）",
+  "name_en": "Dresden",
+  "lines": "L33–L33",
+  "desc": "桥社 1905 年成立的城市，其民族志博物馆的非洲/大洋洲藏品启发艺术家的粗直线条木刻。"
+ },
+ {
+  "slug": "prague",
+  "type": "place",
+  "title": "布拉格（Prague）",
+  "name_en": "Prague",
+  "lines": "L179–L179",
+  "desc": "捷克立体主义建筑、家具与平面设计的中心，贾尼亚克、古卡尔与布拉格艺术协会在此活动。"
+ },
+ {
+  "slug": "391-journal",
+  "type": "publication",
+  "title": "《391》杂志（391 Journal）",
+  "name_en": "391",
+  "lines": "L528–L528",
+  "desc": "皮比亚 1917 年在巴塞罗那创办的文学艺术杂志，向斯蒂格利茨《291》致敬，后与苏黎世/巴黎达达关联。"
+ },
+ {
+  "slug": "cabaret-voltaire-journal",
+  "type": "publication",
+  "title": "《伏尔泰酒馆》杂志（Cabaret Voltaire journal）",
+  "name_en": "Cabaret Voltaire journal",
+  "lines": "L488–L488",
+  "desc": "1916 年只出一期的达达第一份出版物，红色封面配爱坡金箔木刻，刊有胡森贝克、简科、扎拉的同时诗。"
+ },
+ {
+  "slug": "dada-journal",
+  "type": "publication",
+  "title": "《达达》杂志（Dada journal）",
+  "name_en": "Dada journal",
+  "lines": "L490–L490",
+  "desc": "1917–1919 年苏黎世达达杂志，共七期；扎拉接编后第3期改版并发表 1918 年达达宣言。"
+ },
+ {
+  "slug": "lacerba",
+  "type": "publication",
+  "title": "《拉谢巴》（Lacerba）",
+  "name_en": "Lacerba",
+  "lines": "L401–L408",
+  "desc": "帕皮尼与索菲奇 1913 年创办、出版至 1915 年的佛罗伦萨文化与政治报纸，刊发未来主义宣言与自由诗。"
+ },
+ {
+  "slug": "poesia",
+  "type": "publication",
+  "title": "《诗歌号》（Poesia）",
+  "name_en": "Poesia",
+  "lines": "L187–L187",
+  "desc": "马里内蒂 1905 年在米兰创办的文学杂志，出版至 1909 年，封面由马提尼设计，为未来主义宣言预作准备。"
+ },
+ {
+  "slug": "sic",
+  "type": "publication",
+  "title": "《SIC》期刊（SIC Review）",
+  "name_en": "SIC",
+  "lines": "L99–L99",
+  "desc": "阿尔伯特-比罗特 1916–1919 年出版/编辑的先锋派杂志，汇集视觉诗、线条画、木刻与混合字体文本。"
+ },
+ {
+  "slug": "the-blind-man",
+  "type": "publication",
+  "title": "《盲人》（The Blind Man）",
+  "name_en": "The Blind Man",
+  "lines": "L511–L511",
+  "desc": "1917 年纽约杂志，杜尚等参与，记录独立艺术家协会拒绝《泉》的事件并发表辩护文章。"
+ },
+ {
+  "slug": "analytical-cubism",
+  "type": "term",
+  "title": "分析性立体主义（Analytical Cubism）",
+  "name_en": "Analytical Cubism",
+  "lines": "L54–L64",
+  "desc": "1909–1912 年前后以拆解、重组对象、弱化色彩与多视点为特征的立体主义阶段。"
+ },
+ {
+  "slug": "cubism",
+  "type": "term",
+  "title": "立体主义（Cubism）",
+  "name_en": "Cubism",
+  "lines": "L52–L54",
+  "desc": "以多视点、几何切面与对象分析取代单一透视的绘画运动，对商业艺术与平面设计影响最大。"
+ },
+ {
+  "slug": "ferroconcrete-poetry",
+  "type": "term",
+  "title": "钢筋混凝土诗（Ferroconcrete Poetry）",
+  "name_en": "Ferroconcrete Poetry",
+  "lines": "L453–L453",
+  "desc": "卡门斯基以箱形框架组织文字、类似混凝土浇筑模板的诗歌形式，强调页面空间与文字运动。"
+ },
+ {
+  "slug": "synthetic-cubism",
+  "type": "term",
+  "title": "综合立体主义（Synthetic Cubism）",
+  "name_en": "Synthetic Cubism",
+  "lines": "L66–L66",
+  "desc": "1912 年后以拼贴、平面色块与可辨识片段综合对象，色彩更丰富、构图更清晰的立体主义阶段。"
+ },
+ {
+  "slug": "al-buffet-della-stazione",
+  "type": "work",
+  "title": "《在车站的自助餐》（Al Buffet della Stazione）",
+  "name_en": "Al Buffet della Stazione",
+  "lines": "L416–L416",
+  "desc": "索菲奇以排版文字构成咖啡杯、茶托、香烟与报纸，对角线连接桌面，接近立体主义拼贴但不用剪报。"
+ },
+ {
+  "slug": "bottle-of-suze",
+  "type": "work",
+  "title": "《苏士酒的酒瓶》（Bottle of Suze）",
+  "name_en": "Bottle of Suze",
+  "lines": "L75–L75",
+  "desc": "毕加索以报纸专栏、墙纸、酒标与彩纸拼成酒瓶、玻璃与桌子，是综合立体主义的可辨识拼贴。"
+ },
+ {
+  "slug": "in-the-evening-lying-on-her-bed",
+  "type": "work",
+  "title": "《在晚上，躺在床上，她阅读着来自前方的她的炮兵的信》（In the Evening, Lying on Her Bed, She Reread the Letter from Her Artilleryman at the Front）",
+  "name_en": "In the Evening, Lying on Her Bed, She Reread the Letter from Her Artilleryman at the Front",
+  "lines": "L395–L395",
+  "desc": "马里内蒂 1919 年把裸女、战场词汇、拟声与混乱形状熔为视觉构成，使版面接近立体主义拼贴。"
+ },
+ {
+  "slug": "les-demoiselles-davignon",
+  "type": "work",
+  "title": "《亚维农的少女》（Les Demoiselles d'Avignon）",
+  "name_en": "Les Demoiselles d'Avignon",
+  "lines": "L56–L56",
+  "desc": "毕加索以多视点、几何切面与非洲面具母题描绘五名女性，被视为立体主义技巧的重要起点。"
+ },
+ {
+  "slug": "lettre-ocean",
+  "type": "work",
+  "title": "《文字海洋》（Lettre-Océan）",
+  "name_en": "Lettre-Océan",
+  "lines": "L90–L90",
+  "desc": "阿波利奈尔 1914 年以大小字体、不同字形与页面位置组织文本，表现巴黎与墨西哥之间的跨大西洋通信。"
+ },
+ {
+  "slug": "lhooq-1919",
+  "type": "work",
+  "title": "《带胡须的蒙娜丽莎》（L.H.O.O.Q.）",
+  "name_en": "L.H.O.O.Q.",
+  "lines": "L519–L519",
+  "desc": "杜尚在《蒙娜丽莎》明信片上画山羊胡并写“L.H.O.O.Q.”，以法语谐音玩笑挑战艺术杰作与性别规范。"
+ },
+ {
+  "slug": "tango-with-cows",
+  "type": "work",
+  "title": "《1914与牛跳探戈》（Tango with Cows）",
+  "name_en": "Tango with Cows",
+  "lines": "L453–L453",
+  "desc": "卡门斯基印于华丽壁纸、切角破坏页面方形，以直线/不规则线分区并混合字体，实践钢筋混凝土诗。"
+ },
+ {
+  "slug": "the-city-1919",
+  "type": "work",
+  "title": "《城市》（The City）",
+  "name_en": "The City",
+  "lines": "L71–L71",
+  "desc": "莱热以丰富色彩、电线杆、公寓楼与海报式构图描绘城市生活，体现综合立体主义的可读性。"
+ }
+]

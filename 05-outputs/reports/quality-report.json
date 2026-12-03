@@ -1,0 +1,509 @@
+{
+  "units": 4507,
+  "units_by_type": {
+    "event": 181,
+    "institution": 679,
+    "person": 1735,
+    "place": 242,
+    "procedure": 101,
+    "publication": 353,
+    "term": 482,
+    "work": 734
+  },
+  "units_margolin": 3394,
+  "units_wgd": 1113,
+  "claims": 2804,
+  "claims_by_scope": {
+    "basic_fact": 2176,
+    "interpretive_claim": 337,
+    "source_claim": 291
+  },
+  "claims_tentative": 2804,
+  "claims_without_evidence": 0,
+  "evidence_groups": {
+    "book_world_design_history": 2172,
+    "book_world_graphic_design": 632
+  },
+  "relations_index_rows": 18023,
+  "isolated_units": 7,
+  "isolated_by_type": {
+    "person": 5,
+    "place": 1,
+    "procedure": 1
+  },
+  "duplicate_name_en_groups": {},
+  "chapters": {
+    "vol1-ch01": {
+      "total": 85,
+      "event": 6,
+      "institution": 2,
+      "person": 8,
+      "place": 24,
+      "procedure": 9,
+      "publication": 1,
+      "term": 19,
+      "work": 16
+    },
+    "vol1-ch02": {
+      "total": 88,
+      "event": 1,
+      "institution": 1,
+      "person": 6,
+      "place": 14,
+      "procedure": 9,
+      "publication": 1,
+      "term": 43,
+      "work": 13
+    },
+    "vol1-ch03": {
+      "total": 84,
+      "event": 5,
+      "institution": 3,
+      "person": 15,
+      "place": 9,
+      "procedure": 7,
+      "publication": 7,
+      "term": 23,
+      "work": 15
+    },
+    "vol1-ch04": {
+      "total": 89,
+      "event": 2,
+      "institution": 9,
+      "person": 23,
+      "place": 8,
+      "procedure": 3,
+      "publication": 2,
+      "term": 26,
+      "work": 16
+    },
+    "vol1-ch05": {
+      "total": 89,
+      "event": 1,
+      "institution": 16,
+      "person": 15,
+      "place": 10,
+      "procedure": 5,
+      "publication": 5,
+      "term": 25,
+      "work": 12
+    },
+    "vol1-ch06": {
+      "total": 250,
+      "event": 8,
+      "institution": 23,
+      "person": 82,
+      "place": 33,
+      "procedure": 15,
+      "publication": 26,
+      "term": 35,
+      "work": 28
+    },
+    "vol1-ch08": {
+      "total": 90,
+      "event": 3,
+      "institution": 5,
+      "person": 45,
+      "place": 6,
+      "procedure": 2,
+      "publication": 10,
+      "term": 11,
+      "work": 8
+    },
+    "vol1-ch09": {
+      "total": 85,
+      "event": 5,
+      "institution": 15,
+      "person": 22,
+      "place": 4,
+      "procedure": 5,
+      "publication": 10,
+      "term": 9,
+      "work": 15
+    },
+    "vol1-ch10": {
+      "total": 81,
+      "event": 7,
+      "institution": 13,
+      "person": 31,
+      "place": 6,
+      "term": 9,
+      "work": 15
+    },
+    "vol1-ch11": {
+      "total": 88,
+      "event": 10,
+      "institution": 25,
+      "person": 30,
+      "place": 1,
+      "procedure": 1,
+      "publication": 4,
+      "term": 7,
+      "work": 10
+    },
+    "vol1-ch12": {
+      "total": 86,
+      "event": 3,
+      "institution": 13,
+      "person": 45,
+      "place": 1,
+      "publication": 6,
+      "term": 6,
+      "work": 12
+    },
+    "vol1-ch13": {
+      "total": 87,
+      "event": 3,
+      "institution": 17,
+      "person": 39,
+      "place": 4,
+      "publication": 5,
+      "term": 4,
+      "work": 15
+    },
+    "vol1-ch14": {
+      "total": 87,
+      "event": 5,
+      "institution": 21,
+      "person": 29,
+      "place": 2,
+      "procedure": 2,
+      "publication": 9,
+      "term": 3,
+      "work": 16
+    },
+    "vol1-ch15": {
+      "total": 87,
+      "event": 9,
+      "institution": 11,
+      "person": 30,
+      "place": 6,
+      "publication": 12,
+      "term": 15,
+      "work": 4
+    },
+    "vol1-ch16": {
+      "total": 90,
+      "event": 7,
+      "institution": 15,
+      "person": 28,
+      "place": 10,
+      "procedure": 3,
+      "publication": 5,
+      "term": 10,
+      "work": 12
+    },
+    "vol1-ch17": {
+      "total": 78,
+      "institution": 23,
+      "person": 30,
+      "place": 1,
+      "procedure": 1,
+      "publication": 2,
+      "term": 7,
+      "work": 14
+    },
+    "vol1-ch18": {
+      "total": 86,
+      "institution": 4,
+      "person": 40,
+      "place": 2,
+      "publication": 9,
+      "term": 17,
+      "work": 14
+    },
+    "vol1-ch19": {
+      "total": 85,
+      "event": 3,
+      "institution": 10,
+      "person": 35,
+      "place": 2,
+      "publication": 1,
+      "term": 9,
+      "work": 25
+    },
+    "vol2-ch20": {
+      "total": 187,
+      "event": 10,
+      "institution": 31,
+      "person": 72,
+      "place": 6,
+      "procedure": 4,
+      "publication": 18,
+      "term": 15,
+      "work": 31
+    },
+    "vol2-ch21": {
+      "total": 88,
+      "event": 8,
+      "institution": 15,
+      "person": 40,
+      "place": 5,
+      "publication": 3,
+      "term": 5,
+      "work": 12
+    },
+    "vol2-ch22": {
+      "total": 80,
+      "event": 4,
+      "institution": 12,
+      "person": 38,
+      "publication": 5,
+      "term": 5,
+      "work": 16
+    },
+    "vol2-ch23": {
+      "total": 84,
+      "event": 2,
+      "institution": 15,
+      "person": 44,
+      "term": 4,
+      "work": 19
+    },
+    "vol2-ch24": {
+      "total": 25,
+      "institution": 6,
+      "person": 12,
+      "place": 1,
+      "publication": 2,
+      "work": 4
+    },
+    "vol2-ch25": {
+      "total": 90,
+      "institution": 20,
+      "person": 36,
+      "publication": 11,
+      "term": 11,
+      "work": 12
+    },
+    "vol2-ch26": {
+      "total": 88,
+      "event": 2,
+      "institution": 14,
+      "person": 45,
+      "place": 2,
+      "publication": 1,
+      "term": 5,
+      "work": 19
+    },
+    "vol2-ch27": {
+      "total": 30,
+      "institution": 6,
+      "person": 7,
+      "place": 4,
+      "work": 13
+    },
+    "vol2-ch28": {
+      "total": 88,
+      "event": 2,
+      "institution": 13,
+      "person": 56,
+      "publication": 1,
+      "term": 4,
+      "work": 12
+    },
+    "vol2-ch29": {
+      "total": 90,
+      "event": 6,
+      "institution": 21,
+      "person": 42,
+      "place": 3,
+      "publication": 11,
+      "term": 5,
+      "work": 2
+    },
+    "vol2-ch30": {
+      "total": 89,
+      "event": 2,
+      "institution": 20,
+      "person": 41,
+      "place": 6,
+      "publication": 13,
+      "term": 1,
+      "work": 6
+    },
+    "vol2-ch31": {
+      "total": 88,
+      "event": 3,
+      "institution": 23,
+      "person": 46,
+      "publication": 3,
+      "work": 13
+    },
+    "vol2-ch32": {
+      "total": 90,
+      "event": 4,
+      "institution": 27,
+      "person": 32,
+      "place": 7,
+      "publication": 9,
+      "term": 4,
+      "work": 7
+    },
+    "vol2-ch33": {
+      "total": 90,
+      "event": 5,
+      "institution": 18,
+      "person": 42,
+      "publication": 7,
+      "term": 9,
+      "work": 9
+    },
+    "vol2-ch34": {
+      "total": 89,
+      "event": 6,
+      "institution": 26,
+      "person": 25,
+      "place": 1,
+      "procedure": 1,
+      "publication": 10,
+      "term": 6,
+      "work": 14
+    },
+    "vol2-ch35": {
+      "total": 89,
+      "event": 4,
+      "institution": 18,
+      "person": 40,
+      "place": 2,
+      "publication": 13,
+      "term": 7,
+      "work": 5
+    },
+    "vol2-ch36": {
+      "total": 90,
+      "event": 3,
+      "institution": 13,
+      "person": 47,
+      "place": 4,
+      "publication": 5,
+      "term": 5,
+      "work": 13
+    },
+    "vol2-ch37": {
+      "total": 90,
+      "event": 1,
+      "institution": 23,
+      "person": 27,
+      "place": 2,
+      "publication": 2,
+      "term": 5,
+      "work": 30
+    },
+    "wgd-ch01": {
+      "total": 102,
+      "person": 47,
+      "place": 13,
+      "procedure": 5,
+      "publication": 10,
+      "term": 12,
+      "work": 15
+    },
+    "wgd-ch02": {
+      "total": 82,
+      "person": 47,
+      "procedure": 8,
+      "publication": 8,
+      "term": 8,
+      "work": 11
+    },
+    "wgd-ch03": {
+      "total": 87,
+      "institution": 12,
+      "person": 48,
+      "publication": 9,
+      "term": 8,
+      "work": 10
+    },
+    "wgd-ch04": {
+      "total": 81,
+      "event": 2,
+      "institution": 15,
+      "person": 26,
+      "place": 7,
+      "procedure": 2,
+      "publication": 9,
+      "term": 10,
+      "work": 10
+    },
+    "wgd-ch05": {
+      "total": 85,
+      "institution": 12,
+      "person": 45,
+      "publication": 8,
+      "term": 8,
+      "work": 12
+    },
+    "wgd-ch06": {
+      "total": 75,
+      "institution": 9,
+      "person": 27,
+      "publication": 4,
+      "term": 11,
+      "work": 24
+    },
+    "wgd-ch07": {
+      "total": 70,
+      "event": 1,
+      "institution": 1,
+      "person": 51,
+      "place": 1,
+      "publication": 4,
+      "term": 6,
+      "work": 6
+    },
+    "wgd-ch08": {
+      "total": 85,
+      "event": 5,
+      "institution": 8,
+      "person": 22,
+      "place": 3,
+      "publication": 7,
+      "term": 10,
+      "work": 30
+    },
+    "wgd-ch09": {
+      "total": 110,
+      "event": 2,
+      "institution": 9,
+      "person": 33,
+      "place": 5,
+      "procedure": 3,
+      "publication": 11,
+      "term": 6,
+      "work": 41
+    },
+    "wgd-ch10": {
+      "total": 103,
+      "event": 2,
+      "institution": 20,
+      "person": 22,
+      "place": 5,
+      "procedure": 2,
+      "publication": 19,
+      "term": 9,
+      "work": 24
+    },
+    "wgd-ch11": {
+      "total": 113,
+      "event": 10,
+      "institution": 18,
+      "person": 51,
+      "procedure": 1,
+      "publication": 15,
+      "term": 4,
+      "work": 14
+    },
+    "wgd-ch12": {
+      "total": 120,
+      "event": 5,
+      "institution": 20,
+      "person": 44,
+      "place": 4,
+      "procedure": 6,
+      "publication": 8,
+      "term": 9,
+      "work": 24
+    }
+  }
+}

@@ -1,0 +1,618 @@
+[
+ {
+  "slug": "1930-munich-avant-garde-poster-exhibition",
+  "type": "event",
+  "title": "1930年慕尼黑前卫海报展（Plakate der Avantgarde）",
+  "name_en": "Plakate der Avantgarde",
+  "lines": "L36–L36",
+  "desc": "1930年在慕尼黑举办的“前卫海报展”，奇肖尔德为其设计海报，是向社会宣传现代平面设计的重要活动。"
+ },
+ {
+  "slug": "de-ploeg",
+  "type": "institution",
+  "title": "北斗（De Ploeg）",
+  "name_en": "De Ploeg",
+  "lines": "L305–L305",
+  "desc": "荷兰前卫艺术团体“北斗”，活跃于格罗宁根，维德曼为其设计并印刷大量海报、邀请书与目录，是荷兰独立现代主义的重要阵地。"
+ },
+ {
+  "slug": "dutch-ptt",
+  "type": "institution",
+  "title": "荷兰邮政电话电报公司（Dutch PTT）",
+  "name_en": "Dutch PTT",
+  "lines": "L590–L590",
+  "desc": "荷兰邮政、电话电报公司，与飞利浦公司同为舒特玛1920年代后期的重要客户，其委托项目体现舒特玛将现代主义原则用于商业传播。"
+ },
+ {
+  "slug": "graphis-inc",
+  "type": "institution",
+  "title": "格拉菲斯公司（Graphis Inc.）",
+  "name_en": "Graphis Inc.",
+  "lines": "L635–L635",
+  "desc": "赫德格1944年与合伙人创办的瑞士出版公司，从事国际性书籍与杂志出版，以《格拉菲斯》杂志闻名，推动了国际平面设计文化的交流。"
+ },
+ {
+  "slug": "knoll",
+  "type": "institution",
+  "title": "诺尔公司（Knoll）",
+  "name_en": "Knoll",
+  "lines": "L621–L621",
+  "desc": "美国办公家具厂商，生产包豪斯设计师及萨里宁、贝尔托亚等人的现代家具，1946年起与玛特合作长达25年。"
+ },
+ {
+  "slug": "leipzig-academy",
+  "type": "institution",
+  "title": "莱比锡学院（Leipzig Academy）",
+  "name_en": "Leipzig Academy",
+  "lines": "L11–L11",
+  "desc": "德国莱比锡学院，奇肖尔德青年时期在此攻读，是其设计兴趣日益增长的地方，他日后成为新版面设计运动的发起者。"
+ },
+ {
+  "slug": "london-and-north-eastern-railway",
+  "type": "institution",
+  "title": "伦敦及东北铁路（LNER）",
+  "name_en": "London and North Eastern Railway",
+  "lines": "L231–L231",
+  "desc": "英国伦敦及东北铁路公司，20世纪20年代后期率先采用乔治·道绘制的线性路线图，后推广至整个伦敦地铁系统。"
+ },
+ {
+  "slug": "london-transport-museum",
+  "type": "institution",
+  "title": "伦敦交通博物馆（London Transport Museum）",
+  "name_en": "London Transport Museum",
+  "lines": "L267–L267",
+  "desc": "伦敦交通博物馆，1990年代开设“贝克展廊”，并在芬奇利中央站镶嵌贝克纪念牌，确认其地铁图贡献，使贝克的长期埋没得到公开承认。"
+ },
+ {
+  "slug": "london-underground",
+  "type": "institution",
+  "title": "伦敦地铁（London Underground）",
+  "name_en": "London Underground",
+  "lines": "L229–L229",
+  "desc": "伦敦地铁系统，1909年起采用脱离地理尺度的线性图标，1933年正式采用贝克设计的地下铁路路线图，其标识体系成为世界公共交通设计的范本。"
+ },
+ {
+  "slug": "museum-of-society-and-economy",
+  "type": "institution",
+  "title": "社会与经济博物馆（Museum of Society and Economy）",
+  "name_en": "Museum of Society and Economy",
+  "lines": "L203–L203",
+  "desc": "纽拉斯1929—1934年在维也纳政府协助下设立的博物馆，以图形、表格和插画展示住房、健康与教育等市政建设成果。"
+ },
+ {
+  "slug": "nkf",
+  "type": "institution",
+  "title": "NKF 企业（NKF）",
+  "name_en": "NKF",
+  "lines": "L277–L277",
+  "desc": "荷兰企业，兹瓦特为其设计1923年与1925年的产品目录，后者采用照片拼贴，体现其达达主义式的平面实验。"
+ },
+ {
+  "slug": "pictorial-statistics-inc",
+  "type": "institution",
+  "title": "图形统计公司（Pictorial Statistics, Inc.）",
+  "name_en": "Pictorial Statistics, Inc.",
+  "lines": "L223–L223",
+  "desc": "莫德利1930年移居美国后创办的图形统计公司，战后改称图形平面设计公司，推动依索体系在美国的传播与应用。"
+ },
+ {
+  "slug": "royal-academy-the-hague",
+  "type": "institution",
+  "title": "海牙皇家艺术学院（Royal Academy in the Hague）",
+  "name_en": "Royal Academy in the Hague",
+  "lines": "L592–L592",
+  "desc": "海牙皇家艺术学院，舒特玛1920年代后在此从事设计教学长达30年，是荷兰现代设计教育的重要机构之一。"
+ },
+ {
+  "slug": "stedelijk-museum-amsterdam",
+  "type": "institution",
+  "title": "阿姆斯特丹市立博物馆（Stedelijk Museum Amsterdam）",
+  "name_en": "Stedelijk Museum Amsterdam",
+  "lines": "L598–L598",
+  "desc": "阿姆斯特丹市立博物馆，桑德伯格战后担任负责人与设计师，将“试验平面风格”用于博物馆手册与展览目录。"
+ },
+ {
+  "slug": "swiss-national-tourist-office",
+  "type": "institution",
+  "title": "瑞士国家旅游局（Swiss National Tourist Office）",
+  "name_en": "Swiss National Tourist Office",
+  "lines": "L608–L608",
+  "desc": "瑞士国家旅游局，1932年起委托玛特设计旅游海报，催生《通往瑞士的道路》等摄影蒙太奇经典，奠定现代旅游广告的基本语汇。"
+ },
+ {
+  "slug": "transformation-team",
+  "type": "institution",
+  "title": "改革组（Transformation Team）",
+  "name_en": "Transformation Team",
+  "lines": "L201–L201",
+  "desc": "荷兰为依索体系设立的平面设计研究小组，由玛丽·雷德迈斯特负责，汇集心理学家、社会学家与统计学家，1928年聘阿尔恩茨刻制图形木版。"
+ },
+ {
+  "slug": "union-of-soviet-artists",
+  "type": "institution",
+  "title": "苏联艺术家联盟（Union of Soviet Artists）",
+  "name_en": "Union of Soviet Artists",
+  "lines": "L821–L821",
+  "desc": "苏联艺术家联盟，1941年接受切列姆科、丹尼索夫斯基与索科洛夫-斯卡利亚建议，与塔斯社合作成立海报工作室。"
+ },
+ {
+  "slug": "van-berkel",
+  "type": "institution",
+  "title": "凡·贝克专利秤公司（Van Berkel）",
+  "name_en": "Van Berkel",
+  "lines": "L590–L590",
+  "desc": "荷兰凡·贝克专利秤公司，舒特玛为其产品设计的海报以简洁用色、粗犷字体和对角线构图最受称道。"
+ },
+ {
+  "slug": "yale-university",
+  "type": "institution",
+  "title": "耶鲁大学（Yale University）",
+  "name_en": "Yale University",
+  "lines": "L623–L623",
+  "desc": "美国耶鲁大学，玛特1952—1976年在此担任摄影教授，同时为多家博物馆担任设计顾问，是战后美国摄影与设计教育的重要中心。"
+ },
+ {
+  "slug": "dementy-shmarinov",
+  "type": "person",
+  "title": "德曼提·施马里诺夫（Dementy Shmarinov）",
+  "name_en": "Dementy Shmarinov",
+  "lines": "L819–L819",
+  "desc": "苏联画家与海报设计师，卫国战争期间创作《光荣属于乌克兰的解放者，死亡属于德国侵略军》等海报，以宏大场面表现胜利。"
+ },
+ {
+  "slug": "dmitry-moor",
+  "type": "person",
+  "title": "德米特里·穆尔（Dmitry Moor）",
+  "name_en": "Dmitry Moor",
+  "lines": "L694–L694",
+  "desc": "苏联政治海报设计师，生于采矿工程师家庭，未受系统艺术教育，以黑红二色、粗壮线条和讽刺形象著称，《你参加红军了吗？》是其代表作。"
+ },
+ {
+  "slug": "ernst-keller",
+  "type": "person",
+  "title": "恩斯特·凯勒（Ernst Keller）",
+  "name_en": "Ernst Keller",
+  "lines": "L633–L633",
+  "desc": "瑞士设计师，被称为“瑞士风格之父”，在苏黎世工艺美术学校任教，提携并培养了赫德格等一批瑞士平面设计人才。"
+ },
+ {
+  "slug": "george-dow",
+  "type": "person",
+  "title": "乔治·道（George Dow）",
+  "name_en": "George Dow",
+  "lines": "L231–L231",
+  "desc": "英国制图员与交通设计师，20世纪20年代后期绘制线性路线图，先在LNER线上使用，其脱离地理尺度的做法深刻影响了贝克的伦敦地铁图。"
+ },
+ {
+  "slug": "harry-bertoia",
+  "type": "person",
+  "title": "哈里·贝尔托亚（Harry Bertoia）",
+  "name_en": "Harry Bertoia",
+  "lines": "L621–L621",
+  "desc": "意大利裔美国家具设计师，为诺尔公司设计钻石椅等现代家具，其产品广告由玛特设计，成为美国20世纪五六十年代平面设计的经典。"
+ },
+ {
+  "slug": "irakli-toidze",
+  "type": "person",
+  "title": "伊拉克利·托伊泽（Irakli Toidze）",
+  "name_en": "Irakli Toidze",
+  "lines": "L819–L819",
+  "desc": "苏联海报设计师，卫国战争期间创作《祖国在呼唤》，以母亲形象号召人民参军，是震撼人心的反法西斯宣传画代表作之一。"
+ },
+ {
+  "slug": "ivan-maliutin",
+  "type": "person",
+  "title": "伊凡·马留丁（Ivan Maliutin）",
+  "name_en": "Ivan Maliutin",
+  "lines": "L713–L713",
+  "desc": "俄国画家，“奥克那窗口”海报创作早期的中心人物之一，与切列姆科、马雅可夫斯基共同奠定了这一宣传海报形式。"
+ },
+ {
+  "slug": "leonid-golovanov",
+  "type": "person",
+  "title": "列昂尼德·格洛瓦诺夫（Leonid Golovanov）",
+  "name_en": "Leonid Golovanov",
+  "lines": "L819–L819",
+  "desc": "苏联海报设计师，以红军士兵抚摸军功章的《光荣属于红军！》等作品歌颂战争胜利与红军功绩，是卫国战争后期胜利主题宣传画的代表。"
+ },
+ {
+  "slug": "nikolai-denisovskii",
+  "type": "person",
+  "title": "尼古拉·丹尼索夫斯基（Nikolai Denisovskii）",
+  "name_en": "Nikolai Denisovskii",
+  "lines": "L821–L821",
+  "desc": "苏联艺术家，1941年与切列姆科、索科洛夫-斯卡利亚共同建议成立塔斯窗口海报工作室，参与战时宣传海报创作。"
+ },
+ {
+  "slug": "pavel-sokolov-skalia",
+  "type": "person",
+  "title": "帕维尔·索科洛夫-斯卡利亚（Pavel Sokolov-Skalia）",
+  "name_en": "Pavel Sokolov-Skalia",
+  "lines": "L886–L886",
+  "desc": "苏联书籍插图画家、舞台设计师与艺术教师，生于圣彼得堡附近，曾参加“存在”与“革命艺术家同盟”，战时任塔斯工作室艺术总监，创作近200张海报。"
+ },
+ {
+  "slug": "rudolf-modley",
+  "type": "person",
+  "title": "鲁道夫·莫德利（Rudolph Modley）",
+  "name_en": "Rudolf Modley",
+  "lines": "L209–L209",
+  "desc": "奥地利裔美国平面设计师，维也纳大学法学博士，曾长期在纽拉斯领导下工作，1930年移居美国并推广依索体系，创办图形统计公司并出版多部图标著作。"
+ },
+ {
+  "slug": "victor-ivanov",
+  "type": "person",
+  "title": "维克多·伊万诺夫（Victor Ivanov）",
+  "name_en": "Victor Ivanov",
+  "lines": "L819–L819",
+  "desc": "苏联海报设计师，以红军战士用钢盔饮水的《胜利之饮》等作品表现斯大林格勒胜利后的喜悦与反攻气势。"
+ },
+ {
+  "slug": "victor-koretsky",
+  "type": "person",
+  "title": "维克多·科列茨基（Victor Koretsky）",
+  "name_en": "Victor Koretsky",
+  "lines": "L819–L819",
+  "desc": "苏联海报设计师，卫国战争期间创作《红军战士，救救我们！》，以强烈的视觉冲击表现战争苦难并号召救援。"
+ },
+ {
+  "slug": "viktor-denisov",
+  "type": "person",
+  "title": "维克多·丹尼索夫（Viktor N. Denisov）",
+  "name_en": "Viktor Denisov",
+  "lines": "L783–L783",
+  "desc": "苏联漫画家与海报设计师，笔名“丹尼”，长于政治漫画，为苏联宣传画增添幽默与讽刺色彩，参与“奥克那窗口”创作。"
+ },
+ {
+  "slug": "walter-herdeg",
+  "type": "person",
+  "title": "沃尔特·赫德格（Walter Herdeg）",
+  "name_en": "Walter Herdeg",
+  "lines": "L627–L627",
+  "desc": "瑞士平面设计师，生于苏黎世，受恩斯特·凯勒提携，1944年参与创办格拉菲斯公司，长期主持《格拉菲斯》杂志，以旅游与运动海报及摄影版面编排著称。"
+ },
+ {
+  "slug": "finchley-central",
+  "type": "place",
+  "title": "芬奇利中央站（Finchley Central）",
+  "name_en": "Finchley Central",
+  "lines": "L267–L267",
+  "desc": "伦敦地铁芬奇利中央站，1990年代镶嵌贝克纪念牌，以纪念其伦敦地铁线路图设计，是伦敦交通博物馆纪念行动的一部分。"
+ },
+ {
+  "slug": "groningen",
+  "type": "place",
+  "title": "格罗宁根省（Groningen）",
+  "name_en": "Groningen",
+  "lines": "L303–L303",
+  "desc": "荷兰格罗宁根省，维德曼与舒特玛均出生于此，是荷兰独立现代主义平面设计的重要地域背景，北斗团体亦活跃于此。"
+ },
+ {
+  "slug": "leens",
+  "type": "place",
+  "title": "伦斯（Leens）",
+  "name_en": "Leens",
+  "lines": "L303–L303",
+  "desc": "荷兰格罗宁根省伦斯市，平面设计师亨德里克·维德曼的出生地，他日后成为荷兰独立现代主义的重要人物。"
+ },
+ {
+  "slug": "st-moritz",
+  "type": "place",
+  "title": "圣·莫里茨度假区（St. Moritz）",
+  "name_en": "St. Moritz",
+  "lines": "L637–L637",
+  "desc": "瑞士圣·莫里茨度假区，赫德格长期为其设计冬季滑雪、夏季水上运动海报与宣传册，形成企业形象概念。"
+ },
+ {
+  "slug": "waterlooplein",
+  "type": "place",
+  "title": "滑铁卢广场（Waterlooplein）",
+  "name_en": "Waterlooplein",
+  "lines": "L588–L588",
+  "desc": "阿姆斯特丹滑铁卢广场地铁站，采用桑德伯格设计的字体装饰站台，体现其字体与空间结合的设计。"
+ },
+ {
+  "slug": "isotype-production-workflow",
+  "type": "procedure",
+  "title": "依索体系制作流程（Isotype Production Workflow）",
+  "name_en": "Isotype Production Workflow",
+  "lines": "L201–L201",
+  "desc": "依索体系的制作流程：政府收集统计数据，改革组编成表格，平面设计师转为图形，学者优选后由阿尔恩茨刻成木版。"
+ },
+ {
+  "slug": "rosta-window-stencil-reproduction",
+  "type": "procedure",
+  "title": "奥克那窗口模版复制（ROSTA Window Stencil Reproduction）",
+  "name_en": "ROSTA Window Stencil Reproduction",
+  "lines": "L736–L736",
+  "desc": "“奥克那窗口”海报的复制工艺：艺术家在硬纸板上分色绘制，工人按模版刷色复制，模版再送往下一地点。"
+ },
+ {
+  "slug": "book-of-many-colours",
+  "type": "publication",
+  "title": "《许多颜色的书》（Book of Many Colours）",
+  "name_en": "Book of Many Colours",
+  "lines": "L777–L777",
+  "desc": "列别杰夫的代表性儿童书籍《许多颜色的书》，以鲜明的图画与版面设计赢得很高声望，是苏联儿童书籍设计的典范。"
+ },
+ {
+  "slug": "budilnik",
+  "type": "publication",
+  "title": "《布迪尔尼克》（Budilnik）",
+  "name_en": "Budilnik",
+  "lines": "L694–L694",
+  "desc": "俄国自由派讽刺杂志《布迪尔尼克》，1907年刊载穆尔的漫画，穆尔由此加入该刊并培养政治讽刺画兴趣。"
+ },
+ {
+  "slug": "handbook-of-pictorial-symbols",
+  "type": "publication",
+  "title": "《图标手册》（Handbook of Pictorial Symbols）",
+  "name_en": "Handbook of Pictorial Symbols",
+  "lines": "L223–L223",
+  "desc": "莫德利出版的《图标手册》，系统汇集图形符号，推动美国图形统计与图标设计的发展，是图形符号标准化的重要工具书。"
+ },
+ {
+  "slug": "how-to-use-pictorial-statistics",
+  "type": "publication",
+  "title": "《如何使用图形性统计》（How to Use Pictorial Statistics）",
+  "name_en": "How to Use Pictorial Statistics",
+  "lines": "L223–L223",
+  "desc": "莫德利关于图形性统计方法的著作，讲解如何以图形代替数字进行统计表达，推动了依索体系在美国的普及。"
+ },
+ {
+  "slug": "international-picture-language",
+  "type": "publication",
+  "title": "《国际图形语言》（International Picture Language）",
+  "name_en": "International Picture Language",
+  "lines": "L205–L205",
+  "desc": "纽拉斯1936年出版的著作，系统阐述以图形进行国际视觉传达的依索体系，是依索体系理论化的关键文本之一。"
+ },
+ {
+  "slug": "krokodil",
+  "type": "publication",
+  "title": "《鳄鱼》（Krokodil）",
+  "name_en": "Krokodil",
+  "lines": "L862–L862",
+  "desc": "苏联讽刺杂志《鳄鱼》，切列姆科自1922年起为其创作讽刺性强、象征鲜明的漫画与海报，是苏联政治讽刺画的重要阵地。"
+ },
+ {
+  "slug": "modern-man-in-the-making",
+  "type": "publication",
+  "title": "《制作现代人》（Modern Man in the Making）",
+  "name_en": "Modern Man in the Making",
+  "lines": "L205–L205",
+  "desc": "纽拉斯1939年出版的著作，与《国际图形语言》同为普及推广图形识别体系的重要文本，以图形讲述现代社会的统计事实。"
+ },
+ {
+  "slug": "museum-journal-voor-moderne-kunst",
+  "type": "publication",
+  "title": "《现代艺术博物馆杂志》（Museum journal Voor Moderne Kunst）",
+  "name_en": "Museum journal Voor Moderne Kunst",
+  "lines": "L598–L598",
+  "desc": "桑德伯格1963年设计的《现代艺术博物馆杂志》，广泛采用空间、几何图形、字体与色彩的强烈对比，体现其试验平面风格的成熟。"
+ },
+ {
+  "slug": "my-discovery-of-america",
+  "type": "publication",
+  "title": "《发现美洲》（My Discovery of America）",
+  "name_en": "My Discovery of America",
+  "lines": "L773–L773",
+  "desc": "马雅可夫斯基1925年出访欧美后出版的游记《发现美洲》，记录其对美国与墨西哥等地的观察，也反映其对西方现代生活的复杂态度。"
+ },
+ {
+  "slug": "satirikon",
+  "type": "publication",
+  "title": "《萨梯利孔》（Satirikon）",
+  "name_en": "Satirikon",
+  "lines": "L777–L777",
+  "desc": "俄国著名讽刺漫画杂志《萨梯利孔》，列别杰夫自1913年起为其创作漫画与插图，培养了他对讽刺图像的把握能力。"
+ },
+ {
+  "slug": "smekhach",
+  "type": "publication",
+  "title": "《欢笑》（Smekhach）",
+  "name_en": "Smekhach",
+  "lines": "L862–L862",
+  "desc": "苏联幽默杂志《欢笑》，与《鳄鱼》同为切列姆科1922年后长期供稿的刊物，其讽刺画与海报延续了革命宣传的批判风格。"
+ },
+ {
+  "slug": "the-lion-and-the-bull",
+  "type": "publication",
+  "title": "《狮子和公牛》（The Lion and the Bull）",
+  "name_en": "The Lion and the Bull",
+  "lines": "L777–L777",
+  "desc": "列别杰夫绘制的儿童书籍《狮子和公牛》，与《许多颜色的书》《马戏》等使其获得“儿童书籍之王”声誉，画面简洁而富童趣。"
+ },
+ {
+  "slug": "the-next-call",
+  "type": "publication",
+  "title": "《下一声呼唤》（The Next Call）",
+  "name_en": "The Next Call",
+  "lines": "L305–L305",
+  "desc": "维德曼1923—1926年自行设计与出版的杂志，尝试照片拼贴、字体与印刷板块变化及材料实验，是荷兰前卫印刷实验的重要载体。"
+ },
+ {
+  "slug": "the-united-states-a-graphic-history",
+  "type": "publication",
+  "title": "《美国：一部图形历史》（The United States: A Graphic History）",
+  "name_en": "The United States: A Graphic History",
+  "lines": "L223–L223",
+  "desc": "莫德利以图形统计方式叙述美国历史的著作，是其在美国推广依索体系的代表性出版物，体现图形叙事的历史写作尝试。"
+ },
+ {
+  "slug": "bar-chart",
+  "type": "term",
+  "title": "条形图表（Bar Chart）",
+  "name_en": "Bar Chart",
+  "lines": "L182–L182",
+  "desc": "条形图表，纽拉斯创造的统计图形形式，至今仍被广泛运用，也是依索体系以图形表达数据的前身。"
+ },
+ {
+  "slug": "experimental-typographic",
+  "type": "term",
+  "title": "试验平面风格（Experimental Typographic）",
+  "name_en": "Experimental Typographic",
+  "lines": "L596–L596",
+  "desc": "桑德伯格战时创造的“试验平面风格”，对版面字体的编排间距与比例精心安排，以单个字母为视觉焦点。"
+ },
+ {
+  "slug": "lubok",
+  "type": "term",
+  "title": "俄国民间风俗版画（Lubok）",
+  "name_en": "Lubok",
+  "lines": "L674–L674",
+  "desc": "俄国民间风俗版画，叙事性强、人物众多并配说明文字，深刻影响阿普西特等早期苏联海报的构图。"
+ },
+ {
+  "slug": "rayok",
+  "type": "term",
+  "title": "洋片画（Rayok）",
+  "name_en": "Rayok",
+  "lines": "L713–L713",
+  "desc": "俄国民间洋片画，与民间版画同为“奥克那窗口”海报借鉴的通俗图像形式，其连环画式叙事便于向民众宣传。"
+ },
+ {
+  "slug": "diamond-chair-ad",
+  "type": "work",
+  "title": "钻石椅广告（Diamond Chair Advertisement）",
+  "name_en": "Diamond Chair Advertisement",
+  "lines": "L629–L629",
+  "desc": "玛特在《纽约客》杂志上为诺尔公司钻石椅设计的广告，宣传贝尔托亚设计的家具，以摄影与版面结合突出产品结构。"
+ },
+ {
+  "slug": "drink-of-victory-poster",
+  "type": "work",
+  "title": "《胜利之饮》（Drink of Victory）",
+  "name_en": "Drink of Victory",
+  "lines": "L791–L791",
+  "desc": "伊万诺夫表现红军战士用钢盔饮水的海报，配文“我们原来喝第聂伯河的水……”，庆祝斯大林格勒胜利后的反攻。"
+ },
+ {
+  "slug": "five-year-plan-victory-poster",
+  "type": "work",
+  "title": "《五年计划的胜利是对资本主义沉重的打击！》（Five-Year Plan Victory）",
+  "name_en": "Five-Year Plan Victory",
+  "lines": "L763–L763",
+  "desc": "苏联第一个五年计划期间的政治海报《五年计划的胜利是对资本主义沉重的打击！》，以工厂、麦田与工农兵形象歌颂建设成就。"
+ },
+ {
+  "slug": "for-the-motherland-poster",
+  "type": "work",
+  "title": "《为了祖国母亲》（For the Motherland）",
+  "name_en": "For the Motherland",
+  "lines": "L696–L696",
+  "desc": "穆尔的政治海报《为了祖国母亲》，以白发老太太的形象直击观者内心，是其人物形象塑造的代表，体现其粗壮线条与强烈对比的风格。"
+ },
+ {
+  "slug": "glory-to-ukrainian-liberators-poster",
+  "type": "work",
+  "title": "《光荣属于乌克兰的解放者，死亡属于德国侵略军》（Glory to the Liberators of Ukraine）",
+  "name_en": "Glory to the Liberators of Ukraine",
+  "lines": "L819–L819",
+  "desc": "施马里诺夫的海报《光荣属于乌克兰的解放者，死亡属于德国侵略军》，是卫国战争后期的宣传作品。"
+ },
+ {
+  "slug": "have-you-volunteered-poster",
+  "type": "work",
+  "title": "《你参加红军了吗？》（Have You Volunteered?）",
+  "name_en": "Have You Volunteered?",
+  "lines": "L709–L709",
+  "desc": "穆尔1920年的政治海报，以黑、白、红三色木刻表现，背景是冒烟的工厂，号召工人参加红军保卫十月革命。"
+ },
+ {
+  "slug": "hey-dont-believe-him-poster",
+  "type": "work",
+  "title": "《嘿，不要相信他！》（Hey, Don't Believe Him!）",
+  "name_en": "Hey, Don't Believe Him!",
+  "lines": "L732–L732",
+  "desc": "马雅可夫斯基为“奥克那窗口”创作的四联海报《嘿，不要相信他！》，以图文结合揭露敌人，体现其诗人和海报设计师的双重身份。"
+ },
+ {
+  "slug": "land-of-heroes-poster",
+  "type": "work",
+  "title": "《英雄辈出的土地》（Land of Heroes）",
+  "name_en": "Land of Heroes",
+  "lines": "L892–L892",
+  "desc": "戈沃科夫1921年的作品《英雄辈出的土地》，歌颂工农兵与祖国，画面以工农兵群像表现革命英雄主义精神。"
+ },
+ {
+  "slug": "long-live-soviet-communist-party-poster",
+  "type": "work",
+  "title": "《苏联共产党万岁》（Long Live the Soviet Communist Party）",
+  "name_en": "Long Live the Soviet Communist Party",
+  "lines": "L872–L872",
+  "desc": "索科洛夫-斯卡利亚1943年的作品《苏联共产党万岁》，以历史场面与英雄主义手法歌颂党与胜利，体现其擅长大场面的特点。"
+ },
+ {
+  "slug": "meeting-over-berlin-poster",
+  "type": "work",
+  "title": "《会师在柏林上空》（Meeting over Berlin）",
+  "name_en": "Meeting over Berlin",
+  "lines": "L834–L834",
+  "desc": "库克鲁尼克西的作品《会师在柏林上空》，表现苏军会师柏林、战胜法西斯的场景，是卫国战争胜利主题的代表作。"
+ },
+ {
+  "slug": "motherland-is-calling-poster",
+  "type": "work",
+  "title": "《祖国在呼唤》（The Motherland Is Calling!）",
+  "name_en": "The Motherland Is Calling!",
+  "lines": "L819–L819",
+  "desc": "托伊泽卫国战争期间创作的政治海报《祖国在呼唤》，以母亲形象号召苏联人民参军抗敌，是卫国战争最著名的宣传画之一。"
+ },
+ {
+  "slug": "red-army-soldier-save-us-poster",
+  "type": "work",
+  "title": "《红军战士，救救我们！》（Red Army Soldier, Save Us!）",
+  "name_en": "Red Army Soldier, Save Us!",
+  "lines": "L819–L819",
+  "desc": "科列茨基卫国战争期间创作的海报《红军战士，救救我们！》，表现战争苦难并号召救援，以受难民众形象激发红军战士的责任。"
+ },
+ {
+  "slug": "red-gift-to-white-landlords-poster",
+  "type": "work",
+  "title": "《送给白色地主的红色礼物》（A Red Gift to the White Landlords）",
+  "name_en": "A Red Gift to the White Landlords",
+  "lines": "L719–L719",
+  "desc": "穆尔1920年的政治海报《送给白色地主的红色礼物》，以讽刺手法打击白军与地主，延续其粗壮线条与强烈对比的风格。"
+ },
+ {
+  "slug": "solemn-oath-poster",
+  "type": "work",
+  "title": "《庄严的誓言》（The Solemn Oath）",
+  "name_en": "The Solemn Oath",
+  "lines": "L707–L707",
+  "desc": "穆尔1920年的政治海报《庄严的誓言》，以工农兵形象表现保卫革命成果的决心，黑红对比强烈、宣传性鲜明。"
+ },
+ {
+  "slug": "storm-let-it-come-poster",
+  "type": "work",
+  "title": "《暴风雨，来得更猛些吧》（Let the Storm Come Stronger）",
+  "name_en": "Let the Storm Come Stronger",
+  "lines": "L899–L899",
+  "desc": "叶菲莫夫的政治海报《暴风雨，来得更猛些吧》，以强烈讽刺笔调号召抗击法西斯，是其政治讽刺画的代表。"
+ },
+ {
+  "slug": "thunder-and-lightning-poster",
+  "type": "work",
+  "title": "《电闪雷鸣》（Thunder and Lightning）",
+  "name_en": "Thunder and Lightning",
+  "lines": "L833–L833",
+  "desc": "库克鲁尼克西1920年的作品《电闪雷鸣》，以象征性图像表现革命斗争的声势，画面动势强烈、寓意鲜明突出。"
+ },
+ {
+  "slug": "tulip-chair-ad",
+  "type": "work",
+  "title": "郁金香椅广告（Tulip Chair Advertisement）",
+  "name_en": "Tulip Chair Advertisement",
+  "lines": "L621–L621",
+  "desc": "玛特为诺尔公司设计的郁金香椅广告，宣传萨里宁设计的椅子，是美国20世纪五六十年代平面设计经典。"
+ },
+ {
+  "slug": "world-empire-chart",
+  "type": "work",
+  "title": "“世界帝国”图表（World Empire Chart）",
+  "name_en": "World Empire Chart",
+  "lines": "L187–L187",
+  "desc": "纽拉斯设计的“世界帝国”图表，以每一个人形代表一千万人口，是依索体系象征性图形的典型示范。"
+ }
+]

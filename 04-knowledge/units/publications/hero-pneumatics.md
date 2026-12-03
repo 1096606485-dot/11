@@ -1,6 +1,6 @@
 ---
-title: 《气体力学》（Pneumatics）
-name_en: Pneumatics
+title: 《气体力学》（Hero’s Pneumatics）
+name_en: Hero's Pneumatics
 name_original: Πνευματικά
 language_original: el
 type: publication

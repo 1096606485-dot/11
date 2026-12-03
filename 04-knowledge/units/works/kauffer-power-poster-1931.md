@@ -27,7 +27,7 @@ sources:
 hierarchy_scope_note: 章节标签 vol2-ch23；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
 relations:
 - relation_type: created_by
-  target: ../persons/e-mcknight-kauffer.md
+  target: ../persons/edward-mcknight-kauffer.md
   target_type: person
   note: 考福尔 1931 年设计《动力》海报。
   evidence_ref:
@@ -93,7 +93,7 @@ version: 1
 
 ## 相关知识元
 
-- [麦克莱特·考福尔（E. McKnight Kauffer）](../persons/e-mcknight-kauffer.md)（创作者：考福尔 1931 年设计《动力》海报。）
+- [麦克莱特·考福尔（E. McKnight Kauffer）](../persons/edward-mcknight-kauffer.md)（创作者：考福尔 1931 年设计《动力》海报。）
 - [伦敦旅客委员会（London Passenger Transport Board）](../institutions/london-passenger-transport-board.md)（委托者：海报由皮克主持的伦敦交通系统委托。）
 - [石版海报印刷（Lithographic Poster Printing）](../procedures/lithographic-poster-printing.md)（使用工艺：海报以石版印刷。）
 

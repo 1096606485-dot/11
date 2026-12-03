@@ -1,0 +1,354 @@
+[
+ {
+  "slug": "constantinople-capital-330",
+  "type": "event",
+  "title": "君士坦丁堡定都（Constantinople, 330/337）",
+  "name_en": "Constantinople Capital",
+  "lines": "L132–L132",
+  "desc": "330年康斯坦丁在拜占庭重建皇宫，337年其去世后城市更名为君士坦丁堡，成为拜占庭帝国中心。"
+ },
+ {
+  "slug": "eruption-of-vesuvius-79",
+  "type": "event",
+  "title": "维苏威火山爆发（Eruption of Vesuvius, 79）",
+  "name_en": "Eruption of Vesuvius",
+  "lines": "L100–L100",
+  "desc": "公元79年维苏威火山爆发掩埋庞贝与赫库兰尼姆，使大量店铺标识与手写公告得以保存。"
+ },
+ {
+  "slug": "fall-of-rome-476",
+  "type": "event",
+  "title": "西罗马帝国灭亡（Fall of Rome, 476）",
+  "name_en": "Fall of Rome",
+  "lines": "L20–L20",
+  "desc": "公元476年日耳曼侵略者废黜罗慕路斯·奥古斯都，本书以此作为西罗马帝国终结与古典时期下限。"
+ },
+ {
+  "slug": "founding-of-byzantium-667-bce",
+  "type": "event",
+  "title": "拜占庭建城（Founding of Byzantium, 667 BCE）",
+  "name_en": "Founding of Byzantium",
+  "lines": "L132–L132",
+  "desc": "公元前667年希腊殖民者在博斯普鲁斯海峡建立贸易城市，以国王拜占斯之名命名。"
+ },
+ {
+  "slug": "roman-army",
+  "type": "institution",
+  "title": "罗马军队（Roman Army）",
+  "name_en": "Roman Army",
+  "lines": "L76–L78",
+  "desc": "罗马帝国的军事组织，其军工需求推动装甲工厂、头盔铸造与弩炮等攻城机械的发展。"
+ },
+ {
+  "slug": "amasis",
+  "type": "person",
+  "title": "阿玛西斯（Amasis）",
+  "name_en": "Amasis",
+  "lines": "L31–L31",
+  "desc": "希腊陶器画家，图3.01 所载约公元前540年雅典赤陶基里克斯杯的作者。"
+ },
+ {
+  "slug": "byzas",
+  "type": "person",
+  "title": "拜占斯（Byzas）",
+  "name_en": "Byzas",
+  "lines": "L132–L132",
+  "desc": "传说中的希腊国王，公元前667年希腊殖民者以其名命名拜占庭城。"
+ },
+ {
+  "slug": "constantine",
+  "type": "person",
+  "title": "康斯坦丁大帝（Constantine the Great）",
+  "name_en": "Constantine the Great",
+  "lines": "L132–L132",
+  "desc": "罗马皇帝，公元330年在拜占庭重建皇宫，其去世后城市更名为君士坦丁堡。"
+ },
+ {
+  "slug": "euphronios",
+  "type": "person",
+  "title": "欧弗洛尼奥斯（Euphronios）",
+  "name_en": "Euphronios",
+  "lines": "L26–L26",
+  "desc": "希腊陶器画家，本书举其为仅以画家身份署名的匠人，与兼作陶工的埃克塞基亚斯相对。"
+ },
+ {
+  "slug": "exekias",
+  "type": "person",
+  "title": "埃克塞基亚斯（Exekias）",
+  "name_en": "Exekias",
+  "lines": "L26–L26",
+  "desc": "希腊陶艺家兼画家，是少数同时在陶器上署陶工与画家名的匠人。"
+ },
+ {
+  "slug": "pericles",
+  "type": "person",
+  "title": "伯里克利（Pericles）",
+  "name_en": "Pericles",
+  "lines": "L14–L14",
+  "desc": "雅典政治家，其统治时期雅典文化与建筑繁荣，本书以此对照罗马的对外扩张。"
+ },
+ {
+  "slug": "phidias",
+  "type": "person",
+  "title": "菲狄亚斯（Phidias）",
+  "name_en": "Phidias",
+  "lines": "L18–L18",
+  "desc": "希腊雕刻家，普鲁塔克将其与波留克列特斯并举，说明艺术家即使作品令人愉悦也不因此获得尊重。"
+ },
+ {
+  "slug": "romulus-augustus",
+  "type": "person",
+  "title": "罗慕路斯·奥古斯都（Romulus Augustus）",
+  "name_en": "Romulus Augustus",
+  "lines": "L20–L20",
+  "desc": "西罗马末代皇帝，公元476年被日耳曼侵略者废黜，本书以此标志罗马陷落。"
+ },
+ {
+  "slug": "athens",
+  "type": "place",
+  "title": "雅典（Athens）",
+  "name_en": "Athens",
+  "lines": "L14–L14",
+  "desc": "希腊阿提卡地区的城邦，伯里克利统治下文化繁荣，也是希腊陶器与公共图像的重要中心。"
+ },
+ {
+  "slug": "byzantium",
+  "type": "place",
+  "title": "拜占庭（Byzantium）",
+  "name_en": "Byzantium",
+  "lines": "L132–L132",
+  "desc": "公元前667年希腊殖民者在博斯普鲁斯海峡建立的贸易城邦，为君士坦丁堡前身。"
+ },
+ {
+  "slug": "hallstatt",
+  "type": "place",
+  "title": "哈尔斯塔特（Hallstatt）",
+  "name_en": "Hallstatt",
+  "lines": "L120–L120",
+  "desc": "奥地利上奥地利州的考古遗址，因铁剑、匕首等陪葬品而成为哈尔斯塔特文化命名地。"
+ },
+ {
+  "slug": "herculaneum",
+  "type": "place",
+  "title": "赫库兰尼姆（Herculaneum）",
+  "name_en": "Herculaneum",
+  "lines": "L96–L96",
+  "desc": "意大利罗马城市，与庞贝一同被公元79年维苏威火山爆发掩埋，出土手绘鞋匠标识等。"
+ },
+ {
+  "slug": "la-tene",
+  "type": "place",
+  "title": "拉坦诺（La Tène）",
+  "name_en": "La Tène",
+  "lines": "L122–L122",
+  "desc": "铁器时代考古文化的命名地，该文化公元前450年至公元1世纪分布于爱尔兰、英国、法国、西班牙与奥地利部分地区。"
+ },
+ {
+  "slug": "pompeii",
+  "type": "place",
+  "title": "庞贝（Pompeii）",
+  "name_en": "Pompeii",
+  "lines": "L96–L100",
+  "desc": "意大利坎帕尼亚的罗马城市，公元79年维苏威火山爆发后被掩埋，保存了大量店铺标识与公告。"
+ },
+ {
+  "slug": "syracuse",
+  "type": "place",
+  "title": "锡拉库扎（Syracuse）",
+  "name_en": "Syracuse",
+  "lines": "L76–L76",
+  "desc": "西西里岛城市，公元前100年前罗马人在此建立大规模装甲工厂。"
+ },
+ {
+  "slug": "mold-casting",
+  "type": "procedure",
+  "title": "模具铸造（Mold Casting）",
+  "name_en": "Mold Casting",
+  "lines": "L80–L80",
+  "desc": "罗马金属与陶瓷器物的批量生产工艺：先塑模再制模具，铸件经车床反转与切割修整。"
+ },
+ {
+  "slug": "water-milling",
+  "type": "procedure",
+  "title": "水力磨粉（Water Milling）",
+  "name_en": "Water Milling",
+  "lines": "L74–L74",
+  "desc": "以水轮驱动磨盘的罗马动力技术，2世纪起广泛用于磨粉，并扩展至锯木、切石与锻造。"
+ },
+ {
+  "slug": "hero-belopoica",
+  "type": "publication",
+  "title": "《弹弩》（Belopoica）",
+  "name_en": "Belopoica",
+  "lines": "L48–L48",
+  "desc": "希罗关于弹射武器与弩炮制造的著作，属于其力学技术论著之一。"
+ },
+ {
+  "slug": "hero-dioptra",
+  "type": "publication",
+  "title": "《折光仪》（Dioptra）",
+  "name_en": "Dioptra",
+  "lines": "L48–L48",
+  "desc": "希罗的测量与光学仪器著作，与《气体力学》《弹弩》《力学》并列为其传世技术论著。"
+ },
+ {
+  "slug": "hero-mechanics",
+  "type": "publication",
+  "title": "《力学》（Mechanics）",
+  "name_en": "Mechanics",
+  "lines": "L48–L48",
+  "desc": "希罗的力学著作，描述螺旋压榨机如何从橄榄榨油、从葡萄萃取红酒。"
+ },
+ {
+  "slug": "philon-pneumatics",
+  "type": "publication",
+  "title": "《气体力学》（Philon’s Pneumatics）",
+  "name_en": "Philon's Pneumatics",
+  "lines": "L138–L138",
+  "desc": "菲隆的气动装置著作，水磨最早见于该书，另载链式弩、自动排水盥洗盆与自动倒酒装置。"
+ },
+ {
+  "slug": "ballista",
+  "type": "term",
+  "title": "床弩炮（Ballista）",
+  "name_en": "Ballista",
+  "lines": "L78–L78",
+  "desc": "罗马用于射击远程目标的投射器械，属于人力驱动的重型弩炮。"
+ },
+ {
+  "slug": "capitalis-rustica",
+  "type": "term",
+  "title": "简写大写字体（Capitalis Rustica）",
+  "name_en": "Capitalis Rustica",
+  "lines": "L116–L116",
+  "desc": "罗马用于书面文字的简写大写字体，见于庞贝与赫库兰尼姆墙壁张贴的告示。"
+ },
+ {
+  "slug": "carroballista",
+  "type": "term",
+  "title": "轻弩炮（Carroballista）",
+  "name_en": "Carroballista",
+  "lines": "L78–L78",
+  "desc": "由马车驱动的可移动罗马火炮，与床弩炮联合使用。"
+ },
+ {
+  "slug": "etruscans",
+  "type": "term",
+  "title": "伊特鲁亚人（Etruscans）",
+  "name_en": "Etruscans",
+  "lines": "L104–L104",
+  "desc": "意大利早期民族，采用并发展希腊文字系统，再把字母表传给罗马人。"
+ },
+ {
+  "slug": "greek-alphabet",
+  "type": "term",
+  "title": "希腊字母表（Greek Alphabet）",
+  "name_en": "Greek Alphabet",
+  "lines": "L64–L64",
+  "desc": "希腊人约公元前1000年从腓尼基字母改造、把部分辅音转为元音，并于公元前400年左右标准化的音标字母表。"
+ },
+ {
+  "slug": "hallstatt-culture",
+  "type": "term",
+  "title": "哈尔斯塔特文化（Hallstatt Culture）",
+  "name_en": "Hallstatt Culture",
+  "lines": "L120–L120",
+  "desc": "以前罗马时期哈尔斯塔特遗址命名的铁器时代文化，以青铜/铁/金容器、头盔、盾牌与马饰为特点。"
+ },
+ {
+  "slug": "la-tene-culture",
+  "type": "term",
+  "title": "拉坦诺文化（La Tène Culture）",
+  "name_en": "La Tène Culture",
+  "lines": "L122–L122",
+  "desc": "公元前450年至公元1世纪的铁器时代文化，分布于爱尔兰、英国、法国、西班牙与奥地利部分地区，凯尔特人与高卢人属于该文化。"
+ },
+ {
+  "slug": "latin-alphabet",
+  "type": "term",
+  "title": "拉丁字母表（Latin Alphabet）",
+  "name_en": "Latin Alphabet",
+  "lines": "L104–L104",
+  "desc": "经伊楚利亚人传入并发展的希腊系字母表，罗马人将其字母由24个减至23个，中世纪再增3个成为26个。"
+ },
+ {
+  "slug": "oinochoe",
+  "type": "term",
+  "title": "大酒壶（Oinochoe）",
+  "name_en": "Oinochoe",
+  "lines": "L26–L26",
+  "desc": "像水壶一样的希腊酒器，底部圆形、瓶颈较薄并带壶口。"
+ },
+ {
+  "slug": "roman-iron-age",
+  "type": "term",
+  "title": "罗马铁器时代（Roman Iron Age）",
+  "name_en": "Roman Iron Age",
+  "lines": "L124–L124",
+  "desc": "斯堪的纳维亚、德国北部与荷兰的铁器时代分期，反映罗马帝国对日耳曼部族的影响。"
+ },
+ {
+  "slug": "scorpio",
+  "type": "term",
+  "title": "蝎式弩（Scorpio）",
+  "name_en": "Scorpio",
+  "lines": "L78–L78",
+  "desc": "小型类似弹弓的罗马弩炮，可单人操作，与其他弩炮相比更为轻便。"
+ },
+ {
+  "slug": "siege-tortoise",
+  "type": "term",
+  "title": "龟盾攻城车（Siege Tortoise）",
+  "name_en": "Siege Tortoise",
+  "lines": "L58–L58",
+  "desc": "以成角度组装木板构成、形似房顶的攻城防护车，保护接近城墙的士兵。"
+ },
+ {
+  "slug": "uncials",
+  "type": "term",
+  "title": "安色尔字体（Uncials）",
+  "name_en": "Uncials",
+  "lines": "L66–L66",
+  "desc": "公元2世纪希腊抄写员创造的圆形字体，书写于莎草纸手稿，成为记录希腊思想的主要形式。"
+ },
+ {
+  "slug": "amasis-kylix",
+  "type": "work",
+  "title": "阿玛西斯基里克斯杯（Amasis Kylix）",
+  "name_en": "Amasis Kylix",
+  "lines": "L31–L31",
+  "desc": "图3.01 所载约公元前540年的雅典赤陶基里克斯杯，杯面绘马厩内四匹马与两名骑手，作者阿玛西斯。"
+ },
+ {
+  "slug": "crosby-garrett-helmet",
+  "type": "work",
+  "title": "克罗斯比·加勒特头盔（Crosby Garrett Helmet）",
+  "name_en": "Crosby Garrett Helmet",
+  "lines": "L76–L76",
+  "desc": "1至2世纪的罗马青铜阅兵头盔，带自然主义青年面甲与弗里吉亚帽形盔体，象征摆脱专制获得自由。"
+ },
+ {
+  "slug": "hegeso-stele",
+  "type": "work",
+  "title": "赫格索石碑（Hegeso Stele）",
+  "name_en": "Hegeso Stele",
+  "lines": "L43–L43",
+  "desc": "约公元前420年的希腊墓碑浮雕，图上刻有克里斯莫斯椅，是本书说明座椅形制的图像证据。"
+ },
+ {
+  "slug": "justinian-inscription",
+  "type": "work",
+  "title": "查士丁尼门楣铭文（Justinian Inscription）",
+  "name_en": "Justinian Inscription",
+  "lines": "L69–L69",
+  "desc": "图3.04 所载查士丁尼大帝门楣大理石铭文；图注作“公元前538年”，与查士丁尼在位时间不符，疑为公元538年之误。"
+ },
+ {
+  "slug": "sella-curulis",
+  "type": "work",
+  "title": "克尔利斯椅（Sella Curulis）",
+  "name_en": "Sella Curulis",
+  "lines": "L82–L82",
+  "desc": "罗马地方法官使用的 X 型折叠公务椅，形制类似埃及与希腊此前的折叠椅设计。"
+ }
+]

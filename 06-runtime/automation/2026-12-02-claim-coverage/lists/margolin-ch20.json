@@ -1,0 +1,970 @@
+[
+ {
+  "slug": "1905-revolution",
+  "type": "event",
+  "title": "1905 年俄国革命（Russian Revolution of 1905）",
+  "name_en": "Russian Revolution of 1905",
+  "lines": "L7–L9",
+  "desc": "1905 年血腥周日引发的大规模反沙皇运动，催生近 400 种讽刺期刊。"
+ },
+ {
+  "slug": "1918-rsfsr-constitution",
+  "type": "event",
+  "title": "1918 年苏俄宪法（RSFSR Constitution, 1918）",
+  "name_en": "RSFSR Constitution",
+  "lines": "L27–L27",
+  "desc": "1918 年 7 月公布的苏俄宪法确立锤子与镰刀为工农联盟的国家标志。"
+ },
+ {
+  "slug": "1923-agricultural-exhibition",
+  "type": "event",
+  "title": "1923 年全联盟农业展览会（All-Union Agricultural Exhibition, 1923）",
+  "name_en": "All-Union Agricultural Exhibition",
+  "lines": "L212–L212",
+  "desc": "1923 年莫斯科的大型展览，埃克斯特领导展馆装饰，是艺术家与建筑师合作展览设计的开端。"
+ },
+ {
+  "slug": "1924-children-literature-decree",
+  "type": "event",
+  "title": "1924 年儿童文学法令（Children's Literature Decree, 1924）",
+  "name_en": "Children's Literature Decree",
+  "lines": "L316–L316",
+  "desc": "1924 年 2 月共产党颁布法令，计划创建以当代世界为主题的儿童文学，取代童话与民间故事。"
+ },
+ {
+  "slug": "1925-paris-expo",
+  "type": "event",
+  "title": "1925 年巴黎装饰艺术博览会（Paris Exposition, 1925）",
+  "name_en": "Paris Exposition of Decorative Arts, 1925",
+  "lines": "L151–L151",
+  "desc": "1925 年巴黎国际装饰艺术与现代工业博览会，罗德琴科设计苏联展馆工人俱乐部模型。"
+ },
+ {
+  "slug": "bloody-sunday",
+  "type": "event",
+  "title": "血腥周日（Bloody Sunday, 1905）",
+  "name_en": "Bloody Sunday",
+  "lines": "L7–L7",
+  "desc": "1905 年 1 月沙皇士兵向游行至冬宫的抗议者开枪，引发大规模革命运动。"
+ },
+ {
+  "slug": "october-revolution-1917",
+  "type": "event",
+  "title": "1917 年十月革命（October Revolution, 1917）",
+  "name_en": "October Revolution",
+  "lines": "L23–L23",
+  "desc": "1917 年 10 月布尔什维克推翻临时政府，建立苏维埃政权。"
+ },
+ {
+  "slug": "russian-civil-war",
+  "type": "event",
+  "title": "俄国内战（Russian Civil War, 1918–1921）",
+  "name_en": "Russian Civil War",
+  "lines": "L23–L23",
+  "desc": "1918–1921 年布尔什维克红军与白军及外国干涉军的战争，期间宣传列车、海报与政治教育大规模展开。"
+ },
+ {
+  "slug": "amo-factory",
+  "type": "institution",
+  "title": "阿莫工厂（AMO Factory）",
+  "name_en": "AMO Factory",
+  "lines": "L224–L224",
+  "desc": "1916 年成立的莫斯科汽车工厂，1924–1931 年生产 F-15 卡车，用于农产品运输。"
+ },
+ {
+  "slug": "bolshevik-party",
+  "type": "institution",
+  "title": "布尔什维克党（Bolshevik Party）",
+  "name_en": "Bolshevik Party",
+  "lines": "L23–L23",
+  "desc": "列宁领导的俄国革命政党，1917 年夺取政权并建立共产党宣传与教育机构。"
+ },
+ {
+  "slug": "dobrolet",
+  "type": "institution",
+  "title": "多波勒特（Dobrolet）",
+  "name_en": "Dobrolet",
+  "lines": "L236–L236",
+  "desc": "促进苏联航空制造业投资的机构，罗德琴科为其设计商标。"
+ },
+ {
+  "slug": "gosizdat",
+  "type": "institution",
+  "title": "戈斯达特出版社（Gosizdat）",
+  "name_en": "Gosizdat",
+  "lines": "L234–L272",
+  "desc": "1919 年建立的国营出版社，接管大部分出版业务，出版文学经典、教科书与宣传册，并设儿童出版部。"
+ },
+ {
+  "slug": "goskino",
+  "type": "institution",
+  "title": "戈斯基诺影业（Goskino）",
+  "name_en": "Goskino",
+  "lines": "L255–L255",
+  "desc": "1922 年建立的国营电影机构，1926 年改名索基诺，负责电影制作与发行。"
+ },
+ {
+  "slug": "gum",
+  "type": "institution",
+  "title": "古姆百货公司（GUM）",
+  "name_en": "GUM",
+  "lines": "L232–L236",
+  "desc": "莫斯科大型国营百货商场，是罗德琴科/马雅科夫斯基广告代理的重要客户。"
+ },
+ {
+  "slug": "kamerny-theater",
+  "type": "institution",
+  "title": "卡莫尼剧院（Kamerny Theater）",
+  "name_en": "Kamerny Theater",
+  "lines": "L210–L210",
+  "desc": "泰罗夫在莫斯科领导的剧院，与维斯宁等构成主义设计师合作舞台布景。"
+ },
+ {
+  "slug": "mosdrev",
+  "type": "institution",
+  "title": "莫斯科木材国营机构（Mosdrev）",
+  "name_en": "Mosdrev",
+  "lines": "L179–L179",
+  "desc": "莫斯科木材国营机构，制作 Vkhutemas 金木系为工人俱乐部设计的家具。"
+ },
+ {
+  "slug": "red-army",
+  "type": "institution",
+  "title": "红军（Red Army）",
+  "name_en": "Red Army",
+  "lines": "L27–L27",
+  "desc": "布尔什维克在内战中建立的军队，红星与锤子镰刀成为其象征，也是宣传海报的核心主题。"
+ },
+ {
+  "slug": "reklam",
+  "type": "institution",
+  "title": "雷克拉姆电影（Reklam）",
+  "name_en": "Reklam",
+  "lines": "L259–L259",
+  "desc": "索基诺下属电影海报部门，由茹科勒斯基领导，监管苏联本土与引进电影的海报设计。"
+ },
+ {
+  "slug": "rezinotrest",
+  "type": "institution",
+  "title": "雷兹诺切斯特（Rezinotrest）",
+  "name_en": "Rezinotrest",
+  "lines": "L236–L236",
+  "desc": "苏联轻工业国营企业，生产橡胶制品，是罗德琴科/马雅科夫斯基广告代理的客户。"
+ },
+ {
+  "slug": "sintskulptarkh",
+  "type": "institution",
+  "title": "雕塑与建筑的结合体（Sinskul'ptarkh）",
+  "name_en": "Sinskul'ptarkh",
+  "lines": "L115–L115",
+  "desc": "1919 年成立的雕塑家与建筑师小组，研究多种艺术形式结合的项目。"
+ },
+ {
+  "slug": "sovkino",
+  "type": "institution",
+  "title": "索基诺（Sovkino）",
+  "name_en": "Sovkino",
+  "lines": "L255–L255",
+  "desc": "1926 年由戈斯基诺改名的国营电影机构，监管电影海报设计部门雷克拉姆。"
+ },
+ {
+  "slug": "svomas",
+  "type": "institution",
+  "title": "自由艺术工作室（SVOMAS）",
+  "name_en": "SVOMAS",
+  "lines": "L139–L139",
+  "desc": "1918 年由莫斯科绘画雕塑建筑学院与斯特罗加诺夫应用艺术学院合并而成的自由艺术工作室，是 Vkhutemas 前身。"
+ },
+ {
+  "slug": "tsagi",
+  "type": "institution",
+  "title": "中央航空水动力研究院（TsAGI）",
+  "name_en": "TsAGI",
+  "lines": "L220–L220",
+  "desc": "苏联中央航空水动力研究院，图波列夫在此领导飞机设计局，成为苏联飞机设计中心。"
+ },
+ {
+  "slug": "unovis",
+  "type": "institution",
+  "title": "新艺术拥护者（UNOVIS）",
+  "name_en": "UNOVIS",
+  "lines": "L88–L88",
+  "desc": "马列维奇在维特伯斯克组建的至上主义小组，目标是为生活与工程创造图形而非仅作画。"
+ },
+ {
+  "slug": "vitebsk-art-institute",
+  "type": "institution",
+  "title": "维特伯斯克艺术学院（Vitebsk Art Institute）",
+  "name_en": "Vitebsk Art Institute",
+  "lines": "L82–L82",
+  "desc": "内战期间先锋派艺术教育中心，马列维奇、夏加尔与利西茨基在此活动。"
+ },
+ {
+  "slug": "vkhutein",
+  "type": "institution",
+  "title": "高等艺术工艺学院（Vkhutein）",
+  "name_en": "Vkhutein",
+  "lines": "L145–L165",
+  "desc": "Vkhutemas 改名后的高等艺术工艺学院，1930 年关闭，部分系成为独立学院。"
+ },
+ {
+  "slug": "workshop-contemporary-dress",
+  "type": "institution",
+  "title": "当代服装作坊（Workshop on Contemporary Dress）",
+  "name_en": "Workshop on Contemporary Dress",
+  "lines": "L175–L175",
+  "desc": "拉玛诺娃 1918 年成立的服装设计作坊，为工人阶级设计实用美观、低成本服装。"
+ },
+ {
+  "slug": "world-of-art",
+  "type": "institution",
+  "title": "艺术世界（World of Art）",
+  "name_en": "World of Art",
+  "lines": "L9–L9",
+  "desc": "俄国艺术团体与杂志，成员参与讽刺期刊与书籍插图，连接象征主义与设计。"
+ },
+ {
+  "slug": "zhivskulptarkh",
+  "type": "institution",
+  "title": "美术、雕塑与建筑的结合体（Zhivskul'ptarkh）",
+  "name_en": "Zhivskul'ptarkh",
+  "lines": "L115–L115",
+  "desc": "由 Sinskul'ptarkh 更名而来的小组，罗德琴科等加入，设计公共住房、宣传亭等新社会功能项目。"
+ },
+ {
+  "slug": "alexander-tairov",
+  "type": "person",
+  "title": "亚历山大·泰罗夫（Alexander Tairov）",
+  "name_en": "Alexander Tairov",
+  "lines": "L210–L210",
+  "desc": "卡莫尼剧院导演，与维斯宁合作《周四的男人》舞台设计，尝试繁复木质结构与真实城市布景。"
+ },
+ {
+  "slug": "alexander-vesnin",
+  "type": "person",
+  "title": "亚历山大·维斯宁（Alexander Vesnin）",
+  "name_en": "Alexander Vesnin",
+  "lines": "L60–L60",
+  "desc": "苏联建筑师，与维克多装饰克里姆林宫，并为卡莫尼剧院设计构成主义舞台布景。"
+ },
+ {
+  "slug": "alexandra-ekster",
+  "type": "person",
+  "title": "亚历山德拉·埃克斯特（Alexandra Ekster）",
+  "name_en": "Alexandra Ekster",
+  "lines": "L212–L212",
+  "desc": "俄国/苏联艺术家，1923 年全联盟农业展览会领导展馆外部装饰设计。"
+ },
+ {
+  "slug": "alexei-filippov",
+  "type": "person",
+  "title": "阿列克谢·菲利波夫（Alexei Filippov）",
+  "name_en": "Alexei Filippov",
+  "lines": "L163–L163",
+  "desc": "Vkhutemas 陶瓷系最有影响力的教师，反对装饰、支持干净简约风格。"
+ },
+ {
+  "slug": "anatoly-belsky",
+  "type": "person",
+  "title": "阿纳托利·贝尔斯基（Anatoly Belsky）",
+  "name_en": "Anatoly Belsky",
+  "lines": "L259–L259",
+  "desc": "雷克拉姆部门的电影海报设计师。"
+ },
+ {
+  "slug": "anton-lavinsky",
+  "type": "person",
+  "title": "安东·拉温斯基（Anton Lavinsky）",
+  "name_en": "Anton Lavinsky",
+  "lines": "L159–L251",
+  "desc": "构成主义设计师，Vkhutemas 木工系教授，参与生产艺术与书籍促销街亭设计。"
+ },
+ {
+  "slug": "b-zemlyanitsyn",
+  "type": "person",
+  "title": "B. 扎利安尼辛（B. Zemlyanitsyn）",
+  "name_en": "B. Zemlyanitsyn",
+  "lines": "L161–L161",
+  "desc": "利西茨基的学生，在 Vkhutemas 设计可批量生产的折叠椅。"
+ },
+ {
+  "slug": "boris-arvatov",
+  "type": "person",
+  "title": "鲍里斯·阿尔瓦托夫（Boris Arvatov）",
+  "name_en": "Boris Arvatov",
+  "lines": "L103–L103",
+  "desc": "俄国艺术理论家，参与“生产艺术”与“艺术家—制造商”角色讨论。"
+ },
+ {
+  "slug": "boris-kushner",
+  "type": "person",
+  "title": "鲍里斯·库什纳（Boris Kushner）",
+  "name_en": "Boris Kushner",
+  "lines": "L103–L103",
+  "desc": "参与生产艺术争论的俄国理论家。"
+ },
+ {
+  "slug": "eva-zeisel",
+  "type": "person",
+  "title": "伊娃·齐塞尔（Eva Zeisel）",
+  "name_en": "Eva Zeisel",
+  "lines": "L189–L189",
+  "desc": "匈牙利陶瓷艺术家，前包豪斯学生，在罗蒙诺索夫厂应用至上主义装饰，后任苏联玻璃陶瓷工业艺术总监。"
+ },
+ {
+  "slug": "gustav-klutsis",
+  "type": "person",
+  "title": "古斯塔夫·克鲁特西斯（Gustav Klutsis）",
+  "name_en": "Gustav Klutsis",
+  "lines": "L298–L304",
+  "desc": "Vkhutemas 学生/教师，早期职业生涯广泛使用蒙太奇照片，自称在苏联发明摄影蒙太奇，主要用于宣传。"
+ },
+ {
+  "slug": "ilya-repin",
+  "type": "person",
+  "title": "伊利娅·列平（Ilya Repin）",
+  "name_en": "Ilya Repin",
+  "lines": "L9–L9",
+  "desc": "俄国画家，在圣彼得堡艺术学院培养讽刺期刊漫画家。"
+ },
+ {
+  "slug": "j-c-leyendecker",
+  "type": "person",
+  "title": "J. C. 莱恩德克（J. C. Leyendecker）",
+  "name_en": "J. C. Leyendecker",
+  "lines": "L253–L253",
+  "desc": "美国插画家，其商业插画风格影响了苏联部分广告与包装设计。"
+ },
+ {
+  "slug": "konstantin-melnikov",
+  "type": "person",
+  "title": "康斯坦丁·梅尔尼科夫（Konstantin Melnikov）",
+  "name_en": "Konstantin Melnikov",
+  "lines": "L181–L181",
+  "desc": "苏联激进现代主义建筑师，其建筑风格与 1920 年代商业家具的保守形成对比。"
+ },
+ {
+  "slug": "konstantin-yuon",
+  "type": "person",
+  "title": "康斯坦丁·耶昂（Konstantin Yuon）",
+  "name_en": "Konstantin Yuon",
+  "lines": "L240–L240",
+  "desc": "现实主义画家，领导莫塞普罗姆中央艺术处，设计该公司广告、包装与价目表。"
+ },
+ {
+  "slug": "lev-kuleshov",
+  "type": "person",
+  "title": "列维·库勒修（Lev Kuleshov）",
+  "name_en": "Lev Kuleshov",
+  "lines": "L255–L255",
+  "desc": "苏联电影导演与理论家，蒙太奇效应研究的先驱。"
+ },
+ {
+  "slug": "ludwig-hohlwein",
+  "type": "person",
+  "title": "路德维希·霍尔维恩（Ludwig Hohlwein）",
+  "name_en": "Ludwig Hohlwein",
+  "lines": "L253–L253",
+  "desc": "德国海报设计师，其风格影响苏联广告与包装的视觉语言。"
+ },
+ {
+  "slug": "lyudmila-mayakovskaya",
+  "type": "person",
+  "title": "柳德米拉·马雅科夫斯基亚（Lyudmila Mayakovskaya）",
+  "name_en": "Lyudmila Mayakovskaya",
+  "lines": "L177–L177",
+  "desc": "纺织品设计师，马雅科夫斯基的姐姐，在丝绸工厂学习喷绘，设计受构成主义几何与光能爆发启发的图案。"
+ },
+ {
+  "slug": "m-bulanov",
+  "type": "person",
+  "title": "M. 布拉诺夫（M. Bulanov）",
+  "name_en": "M. Bulanov",
+  "lines": "L240–L240",
+  "desc": "苏联海报设计师，1927 年为默片《莫塞普罗姆香烟女孩》绘制明星海报。"
+ },
+ {
+  "slug": "marc-chagall",
+  "type": "person",
+  "title": "马克·夏加尔（Marc Chagall）",
+  "name_en": "Marc Chagall",
+  "lines": "L86–L86",
+  "desc": "画家，把利西茨基带到维特伯斯克艺术学院并让其领导建筑与视觉艺术工作室。"
+ },
+ {
+  "slug": "mikhail-tarabukin",
+  "type": "person",
+  "title": "米克黑尔·塔拉布金（Mikhail Tarabukin）",
+  "name_en": "Mikhail Tarabukin",
+  "lines": "L103–L103",
+  "desc": "参与生产艺术争论的俄国艺术理论家。"
+ },
+ {
+  "slug": "moisei-ginzburg",
+  "type": "person",
+  "title": "莫伊西·金兹伯格（Moisei Ginzburg）",
+  "name_en": "Moisei Ginzburg",
+  "lines": "L181–L181",
+  "desc": "苏联构成主义建筑师与理论家，与梅尔尼科夫、拉多夫斯基并列为激进建筑风格代表。"
+ },
+ {
+  "slug": "n-g-smirnov",
+  "type": "person",
+  "title": "N. G. 斯米尔诺夫（N. G. Smirnov）",
+  "name_en": "N. G. Smirnov",
+  "lines": "L320–L320",
+  "desc": "儿童科普作者，撰写《盘子从哪来？》，由格蕾娜/奥尔佳姐妹插图。"
+ },
+ {
+  "slug": "nadezhda-lamanova",
+  "type": "person",
+  "title": "纳德日达·拉玛诺娃（Nadezhda Lamanova）",
+  "name_en": "Nadezhda Lamanova",
+  "lines": "L173–L175",
+  "desc": "革命前著名服装设计师，1918 年成立“当代服装作坊”，为工人阶级设计简洁、廉价、易制造的服装。"
+ },
+ {
+  "slug": "nicholas-ii",
+  "type": "person",
+  "title": "尼古拉二世（Nicholas II）",
+  "name_en": "Nicholas II",
+  "lines": "L7–L7",
+  "desc": "俄国末代沙皇，拒绝放弃独裁统治，1905 年血腥周日与随后革命运动的直接对象。"
+ },
+ {
+  "slug": "nikolai-kuprianov",
+  "type": "person",
+  "title": "尼古拉·库普里亚诺夫（Nikolai Kuprianov）",
+  "name_en": "Nikolai Kuprianov",
+  "lines": "L163–L163",
+  "desc": "Vkhutemas 平面艺术系教授，赞同构成主义图形风格，引入实用排版与出版设计方法。"
+ },
+ {
+  "slug": "nikolai-ladovsky",
+  "type": "person",
+  "title": "尼古拉·拉多夫斯基（Nikolai Ladovsky）",
+  "name_en": "Nikolai Ladovsky",
+  "lines": "L181–L181",
+  "desc": "苏联建筑师，理性主义建筑代表人物，与梅尔尼科夫、金兹伯格并列为激进建筑风格代表。"
+ },
+ {
+  "slug": "nikolai-prusakov",
+  "type": "person",
+  "title": "尼古拉·普鲁萨科夫（Nikolai Prusakov）",
+  "name_en": "Nikolai Prusakov",
+  "lines": "L163–L259",
+  "desc": "Vkhutemas 毕业生，成为著名书籍与海报设计师，参与电影海报设计。"
+ },
+ {
+  "slug": "nikolai-zhukovsky",
+  "type": "person",
+  "title": "尼古拉·茹科夫斯基（Nikolai Zhukovsky）",
+  "name_en": "Nikolai Zhukovsky",
+  "lines": "L220–L220",
+  "desc": "俄国航空科学先驱，图波列夫曾与其共同研究，为苏联航空设计奠定理论基础。"
+ },
+ {
+  "slug": "olga-rozanova",
+  "type": "person",
+  "title": "奥尔加·罗扎诺瓦（Olga Rozanova）",
+  "name_en": "Olga Rozanova",
+  "lines": "L99–L99",
+  "desc": "俄国先锋派画家，领导艺术部艺术与生产分部，推动工艺车间重建与艺术生产会议。"
+ },
+ {
+  "slug": "osip-brik",
+  "type": "person",
+  "title": "奥希普·布里克（Osip Brik）",
+  "name_en": "Osip Brik",
+  "lines": "L103–L103",
+  "desc": "俄国形式主义理论家，参与生产艺术争论，主张画家进入生产而非画架。"
+ },
+ {
+  "slug": "p-s-strakhov",
+  "type": "person",
+  "title": "P. S. 斯特拉霍夫（P. S. Strakhov）",
+  "name_en": "P. S. Strakhov",
+  "lines": "L101–L101",
+  "desc": "俄国理论家，1905 年提出画家应接受技术训练、工程师应学习美学，讨论艺术与工业结合。"
+ },
+ {
+  "slug": "pavel-novitsky",
+  "type": "person",
+  "title": "帕维尔·诺维茨基（Pavel Novitsky）",
+  "name_en": "Pavel Novitsky",
+  "lines": "L145–L145",
+  "desc": "Vkhutemas 第三任校长，批评家与社会学家，主张设计是学校中心任务，合并木工/金工系为金木系。"
+ },
+ {
+  "slug": "sasha-mamontov",
+  "type": "person",
+  "title": "萨沙·马蒙托夫（Sasha Mamontov）",
+  "name_en": "Sasha Mamontov",
+  "lines": "L181–L181",
+  "desc": "俄国工业家与艺术赞助人，阿布拉姆采沃庄园工艺美术运动的核心，推动浪漫田园风格木制家具。"
+ },
+ {
+  "slug": "semen-kirsanov",
+  "type": "person",
+  "title": "塞门·基尔萨诺夫（Semen Kirsanov）",
+  "name_en": "Semen Kirsanov",
+  "lines": "L312–L312",
+  "desc": "苏联诗人，特林格特为其诗集《基尔萨诺夫拥有“话语权”》设计混合字体封面。"
+ },
+ {
+  "slug": "sergei-chekhonin",
+  "type": "person",
+  "title": "塞奇·切霍宁（Sergei Chekhonin）",
+  "name_en": "Sergei Chekhonin",
+  "lines": "L66–L74",
+  "desc": "俄国/苏联艺术家，领导罗蒙诺索夫瓷器厂艺术部门，设计宣传瓷器与革命口号装饰。"
+ },
+ {
+  "slug": "sergei-eisenstein",
+  "type": "person",
+  "title": "塞奇·艾森斯坦（Sergei Eisenstein）",
+  "name_en": "Sergei Eisenstein",
+  "lines": "L255–L255",
+  "desc": "苏联电影导演与蒙太奇理论代表，与维尔托夫、普多夫金、库勒修并列为苏联电影先驱。"
+ },
+ {
+  "slug": "sergei-senkin",
+  "type": "person",
+  "title": "塞奇·森金（Sergei Senkin）",
+  "name_en": "Sergei Senkin",
+  "lines": "L298–L304",
+  "desc": "Vkhutemas 学生，与克鲁特西斯合作摄影蒙太奇宣传，参与列宁专题杂志特刊。"
+ },
+ {
+  "slug": "solomon-telingater",
+  "type": "person",
+  "title": "所罗门·特林格特（Solomon Telingater）",
+  "name_en": "Solomon Telingater",
+  "lines": "L163–L312",
+  "desc": "Vkhutemas 毕业生，成为著名书籍与海报设计师，专注排版与书籍整体设计。"
+ },
+ {
+  "slug": "stepan-makarov",
+  "type": "person",
+  "title": "斯蒂芬·马卡罗夫（Stepan Makarov）",
+  "name_en": "Stepan Makarov",
+  "lines": "L226–L226",
+  "desc": "俄国海军上将，在帝国海军建造第一艘真正破冰船“耶尔马克”。"
+ },
+ {
+  "slug": "tenisheva",
+  "type": "person",
+  "title": "特舍妮娃公主（Princess Tenisheva）",
+  "name_en": "Princess Tenisheva",
+  "lines": "L181–L181",
+  "desc": "俄国艺术赞助人，在塔拉什基诺庄园推动工艺美术运动与装饰木制家具。"
+ },
+ {
+  "slug": "valentin-serov",
+  "type": "person",
+  "title": "瓦伦汀·谢罗夫（Valentin Serov）",
+  "name_en": "Valentin Serov",
+  "lines": "L9–L9",
+  "desc": "俄国画家，莫斯科艺术教育者，“艺术世界”成员，影响讽刺期刊漫画家。"
+ },
+ {
+  "slug": "velimir-khlebnikov",
+  "type": "person",
+  "title": "维利米尔·赫列勃尼科夫（Velimir Khlebnikov）",
+  "name_en": "Velimir Khlebnikov",
+  "lines": "L210–L210",
+  "desc": "俄国未来主义诗人，《Zangezi》作者，其语言实验成为塔特林舞台设计的文本基础。"
+ },
+ {
+  "slug": "viktor-vesnin",
+  "type": "person",
+  "title": "维克多·维斯宁（Viktor Vesnin）",
+  "name_en": "Viktor Vesnin",
+  "lines": "L60–L60",
+  "desc": "苏联建筑师，与亚历山大·维斯宁用红色布条装饰克里姆林宫，参与革命纪念活动设计。"
+ },
+ {
+  "slug": "vladimir-favorsky",
+  "type": "person",
+  "title": "弗拉基米尔·法沃尔斯基（Vladimir Favorsky）",
+  "name_en": "Vladimir Favorsky",
+  "lines": "L145–L163",
+  "desc": "Vkhutemas 第二任校长，木刻艺术家，主管印刷/字体/插画系，强调传统技艺与木刻插图。"
+ },
+ {
+  "slug": "vladimir-lenin",
+  "type": "person",
+  "title": "弗拉基米尔·列宁（Vladimir Lenin）",
+  "name_en": "Vladimir Lenin",
+  "lines": "L23–L23",
+  "desc": "布尔什维克领袖，领导十月革命并建立苏维埃政权，推动宣传、教育与新经济政策。"
+ },
+ {
+  "slug": "vsevolod-pudovkin",
+  "type": "person",
+  "title": "弗谢沃洛德·普多夫金（Vsevolod Pudovkin）",
+  "name_en": "Vsevolod Pudovkin",
+  "lines": "L255–L255",
+  "desc": "苏联电影导演，蒙太奇与表演/摄影新方法的代表人物之一。"
+ },
+ {
+  "slug": "wassily-kandinsky",
+  "type": "person",
+  "title": "瓦西里·康定斯基（Wassily Kandinsky）",
+  "name_en": "Wassily Kandinsky",
+  "lines": "L105–L105",
+  "desc": "俄国抽象画家，早期在艺术文化学院研究艺术形式对心理的作用，后被年轻画家否决。"
+ },
+ {
+  "slug": "yakov-ruklevsky",
+  "type": "person",
+  "title": "雅科夫·茹科勒斯基（Yakov Ruklevsky）",
+  "name_en": "Yakov Ruklevsky",
+  "lines": "L259–L259",
+  "desc": "自学成才的艺术家与海报设计师，领导索基诺雷克拉姆部门，雇用斯坦伯格兄弟等设计师。"
+ },
+ {
+  "slug": "zakhar-bykov",
+  "type": "person",
+  "title": "扎卡尔·贝科夫（Zakhar Bykov）",
+  "name_en": "Zakhar Bykov",
+  "lines": "L149–L149",
+  "desc": "罗德琴科金工系学生，设计可拆解并装入盒中的书架，是构成主义家具代表。"
+ },
+ {
+  "slug": "abramtsevo",
+  "type": "place",
+  "title": "阿布拉姆采沃（Abramtsevo）",
+  "name_en": "Abramtsevo",
+  "lines": "L181–L181",
+  "desc": "马蒙托夫的庄园与工艺美术运动中心，生产浪漫田园风格、装饰奢华的木制家具。"
+ },
+ {
+  "slug": "leningrad",
+  "type": "place",
+  "title": "列宁格勒（Leningrad）",
+  "name_en": "Leningrad",
+  "lines": "L183–L183",
+  "desc": "彼得格勒改名后的城市，罗蒙诺索夫瓷器厂与勒布德夫/罗斯塔海报活动所在地。"
+ },
+ {
+  "slug": "moscow",
+  "type": "place",
+  "title": "莫斯科（Moscow）",
+  "name_en": "Moscow",
+  "lines": "L23–L23",
+  "desc": "苏维埃首都，人民教育委员会、Vkhutemas、罗斯塔、莫塞普罗姆与大多数设计机构所在地。"
+ },
+ {
+  "slug": "petrograd",
+  "type": "place",
+  "title": "彼得格勒（Petrograd）",
+  "name_en": "Petrograd",
+  "lines": "L23–L23",
+  "desc": "十月革命发生地，罗斯塔工作室与革命纪念活动中心，后改名列宁格勒。"
+ },
+ {
+  "slug": "talashkino",
+  "type": "place",
+  "title": "塔拉什基诺（Talashkino）",
+  "name_en": "Talashkino",
+  "lines": "L181–L181",
+  "desc": "特舍妮娃公主的庄园与工艺美术运动中心，生产浪漫田园风格的装饰家具。"
+ },
+ {
+  "slug": "vitebsk",
+  "type": "place",
+  "title": "维特伯斯克（Vitebsk）",
+  "name_en": "Vitebsk",
+  "lines": "L82–L82",
+  "desc": "白俄罗斯城市，维特伯斯克艺术学院与 UNOVIS 所在地，马列维奇、夏加尔、利西茨基在此活动。"
+ },
+ {
+  "slug": "lithographic-poster-printing",
+  "type": "procedure",
+  "title": "石版海报印刷（Lithographic Poster Printing）",
+  "name_en": "Lithographic Poster Printing",
+  "lines": "L236–L236",
+  "desc": "以石版或锌版平版印刷批量复制彩色海报的工艺，是苏联宣传海报与电影海报的主要复制方式。"
+ },
+ {
+  "slug": "photomontage",
+  "type": "procedure",
+  "title": "摄影蒙太奇（Photomontage）",
+  "name_en": "Photomontage",
+  "lines": "L289–L289",
+  "desc": "把剪裁的照片碎片组合、放大或变形为新的宣传图像的工艺，克鲁特西斯、罗德琴科等广泛使用。"
+ },
+ {
+  "slug": "porcelain-decoration",
+  "type": "procedure",
+  "title": "瓷器装饰（Porcelain Decoration）",
+  "name_en": "Porcelain Decoration",
+  "lines": "L183–L183",
+  "desc": "在瓷器表面绘制至上主义几何或革命符号并烧制的装饰工艺，罗蒙诺索夫厂以此生产宣传瓷器。"
+ },
+ {
+  "slug": "circus-book",
+  "type": "publication",
+  "title": "《马戏团》（The Circus）",
+  "name_en": "The Circus",
+  "lines": "L318–L318",
+  "desc": "马尔沙克故事、勒布德夫插图的儿童书，描绘小丑与演员活动，成为苏联插画模板。"
+ },
+ {
+  "slug": "flight-aviation-verse",
+  "type": "publication",
+  "title": "《飞翔：航空节》（Flight: Aviation Verse）",
+  "name_en": "Flight: Aviation Verse",
+  "lines": "L287–L287",
+  "desc": "阿瑟夫编辑的诗集，罗德琴科以黑色飞机平面图与力量感排版构图设计封面。"
+ },
+ {
+  "slug": "ice-cream-book",
+  "type": "publication",
+  "title": "《冰淇淋》（Ice Cream）",
+  "name_en": "Ice Cream",
+  "lines": "L318–L318",
+  "desc": "马尔沙克故事、勒布德夫插图的儿童图画书。"
+ },
+ {
+  "slug": "kirsanov-right-of-word",
+  "type": "publication",
+  "title": "《基尔萨诺夫拥有“话语权”》（Kirsanov Has the \"Right of Word\"）",
+  "name_en": "Kirsanov Has the Right of Word",
+  "lines": "L312–L312",
+  "desc": "塞门·基尔萨诺夫诗集，特林格特以混合字体与诗人诙谐肖像设计封面。"
+ },
+ {
+  "slug": "mayakovsky-smiles",
+  "type": "publication",
+  "title": "《马雅科夫斯基微笑》（Mayakovsky Smiles）",
+  "name_en": "Mayakovsky Smiles",
+  "lines": "L287–L287",
+  "desc": "罗德琴科设计封面的马雅科夫斯基诗集，标题字母单独成行、交替绿色与红色。"
+ },
+ {
+  "slug": "novyi-lef",
+  "type": "publication",
+  "title": "《新左派艺术》（Novyi Lef）",
+  "name_en": "Novyi Lef",
+  "lines": "L296–L296",
+  "desc": "《左派艺术》停办后由马雅科夫斯基任编辑的杂志，罗德琴科 1927–1928 年用摄影作品设计封面。"
+ },
+ {
+  "slug": "poligraficheskoe-proizvodstvo",
+  "type": "publication",
+  "title": "《印刷生产》（Poligraficheskoe Proizvodstvo）",
+  "name_en": "Poligraficheskoe Proizvodstvo",
+  "lines": "L312–L312",
+  "desc": "印刷工业杂志，特林格特 1925–1927 年为其设计，并组建全联盟印刷展览委员会。"
+ },
+ {
+  "slug": "pravda",
+  "type": "publication",
+  "title": "《真理报》（Pravda）",
+  "name_en": "Pravda",
+  "lines": "L169–L169",
+  "desc": "共产党官方报纸，1923 年发文呼吁艺术家到纺织厂工作，推动构成主义进入工业设计。"
+ },
+ {
+  "slug": "simplicissimus",
+  "type": "publication",
+  "title": "《傻大哥》（Simplicissimus）",
+  "name_en": "Simplicissimus",
+  "lines": "L9–L9",
+  "desc": "慕尼黑幽默杂志，以讽刺德皇与资产阶级著称，是俄国讽刺期刊的重要外国参照。"
+ },
+ {
+  "slug": "sparrow-magazine",
+  "type": "publication",
+  "title": "《麻雀》（Sparrow）",
+  "name_en": "Sparrow",
+  "lines": "L318–L318",
+  "desc": "1923 年由作家与视觉艺术家联合创办的儿童杂志，促成 1925 年德特吉茨儿童出版部设立。"
+ },
+ {
+  "slug": "young-guard",
+  "type": "publication",
+  "title": "《年轻警卫》（Molodaya Gvardya）",
+  "name_en": "Molodaya Gvardya",
+  "lines": "L304–L304",
+  "desc": "苏联青年杂志，克鲁特西斯、森金与罗德琴科合作制作列宁专题特刊。"
+ },
+ {
+  "slug": "agit-porcelain",
+  "type": "term",
+  "title": "宣传瓷器（Agit-Porcelain）",
+  "name_en": "Agit-Porcelain",
+  "lines": "L66–L66",
+  "desc": "刻有锤子镰刀、列宁像或革命口号的瓷器，由罗蒙诺索夫工厂等生产，是装饰艺术史上前所未有的宣传形式。"
+ },
+ {
+  "slug": "five-year-plan",
+  "type": "term",
+  "title": "第一个五年计划（First Five-Year Plan）",
+  "name_en": "First Five-Year Plan",
+  "lines": "L135–L135",
+  "desc": "1928 年启动的苏联经济计划，优先发展大型工业，结束 NEP 的开放时期。"
+ },
+ {
+  "slug": "goelro",
+  "type": "term",
+  "title": "电气化俄国计划（GOELRO）",
+  "name_en": "GOELRO",
+  "lines": "L131–L131",
+  "desc": "苏维埃第一个经济计划，旨在实现全国电气化，但直到 1928 年五年计划才妥善协调工厂用电。"
+ },
+ {
+  "slug": "hammer-and-sickle",
+  "type": "term",
+  "title": "锤子与镰刀（Hammer and Sickle）",
+  "name_en": "Hammer and Sickle",
+  "lines": "L27–L27",
+  "desc": "1918 年苏俄宪法公布的工农联盟标志，象征工人与农民，后成为苏联国徽核心。"
+ },
+ {
+  "slug": "political-satire-journal",
+  "type": "term",
+  "title": "政治讽刺期刊（Political Satire Journal）",
+  "name_en": "Political Satire Journal",
+  "lines": "L9–L9",
+  "desc": "1905 年革命期间大量涌现的讽刺刊物，以漫画、寓言与讽刺文字批评沙皇政权。"
+ },
+ {
+  "slug": "red-star-symbol",
+  "type": "term",
+  "title": "红星（Red Star）",
+  "name_en": "Red Star",
+  "lines": "L27–L27",
+  "desc": "1918 年 4 月成为红军象征的五角红星，后与锤子镰刀叠加构成苏联标志。"
+ },
+ {
+  "slug": "amo-f-15",
+  "type": "work",
+  "title": "AMO F-15 卡车（AMO F-15, 1924–1931）",
+  "name_en": "AMO F-15",
+  "lines": "L224–L224",
+  "desc": "阿莫工厂 1924–1931 年生产的卡车，在农产品运输中发挥重要作用。"
+ },
+ {
+  "slug": "ant-1",
+  "type": "work",
+  "title": "ANT-1 飞机（ANT-1, 1923）",
+  "name_en": "ANT-1",
+  "lines": "L222–L222",
+  "desc": "图波列夫团队第一架飞机，1923 年完成的单座木质/金属混合结构单翼机。"
+ },
+ {
+  "slug": "ant-9",
+  "type": "work",
+  "title": "ANT-9 客机（ANT-9）",
+  "name_en": "ANT-9",
+  "lines": "L222–L222",
+  "desc": "苏联第一架国内自主设计的客机，可容纳 9 名乘客，兼飞国内与国际航线。"
+ },
+ {
+  "slug": "b-zemlyanitsyn-folding-chair",
+  "type": "work",
+  "title": "折叠椅（Zemlyanitsyn Folding Chair）",
+  "name_en": "Zemlyanitsyn Folding Chair",
+  "lines": "L161–L161",
+  "desc": "利西茨基学生 B. 扎利安尼辛在 Vkhutemas 设计的可批量生产折叠椅。"
+ },
+ {
+  "slug": "cigarette-girl-1927",
+  "type": "work",
+  "title": "《莫塞普罗姆香烟女孩》海报（The Cigarette Girl from Mosselprom, 1927）",
+  "name_en": "The Cigarette Girl from Mosselprom Poster",
+  "lines": "L240–L240",
+  "desc": "M. 布拉诺夫 1927 年为同名默片绘制的彩色石版海报，以明星形象促销。"
+ },
+ {
+  "slug": "death-of-tarelkin",
+  "type": "work",
+  "title": "《泰瑞金之死》（The Death of Tarelkin）",
+  "name_en": "The Death of Tarelkin",
+  "lines": "L202–L202",
+  "desc": "梅耶赫德导演、斯捷潘诺娃设计舞台结构的戏剧，以多个可交互结构支持生物力学动作。"
+ },
+ {
+  "slug": "earth-in-turmoil",
+  "type": "work",
+  "title": "《混乱中的地球》（The Earth in Turmoil）",
+  "name_en": "The Earth in Turmoil",
+  "lines": "L208–L208",
+  "desc": "波波娃与梅耶赫德第二次合作的戏剧，以红色板条多层框架、真实军事物品与投影口号构成舞台。"
+ },
+ {
+  "slug": "proletarian-candy",
+  "type": "work",
+  "title": "“无产阶级”糖果包装（Proletarian Candy Wrapper）",
+  "name_en": "Proletarian Candy Wrapper",
+  "lines": "L249–L249",
+  "desc": "罗德琴科/马雅科夫斯基设计的政治色彩糖果包装，糖纸描绘布尔什维克政党人物肖像。"
+ },
+ {
+  "slug": "red-army-star-candy",
+  "type": "work",
+  "title": "“红军星”焦糖包装（Red Army Star Candy Wrapper）",
+  "name_en": "Red Army Star Candy Wrapper",
+  "lines": "L249–L249",
+  "desc": "马雅科夫斯基设计的廉价焦糖包装，糖纸卡通人物延续罗斯塔之窗风格，按顺序组合讲述红军战胜白军的故事。"
+ },
+ {
+  "slug": "red-star-ship",
+  "type": "work",
+  "title": "红星号宣传船（Red Star Agit-Ship）",
+  "name_en": "Red Star Agit-Ship",
+  "lines": "L64–L64",
+  "desc": "布尔什维克装备的宣传船，拖曳可容纳 600–800 人的水上电影院，前往非俄语地区宣传。"
+ },
+ {
+  "slug": "rogozhin-chair",
+  "type": "work",
+  "title": "罗戈任悬臂椅（Rogozhin Cantilever Chair）",
+  "name_en": "Rogozhin Cantilever Chair",
+  "lines": "L161–L161",
+  "desc": "塔特林与学生罗戈任设计的弹性弯曲木条悬臂椅，体现塔特林对有机元素的兴趣。"
+ },
+ {
+  "slug": "s-21",
+  "type": "work",
+  "title": "S-21 四引擎飞机（S-21, 1913）",
+  "name_en": "S-21",
+  "lines": "L218–L218",
+  "desc": "西科斯基设计的第一架四引擎飞机，1913 年 5 月首飞。"
+ },
+ {
+  "slug": "v-i-lenin-train",
+  "type": "work",
+  "title": "列宁号宣传列车（V. I. Lenin Agit-Train）",
+  "name_en": "V. I. Lenin Agit-Train",
+  "lines": "L64–L64",
+  "desc": "内战期间第一列宣传列车，载有电影放映机、印刷机与艺术家绘制的革命图像，前往偏远地区宣传。"
+ },
+ {
+  "slug": "yermak-1899",
+  "type": "work",
+  "title": "破冰船“耶尔马克”（Yermak, 1899）",
+  "name_en": "Yermak",
+  "lines": "L226–L226",
+  "desc": "马卡罗夫海军上将建造的第一艘真正破冰船，1899 年首航，为北极运输与探险提供条件。"
+ },
+ {
+  "slug": "zakhar-bykov-bookshelf",
+  "type": "work",
+  "title": "贝科夫书架（Bykov Bookshelf）",
+  "name_en": "Bykov Bookshelf",
+  "lines": "L149–L149",
+  "desc": "扎卡尔·贝科夫在罗德琴科金工系设计的可拆解书架，可装入盒中，是构成主义家具代表。"
+ },
+ {
+  "slug": "zangezi",
+  "type": "work",
+  "title": "《Zangezi》舞台设计（Zangezi, 1923）",
+  "name_en": "Zangezi",
+  "lines": "L210–L210",
+  "desc": "塔特林 1923 年为赫列勃尼科夫《Zangezi》设计的抽象大型木质道具，以语言/词义堆砌为概念。"
+ }
+]

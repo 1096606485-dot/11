@@ -1,0 +1,586 @@
+[
+ {
+  "slug": "fdip-1974",
+  "type": "event",
+  "title": "1974年联邦设计改进计划启动（FDIP Launch, 1974）",
+  "name_en": "FDIP Launch 1974",
+  "lines": "L935–L935",
+  "desc": "1974年美国联邦政府启动联邦设计改进计划及平面设计改进项目，是美国政府少有的高度重视设计与艺术的行动。"
+ },
+ {
+  "slug": "at-t",
+  "type": "institution",
+  "title": "美国电话电报公司（AT&T）",
+  "name_en": "AT&T",
+  "lines": "L809–L809",
+  "desc": "美国长途电话公司，1984年从贝尔电话公司分离后委托巴斯设计以虚横线穿圆形成地球形象的企业标志。"
+ },
+ {
+  "slug": "chase-manhattan-bank",
+  "type": "institution",
+  "title": "大通曼哈顿银行（Chase Manhattan Bank）",
+  "name_en": "Chase Manhattan Bank",
+  "lines": "L839–L839",
+  "desc": "纽约大型银行，1960年代委托切玛耶夫-盖斯玛设计以四个楔形围出中心空白方形的抽象企业形象系统。"
+ },
+ {
+  "slug": "chermayeff-geismar-associates",
+  "type": "institution",
+  "title": "切玛耶夫-盖斯玛设计公司（Chermayeff & Geismar Associates）",
+  "name_en": "Chermayeff & Geismar Associates",
+  "lines": "L839–L839",
+  "desc": "美国1960年代首屈一指的企业形象设计公司，设计大通曼哈顿银行、莫比尔石油等百余个大型企业形象。"
+ },
+ {
+  "slug": "container-corporation-of-america",
+  "type": "institution",
+  "title": "美国集装箱公司（Container Corporation of America）",
+  "name_en": "Container Corporation of America",
+  "lines": "L675–L675",
+  "desc": "美国包装企业，1960年代由依克斯特朗姆组队设计以CCA缩写和黑色外框为核心的企业形象系统。"
+ },
+ {
+  "slug": "d-stempel-ag",
+  "type": "institution",
+  "title": "斯坦伯工厂（D. Stempel AG）",
+  "name_en": "D. Stempel AG",
+  "lines": "L151–L151",
+  "desc": "西德铸字工厂，作为哈斯铸字厂的合伙人，1961年正式出品并命名赫尔维提加体。"
+ },
+ {
+  "slug": "h-berthold-ag",
+  "type": "institution",
+  "title": "本霍夫铸字公司（H. Berthold AG）",
+  "name_en": "H. Berthold AG",
+  "lines": "L25–L25",
+  "desc": "德国柏林铸字公司，1896年推出阿兹登无饰线体，战后由朗格主持其字体家族的扩展与重新设计。"
+ },
+ {
+  "slug": "haas-type-foundry",
+  "type": "institution",
+  "title": "哈斯铸字厂（Haas Type Foundry）",
+  "name_en": "Haas Type Foundry",
+  "lines": "L145–L145",
+  "desc": "瑞士铸字厂，霍夫曼与米耶丁格在此设计新哈斯无饰线体，1957年最先生产，后演变为赫尔维提加体。"
+ },
+ {
+  "slug": "mit-design-services-office",
+  "type": "institution",
+  "title": "麻省理工学院设计服务办公室（MIT Design Services Office）",
+  "name_en": "MIT Design Services Office",
+  "lines": "L489–L489",
+  "desc": "麻省理工学院1950年代初设立的校内设计机构，负责学院出版物与印刷品设计，凯茜1955年加入、1972年任主任。"
+ },
+ {
+  "slug": "nasa",
+  "type": "institution",
+  "title": "美国航空航天管理局（NASA）",
+  "name_en": "NASA",
+  "lines": "L966–L966",
+  "desc": "美国联邦航空航天机构，1974年开展设计改进计划，由丹尼与布拉克伯恩设计四字母同宽的科技感标志。"
+ },
+ {
+  "slug": "national-park-service",
+  "type": "institution",
+  "title": "美国国家公园服务局（National Park Service）",
+  "name_en": "National Park Service",
+  "lines": "L955–L955",
+  "desc": "美国内务部下属机构，1977年与维格纳利事务所合作建立“统一网络”系统，统一全国350个国家公园的介绍材料。"
+ },
+ {
+  "slug": "unimark",
+  "type": "institution",
+  "title": "尤尼玛克设计公司（Unimark）",
+  "name_en": "Unimark",
+  "lines": "L879–L879",
+  "desc": "1965年成立于芝加哥的国际设计公司，以标准化、方格网与赫尔维提加体服务福特、施乐、塔吉特等企业。"
+ },
+ {
+  "slug": "anthony-froshaug",
+  "type": "person",
+  "title": "安东尼·弗洛绍（Anthony Froshaug）",
+  "name_en": "Anthony Froshaug",
+  "lines": "L389–L389",
+  "desc": "英国平面设计师，1957—1961年在乌尔姆设计学院教授平面设计并建立工作室，负责前五期校刊设计。"
+ },
+ {
+  "slug": "anton-stankowski",
+  "type": "person",
+  "title": "安东·斯坦科夫斯基（Anton Stankowski）",
+  "name_en": "Anton Stankowski",
+  "lines": "L435–L435",
+  "desc": "德国平面设计师，发展科学出版物的功能主义设计，1968年为柏林市设计长横线短直线的视觉标志系统。"
+ },
+ {
+  "slug": "bob-noorda",
+  "type": "person",
+  "title": "鲍勃·努尔达（Bob Noorda）",
+  "name_en": "Bob Noorda",
+  "lines": "L887–L887",
+  "desc": "荷兰出生的意大利平面设计师，尤尼玛克主要成员，与维格纳利1970年设计纽约地铁平面设计标准手册。"
+ },
+ {
+  "slug": "bruce-blackburn",
+  "type": "person",
+  "title": "布鲁斯·布拉克伯恩（Bruce Blackburn）",
+  "name_en": "Bruce Blackburn",
+  "lines": "L966–L966",
+  "desc": "美国平面设计师，NASA设计改进计划的主要设计员，以相同宽度、一笔完成的四个字母构成NASA标志。"
+ },
+ {
+  "slug": "don-shanosky",
+  "type": "person",
+  "title": "唐·商诺斯基（Don Shanosky）",
+  "name_en": "Don Shanosky",
+  "lines": "L991–L991",
+  "desc": "美国平面设计师，与库克共同具体执行DOT图识设计，参与34种基本交通图形的绘制与评估。"
+ },
+ {
+  "slug": "emil-ruder",
+  "type": "person",
+  "title": "艾米尔·鲁德（Emil Ruder）",
+  "name_en": "Emil Ruder",
+  "lines": "L310–L312",
+  "desc": "瑞士平面设计师与版面设计教育家，1947年起任教巴塞尔设计学院，强调可读性、易读性与空白区域的价值。"
+ },
+ {
+  "slug": "giovanni-pintori",
+  "type": "person",
+  "title": "吉奥瓦尼·平托里（Giovanni Pintori）",
+  "name_en": "Giovanni Pintori",
+  "lines": "L567–L567",
+  "desc": "意大利平面设计师，1936年进入奥里维蒂公关部门工作31年，1947年设计纯文字无饰线企业标志并奠定海报风格。"
+ },
+ {
+  "slug": "gunter-gerhard-lange",
+  "type": "person",
+  "title": "根特·格哈德·朗格（Günter Gerhard Lange）",
+  "name_en": "Günter Gerhard Lange",
+  "lines": "L147–L147",
+  "desc": "德国字体设计师，在本霍夫铸字公司负责阿兹登体的战后重新设计，扩展出33种体例。"
+ },
+ {
+  "slug": "jerome-perlmutter",
+  "type": "person",
+  "title": "杰洛米·巴穆特（Jerome Perlmutter）",
+  "name_en": "Jerome Perlmutter",
+  "lines": "L947–L947",
+  "desc": "美国设计管理者，任联邦平面设计改进项目办公室负责人，主持改进联邦政府平面设计面貌的工作。"
+ },
+ {
+  "slug": "john-massey",
+  "type": "person",
+  "title": "约翰·梅西（John Massey）",
+  "name_en": "John Massey",
+  "lines": "L677–L677",
+  "desc": "美国平面设计师，1957年加入美国集装箱公司并主管平面设计，后主持联邦设计改进计划的平面系统检讨。"
+ },
+ {
+  "slug": "josef-muller-brockmann",
+  "type": "person",
+  "title": "约瑟夫·穆勒·布洛克曼（Josef Müller-Brockmann）",
+  "name_en": "Josef Müller-Brockmann",
+  "lines": "L241–L243",
+  "desc": "瑞士平面设计师与教育家，国际主义风格的精神领袖，创办《新平面设计》，设计苏黎世机场与SBB导识系统。"
+ },
+ {
+  "slug": "lella-vignelli",
+  "type": "person",
+  "title": "莱拉·维格纳利（Lella Vignelli）",
+  "name_en": "Lella Vignelli",
+  "lines": "L908–L908",
+  "desc": "意大利设计师，与丈夫马西莫·维格纳利在尤尼玛克结束后开设维格纳利设计事务所，延续国际主义传统。"
+ },
+ {
+  "slug": "massimo-vignelli",
+  "type": "person",
+  "title": "马西莫·维格纳利（Massimo Vignelli）",
+  "name_en": "Massimo Vignelli",
+  "lines": "L887–L887",
+  "desc": "意大利平面设计师，尤尼玛克设计公司创始人之一，主持诺尔项目并参与纽约地铁标识系统标准制定。"
+ },
+ {
+  "slug": "max-bill",
+  "type": "person",
+  "title": "马克斯·比尔（Max Bill）",
+  "name_en": "Max Bill",
+  "lines": "L100–L100",
+  "desc": "瑞士设计师、建筑师与教育家，1927—1929年就读包豪斯，战后创建乌尔姆设计学院并任首任院长。"
+ },
+ {
+  "slug": "paul-prejza",
+  "type": "person",
+  "title": "保罗·普里扎（Paul Prejza）",
+  "name_en": "Paul Prejza",
+  "lines": "L1084–L1084",
+  "desc": "美国平面设计师，与苏斯曼共同主持苏斯曼/普里扎设计事务所，负责1984年洛杉矶奥运会总体设计规划。"
+ },
+ {
+  "slug": "pedro-ramirez-vazquez",
+  "type": "person",
+  "title": "彼得罗·瓦兹贵兹（Pedro Ramírez Vázquez）",
+  "name_en": "Pedro Ramírez Vázquez",
+  "lines": "L1014–L1014",
+  "desc": "墨西哥建筑师，主持1968年墨西哥城奥运会整体设计项目，组织国际设计团队完成城市尺度的视觉系统。"
+ },
+ {
+  "slug": "peter-murdoch",
+  "type": "person",
+  "title": "彼得·穆多什（Peter Murdoch）",
+  "name_en": "Peter Murdoch",
+  "lines": "L1014–L1014",
+  "desc": "英国工业设计师，任1968年墨西哥城奥运会特别产品设计负责人，与威曼合作设计路牌与设备模数系统。"
+ },
+ {
+  "slug": "ralph-eckerstrom",
+  "type": "person",
+  "title": "拉尔夫·依克斯特朗姆（Ralph Eckerstrom）",
+  "name_en": "Ralph Eckerstrom",
+  "lines": "L675–L675",
+  "desc": "美国设计管理者，领导美国集装箱公司企业形象设计小组，后参与创办尤尼玛克设计公司。"
+ },
+ {
+  "slug": "richard-danne",
+  "type": "person",
+  "title": "理查德·丹尼（Richard Danne）",
+  "name_en": "Richard Danne",
+  "lines": "L966–L966",
+  "desc": "美国平面设计师，任NASA 1974年设计改进计划执行小组组长，主持四字母同宽标志的设计。"
+ },
+ {
+  "slug": "richard-paul-lohse",
+  "type": "person",
+  "title": "理查德·罗斯（Richard Paul Lohse）",
+  "name_en": "Richard Paul Lohse",
+  "lines": "L267–L267",
+  "desc": "瑞士平面设计师与画家，1958年与穆勒·布洛克曼等共同创办《新平面设计》杂志。"
+ },
+ {
+  "slug": "robert-runyan",
+  "type": "person",
+  "title": "罗伯特·鲁尼恩（Robert Runyan）",
+  "name_en": "Robert Runyan",
+  "lines": "L760–L760",
+  "desc": "美国洛杉矶平面设计师，1959年设计里顿工业公司年度报告，以象征性大幅摄影奠定现代年报设计倾向。"
+ },
+ {
+  "slug": "roger-cook",
+  "type": "person",
+  "title": "罗杰·库克（Roger Cook）",
+  "name_en": "Roger Cook",
+  "lines": "L991–L991",
+  "desc": "美国平面设计师，具体执行美国交通部DOT图识的绘制工作，参与建立通用交通图形符号系统。"
+ },
+ {
+  "slug": "rosmarie-tissi",
+  "type": "person",
+  "title": "罗丝玛丽·蒂斯（Rosmarie Tissi）",
+  "name_en": "Rosmarie Tissi",
+  "lines": "L348–L348",
+  "desc": "瑞士平面设计师，毕业于苏黎世艺术学院，1968年与奥德玛特成立联合事务所，作品兼具秩序与想象力。"
+ },
+ {
+  "slug": "saul-bass",
+  "type": "person",
+  "title": "索尔·巴斯（Saul Bass）",
+  "name_en": "Saul Bass",
+  "lines": "L783–L783",
+  "desc": "美国“纽约派”平面设计师，主张企业标志简洁、生动、内涵鲜明，1984年为AT&T设计虚横线穿圆的地球标志。"
+ },
+ {
+  "slug": "siegfried-odermatt",
+  "type": "person",
+  "title": "西格菲尔德·奥德玛特（Siegfried Odermatt）",
+  "name_en": "Siegfried Odermatt",
+  "lines": "L348–L348",
+  "desc": "瑞士平面设计师，自学成才，1968年与蒂斯成立联合事务所，以大胆用色与生动版面打破国际主义刻板面貌。"
+ },
+ {
+  "slug": "theo-ballmer",
+  "type": "person",
+  "title": "西奥·巴尔莫（Théo Ballmer）",
+  "name_en": "Théo Ballmer",
+  "lines": "L79–L79",
+  "desc": "瑞士平面设计师，生于巴塞尔，师从凯勒，1928年入德绍包豪斯，把风格派的数学化网格引入平面设计。"
+ },
+ {
+  "slug": "vincent-gleason",
+  "type": "person",
+  "title": "文森特·格里森（Vincent Gleason）",
+  "name_en": "Vincent Gleason",
+  "lines": "L955–L955",
+  "desc": "美国国家公园服务局设计部门负责人，1977年与维格纳利事务所合作推动“统一网络”出版系统。"
+ },
+ {
+  "slug": "willem-crouwel",
+  "type": "person",
+  "title": "威廉·克劳威尔（Willem Crouwel）",
+  "name_en": "Willem Crouwel",
+  "lines": "L29–L29",
+  "desc": "荷兰平面设计师，把国际主义平面设计从中欧扩展到西欧，并在美国从事设计工作，是国际主义风格全球化的重要人物。"
+ },
+ {
+  "slug": "los-angeles",
+  "type": "place",
+  "title": "洛杉矶（Los Angeles）",
+  "name_en": "Los Angeles",
+  "lines": "L1076–L1076",
+  "desc": "美国南加州大都会区，1984年第二十三届夏季奥运会举办地，赛事分散于28处场地，以节庆色彩系统统一形象。"
+ },
+ {
+  "slug": "munich",
+  "type": "place",
+  "title": "慕尼黑（Munich）",
+  "name_en": "Munich",
+  "lines": "L1049–L1049",
+  "desc": "西德巴伐利亚州首府，1972年第二十届夏季奥运会举办地，艾舍在此建立理性化、冷色调的奥运视觉系统。"
+ },
+ {
+  "slug": "ulm",
+  "type": "place",
+  "title": "乌尔姆（Ulm）",
+  "name_en": "Ulm",
+  "lines": "L385–L385",
+  "desc": "德国南部城市，1953年乌尔姆设计学院在此成立，是战后国际主义风格与系统化设计的重要发源地。"
+ },
+ {
+  "slug": "corporate-identity-manual",
+  "type": "procedure",
+  "title": "企业形象手册（Corporate Identity Manual）",
+  "name_en": "Corporate Identity Manual",
+  "lines": "L813–L813",
+  "desc": "比尔等人推行的企业形象应用规范手册，规定标志、标准字、标准色及使用标准，并列举必须避免的错误用法。"
+ },
+ {
+  "slug": "federal-design-improvement-program",
+  "type": "procedure",
+  "title": "联邦设计改进计划（Federal Design Improvement Program）",
+  "name_en": "Federal Design Improvement Program",
+  "lines": "L935–L935",
+  "desc": "1974年美国联邦政府推动的设计改进计划，下设平面设计改进项目，以劳工部系统为模式改造40多个联邦机关的平面设计。"
+ },
+ {
+  "slug": "unigrid-program",
+  "type": "procedure",
+  "title": "国家公园“统一网络”系统（Uni-grid Program）",
+  "name_en": "Uni-grid Program",
+  "lines": "L955–L955",
+  "desc": "1977年维格纳利事务所与国家公园服务局合作的出版物系统，以方格网、两种字体与统一纸张规格统一350个公园材料。"
+ },
+ {
+  "slug": "a-history-of-visual-communication",
+  "type": "publication",
+  "title": "《视觉传达史》（A History of Visual Communication）",
+  "name_en": "A History of Visual Communication",
+  "lines": "L269–L269",
+  "desc": "穆勒·布洛克曼1971年出版的视觉传达史著作，与《海报史》同为其重要设计著述。"
+ },
+ {
+  "slug": "design-coordination-as-a-management-strategy",
+  "type": "publication",
+  "title": "《经营策略的设计系统》（Design Coordination as a Management Strategy）",
+  "name_en": "Design Coordination as a Management Strategy",
+  "lines": "L1140–L1140",
+  "desc": "Paos事务所把设计过的企业形象集锦以理论化模式出版的著作，将设计上升到企业策略的高度。"
+ },
+ {
+  "slug": "graphic-design-manual",
+  "type": "publication",
+  "title": "《平面设计手册：原理与实践》（Graphic Design Manual）",
+  "name_en": "Graphic Design Manual",
+  "lines": "L306–L306",
+  "desc": "霍夫曼1965年出版的著作，完整阐述其以点线面、对比与统一为核心的设计思想与教学方法。"
+ },
+ {
+  "slug": "grid-systems-in-graphic-design",
+  "type": "publication",
+  "title": "《平面设计中的网格系统》（Grid Systems in Graphic Design）",
+  "name_en": "Grid Systems in Graphic Design",
+  "lines": "L269–L269",
+  "desc": "穆勒·布洛克曼1981年出版的网格系统著作，系统阐述以方格网络组织版面与视觉传达的方法。"
+ },
+ {
+  "slug": "new-graphic-design-magazine",
+  "type": "publication",
+  "title": "《新平面设计》杂志（New Graphic Design）",
+  "name_en": "New Graphic Design",
+  "lines": "L33–L33",
+  "desc": "穆勒·布洛克曼1958年与罗斯等创办的三语设计杂志，以赫尔维提加体全面展示瑞士风格，1965年停刊。"
+ },
+ {
+  "slug": "thoughts-on-design",
+  "type": "publication",
+  "title": "《设计的思想》（Thoughts on Design）",
+  "name_en": "Thoughts on Design",
+  "lines": "L758–L758",
+  "desc": "兰德1946年出版的著作，介绍其80多个企业形象与平面设计作品，体现其设计思想并在国际设计界产生广泛影响。"
+ },
+ {
+  "slug": "typography-a-manual-of-design",
+  "type": "publication",
+  "title": "《版面设计：设计手册》（Typography: A Manual of Design）",
+  "name_en": "Typography: A Manual of Design",
+  "lines": "L318–L318",
+  "desc": "鲁德1967年出版的版面设计著作，集中反映其设计方法、理念与教育思想，被译成多种语言。"
+ },
+ {
+  "slug": "ulm-journal",
+  "type": "publication",
+  "title": "《乌尔姆》季刊（ulm magazine）",
+  "name_en": "ulm magazine",
+  "lines": "L393–L393",
+  "desc": "乌尔姆设计学院成立之初出版的季刊，介绍和传播学院的现代设计探索，很快引起国际平面设计界重视。"
+ },
+ {
+  "slug": "signage-system",
+  "type": "term",
+  "title": "导识系统（Signage System）",
+  "name_en": "Signage System",
+  "lines": "L919–L919",
+  "desc": "为公共空间与交通枢纽提供方向、设施与安全信息的标准化视觉标识系统，需统一标志、字体、色彩、编排与格式。"
+ },
+ {
+  "slug": "abc-logo",
+  "type": "work",
+  "title": "美国广播公司标志（ABC Logo）",
+  "name_en": "ABC Logo",
+  "lines": "L779–L779",
+  "desc": "兰德1965年受美国广播公司委托重新设计的企业形象，具有现代、简单、鲜明、准确传达内容的特点。"
+ },
+ {
+  "slug": "art-concret-manifesto",
+  "type": "work",
+  "title": "《坚实艺术宣言》（Manifesto of Art Concret）",
+  "name_en": "Manifesto of Art Concret",
+  "lines": "L104–L104",
+  "desc": "杜斯伯格1930年4月发表的宣言，主张以最单纯的几何形与色彩组成数学计算的结构，影响比尔的设计方式。"
+ },
+ {
+  "slug": "att-globe-logo",
+  "type": "work",
+  "title": "美国电话电报公司标志（AT&T Globe Logo）",
+  "name_en": "AT&T Globe Logo",
+  "lines": "L809–L809",
+  "desc": "巴斯1984年为从贝尔电话公司分离的AT&T设计，以虚横线穿过圆形形成高光，把圆形变成视觉上的地球。"
+ },
+ {
+  "slug": "berlin-visual-identity",
+  "type": "work",
+  "title": "柏林市视觉标志系统（Berlin Visual Identity）",
+  "name_en": "Berlin Visual Identity",
+  "lines": "L457–L457",
+  "desc": "斯坦科夫斯基1968年为柏林设计的城市视觉系统，以长横线与向上短直线构成基本架构，象征柏林被一分为二。"
+ },
+ {
+  "slug": "cbs-eye-logo",
+  "type": "work",
+  "title": "CBS“眼睛”标志（CBS Eye Logo）",
+  "name_en": "CBS Eye Logo",
+  "lines": "L618–L618",
+  "desc": "戈登1951年设计的哥伦比亚广播系统标志，以眼睛与天空背景象征观看者与传播媒介，背景可变但眼睛保留。"
+ },
+ {
+  "slug": "chase-manhattan-logo",
+  "type": "work",
+  "title": "大通曼哈顿银行标志（Chase Manhattan Logo）",
+  "name_en": "Chase Manhattan Logo",
+  "lines": "L839–L839",
+  "desc": "切玛耶夫-盖斯玛为大通曼哈顿银行设计的标志，以四个楔形反复组合围出中心空白方形，外表形成八面形。"
+ },
+ {
+  "slug": "ibm-logo",
+  "type": "work",
+  "title": "IBM 公司标志（IBM Logo）",
+  "name_en": "IBM Logo",
+  "lines": "L745–L745",
+  "desc": "兰德1956年为美国国际商用机械公司设计的标志，以“城市媒介”字体为基础，1970年代改为横排虚线穿过字母。"
+ },
+ {
+  "slug": "knoll-program",
+  "type": "work",
+  "title": "诺尔项目（Knoll Program）",
+  "name_en": "Knoll Program",
+  "lines": "L889–L889",
+  "desc": "尤尼玛克纽约事务所负责人维格纳利主持的诺尔公司平面设计项目，涵盖海报、标志、标准字与展示。"
+ },
+ {
+  "slug": "mobil-logo",
+  "type": "work",
+  "title": "莫比尔石油公司标志（Mobil Logo）",
+  "name_en": "Mobil Logo",
+  "lines": "L854–L854",
+  "desc": "切玛耶夫-盖斯玛为莫比尔石油设计的标志，蓝字中唯“O”为红色圆形，以纵向线条突出字母M，至今仍在使用。"
+ },
+ {
+  "slug": "nasa-logo",
+  "type": "work",
+  "title": "NASA 标志（NASA Logo）",
+  "name_en": "NASA Logo",
+  "lines": "L966–L966",
+  "desc": "丹尼与布拉克伯恩1974年为美国航空航天管理局设计的标志，由相同宽度、一笔完成的四个字母构成。"
+ },
+ {
+  "slug": "neue-haas-grotesk",
+  "type": "work",
+  "title": "新哈斯无饰线体（Neue Haas Grotesk）",
+  "name_en": "Neue Haas Grotesk",
+  "lines": "L151–L151",
+  "desc": "米耶丁格与霍夫曼1957年在哈斯铸字厂完成的无饰线字体，1961年由斯坦伯工厂更名为赫尔维提加体。"
+ },
+ {
+  "slug": "new-york-subway-signage",
+  "type": "work",
+  "title": "纽约地铁导识系统（New York Subway Signage）",
+  "name_en": "New York Subway Signage",
+  "lines": "L904–L904",
+  "desc": "尤尼玛克与纽约交通管理局合作确立的地铁标识系统标准，1970年由维格纳利与努尔达完成标准手册并沿用至今。"
+ },
+ {
+  "slug": "olivetti-logo-1947",
+  "type": "work",
+  "title": "奥里维蒂公司标志（Olivetti Logo, 1947）",
+  "name_en": "Olivetti Logo 1947",
+  "lines": "L569–L569",
+  "desc": "平托里1947年为奥里维蒂设计的纯文字企业标志，采用无大写字母的无饰线体，不用图形或符号，准确鲜明。"
+ },
+ {
+  "slug": "sbb-signage",
+  "type": "work",
+  "title": "瑞士联邦铁路导识系统（SBB Signage）",
+  "name_en": "SBB Signage",
+  "lines": "L269–L269",
+  "desc": "穆勒·布洛克曼1970年代为瑞士联邦铁路设计的视觉传达系统，以简洁清晰、易识别著称。"
+ },
+ {
+  "slug": "strahlenkranz",
+  "type": "work",
+  "title": "慕尼黑奥运“光环”标志（Strahlenkranz）",
+  "name_en": "Strahlenkranz",
+  "lines": "L1055–L1055",
+  "desc": "艾舍为1972年慕尼黑奥运会设计的会徽，以放射螺旋线条象征阳光下的群山与奥运五环的结合升华。"
+ },
+ {
+  "slug": "target-bullseye-logo",
+  "type": "work",
+  "title": "塔吉特公司“牛眼”标志（Target Bullseye Logo）",
+  "name_en": "Target Bullseye Logo",
+  "lines": "L887–L887",
+  "desc": "尤尼玛克设计公司1968年为塔吉特百货设计的鲜红牛眼标志，2003年调查显示96%的美国人认识它。"
+ },
+ {
+  "slug": "waldi",
+  "type": "work",
+  "title": "慕尼黑奥运吉祥物“沃迪”（Waldi）",
+  "name_en": "Waldi",
+  "lines": "L1055–L1055",
+  "desc": "艾舍团队以德国腊肠犬为原型设计的1972年慕尼黑奥运会吉祥物，是奥运史上第一个吉祥物。"
+ },
+ {
+  "slug": "westinghouse-logo",
+  "type": "work",
+  "title": "西屋电气公司标志（Westinghouse Logo）",
+  "name_en": "Westinghouse Logo",
+  "lines": "L777–L777",
+  "desc": "兰德1959年为西屋电气重新设计的标志，融合电线与插头的双重形象，并配套设计专用字体。"
+ }
+]

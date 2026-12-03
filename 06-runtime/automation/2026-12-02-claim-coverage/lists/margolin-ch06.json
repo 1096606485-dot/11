@@ -1,0 +1,1122 @@
+[
+ {
+  "slug": "1516-1517-mamluk-conquest",
+  "type": "event",
+  "title": "1516–1517 年马木路克征服（Mamluk Conquest, 1516–1517）",
+  "name_en": "Mamluk Conquest",
+  "lines": "L587–L587",
+  "desc": "塞利姆一世 1516–1517 年击败埃及马木路克苏丹国，将其纳入奥斯曼帝国。"
+ },
+ {
+  "slug": "1520-1566-suleiman-reign",
+  "type": "event",
+  "title": "苏莱曼大帝统治（Suleiman's Reign, 1520–1566）",
+  "name_en": "Suleiman's Reign",
+  "lines": "L595–L597",
+  "desc": "苏莱曼大帝 1520–1566 年在位，帝国达到版图与制度顶峰，宫廷工坊与艺术赞助繁盛。"
+ },
+ {
+  "slug": "benedictine-monastery-subiaco",
+  "type": "institution",
+  "title": "苏比亚克本尼迪克特修道院（Benedictine Monastery of Subiaco）",
+  "name_en": "Benedictine Monastery of Subiaco",
+  "lines": "L312–L312",
+  "desc": "罗马附近的修道院，1465 年起接纳德国印刷匠，成为意大利印刷业的起点。"
+ },
+ {
+  "slug": "dutch-east-india-company",
+  "type": "institution",
+  "title": "荷兰东印度公司（Dutch East India Company）",
+  "name_en": "Dutch East India Company",
+  "lines": "L110–L110",
+  "desc": "1602 年成立的荷兰特许贸易公司，垄断亚洲殖民贸易，被视为第一家发行股票并拥有国家权力的大型公司。"
+ },
+ {
+  "slug": "elzevir-press",
+  "type": "institution",
+  "title": "艾尔塞维尔出版社（Elzevir Press）",
+  "name_en": "Elzevir Press",
+  "lines": "L557–L557",
+  "desc": "莱顿的印刷出版企业，与莱顿大学合作，以易读排版与科学书籍出版著称。"
+ },
+ {
+  "slug": "froben-press",
+  "type": "institution",
+  "title": "弗罗本印刷所（Froben Press）",
+  "name_en": "Froben Press",
+  "lines": "L306–L306",
+  "desc": "巴塞尔的人文主义印刷所，由弗罗本创立并由子孙继承，出版伊拉斯谟与古典著作。"
+ },
+ {
+  "slug": "house-of-medici",
+  "type": "institution",
+  "title": "梅蒂奇家族（House of Medici）",
+  "name_en": "House of Medici",
+  "lines": "L35–L35",
+  "desc": "佛罗伦萨的银行家与政治家族，通过赞助艺术、建筑与工坊影响文艺复兴设计，并经营跨欧洲金融网络。"
+ },
+ {
+  "slug": "koberger-printing-house",
+  "type": "institution",
+  "title": "克伯格印刷所（Koberger Printing House）",
+  "name_en": "Koberger Printing House",
+  "lines": "L202–L202",
+  "desc": "纽伦堡的大型印刷出版企业，拥有 24 家出版社、逾百名工匠，出版《纽伦堡纪事》。"
+ },
+ {
+  "slug": "murano-glassworks",
+  "type": "institution",
+  "title": "慕拉诺玻璃工坊（Murano Glassworks）",
+  "name_en": "Murano Glassworks",
+  "lines": "L78–L78",
+  "desc": "威尼斯慕拉诺岛的玻璃制造工坊群，16 世纪形成轻盈、色彩生动、装饰丰富的本地风格。"
+ },
+ {
+  "slug": "naval-engineers-school-1773",
+  "type": "institution",
+  "title": "皇家海军工程学校（Naval Engineers School, 1773）",
+  "name_en": "Naval Engineers School",
+  "lines": "L639–L639",
+  "desc": "苏丹穆斯塔法三世 1773 年设立，培养造船师与制图师，推动奥斯曼船舶设计改良。"
+ },
+ {
+  "slug": "oxford-university-press",
+  "type": "institution",
+  "title": "牛津大学出版社（Oxford University Press）",
+  "name_en": "Oxford University Press",
+  "lines": "L577–L577",
+  "desc": "牛津大学的出版机构，菲尔推动其字体铸造与印刷质量提升。"
+ },
+ {
+  "slug": "royal-printing-office",
+  "type": "institution",
+  "title": "法国皇家印刷局（Royal Printing Office）",
+  "name_en": "Royal Printing Office",
+  "lines": "L530–L530",
+  "desc": "1640 年路易十三设立的皇家印刷机构，旨在提升法国印刷质量，后推动皇家罗马字体设计。"
+ },
+ {
+  "slug": "tophane-foundry",
+  "type": "institution",
+  "title": "托普哈内铸造厂（Tophane Foundry）",
+  "name_en": "Tophane Foundry",
+  "lines": "L629–L629",
+  "desc": "伊斯坦布尔的加农炮铸造厂，穆罕默德二世建立，1562 年制造 1,012 支火枪。"
+ },
+ {
+  "slug": "agostino-ramelli",
+  "type": "person",
+  "title": "阿戈斯蒂诺·拉梅利（Agostino Ramelli）",
+  "name_en": "Agostino Ramelli",
+  "lines": "L27–L27",
+  "desc": "意大利军事工程师，其《多样人工机械》描述现存与想象中的机械装置，是文艺复兴机械图籍的代表。"
+ },
+ {
+  "slug": "albert-pfister",
+  "type": "person",
+  "title": "阿伯特·皮菲斯特（Albert Pfister）",
+  "name_en": "Albert Pfister",
+  "lines": "L200–L200",
+  "desc": "15 世纪印刷商，约 1460 年首次用木版印刷呈现其书，刺激木刻插图与图文书需求。"
+ },
+ {
+  "slug": "albrecht-durer",
+  "type": "person",
+  "title": "阿尔布雷特·丢勒（Albrecht Dürer）",
+  "name_en": "Albrecht Dürer",
+  "lines": "L298–L300",
+  "desc": "德国艺术家与理论家，精通木刻、雕版、蚀刻与铜版，著作讨论比例、对称与罗马字母构造。"
+ },
+ {
+  "slug": "andrea-del-verrocchio",
+  "type": "person",
+  "title": "安德烈亚·韦罗基奥（Andrea del Verrocchio）",
+  "name_en": "Andrea del Verrocchio",
+  "lines": "L53–L57",
+  "desc": "佛罗伦萨金匠、画家与雕塑家，经营全能工坊，承接铜钟、陵墓、旗帜与铜灯台等委托。"
+ },
+ {
+  "slug": "bartolomeo-colleoni",
+  "type": "person",
+  "title": "巴托罗梅奥·克里昂（Bartolomeo Colleoni）",
+  "name_en": "Bartolomeo Colleoni",
+  "lines": "L57–L57",
+  "desc": "威尼斯军队统帅，其雕像由威尼斯政府委托韦罗基奥制作，是文艺复兴公共纪念雕塑的代表。"
+ },
+ {
+  "slug": "benvenuto-cellini",
+  "type": "person",
+  "title": "本韦努托·塞里尼（Benvenuto Cellini）",
+  "name_en": "Benvenuto Cellini",
+  "lines": "L118–L120",
+  "desc": "意大利金匠与雕塑家，在法国为弗朗西斯一世制作黄金珐琅盐罐，体现文艺复兴微型雕刻与宫廷趣味。"
+ },
+ {
+  "slug": "cardinal-torquemada",
+  "type": "person",
+  "title": "托尔克马达红衣主教（Cardinal Torquemada）",
+  "name_en": "Cardinal Torquemada",
+  "lines": "L312–L312",
+  "desc": "苏比亚克本尼迪克特修道院管理者，接待斯温海姆与帕纳茨，促成意大利最早的印刷活动。"
+ },
+ {
+  "slug": "charles-le-brun",
+  "type": "person",
+  "title": "查尔斯·勒·布朗（Charles Le Brun）",
+  "name_en": "Charles Le Brun",
+  "lines": "L128–L130",
+  "desc": "路易十四的首席画师与哥白林厂主事，统一凡尔赛宫与皇家家具、挂毯的装饰风格。"
+ },
+ {
+  "slug": "christopher-columbus",
+  "type": "person",
+  "title": "克里斯托弗·哥伦布（Christopher Columbus）",
+  "name_en": "Christopher Columbus",
+  "lines": "L99–L99",
+  "desc": "受西班牙王室资助的航海家，1492 年寻找西印度香料航路时意外抵达加勒比群岛。"
+ },
+ {
+  "slug": "christopher-van-dyck",
+  "type": "person",
+  "title": "克里斯托弗·万·迪克（Christopher van Dyck）",
+  "name_en": "Christopher van Dyck",
+  "lines": "L557–L557",
+  "desc": "荷兰字体设计师，其设计帮助荷兰字体在欧洲市场确立地位。"
+ },
+ {
+  "slug": "claude-garamond",
+  "type": "person",
+  "title": "克劳德·加拉蒙蒂（Claude Garamond）",
+  "name_en": "Claude Garamond",
+  "lines": "L489–L493",
+  "desc": "法国字体设计师与铸字师，师从托里，设计希腊皇家字体与影响深远的罗马/斜体字。"
+ },
+ {
+  "slug": "daniel-bomberg",
+  "type": "person",
+  "title": "丹尼尔·鲍姆博格（Daniel Bomberg）",
+  "name_en": "Daniel Bomberg",
+  "lines": "L565–L565",
+  "desc": "安特卫普天主教商人，1517 年左右在威尼斯设出版社，出版逾 230 种书，包括九卷《犹太法典》。"
+ },
+ {
+  "slug": "dirk-voskens",
+  "type": "person",
+  "title": "德克·沃斯肯斯（Dirk Voskens）",
+  "name_en": "Dirk Voskens",
+  "lines": "L577–L577",
+  "desc": "荷兰铸模雕刻师，设计荷兰语字体，菲尔将其用于牛津大学出版社并称“菲尔字体”。"
+ },
+ {
+  "slug": "erhard-ratdolt",
+  "type": "person",
+  "title": "艾哈德·拉特多特（Erhard Ratdolt）",
+  "name_en": "Erhard Ratdolt",
+  "lines": "L308–L418",
+  "desc": "奥格斯堡印刷师，在威尼斯设计标题页、自然元素边框与科学图解，并制作早期字体样表。"
+ },
+ {
+  "slug": "ferdinand-ii-of-aragon",
+  "type": "person",
+  "title": "费迪南德二世（Ferdinand II of Aragon）",
+  "name_en": "Ferdinand II of Aragon",
+  "lines": "L99–L99",
+  "desc": "阿拉贡国王，与伊莎贝拉共同资助哥伦布航行，推动西班牙海外扩张。"
+ },
+ {
+  "slug": "francesco-colonna",
+  "type": "person",
+  "title": "弗兰西斯科·克罗纳（Francesco Colonna）",
+  "name_en": "Francesco Colonna",
+  "lines": "L371–L371",
+  "desc": "文艺复兴作家，《寻爱绮梦》的作者，作品由阿尔都斯出版，以古代城市游历与视觉图景著称。"
+ },
+ {
+  "slug": "francesco-de-hollanda",
+  "type": "person",
+  "title": "弗朗西斯科·德·汉兰达（Francesco de Hollanda）",
+  "name_en": "Francesco de Hollanda",
+  "lines": "L43–L43",
+  "desc": "葡萄牙理论家、建筑师与艺术家，将 disegno 定义为贯穿衣着、劳作等人类行为的判断力。"
+ },
+ {
+  "slug": "francis-bacon",
+  "type": "person",
+  "title": "弗朗西斯·培根（Francis Bacon）",
+  "name_en": "Francis Bacon",
+  "lines": "L21–L24",
+  "desc": "英国哲学家，主张观察自然、重视机械工具与实验知识，其《伟大的复兴》为机械艺术的进步观提供论证。"
+ },
+ {
+  "slug": "francis-i",
+  "type": "person",
+  "title": "弗朗西斯一世（Francis I）",
+  "name_en": "Francis I",
+  "lines": "L116–L116",
+  "desc": "法国国王（1515–1547），吸引意大利艺术家与工匠赴法，推动法国王室奢侈品与设计生产。"
+ },
+ {
+  "slug": "galileo-galilei",
+  "type": "person",
+  "title": "伽利略·伽利莱（Galileo Galilei）",
+  "name_en": "Galileo Galilei",
+  "lines": "L25–L30",
+  "desc": "意大利科学家与机械工程作者，以比例理论解决机械模型放大后的承重问题，并挑战拉梅利、荣卡的机械设计。"
+ },
+ {
+  "slug": "giorgio-vasari",
+  "type": "person",
+  "title": "乔尔乔·瓦萨里（Giorgio Vasari）",
+  "name_en": "Giorgio Vasari",
+  "lines": "L41–L41",
+  "desc": "意大利画家、建筑师与艺术史家，论述 disegno 是超越绘画能力的心智能力，奠定文艺复兴艺术理论。"
+ },
+ {
+  "slug": "hans-holbein-the-younger",
+  "type": "person",
+  "title": "小汉斯·霍尔拜因（Hans Holbein the Younger）",
+  "name_en": "Hans Holbein the Younger",
+  "lines": "L298–L308",
+  "desc": "德国/瑞士画家与书籍插图师，在巴塞尔为弗罗本设计标题页、首字母与《死亡之舞》木刻。"
+ },
+ {
+  "slug": "henri-estienne",
+  "type": "person",
+  "title": "亨利·艾斯提艾尼（Henri Estienne）",
+  "name_en": "Henri Estienne",
+  "lines": "L422–L422",
+  "desc": "法国早期重要印刷商，1503 年在巴黎设印刷机构，字体从哥特体转向罗马体。"
+ },
+ {
+  "slug": "isabella-i-of-castile",
+  "type": "person",
+  "title": "伊莎贝拉一世（Isabella I of Castile）",
+  "name_en": "Isabella I of Castile",
+  "lines": "L99–L99",
+  "desc": "卡斯蒂利亚女王，与费迪南德共同资助哥伦布，并在 1492 年颁布驱逐犹太人法令。"
+ },
+ {
+  "slug": "jacob-sabon",
+  "type": "person",
+  "title": "雅各布·塞邦（Jacob Sabon）",
+  "name_en": "Jacob Sabon",
+  "lines": "L555–L555",
+  "desc": "普拉丁雇佣的排版师与字模雕刻师，参与安特卫普印刷所的字体制作。"
+ },
+ {
+  "slug": "jacques-valentin-fontaine",
+  "type": "person",
+  "title": "雅克·瓦伦丁·方丹（Jacques Valentin Fontaine）",
+  "name_en": "Jacques Valentin Fontaine",
+  "lines": "L130–L130",
+  "desc": "法国“国王铁匠”，出版铁艺插图手册，为哥白林厂与皇家宫殿制作铁制涡卷叶片装饰。"
+ },
+ {
+  "slug": "jan-moretus",
+  "type": "person",
+  "title": "简·莫雷特斯（Jan Moretus）",
+  "name_en": "Jan Moretus",
+  "lines": "L555–L555",
+  "desc": "普拉丁的女婿，接管印刷所并延续家族出版事业至 17 世纪晚期。"
+ },
+ {
+  "slug": "johann-froben",
+  "type": "person",
+  "title": "约翰·弗罗本（Johann Froben）",
+  "name_en": "Johann Froben",
+  "lines": "L306–L306",
+  "desc": "巴塞尔印刷商与出版人，推动巴塞尔成为人文主义出版中心，雇佣霍尔拜因并出版伊拉斯谟著作。"
+ },
+ {
+  "slug": "johann-oporinus",
+  "type": "person",
+  "title": "约翰·欧普瑞纳斯（Johann Oporinus）",
+  "name_en": "Johann Oporinus",
+  "lines": "L306–L306",
+  "desc": "巴塞尔印刷商，延续弗罗本的人文读物传统，出版拉丁语版《古兰经》。"
+ },
+ {
+  "slug": "johannes-vermeer",
+  "type": "person",
+  "title": "约翰内斯·维米尔（Johannes Vermeer）",
+  "name_en": "Johannes Vermeer",
+  "lines": "L110–L110",
+  "desc": "荷兰画家，其室内油画呈现荷兰设计朴实、耐用的材料与清晰的空间秩序。"
+ },
+ {
+  "slug": "john-fell",
+  "type": "person",
+  "title": "约翰·菲尔（John Fell）",
+  "name_en": "John Fell",
+  "lines": "L577–L577",
+  "desc": "牛津主教与大学出版社推动者，从荷兰购买铸模，提升英国印刷标准，菲尔字体以其命名。"
+ },
+ {
+  "slug": "laurens-janszoon-coster",
+  "type": "person",
+  "title": "劳伦·简思龙·科斯特（Laurens Janszoon Coster）",
+  "name_en": "Laurens Janszoon Coster",
+  "lines": "L174–L174",
+  "desc": "荷兰哈勒姆的印刷先驱，据称将木刻雕版字母切割下来重复使用，形成活字印刷原型。"
+ },
+ {
+  "slug": "leon-battista-alberti",
+  "type": "person",
+  "title": "里昂·巴蒂斯塔·阿尔贝蒂（Leon Battista Alberti）",
+  "name_en": "Leon Battista Alberti",
+  "lines": "L41–L41",
+  "desc": "意大利建筑师与理论家，认为 disegno 影响建筑形式，并在《论建筑艺术》中主张以和谐空间结构展现建筑形式。"
+ },
+ {
+  "slug": "leonardo-da-vinci",
+  "type": "person",
+  "title": "李奥纳多·达·芬奇（Leonardo da Vinci）",
+  "name_en": "Leonardo da Vinci",
+  "lines": "L64–L72",
+  "desc": "意大利艺术家与工程师，在韦罗基奥工坊学习绘画、雕塑与机械艺术，后为米兰公爵设计机械、建筑与宫廷庆典。"
+ },
+ {
+  "slug": "lorenzo-de-medici",
+  "type": "person",
+  "title": "洛伦佐·德·梅蒂奇（Lorenzo de Medici）",
+  "name_en": "Lorenzo de Medici",
+  "lines": "L53–L53",
+  "desc": "佛罗伦萨梅蒂奇家族的核心赞助人，委托韦罗基奥制作铜灯台与旗帜等作品，是文艺复兴工坊网络的重要资助者。"
+ },
+ {
+  "slug": "louis-elzevir",
+  "type": "person",
+  "title": "路易斯·艾尔塞维尔（Louis Elzevir）",
+  "name_en": "Louis Elzevir",
+  "lines": "L557–L557",
+  "desc": "艾尔塞维尔家族印刷出版企业创始人，1583 年在莱顿出版第一本书，与莱顿大学关系密切。"
+ },
+ {
+  "slug": "ludovico-sforza",
+  "type": "person",
+  "title": "卢多维克·斯福尔扎（Ludovico Sforza）",
+  "name_en": "Ludovico Sforza",
+  "lines": "L64–L64",
+  "desc": "米兰公爵，雇佣达·芬奇为画师与工程师，委托其设计宫廷庆典、防御工事与机械。"
+ },
+ {
+  "slug": "mary-ii",
+  "type": "person",
+  "title": "玛丽二世（Mary II）",
+  "name_en": "Mary II",
+  "lines": "L162–L162",
+  "desc": "英国女王，与威廉三世共同委托简森制作宫廷家具，影响英国宫廷室内风格。"
+ },
+ {
+  "slug": "nakkas-osman",
+  "type": "person",
+  "title": "那卡斯·奥斯曼（Nakkas Osman）",
+  "name_en": "Nakkas Osman",
+  "lines": "L655–L657",
+  "desc": "16 世纪晚期首席微型画画师，发展经典宫廷绘画风格，为波斯手稿译本、官方历史与先知传记绘制插图。"
+ },
+ {
+  "slug": "nicolas-kis",
+  "type": "person",
+  "title": "尼古拉斯·凯斯（Nicolas Kis）",
+  "name_en": "Nicolas Kis",
+  "lines": "L557–L557",
+  "desc": "特兰西瓦尼亚雕刻大师，为图书出版设计优秀字模，其字模后流入荷兰印刷商安东·简森手中。"
+ },
+ {
+  "slug": "osman-i",
+  "type": "person",
+  "title": "奥斯曼一世（Osman I）",
+  "name_en": "Osman I",
+  "lines": "L585–L585",
+  "desc": "13 世纪末建立奥斯曼帝国的土耳其君主，“奥斯曼”一词即来自其名。"
+ },
+ {
+  "slug": "piero-de-medici",
+  "type": "person",
+  "title": "皮耶罗·德·梅蒂奇（Piero de Medici）",
+  "name_en": "Piero de Medici",
+  "lines": "L62–L62",
+  "desc": "梅蒂奇家族成员，与韦罗基奥的未完成委托相关，代表文艺复兴赞助体系的家族网络。"
+ },
+ {
+  "slug": "procopius-waldfoghel",
+  "type": "person",
+  "title": "普罗科匹厄斯·瓦尔德福格尔（Procopius Waldfoghel）",
+  "name_en": "Procopius Waldfoghel",
+  "lines": "L174–L174",
+  "desc": "金属工匠，1444 年在法国参与“金属材质字母表”生产，是古腾堡之前活字实验的代表。"
+ },
+ {
+  "slug": "robert-estienne",
+  "type": "person",
+  "title": "罗伯特·艾斯提艾尼（Robert Estienne）",
+  "name_en": "Robert Estienne",
+  "lines": "L491–L491",
+  "desc": "法国印刷商，委托加拉蒙蒂设计罗马体与斜体，推动法国人文主义出版。"
+ },
+ {
+  "slug": "selim-i",
+  "type": "person",
+  "title": "塞利姆一世（Selim I）",
+  "name_en": "Selim I",
+  "lines": "L593–L593",
+  "desc": "奥斯曼苏丹（1512–1520），恢复武力征服政策，击败马木路克并积累帝国财富。"
+ },
+ {
+  "slug": "vittorio-zonca",
+  "type": "person",
+  "title": "维托里奥·荣卡（Vittorio Zonca）",
+  "name_en": "Vittorio Zonca",
+  "lines": "L27–L27",
+  "desc": "意大利工程师，1607 年《机械博览》描述现存设备与想象中的机械，被伽利略用作机械设计讨论的对象。"
+ },
+ {
+  "slug": "wilhelm-pleydenwurff",
+  "type": "person",
+  "title": "威尔海姆·普莱登沃夫（Wilhelm Pleydenwurff）",
+  "name_en": "Wilhelm Pleydenwurff",
+  "lines": "L202–L204",
+  "desc": "乌戈穆特的继子与助手，参与《纽伦堡纪事》插图、雕版与版面样本制作。"
+ },
+ {
+  "slug": "william-iii",
+  "type": "person",
+  "title": "威廉三世（William III）",
+  "name_en": "William III",
+  "lines": "L162–L162",
+  "desc": "英国国王，与玛丽二世共同委托简森制作宫廷家具，推动英国镀金与镶嵌家具风格。"
+ },
+ {
+  "slug": "william-petty",
+  "type": "person",
+  "title": "威廉·佩蒂（William Petty）",
+  "name_en": "William Petty",
+  "lines": "L31–L31",
+  "desc": "英国医生与经济学者，在克伦威尔军队中组织爱尔兰调查，按技术与专业分配工作，是劳动分工实践的先驱。"
+ },
+ {
+  "slug": "amsterdam",
+  "type": "place",
+  "title": "阿姆斯特丹（Amsterdam）",
+  "name_en": "Amsterdam",
+  "lines": "L110–L110",
+  "desc": "荷兰贸易与金融中心，东印度公司所在地，也是印刷与字体设计的重要城市。"
+ },
+ {
+  "slug": "antwerp",
+  "type": "place",
+  "title": "安特卫普（Antwerp）",
+  "name_en": "Antwerp",
+  "lines": "L553–L553",
+  "desc": "佛兰德港口城市，普拉丁印刷所与多语种圣经出版所在地。"
+ },
+ {
+  "slug": "arno-river",
+  "type": "place",
+  "title": "阿诺河（Arno）",
+  "name_en": "Arno",
+  "lines": "L70–L70",
+  "desc": "流经佛罗伦萨与比萨的河流，达·芬奇曾设想对其水道系统进行大规模改造。"
+ },
+ {
+  "slug": "augsburg",
+  "type": "place",
+  "title": "奥格斯堡（Augsburg）",
+  "name_en": "Augsburg",
+  "lines": "L418–L418",
+  "desc": "德国南部印刷与金融城市，拉特多特的故乡与出版活动地。"
+ },
+ {
+  "slug": "basel",
+  "type": "place",
+  "title": "巴塞尔（Basel）",
+  "name_en": "Basel",
+  "lines": "L306–L306",
+  "desc": "瑞士人文主义印刷中心，弗罗本印刷所与霍尔拜因的书籍插图工作所在地。"
+ },
+ {
+  "slug": "caribbean",
+  "type": "place",
+  "title": "加勒比（Caribbean）",
+  "name_en": "Caribbean",
+  "lines": "L99–L99",
+  "desc": "美洲加勒比海岛屿群，1492 年哥伦布航行意外抵达此处，随后成为西班牙殖民据点。"
+ },
+ {
+  "slug": "egypt",
+  "type": "place",
+  "title": "埃及（Egypt）",
+  "name_en": "Egypt",
+  "lines": "L587–L587",
+  "desc": "奥斯曼帝国 1516–1517 年征服的马木路克地区，为帝国提供财富与金属工艺传统。"
+ },
+ {
+  "slug": "florence",
+  "type": "place",
+  "title": "佛罗伦萨（Florence）",
+  "name_en": "Florence",
+  "lines": "L41–L41",
+  "desc": "意大利文艺复兴艺术、金融与工坊生产的中心，梅蒂奇家族与韦罗基奥工坊所在地。"
+ },
+ {
+  "slug": "golden-horn",
+  "type": "place",
+  "title": "金角湾（Golden Horn）",
+  "name_en": "Golden Horn",
+  "lines": "L631–L631",
+  "desc": "伊斯坦布尔的海湾，地中海轻帆船在此载客穿越金角湾与博斯普鲁斯海峡。"
+ },
+ {
+  "slug": "lebanon",
+  "type": "place",
+  "title": "黎巴嫩山（Mount Lebanon）",
+  "name_en": "Mount Lebanon",
+  "lines": "L682–L682",
+  "desc": "黎巴嫩山区，1704 年叙利亚希腊东正教主教在此设立阿拉伯语礼拜书籍印刷所。"
+ },
+ {
+  "slug": "leiden",
+  "type": "place",
+  "title": "莱顿（Leiden）",
+  "name_en": "Leiden",
+  "lines": "L557–L557",
+  "desc": "荷兰大学城，艾尔塞维尔出版社所在地，与莱顿大学保持紧密合作。"
+ },
+ {
+  "slug": "lombardy",
+  "type": "place",
+  "title": "伦巴第（Lombardy）",
+  "name_en": "Lombardy",
+  "lines": "L70–L70",
+  "desc": "意大利北部地区，达·芬奇曾规划其大规模水道工程。"
+ },
+ {
+  "slug": "low-countries",
+  "type": "place",
+  "title": "低地国家（Low Countries）",
+  "name_en": "Low Countries",
+  "lines": "L15–L15",
+  "desc": "欧洲西北沿海地区，包括今荷兰、比利时、卢森堡一带，是文艺复兴印刷、贸易与绘画的重要区域。"
+ },
+ {
+  "slug": "mainz",
+  "type": "place",
+  "title": "美因茨（Mainz）",
+  "name_en": "Mainz",
+  "lines": "L168–L168",
+  "desc": "德国莱茵河畔城市，古腾堡活字印刷的发源地，1455 年《圣经》在此出版。"
+ },
+ {
+  "slug": "milan",
+  "type": "place",
+  "title": "米兰（Milan）",
+  "name_en": "Milan",
+  "lines": "L64–L64",
+  "desc": "意大利北部城市，斯福尔扎宫廷所在地，达·芬奇在此度过十七年并管理大型工坊。"
+ },
+ {
+  "slug": "murano",
+  "type": "place",
+  "title": "慕拉诺（Murano）",
+  "name_en": "Murano",
+  "lines": "L76–L76",
+  "desc": "威尼斯潟湖中的岛屿，16 世纪成为欧洲玻璃制造中心，半数居民参与玻璃生产。"
+ },
+ {
+  "slug": "netherlands",
+  "type": "place",
+  "title": "荷兰（Netherlands）",
+  "name_en": "Netherlands",
+  "lines": "L108–L108",
+  "desc": "北欧沿海国家，17 世纪凭借快速平底船、造船效率与海外贸易成为海上霸主。"
+ },
+ {
+  "slug": "nuremberg",
+  "type": "place",
+  "title": "纽伦堡（Nuremberg）",
+  "name_en": "Nuremberg",
+  "lines": "L202–L202",
+  "desc": "德国人文主义与印刷中心，克伯格印刷所与《纽伦堡纪事》所在地，丢勒的故乡。"
+ },
+ {
+  "slug": "paris",
+  "type": "place",
+  "title": "巴黎（Paris）",
+  "name_en": "Paris",
+  "lines": "L128–L128",
+  "desc": "法国首都与宫廷文化中心，皇家印刷局、哥白林厂与细木工坊所在地。"
+ },
+ {
+  "slug": "pistoia",
+  "type": "place",
+  "title": "皮斯托亚（Pistoia）",
+  "name_en": "Pistoia",
+  "lines": "L53–L53",
+  "desc": "意大利托斯卡纳城市，韦罗基奥为其主教设计陵墓与圣坛面板绘画。"
+ },
+ {
+  "slug": "rome",
+  "type": "place",
+  "title": "罗马（Rome）",
+  "name_en": "Rome",
+  "lines": "L57–L57",
+  "desc": "意大利宗教与政治中心，韦罗基奥为罗马委托人制作陵墓浮雕，后成为意大利印刷业重要城市。"
+ },
+ {
+  "slug": "saint-antoine",
+  "type": "place",
+  "title": "圣安东尼街区（Saint-Antoine）",
+  "name_en": "Saint-Antoine",
+  "lines": "L128–L128",
+  "desc": "巴黎近郊街区，1665 年路易十四命科博特在此建立制镜工厂，后发展玻璃与家具工艺。"
+ },
+ {
+  "slug": "subiaco",
+  "type": "place",
+  "title": "苏比亚克（Subiaco）",
+  "name_en": "Subiaco",
+  "lines": "L312–L312",
+  "desc": "罗马附近的城镇，本笃会修道院所在地，1465 年起出现意大利最早的印刷活动。"
+ },
+ {
+  "slug": "transylvania",
+  "type": "place",
+  "title": "特兰西瓦尼亚（Transylvania）",
+  "name_en": "Transylvania",
+  "lines": "L659–L659",
+  "desc": "东欧地区，穆特菲卡出生于此，后皈依伊斯兰教并成为奥斯曼印刷先驱。"
+ },
+ {
+  "slug": "versailles",
+  "type": "place",
+  "title": "凡尔赛（Versailles）",
+  "name_en": "Versailles",
+  "lines": "L128–L128",
+  "desc": "路易十四的宫廷与园林，凡尔赛宫镜厅与皇家家具集中体现法国巴洛克奢华设计。"
+ },
+ {
+  "slug": "wittenberg",
+  "type": "place",
+  "title": "维滕堡（Wittenberg）",
+  "name_en": "Wittenberg",
+  "lines": "L206–L206",
+  "desc": "德国宗教改革中心，路德 1517 年在此发表《九十五条论纲》，克拉纳赫工坊为其印制宣传册。"
+ },
+ {
+  "slug": "brass-inlay",
+  "type": "procedure",
+  "title": "黄铜镶嵌（Brass Inlay）",
+  "name_en": "Brass Inlay",
+  "lines": "L134–L134",
+  "desc": "将黄铜薄片嵌入木材或玳瑁表面形成图案的工艺，与细木镶嵌共同构成布勒风格。"
+ },
+ {
+  "slug": "copperplate-engraving",
+  "type": "procedure",
+  "title": "铜版雕刻（Copperplate Engraving）",
+  "name_en": "Copperplate Engraving",
+  "lines": "L194–L194",
+  "desc": "用刻刀在铜版上刻出凹线、填墨压印的版画技术，用于书籍插图、纸牌与精细图像。"
+ },
+ {
+  "slug": "glassmaking",
+  "type": "procedure",
+  "title": "玻璃制作（Glassmaking）",
+  "name_en": "Glassmaking",
+  "lines": "L78–L78",
+  "desc": "以石英砂、碱与金属氧化物熔制、吹制或模制玻璃器物的工艺，慕拉诺工坊以其轻盈色彩与装饰著称。"
+ },
+ {
+  "slug": "lost-wax-casting",
+  "type": "procedure",
+  "title": "失蜡铸造（Lost-Wax Casting）",
+  "name_en": "Lost-Wax Casting",
+  "lines": "L55–L55",
+  "desc": "以蜡模制作、包覆耐火材料、失蜡后浇注铜液铸造器物的工艺，用于韦罗基奥铜灯台等作品。"
+ },
+ {
+  "slug": "calendarium-1476",
+  "type": "publication",
+  "title": "《天文法》（Calendarium, 1476）",
+  "name_en": "Calendarium",
+  "lines": "L418–L418",
+  "desc": "雷格蒙塔努斯的历法著作，1476 年由拉特多特印制，通常被认为首次加入标题页。"
+ },
+ {
+  "slug": "canterbury-tales",
+  "type": "publication",
+  "title": "《坎特伯雷故事集》（Canterbury Tales）",
+  "name_en": "Canterbury Tales",
+  "lines": "L549–L549",
+  "desc": "乔叟的英国中世纪文学杰作，由卡克斯顿印行，是其出版的重要英语书籍之一。"
+ },
+ {
+  "slug": "city-of-god",
+  "type": "publication",
+  "title": "《上帝之城》（De Civitate Dei）",
+  "name_en": "De Civitate Dei",
+  "lines": "L312–L312",
+  "desc": "圣奥古斯丁的神学著作，由斯温海姆与帕纳茨印行，是意大利早期印刷的重要文本。"
+ },
+ {
+  "slug": "de-officiis",
+  "type": "publication",
+  "title": "《论责任》（De Officiis）",
+  "name_en": "De Officiis",
+  "lines": "L192–L192",
+  "desc": "西塞罗的古典伦理著作，由福斯特与舍弗印刷，是经典名著首次被印刷成书的代表。"
+ },
+ {
+  "slug": "de-oratore",
+  "type": "publication",
+  "title": "《论雄辩家》（De Oratore）",
+  "name_en": "De Oratore",
+  "lines": "L312–L312",
+  "desc": "西塞罗的修辞学著作，由斯温海姆与帕纳茨在苏比亚克/罗马印行，是意大利早期印本代表。"
+ },
+ {
+  "slug": "decameron",
+  "type": "publication",
+  "title": "《十日谈》（Decameron）",
+  "name_en": "Decameron",
+  "lines": "L74–L74",
+  "desc": "薄伽丘的叙事作品，其故事题材被用于意大利卡索奈长箱等家具的彩绘装饰。"
+ },
+ {
+  "slug": "diverse-artifactitious-machines",
+  "type": "publication",
+  "title": "《多样人工机械》（The Diverse and Artifactitious Machines）",
+  "name_en": "The Diverse and Artifactitious Machines",
+  "lines": "L27–L27",
+  "desc": "拉梅利 1588 年的机械图籍，描述现存设备与想象装置，是文艺复兴工程图籍的代表。"
+ },
+ {
+  "slug": "elementa-geometriae-1482",
+  "type": "publication",
+  "title": "欧几里得《几何原理》（Elementa Geometriae, 1482）",
+  "name_en": "Elementa Geometriae",
+  "lines": "L418–L418",
+  "desc": "欧几里得几何著作的早期印本，由拉特多特设计并印制，含早期成功的科学图解。"
+ },
+ {
+  "slug": "latin-psalter",
+  "type": "publication",
+  "title": "《拉丁诗集》（Latin Psalter）",
+  "name_en": "Latin Psalter",
+  "lines": "L192–L192",
+  "desc": "福斯特与舍弗出版的大字母版本《拉丁诗集》，由金属雕版印刷而非抄写员制作。"
+ },
+ {
+  "slug": "le-morte-darthur",
+  "type": "publication",
+  "title": "《亚瑟之死》（Le Morte d'Arthur）",
+  "name_en": "Le Morte d'Arthur",
+  "lines": "L549–L549",
+  "desc": "托马斯·马洛里爵士的亚瑟王传奇，由卡克斯顿印行，是英国印刷史的重要文学出版物。"
+ },
+ {
+  "slug": "on-the-art-of-building",
+  "type": "publication",
+  "title": "《论建筑艺术》（On the Art of Building）",
+  "name_en": "On the Art of Building",
+  "lines": "L41–L41",
+  "desc": "阿尔贝蒂的建筑理论著作，1485 年逝世后出版，主张以和谐空间结构展现建筑形式。"
+ },
+ {
+  "slug": "talmud",
+  "type": "publication",
+  "title": "《犹太法典》（Talmud）",
+  "name_en": "Talmud",
+  "lines": "L565–L565",
+  "desc": "鲍姆博格在威尼斯出版的九卷希伯来语/阿拉姆语《犹太法典》，沿用松奇诺字体与方形排版。"
+ },
+ {
+  "slug": "the-great-instauration",
+  "type": "publication",
+  "title": "《伟大的复兴》（The Great Instauration）",
+  "name_en": "The Great Instauration",
+  "lines": "L23–L23",
+  "desc": "培根 1620 年的短篇著作，主张恢复人类对自然的支配，并区分科学应用失败与机械艺术持续改进。"
+ },
+ {
+  "slug": "theater-of-machines",
+  "type": "publication",
+  "title": "《机械博览》（Theater of Machines）",
+  "name_en": "Theater of Machines",
+  "lines": "L27–L27",
+  "desc": "荣卡 1607 年的机械著作，描述现存设备与想象中的机械，被伽利略用作设计讨论对象。"
+ },
+ {
+  "slug": "underweysung-der-messung-1525",
+  "type": "publication",
+  "title": "《度量的艺术》（Underweysung der Messung, 1525）",
+  "name_en": "Underweysung der Messung",
+  "lines": "L300–L300",
+  "desc": "丢勒 1525 年出版的测量与比例著作，提出将罗马字母限制在方形框中的造字体系与 Textura 字体模型。"
+ },
+ {
+  "slug": "aldine-device",
+  "type": "term",
+  "title": "阿尔丁徽章（Aldine Device）",
+  "name_en": "Aldine Device",
+  "lines": "L414–L414",
+  "desc": "阿尔都斯的海豚与锚缠绕图形，印于书籍末页作为出版社徽章，象征“愈急愈缓”。"
+ },
+ {
+  "slug": "baroque",
+  "type": "term",
+  "title": "巴洛克（Baroque）",
+  "name_en": "Baroque",
+  "lines": "L134–L134",
+  "desc": "17 世纪欧洲艺术与设计风格，以动势、曲线、戏剧性光影与奢华装饰为特征，影响家具、建筑与室内。"
+ },
+ {
+  "slug": "cassone",
+  "type": "term",
+  "title": "卡索奈长箱（Cassone）",
+  "name_en": "Cassone",
+  "lines": "L74–L74",
+  "desc": "意大利文艺复兴家庭常见的木质婚礼长箱，成对出现，箱体雕刻装饰并绘有纹章与叙事画。"
+ },
+ {
+  "slug": "disegno",
+  "type": "term",
+  "title": "素描／设计（Disegno）",
+  "name_en": "Disegno",
+  "lines": "L41–L41",
+  "desc": "意大利文艺复兴的艺术核心概念，既指素描与制图，也指观察自然、人体与比例而获得的心智能力。"
+ },
+ {
+  "slug": "fell-types",
+  "type": "term",
+  "title": "菲尔字体（Fell Types）",
+  "name_en": "Fell Types",
+  "lines": "L577–L577",
+  "desc": "沃斯肯斯设计、菲尔引入牛津大学出版社的荷兰语字体，提升英国印刷质量标准。"
+ },
+ {
+  "slug": "grec-du-roi",
+  "type": "term",
+  "title": "希腊皇家字体（Grec du Roi）",
+  "name_en": "Grec du Roi",
+  "lines": "L491–L491",
+  "desc": "加拉蒙蒂的第一份委托，为法国王室设计的希腊字母表，奠定 19 世纪前希腊字体设计基调。"
+ },
+ {
+  "slug": "humanism",
+  "type": "term",
+  "title": "人文主义（Humanism）",
+  "name_en": "Humanism",
+  "lines": "L7–L7",
+  "desc": "文艺复兴时期以古典文献、人的价值与世俗知识为中心的思想运动，影响艺术、建筑、教育与设计理论。"
+ },
+ {
+  "slug": "intaglio",
+  "type": "term",
+  "title": "凹雕术（Intaglio）",
+  "name_en": "Intaglio",
+  "lines": "L194–L194",
+  "desc": "在金属版上刻出凹线、填墨后压印的印刷方式，与凸版相反，用于铜版画与书籍插图。"
+ },
+ {
+  "slug": "mechanical-arts",
+  "type": "term",
+  "title": "机械艺术（Mechanical Arts）",
+  "name_en": "Mechanical Arts",
+  "lines": "L21–L21",
+  "desc": "文艺复兴时期对工具、机械与工艺知识的统称，与自由艺术相对，后成为工程科学与设计实践的基础。"
+ },
+ {
+  "slug": "mudejar",
+  "type": "term",
+  "title": "穆迪哈尔风格（Mudejar）",
+  "name_en": "Mudejar",
+  "lines": "L101–L101",
+  "desc": "基督教西班牙境内穆斯林工匠及其艺术风格，以几何镶嵌、皮革与木工装饰影响西班牙家具设计。"
+ },
+ {
+  "slug": "renaissance",
+  "type": "term",
+  "title": "文艺复兴（Renaissance）",
+  "name_en": "Renaissance",
+  "lines": "L7–L7",
+  "desc": "约 13–17 世纪欧洲的文化与知识运动，以古典复兴、人文主义、艺术与科学变革为特征；其地理边界与中世纪连续性仍有争议。"
+ },
+ {
+  "slug": "rubrication",
+  "type": "term",
+  "title": "红字印刷（Rubrication）",
+  "name_en": "Rubrication",
+  "lines": "L190–L190",
+  "desc": "以红色墨水手工添加姓名缩写、标题与装饰的工序，延续手抄本传统。"
+ },
+ {
+  "slug": "textura",
+  "type": "term",
+  "title": "Textura 哥特体（Textura）",
+  "name_en": "Textura",
+  "lines": "L176–L176",
+  "desc": "德国抄写员常用的紧凑哥特字体，古腾堡以其为活字字体原型，早期印刷沿用书写体外观。"
+ },
+ {
+  "slug": "tufek",
+  "type": "term",
+  "title": "图菲克火枪（Tufek）",
+  "name_en": "Tufek",
+  "lines": "L627–L627",
+  "desc": "奥斯曼帝国使用的火枪类型，巴耶济德二世时期与野战炮兵装备一同改进。"
+ },
+ {
+  "slug": "vaybertayts",
+  "type": "term",
+  "title": "Vaybertayts 行书体（Vaybertayts）",
+  "name_en": "Vaybertayts",
+  "lines": "L567–L567",
+  "desc": "意为“为妇女提供可理解之物”的希伯来行书体，用于意第绪语读物。"
+ },
+ {
+  "slug": "william-and-mary-style",
+  "type": "term",
+  "title": "威廉-玛丽风格（William and Mary Style）",
+  "name_en": "William and Mary Style",
+  "lines": "L162–L162",
+  "desc": "英国威廉三世与玛丽二世时期的家具与室内风格，融合荷兰与法国巴洛克元素，强调曲线与精细镶嵌。"
+ },
+ {
+  "slug": "woodcut",
+  "type": "term",
+  "title": "木刻／雕版印刷（Woodcut）",
+  "name_en": "Woodcut",
+  "lines": "L170–L170",
+  "desc": "在木板上雕刻凸起的图像或文字、施墨压印的印刷方式，是活字印刷之前的图文复制主流。"
+ },
+ {
+  "slug": "cellini-salt-cellar-1540",
+  "type": "work",
+  "title": "弗朗西斯一世盐罐（Cellini Salt Cellar, 1540–1543）",
+  "name_en": "Cellini Salt Cellar",
+  "lines": "L118–L118",
+  "desc": "塞里尼为弗朗西斯一世制作的黄金珐琅盐罐，以海神与土地形象象征盐与胡椒的来源，是文艺复兴微型雕刻杰作。"
+ },
+ {
+  "slug": "colleoni-statue",
+  "type": "work",
+  "title": "科莱奥尼骑马像（Colleoni Statue）",
+  "name_en": "Colleoni Statue",
+  "lines": "L57–L57",
+  "desc": "威尼斯政府委托韦罗基奥制作的巴托罗梅奥·克里昂骑马像，是文艺复兴公共纪念雕塑的代表。"
+ },
+ {
+  "slug": "dance-of-death",
+  "type": "work",
+  "title": "《死亡之舞》（Dance of Death）",
+  "name_en": "Dance of Death",
+  "lines": "L308–L308",
+  "desc": "霍尔拜因在巴塞尔创作的木刻系列，以骷髅与各阶层人物共舞的图像表达死亡主题，影响欧洲版画与书籍插图。"
+ },
+ {
+  "slug": "durer-nuremberg-coat-of-arms-1521",
+  "type": "work",
+  "title": "纽伦堡市盾形纹章（Nuremberg Coat of Arms, 1521）",
+  "name_en": "Nuremberg Coat of Arms",
+  "lines": "L300–L300",
+  "desc": "丢勒 1521 年为纽伦堡设计的市徽木刻，以丰满天使沐浴钱币的形象展示城市财富。"
+ },
+ {
+  "slug": "fluitschip",
+  "type": "work",
+  "title": "快速平底船（Fluitschip）",
+  "name_en": "Fluitschip",
+  "lines": "L110–L110",
+  "desc": "荷兰 16–17 世纪发明的长窄平底货船，三桅、单层甲板下有大货仓，以低成本高效率支撑荷兰海上贸易。"
+ },
+ {
+  "slug": "forteguerri-relief",
+  "type": "work",
+  "title": "佛特格里红衣主教浮雕（Forteguerri Relief）",
+  "name_en": "Forteguerri Relief",
+  "lines": "L57–L57",
+  "desc": "皮斯托亚大教堂纪念尼科洛·佛特格里红衣主教的浮雕，由韦罗基奥工坊承接。"
+ },
+ {
+  "slug": "gobelins-tapestry",
+  "type": "work",
+  "title": "哥白林挂毯（Gobelins Tapestry）",
+  "name_en": "Gobelins Tapestry",
+  "lines": "L128–L128",
+  "desc": "哥白林厂生产的皇家挂毯，由勒·布朗统一设计，用于凡尔赛宫与宫廷室内装饰。"
+ },
+ {
+  "slug": "iznik-tile-bowl-16c",
+  "type": "work",
+  "title": "伊兹尼克瓷碗（Iznik Tile Bowl, 16th c.）",
+  "name_en": "Iznik Tile Bowl",
+  "lines": "L608–L608",
+  "desc": "16 世纪伊兹尼克瓷碗，以松绿、绿色、珊瑚红与硬蓝等色，结合几何与花卉纹样。"
+ },
+ {
+  "slug": "leonardo-aerial-screw-1489",
+  "type": "work",
+  "title": "达·芬奇飞机螺旋桨草图（Leonardo's Aerial Screw, 1489）",
+  "name_en": "Leonardo's Aerial Screw",
+  "lines": "L86–L86",
+  "desc": "达·芬奇 1489 年的飞行器螺旋桨手绘草图，以机械细节想象未来飞行器。"
+ },
+ {
+  "slug": "psalter-hymnal",
+  "type": "work",
+  "title": "《韵文圣诗》（Psalter-Hymnal）",
+  "name_en": "Psalter-Hymnal",
+  "lines": "L316–L316",
+  "desc": "1480 年前后为梅蒂奇家族制作的彩绘圣诗手稿，由佛罗伦萨书法学校的艺术家完成。"
+ },
+ {
+  "slug": "sillon-frailero",
+  "type": "work",
+  "title": "修士椅（Sillón Frailero）",
+  "name_en": "Sillón Frailero",
+  "lines": "L106–L106",
+  "desc": "西班牙典型的皮质靠背与坐垫折叠椅，融合意大利家具形式与伊斯兰工艺传统。"
+ },
+ {
+  "slug": "suleymaniye-mosque",
+  "type": "work",
+  "title": "苏雷曼尼亚清真寺（Suleymaniye Mosque）",
+  "name_en": "Suleymaniye Mosque",
+  "lines": "L617–L617",
+  "desc": "伊斯坦布尔的奥斯曼帝国清真寺，其周边地区是金属工坊聚集区，生产“苏雷曼尼亚火盆”。"
+ },
+ {
+  "slug": "vargueno",
+  "type": "work",
+  "title": "雕花立橱（Vargueño）",
+  "name_en": "Vargueño",
+  "lines": "L101–L101",
+  "desc": "16 世纪西班牙放置于木架上的雕花橱柜，以骨、象牙、乌木或黄杨木镶嵌几何图案，体现穆迪哈尔风格。"
+ },
+ {
+  "slug": "verrocchio-bronze-lamp-1468",
+  "type": "work",
+  "title": "韦罗基奥铜质灯台（Verrocchio Bronze Lamp, 1468）",
+  "name_en": "Verrocchio Bronze Lamp",
+  "lines": "L53–L53",
+  "desc": "1468 年为领主宫小教堂制作的铜质灯台，纪念科莱奥尼战争结束，综合绘图、陶模、蜡饰与铜铸工艺。"
+ },
+ {
+  "slug": "versailles-hall-of-mirrors",
+  "type": "work",
+  "title": "凡尔赛宫镜厅（Hall of Mirrors）",
+  "name_en": "Hall of Mirrors",
+  "lines": "L128–L128",
+  "desc": "凡尔赛宫核心厅堂，以 1688 年法国制镜工艺突破为基础，结合镜面、拱顶绘画与皇家家具形成巴洛克整体室内。"
+ },
+ {
+  "slug": "yatagan-sword",
+  "type": "work",
+  "title": "亚塔安弯刀（Yatagan Sword）",
+  "name_en": "Yatagan Sword",
+  "lines": "L621–L621",
+  "desc": "奥斯曼轻弧线单刃弯刀，刀柄以骨或象牙制作，经典外形在巴耶济德与苏莱曼时期形成。"
+ }
+]

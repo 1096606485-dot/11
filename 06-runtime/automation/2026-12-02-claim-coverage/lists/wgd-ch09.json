@@ -1,0 +1,714 @@
+[
+ {
+  "slug": "international-constructivist-congress-1922",
+  "type": "event",
+  "title": "国际构成主义和达达主义研讨会（International Constructivist Congress）",
+  "name_en": "International Constructivist Congress",
+  "lines": "L148–L148",
+  "desc": "1922年包豪斯在杜塞多夫举办的国际构成主义和达达主义研讨会，利西茨基与杜斯伯格参会，形成国际构成主义观念。"
+ },
+ {
+  "slug": "russian-new-art-exhibition-1922",
+  "type": "event",
+  "title": "第一届俄国新艺术展览（First Russian Art Exhibition）",
+  "name_en": "First Russian Art Exhibition",
+  "lines": "L152–L152",
+  "desc": "1922年俄国文化部在柏林举办的第一届俄国新艺术展览，由卢那察尔斯基组织，使西方系统了解俄国构成主义。"
+ },
+ {
+  "slug": "aspen-institute",
+  "type": "institution",
+  "title": "阿斯彭研究所（The Aspen Institute）",
+  "name_en": "The Aspen Institute",
+  "lines": "L953–L953",
+  "desc": "美国科罗拉多州阿斯彭的研究机构，拜耶1946年迁居阿斯彭后在此担任教学领导，继续推广包豪斯思想。"
+ },
+ {
+  "slug": "left-front-of-the-arts",
+  "type": "institution",
+  "title": "左翼艺术阵线（LEF）",
+  "name_en": "Leftist Art Front",
+  "lines": "L126–L126",
+  "desc": "俄国前卫文艺团体，由诗人马雅可夫斯基与理论家布里克组织，与构成主义运动关系密切，出版《新左翼》。"
+ },
+ {
+  "slug": "vopra",
+  "type": "institution",
+  "title": "全俄无产阶级建筑师联盟（VOPRA）",
+  "name_en": "VOPRA",
+  "lines": "L170–L170",
+  "desc": "俄国正统派与学院派建筑师团体，1929年成立，公开反对构成主义群体，伴随五年计划压制构成主义试验。"
+ },
+ {
+  "slug": "anatoly-lunacharsky",
+  "type": "person",
+  "title": "阿纳托利·卢那察尔斯基（Anatoly Lunacharsky）",
+  "name_en": "Anatoly Lunacharsky",
+  "lines": "L152–L152",
+  "desc": "苏联文化官员，1875—1933年，任文化部长，1922年组织柏林第一届俄国新艺术展览，向西方介绍构成主义。"
+ },
+ {
+  "slug": "berthold-lubetkin",
+  "type": "person",
+  "title": "贝特洛·莱伯金（Berthold Lubetkin）",
+  "name_en": "Berthold Lubetkin",
+  "lines": "L94–L94",
+  "desc": "俄国出生的前卫建筑师，1901—1990年，20世纪20年代加入阿斯诺瓦，参与理性主义建筑探索。"
+ },
+ {
+  "slug": "cesar-domela",
+  "type": "person",
+  "title": "凯萨·多米拉（Cesar Domela）",
+  "name_en": "Cesar Domela",
+  "lines": "L477–L477",
+  "desc": "荷兰画家，1900—1992年，绘画风格接近蒙德里安与杜斯伯格，经杜斯伯格游说参与风格派活动。"
+ },
+ {
+  "slug": "georges-vantongerloo",
+  "type": "person",
+  "title": "乔治·梵顿格勒（Georges Vantongerloo）",
+  "name_en": "Georges Vantongerloo",
+  "lines": "L341–L341",
+  "desc": "比利时雕塑家，1886—1965年，一战期间流亡荷兰，与风格派关系密切，创作《三联结构》等抽象作品。"
+ },
+ {
+  "slug": "georgy-stenberg",
+  "type": "person",
+  "title": "乔治·斯坦伯格（Georgy Stenberg）",
+  "name_en": "Georgy Stenberg",
+  "lines": "L293–L293",
+  "desc": "俄国构成主义平面设计师，1900—1933年，与兄长弗拉基米尔合作，以照片绘画结合构成版面设计电影海报。"
+ },
+ {
+  "slug": "hinnerk-scheper",
+  "type": "person",
+  "title": "辛涅克·舍佩尔（Hinnerk Scheper）",
+  "name_en": "Hinnerk Scheper",
+  "lines": "L755–L755",
+  "desc": "德国设计师，1897—1957年，包豪斯壁画工场导师，主持壁画设计课程，并研究色彩在建筑上的运用。"
+ },
+ {
+  "slug": "ilia-zdanevich",
+  "type": "person",
+  "title": "伊利亚·兹达涅维奇（Ilia Zdanevich）",
+  "name_en": "Ilia Zdanevich",
+  "lines": "L190–L190",
+  "desc": "俄国前卫艺术家与设计师，1894—1975年，其书籍与版面设计受布留克兄弟及未来主义影响。"
+ },
+ {
+  "slug": "ilya-ehrenburg",
+  "type": "person",
+  "title": "伊利亚·爱伦堡（Ilya Ehrenburg）",
+  "name_en": "Ilya Ehrenburg",
+  "lines": "L208–L208",
+  "desc": "俄国作家与编辑，1891—1967年，与利西茨基合作主编三语杂志《主题》，推动俄国与欧洲前卫艺术交流。"
+ },
+ {
+  "slug": "ilya-golosov",
+  "type": "person",
+  "title": "伊利亚·戈洛索夫（Ilya Golosov）",
+  "name_en": "Ilya Golosov",
+  "lines": "L94–L94",
+  "desc": "俄国构成主义建筑师，1883—1945年，先后加入阿斯诺瓦与 OSA，设计祖耶夫工人俱乐部等作品。"
+ },
+ {
+  "slug": "ivan-leonidov",
+  "type": "person",
+  "title": "伊凡·伊里奇·列昂尼多夫（Ivan Leonidov）",
+  "name_en": "Ivan Leonidov",
+  "lines": "L100–L100",
+  "desc": "俄国构成主义建筑师，1902—1959年，为 OSA 成员，以新城市与合作社项目设想参与构成主义后期探索。"
+ },
+ {
+  "slug": "jan-wils",
+  "type": "person",
+  "title": "简·威尔斯（Jan Wils）",
+  "name_en": "Jan Wils",
+  "lines": "L339–L339",
+  "desc": "荷兰建筑师，1891—1972年，风格派外围的重要建筑师，与奥德、万特霍夫一同探索新建筑形式。"
+ },
+ {
+  "slug": "jiri-taufer",
+  "type": "person",
+  "title": "基利·陶费尔（Jiri Taufer）",
+  "name_en": "Jiri Taufer",
+  "lines": "L515–L515",
+  "desc": "捷克设计师，1911—1986年，为捷克构成主义平面设计群体成员，设计运动会海报等作品。"
+ },
+ {
+  "slug": "johann-wolfgang-von-goethe",
+  "type": "person",
+  "title": "约翰·沃尔夫冈·冯·歌德（Johann Wolfgang von Goethe）",
+  "name_en": "Johann Wolfgang von Goethe",
+  "lines": "L738–L738",
+  "desc": "德国作家与学者，1749—1832年，其色彩理论成为包豪斯色彩教学的基础，伊顿等教员据此展开色彩研究。"
+ },
+ {
+  "slug": "joost-schmidt",
+  "type": "person",
+  "title": "朱斯特·施密特（Joost Schmidt）",
+  "name_en": "Joost Schmidt",
+  "lines": "L887–L887",
+  "desc": "德国平面设计师，1893—1948年，包豪斯首批硕士生之一，1928年继拜耶主持印刷工场，发展网格版面体系。"
+ },
+ {
+  "slug": "josef-hartwig",
+  "type": "person",
+  "title": "约瑟夫·哈特维希（Josef Hartwig）",
+  "name_en": "Josef Hartwig",
+  "lines": "L773–L773",
+  "desc": "德国设计师，1880—1944年，德绍包豪斯工作坊导师，设计包豪斯国际象棋及棋盒包装。"
+ },
+ {
+  "slug": "josef-sima",
+  "type": "person",
+  "title": "约瑟夫·西玛（Josef Sima）",
+  "name_en": "Josef Sima",
+  "lines": "L515–L515",
+  "desc": "捷克艺术家，1891—1971年，与泰格、斯蒂尔斯基、陶费尔同属捷克前卫设计群体，作品受构成主义影响。"
+ },
+ {
+  "slug": "kun-bela",
+  "type": "person",
+  "title": "库恩·贝拉（Kun Béla）",
+  "name_en": "Kun Béla",
+  "lines": "L797–L797",
+  "desc": "匈牙利共产主义者，1886—1939年，1919年组织匈牙利苏维埃政权，莫霍利-纳吉早年曾支持其政权。"
+ },
+ {
+  "slug": "leonid-vesnin",
+  "type": "person",
+  "title": "列昂尼德·维斯宁（Leonid Vesnin）",
+  "name_en": "Leonid Vesnin",
+  "lines": "L98–L98",
+  "desc": "俄国构成主义建筑师，1880—1933年，与亚历山大、维克多组成维斯宁兄弟，设计劳动宫、真理报大厦等。"
+ },
+ {
+  "slug": "naum-gabo",
+  "type": "person",
+  "title": "瑙姆·嘉博（Naum Gabo）",
+  "name_en": "Naum Gabo",
+  "lines": "L100–L100",
+  "desc": "俄国构成主义雕塑家，1890—1977年，为 OSA 成员，1923年参加俄国新艺术展览，后流亡西方。"
+ },
+ {
+  "slug": "richard-wagner",
+  "type": "person",
+  "title": "威廉·理查德·瓦格纳（Wilhelm Richard Wagner）",
+  "name_en": "Wilhelm Richard Wagner",
+  "lines": "L714–L714",
+  "desc": "德国作曲家，1813—1883年，最早使用“总体艺术作品”（Gesamtkunstwerk）概念，后经康定斯基引入视觉艺术教育。"
+ },
+ {
+  "slug": "robert-vant-hoff",
+  "type": "person",
+  "title": "罗伯特·万特霍夫（Robert van 't Hoff）",
+  "name_en": "Robert van 't Hoff",
+  "lines": "L339–L339",
+  "desc": "荷兰建筑师，1887—1979年，与风格派关系密切，认同创造时代建筑形式的信念并关注赖特的作品。"
+ },
+ {
+  "slug": "stanislaw-brucz",
+  "type": "person",
+  "title": "斯坦尼斯劳·布鲁兹（Stanislaw Brucz）",
+  "name_en": "Stanislaw Brucz",
+  "lines": "L509–L509",
+  "desc": "波兰作家，1899—1978年，与伯利维、瓦特合作创办“列克拉玛·麦查诺”广告公司，推广麦查诺-法克图拉。"
+ },
+ {
+  "slug": "vera-ermolaeva",
+  "type": "person",
+  "title": "维拉·伊莫拉耶娃（Vera Ermolaeva）",
+  "name_en": "Vera Ermolaeva",
+  "lines": "L64–L64",
+  "desc": "俄国前卫艺术家，1919年与马列维奇、利西茨基等人在维捷布斯克共同创立“乌诺维斯”，参与至上主义探索。"
+ },
+ {
+  "slug": "vladimir-krinsky",
+  "type": "person",
+  "title": "弗拉基米尔·克林斯基（Vladimir Krinsky）",
+  "name_en": "Vladimir Krinsky",
+  "lines": "L94–L94",
+  "desc": "俄国前卫建筑师，1890—1971年，1923年与拉多夫斯基等人共同组成新建筑师协会“阿斯诺瓦”，倡导理性主义。"
+ },
+ {
+  "slug": "wladimir-burliuk",
+  "type": "person",
+  "title": "弗拉基米尔·布留克（Wladimir Burliuk）",
+  "name_en": "Wladimir Burliuk",
+  "lines": "L190–L190",
+  "desc": "俄国前卫艺术家，1886—1917年，与兄长戴维·布留克并称布留克兄弟，为马雅可夫斯基《自传》作构成主义设计。"
+ },
+ {
+  "slug": "aspen",
+  "type": "place",
+  "title": "阿斯彭（Aspen）",
+  "name_en": "Aspen",
+  "lines": "L953–L953",
+  "desc": "美国科罗拉多州城镇，拜耶1946年迁居于此并主持阿斯彭研究所教学，成为包豪斯思想在美国传播的据点。"
+ },
+ {
+  "slug": "leipzig",
+  "type": "place",
+  "title": "莱比锡（Leipzig）",
+  "name_en": "Leipzig",
+  "lines": "L1028–L1028",
+  "desc": "德国城市，1932年德绍包豪斯关闭后，与马格德堡一同邀请学院迁校，但密斯最终选择柏林。"
+ },
+ {
+  "slug": "magdeburg",
+  "type": "place",
+  "title": "马格德堡（Magdeburg）",
+  "name_en": "Magdeburg",
+  "lines": "L1028–L1028",
+  "desc": "德国城市，1932年德绍包豪斯关闭后，由社会民主党执政的马格德堡曾邀请学院迁往该市。"
+ },
+ {
+  "slug": "meudon",
+  "type": "place",
+  "title": "默冬（Meudon）",
+  "name_en": "Meudon",
+  "lines": "L379–L379",
+  "desc": "法国巴黎近郊市镇，杜斯伯格与妻子在此自建住宅，住宅的设计具有强烈的风格派特点与几何色彩原则。"
+ },
+ {
+  "slug": "utrecht",
+  "type": "place",
+  "title": "乌得勒支（Utrecht）",
+  "name_en": "Utrecht",
+  "lines": "L353–L353",
+  "desc": "荷兰城市，1883年风格派领袖杜斯伯格出生于此，是风格派运动兴起的重要地理背景之一。"
+ },
+ {
+  "slug": "photocollage",
+  "type": "procedure",
+  "title": "照片剪贴（Photocollage）",
+  "name_en": "Photocollage",
+  "lines": "L259–L259",
+  "desc": "利西茨基从达达主义发展并广泛用于政治宣传海报的图像合成手法，通过剪贴照片重组版面与意义。"
+ },
+ {
+  "slug": "typographic-grid",
+  "type": "procedure",
+  "title": "网格版面设计（Typographic Grid）",
+  "name_en": "Typographic Grid",
+  "lines": "L986–L986",
+  "desc": "施密特在1928年后发展的版面设计方法，利用方格在工整网格上排列文字与图形，推动设计的次序化与严格化。"
+ },
+ {
+  "slug": "bauhaus-journal-1926",
+  "type": "publication",
+  "title": "《包豪斯》校刊（Bauhaus Journal）",
+  "name_en": "Bauhaus Journal",
+  "lines": "L961–L961",
+  "desc": "德绍时期包豪斯的校刊，1925年创刊，格罗皮乌斯、克利、莫霍利-纳吉等任主编，平面设计由纳吉主导。"
+ },
+ {
+  "slug": "broom-magazine",
+  "type": "publication",
+  "title": "《扫把》杂志（Broom）",
+  "name_en": "Broom",
+  "lines": "L210–L210",
+  "desc": "美国前卫文学与评论刊物，专门刊登前卫文学作品，利西茨基参与其编辑并为该刊设计大量封面与版面。"
+ },
+ {
+  "slug": "from-bauhaus-to-our-house-1981",
+  "type": "publication",
+  "title": "《从包豪斯到我们的房子》（From Bauhaus to Our House）",
+  "name_en": "From Bauhaus to Our House",
+  "lines": "L992–L992",
+  "desc": "美国作家汤姆·沃尔夫的建筑评论著作，讨论密斯的“少即是多”原则对现代城市天际线与建筑面貌的深刻影响。"
+ },
+ {
+  "slug": "isms-of-art-1924",
+  "type": "publication",
+  "title": "《艺术的主义：1914—1924》（The Isms of Art）",
+  "name_en": "The Isms of Art",
+  "lines": "L257–L257",
+  "desc": "利西茨基与阿尔普1924年共同设计出版的书籍，其理性化三栏版面为现代版面设计系统奠定基础。"
+ },
+ {
+  "slug": "miss-mend-1924",
+  "type": "publication",
+  "title": "《门德小姐》丛书（Miss Mend）",
+  "name_en": "Miss Mend",
+  "lines": "L291–L291",
+  "desc": "罗钦科1924年设计的十册丛书，封面全部采用几何图形、强烈对比与拼贴和照片拼贴合成。"
+ },
+ {
+  "slug": "on-co-operation-1923",
+  "type": "publication",
+  "title": "《论合作制》（On Co-operation）",
+  "name_en": "On Co-operation",
+  "lines": "L164–L164",
+  "desc": "列宁1923年发表的著作，提出反对官僚主义、农业合作化与建立工人阶级文化基础三项任务。"
+ },
+ {
+  "slug": "padagogisches-skizzenbuch-1924",
+  "type": "publication",
+  "title": "《速写教学法》（Pädagogisches Skizzenbuch）",
+  "name_en": "Pädagogisches Skizzenbuch",
+  "lines": "L736–L736",
+  "desc": "保罗·克利1924年出版的设计基础课程教材，记录其教学中的板书与示意图，编入包豪斯丛书。"
+ },
+ {
+  "slug": "red-magazine-1930",
+  "type": "publication",
+  "title": "《红》杂志（Red）",
+  "name_en": "Red",
+  "lines": "L791–L791",
+  "desc": "捷克前卫艺术杂志，1930年出版介绍包豪斯的专集，以图文向中东欧读者介绍学院的理念与设计成果。"
+ },
+ {
+  "slug": "russia-an-architecture-for-world-revolution-1930",
+  "type": "publication",
+  "title": "《俄国：为世界革命的建筑》（Russia: An Architecture for World Revolution）",
+  "name_en": "Russia: An Architecture for World Revolution",
+  "lines": "L755–L755",
+  "desc": "利西茨基1930年以德文出版的著作，以大量图文向西方介绍弗库特玛斯与俄国构成主义建筑。"
+ },
+ {
+  "slug": "veshch-1922",
+  "type": "publication",
+  "title": "《主题》杂志（Veshch）",
+  "name_en": "Veshch",
+  "lines": "L208–L208",
+  "desc": "利西茨基与爱伦堡合作主编的三语杂志，1922年出版，作为各国新艺术与设计思想冲突融合的论坛。"
+ },
+ {
+  "slug": "form-master",
+  "type": "term",
+  "title": "形式导师（Form Master）",
+  "name_en": "Form Master",
+  "lines": "L639–L639",
+  "desc": "魏玛包豪斯负责形式、绘画、色彩与创造教学的导师，与负责技术手工艺的“工作室师傅”构成双轨制。"
+ },
+ {
+  "slug": "neo-plasticism",
+  "type": "term",
+  "title": "新造型主义（Neo-plasticism）",
+  "name_en": "Neo-plasticism",
+  "lines": "L371–L371",
+  "desc": "源于蒙德里安绘画的抽象造型原则，以纵横直线、矩形与原色构成画面，是风格派的核心视觉语言。"
+ },
+ {
+  "slug": "style-less",
+  "type": "term",
+  "title": "无装饰风格（Style-less）",
+  "name_en": "Style-less",
+  "lines": "L425–L425",
+  "desc": "杜斯伯格在20年代末主张的去装饰、中性化风格，试图以更简单的几何结构建立国际风格基础。"
+ },
+ {
+  "slug": "workshop-master",
+  "type": "term",
+  "title": "工作室师傅（Workshop Master）",
+  "name_en": "Workshop Master",
+  "lines": "L639–L639",
+  "desc": "魏玛包豪斯负责技术、手工艺与材料教学的师傅，与“形式导师”共同构成包豪斯的双轨教学体制。"
+ },
+ {
+  "slug": "architype-van-doesburg-1919",
+  "type": "work",
+  "title": "「Architype Van Doesburg」字体（Architype Van Doesburg）",
+  "name_en": "Architype Van Doesburg",
+  "lines": "L379–L379",
+  "desc": "杜斯伯格1919年以几何构成形式设计的一套字体，字母由方块与直线组成，体现风格派的理性造型原则。"
+ },
+ {
+  "slug": "arcos-1924",
+  "type": "work",
+  "title": "阿尔科斯百货公司（ARCOS）",
+  "name_en": "ARCOS",
+  "lines": "L122–L122",
+  "desc": "1924年维斯宁兄弟与梅尔尼科夫参与竞标的阿尔科斯百货公司方案，属于构成主义建筑竞赛项目。"
+ },
+ {
+  "slug": "batavier-line-poster",
+  "type": "work",
+  "title": "巴塔维尔轮船公司海报（Batavier Line Poster）",
+  "name_en": "Batavier Line Poster",
+  "lines": "L473–L473",
+  "desc": "凡·德·列克为巴塔维尔轮船公司鹿特丹至伦敦航线设计的海报，以风格派几何语言处理航运主题。"
+ },
+ {
+  "slug": "bauhaus-chess-set-1924",
+  "type": "work",
+  "title": "包豪斯国际象棋（Bauhaus Chess Set）",
+  "name_en": "Bauhaus Chess Set",
+  "lines": "L773–L773",
+  "desc": "德绍包豪斯工作坊导师哈特维希设计的国际象棋及棋盒包装，以基本几何体块区分棋子，体现功能主义造型。"
+ },
+ {
+  "slug": "bauhaus-curriculum-diagram",
+  "type": "work",
+  "title": "包豪斯课程设置图（Bauhaus Curriculum Diagram）",
+  "name_en": "Bauhaus Curriculum Diagram",
+  "lines": "L603–L603",
+  "desc": "格罗皮乌斯本人设计的包豪斯课程设置图，以图解方式呈现基础课、工艺技术与专门课题的层级关系。"
+ },
+ {
+  "slug": "bauhaus-seal-1919",
+  "type": "work",
+  "title": "包豪斯校玺（Bauhaus Seal）",
+  "name_en": "Bauhaus Seal",
+  "lines": "L554–L554",
+  "desc": "包豪斯1919年成立时的校玺，由当时的在校研究生兼助教卡尔·P·罗赫尔设计，后由施莱默重新设计。"
+ },
+ {
+  "slug": "bauhausbucher-5-cover-1925",
+  "type": "work",
+  "title": "《包豪斯丛书之五》封面（Bauhausbücher 5 Cover）",
+  "name_en": "Bauhausbücher 5 Cover",
+  "lines": "L823–L823",
+  "desc": "莫霍利-纳吉1925年为《包豪斯丛书之五：皮特·蒙德里安与新造型主义》设计的封面，体现理性化版面。"
+ },
+ {
+  "slug": "card-players-1916",
+  "type": "work",
+  "title": "《打牌的人》（Card Players）",
+  "name_en": "Card Players",
+  "lines": "L333–L333",
+  "desc": "杜斯伯格1916—1917年的绘画，处于由具象向抽象过渡的阶段，显示立体主义与风格派之间的形式演变。"
+ },
+ {
+  "slug": "childrens-building-blocks-1924",
+  "type": "work",
+  "title": "儿童积木及包装盒（Children's Building Blocks）",
+  "name_en": "Children's Building Blocks",
+  "lines": "L775–L775",
+  "desc": "德绍包豪斯学生阿尔玛·西德霍夫-布歇尔设计的儿童积木及包装盒，以基本几何形体组成玩具。"
+ },
+ {
+  "slug": "classical-modern-baroque-cover-1923",
+  "type": "work",
+  "title": "《古典、现代、巴洛克》封面（Classical, Modern, Baroque Cover）",
+  "name_en": "Classical, Modern, Baroque Cover",
+  "lines": "L357–L357",
+  "desc": "杜斯伯格1923年设计的书籍封面，采用其自创的几何构成字体，是风格派书籍设计的典型。"
+ },
+ {
+  "slug": "composition-blue-red-yellow-1921",
+  "type": "work",
+  "title": "《蓝、红、黄色的构成》（Composition in Blue, Red and Yellow）",
+  "name_en": "Composition in Blue, Red and Yellow",
+  "lines": "L387–L387",
+  "desc": "蒙德里安1921年的抽象绘画，以纵横黑线划分画面并填入红黄蓝三原色，是新造型主义的典型作品。"
+ },
+ {
+  "slug": "dobrolet-poster-1923",
+  "type": "work",
+  "title": "「Добролет」航空公司海报（Dobrolet Poster）",
+  "name_en": "Dobrolet Poster",
+  "lines": "L271–L271",
+  "desc": "罗钦科1923年为「Добролет」航空公司设计的海报，体现其粗壮字体、几何线条与强烈黑白对比的风格。"
+ },
+ {
+  "slug": "european-handicrafts-exhibition-poster-1927",
+  "type": "work",
+  "title": "欧洲手工艺展海报（European Handicrafts Exhibition Poster）",
+  "name_en": "European Handicrafts Exhibition Poster",
+  "lines": "L920–L920",
+  "desc": "拜耶1927年为欧洲手工艺展设计的海报，采用简单字体与非对称版面，体现其理性化平面设计风格。"
+ },
+ {
+  "slug": "fire-in-the-evening-1929",
+  "type": "work",
+  "title": "《夜火》（Fire in the Evening）",
+  "name_en": "Fire in the Evening",
+  "lines": "L685–L685",
+  "desc": "克利1929年的绘画作品，以几何化的色块与线条表现夜晚火光，显示其晚期绘画的风格。"
+ },
+ {
+  "slug": "house-of-textile-1925",
+  "type": "work",
+  "title": "纺织部大厦（House of Textile）",
+  "name_en": "House of Textile",
+  "lines": "L122–L122",
+  "desc": "1925年金斯伯格与戈洛索夫设计的纺织部大厦方案，是 OSA 参与的重大建筑项目之一。"
+ },
+ {
+  "slug": "human-mechanics-1925",
+  "type": "work",
+  "title": "《人体机械学》封面（Human Mechanics Cover）",
+  "name_en": "Human Mechanics Cover",
+  "lines": "L848–L848",
+  "desc": "莫霍利-纳吉1925年采用摄影元素设计的《人体机械学》封面，把摄影与版面编排结合。"
+ },
+ {
+  "slug": "i10-book-design-1928",
+  "type": "work",
+  "title": "《i10》书籍设计（i10 Book Design）",
+  "name_en": "i10 Book Design",
+  "lines": "L541–L541",
+  "desc": "莫霍利-纳吉1928年为莱宁著作《i10》所作的书籍设计，把俄国构成主义与荷兰风格派的特点融为一体。"
+ },
+ {
+  "slug": "itten-color-star",
+  "type": "work",
+  "title": "伊顿色彩星（Itten Colour Star）",
+  "name_en": "Itten Colour Star",
+  "lines": "L642–L642",
+  "desc": "伊顿在课堂上解释色彩理论所用的色彩星，把常用色彩理性地分为十二种、各有七种明度。"
+ },
+ {
+  "slug": "man-with-a-movie-camera-poster-1929",
+  "type": "work",
+  "title": "《带着电影摄影机的人》海报（The Man with the Movie Camera Poster）",
+  "name_en": "The Man with the Movie Camera Poster",
+  "lines": "L140–L140",
+  "desc": "斯坦伯格兄弟为维尔托夫电影《带着电影摄影机的人》设计的海报，延续照片绘画与构成主义版面结合的手法。"
+ },
+ {
+  "slug": "miss-blanche-cigarette-packaging-1926",
+  "type": "work",
+  "title": "「布兰奇小姐」香烟包装（Miss Blanche Cigarettes Packaging）",
+  "name_en": "Miss Blanche Cigarettes Packaging",
+  "lines": "L297–L297",
+  "desc": "胡扎1926年设计的「布兰奇小姐」弗吉尼亚香烟包装，以风格派的几何与色彩语言处理商业包装。"
+ },
+ {
+  "slug": "palace-of-labor-1923",
+  "type": "work",
+  "title": "劳动宫（Palace of Labor）",
+  "name_en": "Palace of Labor",
+  "lines": "L98–L98",
+  "desc": "维斯宁兄弟1922—1923年设计的俄国最早构成主义建筑项目之一，椭圆形体育馆与塔楼、天线网组成空间结构。"
+ },
+ {
+  "slug": "potemkin-battleship-poster-1926",
+  "type": "work",
+  "title": "《战舰波将金号》电影海报（Battleship Potemkin Poster）",
+  "name_en": "Battleship Potemkin Poster",
+  "lines": "L112–L112",
+  "desc": "斯坦伯格兄弟为爱森斯坦电影《战舰波将金号》设计的海报，以照片绘画放大结合构成主义版面编排。"
+ },
+ {
+  "slug": "praesens-cover-1930",
+  "type": "work",
+  "title": "《当代》杂志封面（Præsens Cover）",
+  "name_en": "Præsens Cover",
+  "lines": "L505–L505",
+  "desc": "波兰前卫设计师斯特勒敏斯基1930年为华沙出版的《当代》杂志第二期设计的封面，采用构成主义版面与几何化字体。"
+ },
+ {
+  "slug": "pravda-building-1924",
+  "type": "work",
+  "title": "真理报大厦（Pravda Building）",
+  "name_en": "Pravda Building",
+  "lines": "L122–L122",
+  "desc": "1924年维斯宁兄弟、梅尔尼科夫、戈洛索夫参与竞标的真理报大厦方案，是 OSA 重大建筑竞赛项目之一。"
+ },
+ {
+  "slug": "proun-6-1920",
+  "type": "work",
+  "title": "《PROUN-6》构成（PROUN-6）",
+  "name_en": "PROUN-6",
+  "lines": "L180–L180",
+  "desc": "利西茨基1920年的“普朗”（PROUN）系列作品之一，探索绘画与建筑之间的构成关系。"
+ },
+ {
+  "slug": "red-green-and-violet-yellow-rhythms-1920",
+  "type": "work",
+  "title": "《红绿紫黄的韵律》（Red Green and Violet Yellow Rhythms）",
+  "name_en": "Red Green and Violet Yellow Rhythms",
+  "lines": "L680–L680",
+  "desc": "克利1920年的绘画作品，以色彩块面的韵律组织画面，体现其在包豪斯任教期间对色彩与形式的研究。"
+ },
+ {
+  "slug": "red-square-1921",
+  "type": "work",
+  "title": "《红方块》（Red Square）",
+  "name_en": "Red Square",
+  "lines": "L73–L73",
+  "desc": "乌诺维斯成员查什尼克1921年的作品，以红色方块为核心元素，延续至上主义的几何抽象语言。"
+ },
+ {
+  "slug": "rug-for-the-childrens-room-1923",
+  "type": "work",
+  "title": "《童屋的地毯》（Rug for the Children's Room）",
+  "name_en": "Rug for the Children's Room",
+  "lines": "L700–L700",
+  "desc": "克利的学生贝妮塔·奥特1923年设计的地毯，为包豪斯染织专业的学生作品，受克利构成教学影响。"
+ },
+ {
+  "slug": "scarecrow-1925",
+  "type": "work",
+  "title": "《稻草人》（Die Scheuche）",
+  "name_en": "Die Scheuche",
+  "lines": "L369–L369",
+  "desc": "杜斯伯格与施威特斯、斯婷妮兹合作设计和出版的童话故事书之一，1925年出版，采用风格派版面。"
+ },
+ {
+  "slug": "space-force-construction-1921",
+  "type": "work",
+  "title": "《空间—力结构》（Space-Force Construction）",
+  "name_en": "Space-Force Construction",
+  "lines": "L43–L43",
+  "desc": "波波娃1921年的构成主义绘画，以几何形体表现空间与力的关系，是俄国构成主义实验的代表作之一。"
+ },
+ {
+  "slug": "spiral-tower-1921",
+  "type": "work",
+  "title": "《螺旋塔》（Spiral Tower）",
+  "name_en": "Spiral Tower",
+  "lines": "L654–L654",
+  "desc": "尼古拉·瓦西里耶夫1921年在伊顿基础课上完成的关于材料的作业，以螺旋塔造型探索材料与结构。"
+ },
+ {
+  "slug": "thistle-composition-1920",
+  "type": "work",
+  "title": "《蓟的构成》（Thistle Composition）",
+  "name_en": "Thistle Composition",
+  "lines": "L661–L661",
+  "desc": "玛吉特·特里-阿德勒1920年在伊顿构成基础课上完成的作业，以蓟为母题进行构成练习。"
+ },
+ {
+  "slug": "tower-of-fire",
+  "type": "work",
+  "title": "《火之塔》（Tower of Fire）",
+  "name_en": "Tower of Fire",
+  "lines": "L635–L635",
+  "desc": "伊顿的雕塑作品《火之塔》，在包豪斯建校九十周年展上展出，体现其基础课与造型教学的思想。"
+ },
+ {
+  "slug": "triptychon-1921",
+  "type": "work",
+  "title": "《三联结构》（Triptychon）",
+  "name_en": "Triptychon",
+  "lines": "L307–L307",
+  "desc": "梵顿格勒1921年的抽象作品，以几何结构探索风格派的构成原则，是风格派外围雕塑与绘画的代表。"
+ },
+ {
+  "slug": "ussr-ausstellung-poster-1920",
+  "type": "work",
+  "title": "苏联展览海报（USSR Ausstellung Poster）",
+  "name_en": "USSR Ausstellung Poster",
+  "lines": "L176–L176",
+  "desc": "利西茨基1920年为在苏黎世举办的苏联展览设计的海报，把构成主义形式用于国际展览宣传。"
+ },
+ {
+  "slug": "van-der-leck-oil-poster-1919",
+  "type": "work",
+  "title": "植物油海报（Vegetable Oil Poster）",
+  "name_en": "Vegetable Oil Poster",
+  "lines": "L331–L331",
+  "desc": "凡·德·列克1919年设计的植物油广告海报，以风格派的几何色块与平面化构图处理商业主题。"
+ },
+ {
+  "slug": "zeo-faktur-cover-1923",
+  "type": "work",
+  "title": "《Zeo-Faktur》杂志封面（Zeo-Faktur Cover）",
+  "name_en": "Zeo-Faktur Cover",
+  "lines": "L504–L504",
+  "desc": "伯利维1923年为《Zeo-Faktur》杂志第23期设计封面的手稿，以几何构造体现麦查诺-法克图拉原则。"
+ },
+ {
+  "slug": "zuev-workers-club-1926",
+  "type": "work",
+  "title": "祖耶夫工人俱乐部（Zuev Workers' Club）",
+  "name_en": "Zuev Workers' Club",
+  "lines": "L104–L104",
+  "desc": "戈洛索夫1926年设计的工人俱乐部，是 OSA 参与的重大建筑项目之一，体现构成主义的体块与功能表达。"
+ }
+]

@@ -1,0 +1,450 @@
+[
+ {
+  "slug": "australian-exhibition-of-womens-work-1907",
+  "type": "event",
+  "title": "澳大利亚妇女作品展览会（Australian Exhibition of Women's Work, 1907）",
+  "name_en": "Australian Exhibition of Women's Work",
+  "lines": "L337–L337",
+  "desc": "1907 年墨尔本举办的展览，吸引 31 国作品、约 16000 件展品，展示妇女绘画、雕塑、摄影、陶器、针线、皮革与编织及发明。"
+ },
+ {
+  "slug": "new-zealand-centenary-exhibition-1940",
+  "type": "event",
+  "title": "新西兰百年纪念展览会（New Zealand Centenary Exhibition, 1939–1940）",
+  "name_en": "New Zealand Centenary Exhibition",
+  "lines": "L605–L605",
+  "desc": "1940 年惠灵顿举办的新西兰百年纪念展，由安斯科姆设计，中心为百年纪念塔，展后建筑移交皇家空军并改作羊毛仓库。"
+ },
+ {
+  "slug": "aerial-experiment-association",
+  "type": "institution",
+  "title": "空中实验协会（Aerial Experiment Association）",
+  "name_en": "Aerial Experiment Association",
+  "lines": "L146–L146",
+  "desc": "亚历山大·格雷厄姆·贝尔在布雷顿角岛组织的研究团体，汇集航空知识互补的专家，制成“银箭”等早期飞机。"
+ },
+ {
+  "slug": "ambrico",
+  "type": "institution",
+  "title": "阿波利克公司（Ambrico）",
+  "name_en": "Ambrico",
+  "lines": "L593–L593",
+  "desc": "1939 年由奥克兰合并砖与管道公司应工商部要求成立的陶瓷餐具公司，为驻新西兰美军与铁道部生产马克杯、谷物碗、陶杯与陶碟。"
+ },
+ {
+  "slug": "australian-made-preference-league",
+  "type": "institution",
+  "title": "澳大利亚制造优先联盟（Australian Made Preference League）",
+  "name_en": "Australian Made Preference League",
+  "lines": "L262–L262",
+  "desc": "1924 年成立的制造商组织，推动本土产品与进口替代，以高关税保护本地企业，并创办流动展览“白色大火车”。"
+ },
+ {
+  "slug": "canadian-aeroplanes-ltd",
+  "type": "institution",
+  "title": "加拿大飞机有限公司（Canadian Aeroplanes Ltd）",
+  "name_en": "Canadian Aeroplanes Ltd",
+  "lines": "L156–L156",
+  "desc": "1917 年加拿大政府接管数家小型飞机工程后成立的国有飞机制造公司，生产克纳克训练机。"
+ },
+ {
+  "slug": "canadian-handicrafts-guild",
+  "type": "institution",
+  "title": "加拿大手工艺品行会（Canadian Handicrafts Guild）",
+  "name_en": "Canadian Handicrafts Guild",
+  "lines": "L81–L89",
+  "desc": "1905 年由佩克与菲利普斯在蒙特利尔建立的手工艺组织，长期主导加拿大手工艺的培育、展览与销售，并推动“加拿大制造”运动。"
+ },
+ {
+  "slug": "cockshutt-plow-company",
+  "type": "institution",
+  "title": "特克舒特犁公司（Cockshutt Plow Company）",
+  "name_en": "Cockshutt Plow Company",
+  "lines": "L109–L111",
+  "desc": "加拿大农具公司，最初向马西-哈里斯出售犁，后扩大产品线并生产组合耕耘机，但在燃气动力设备上落后。"
+ },
+ {
+  "slug": "collier-and-beale",
+  "type": "institution",
+  "title": "科利尔和比尔（Collier & Beale）",
+  "name_en": "Collier & Beale",
+  "lines": "L599–L599",
+  "desc": "1926 年成立于惠灵顿的新西兰无线电公司，1939 年推出木盒式“领跑者”收音机，战时在政府供应部支持下制造 ZC1 野战收音机。"
+ },
+ {
+  "slug": "commonwealth-aircraft-corporation",
+  "type": "institution",
+  "title": "联邦飞机公司（Commonwealth Aircraft Corporation）",
+  "name_en": "Commonwealth Aircraft Corporation",
+  "lines": "L325–L325",
+  "desc": "澳大利亚私营飞机制造公司，1936–1945 年制造维勒威等多用途教练机，是澳大利亚第一批大规模生产飞机的企业。"
+ },
+ {
+  "slug": "grenfell-mission",
+  "type": "institution",
+  "title": "格伦费尔使命组织（Grenfell Mission）",
+  "name_en": "Grenfell Mission",
+  "lines": "L91–L91",
+  "desc": "威廉·格伦费尔医生 1907 年创办的组织，在纽芬兰与拉布拉多设立工业部门发展家庭手工业，补偿季节性捕鱼、狩猎与伐木收入。"
+ },
+ {
+  "slug": "guild-of-all-arts",
+  "type": "institution",
+  "title": "全艺术行会（Guild of All Arts）",
+  "name_en": "Guild of All Arts",
+  "lines": "L77–L77",
+  "desc": "赫伯特·斯宾塞·克拉克与罗斯·克拉克于 1930 年代初创办的工艺团体，工匠共同工作与生活，生产手工织机纺织、印花、铸铁与木器。"
+ },
+ {
+  "slug": "smith-and-julius-studios",
+  "type": "institution",
+  "title": "史密斯与朱利叶斯工作室（Smith & Julius Studios）",
+  "name_en": "Smith & Julius Studios",
+  "lines": "L390–L390",
+  "desc": "1906 年悉尼·乌尔·史密斯与哈利·朱利叶斯创办的商业艺术工作室，以艺术品质与先进印刷技术著称，客户包括百货公司与通用电气。"
+ },
+ {
+  "slug": "trans-canada-airlines",
+  "type": "institution",
+  "title": "环加拿大航空（Trans-Canada Airlines）",
+  "name_en": "Trans-Canada Airlines",
+  "lines": "L162–L162",
+  "desc": "1937 年由加拿大议会设立的第一家客运航空公司，为加拿大国家铁路子公司，成立时仅有两架客机。"
+ },
+ {
+  "slug": "women-s-art-association-of-canada",
+  "type": "institution",
+  "title": "加拿大妇女艺术协会（Women's Art Association of Canada）",
+  "name_en": "Women's Art Association of Canada",
+  "lines": "L83–L83",
+  "desc": "1894 年成立的妇女艺术组织，蒙特利尔分部通过工作坊、讲座与“我们的工艺品店”推动工艺与应用设计。"
+ },
+ {
+  "slug": "c-d-howe",
+  "type": "person",
+  "title": "C.D. 豪（C.D. Howe）",
+  "name_en": "C.D. Howe",
+  "lines": "L131–L131",
+  "desc": "美国出生的加拿大工程师与实业家，发明多米宁-豪粮食卸货机，后任铁路与运河部部长并支持环加拿大航空。"
+ },
+ {
+  "slug": "cliff-howard",
+  "type": "person",
+  "title": "克利夫·霍华德（Cliff Howard）",
+  "name_en": "Cliff Howard",
+  "lines": "L297–L297",
+  "desc": "澳大利亚发明家，1912 年起研发旋转锄，将 L 型刀片装在转子法兰盘上，1922 年成立澳大利亚自动耕耘机公司。"
+ },
+ {
+  "slug": "denis-glover",
+  "type": "person",
+  "title": "丹尼斯·格洛弗（Denis Glover）",
+  "name_en": "Denis Glover",
+  "lines": "L621–L621",
+  "desc": "新西兰诗人与出版人，在坎特伯雷大学组织卡克斯顿俱乐部出版社，后迁出校园改名卡克斯顿出版社，出版新西兰作家作品。"
+ },
+ {
+  "slug": "edmund-anscombe",
+  "type": "person",
+  "title": "埃德蒙·安斯科姆（Edmund Anscombe）",
+  "name_en": "Edmund Anscombe",
+  "lines": "L585–L585",
+  "desc": "新西兰建筑师，设计 1925–1926 年但尼丁展览与 1940 年百年纪念展建筑，倡导公共住房、工业园区与平屋顶商业建筑。"
+ },
+ {
+  "slug": "elzear-soucy",
+  "type": "person",
+  "title": "埃尔扎·苏西（Elzéar Soucy）",
+  "name_en": "Elzéar Soucy",
+  "lines": "L53–L53",
+  "desc": "魁北克雕塑家，在家具学院教授木雕，专长于濒临消失的礼拜仪式雕塑传统。"
+ },
+ {
+  "slug": "ernest-godward",
+  "type": "person",
+  "title": "欧内斯特·戈德沃德（Ernest Godward）",
+  "name_en": "Ernest Godward",
+  "lines": "L579–L583",
+  "desc": "出生于伦敦的新西兰发明家，发明汽化器前身装置，在伦敦成立戈德沃德汽化器公司，后成为内燃机领域权威。"
+ },
+ {
+  "slug": "francoise-gaudet-smet",
+  "type": "person",
+  "title": "弗朗索瓦·戈德-斯梅（Françoise Gaudet-Smet）",
+  "name_en": "Françoise Gaudet-Smet",
+  "lines": "L61–L61",
+  "desc": "魁北克记者，1938 年创办《风景》杂志，倡导农村妇女作为手工艺人的角色。"
+ },
+ {
+  "slug": "frank-bottrill",
+  "type": "person",
+  "title": "弗兰克·博特里尔（Frank Bottrill）",
+  "name_en": "Frank Bottrill",
+  "lines": "L295–L295",
+  "desc": "澳大利亚铁匠出身的发明家，设计可在崎岖地形耕作的驱动轮，并制成大型拖拉机“大利兹”。"
+ },
+ {
+  "slug": "frederick-ward",
+  "type": "person",
+  "title": "弗雷德里克·沃德（Frederick Ward）",
+  "name_en": "Frederick Ward",
+  "lines": "L361–L361",
+  "desc": "澳大利亚现代家具设计领军人物，1930 年代初为墨尔本迈尔商场开发现代木家具系列，善用澳大利亚木材天然纹理并设计无把手倾斜抽屉。"
+ },
+ {
+  "slug": "george-foote-foss",
+  "type": "person",
+  "title": "乔治·福德·福斯（George Foote Foss）",
+  "name_en": "George Foote Foss",
+  "lines": "L133–L135",
+  "desc": "加拿大机械师、铁匠与自行车修理工，1897 年制成福斯汽车，将引擎置于车前并把变速器装在转向柱上。"
+ },
+ {
+  "slug": "gert-sellheim",
+  "type": "person",
+  "title": "格特·赛尔海姆（Gert Sellheim）",
+  "name_en": "Gert Sellheim",
+  "lines": "L437–L437",
+  "desc": "爱沙尼亚出生的德国设计师，1926 年移居澳大利亚，以平面图形与概念化构图设计旅游海报，是较早突破插画风格的商业艺术家。"
+ },
+ {
+  "slug": "hakon-renzius",
+  "type": "person",
+  "title": "哈康·鲁道夫·“鲁迪”·伦齐乌斯（Håkon Rudolph “Rudy” Renzius）",
+  "name_en": "Håkon Rudolph Renzius",
+  "lines": "L101–L101",
+  "desc": "瑞典金属匠，1930 年移居多伦多，开设银器工作室与陈列室，制作镜、烛台、咖啡杯、茶具、托盘、花瓶与珠宝，并教授手工艺。"
+ },
+ {
+  "slug": "harry-julius",
+  "type": "person",
+  "title": "哈利·朱利叶斯（Harry Julius）",
+  "name_en": "Harry Julius",
+  "lines": "L390–L390",
+  "desc": "澳大利亚插画师与动画师，与悉尼·乌尔·史密斯创办史密斯与朱利叶斯工作室，1912 年制作澳大利亚第一部动画电影。"
+ },
+ {
+  "slug": "headlie-shipard-taylor",
+  "type": "person",
+  "title": "海德利·史派勒·泰勒（Headlie Shipard Taylor）",
+  "name_en": "Headlie Shipard Taylor",
+  "lines": "L289–L289",
+  "desc": "澳大利亚自学农机发明家，设计梳齿耙禾器与改良收割机，使麦克凯公司产量从 1916 年 6 台增至两年后 325 台。"
+ },
+ {
+  "slug": "hugh-paton",
+  "type": "person",
+  "title": "休·帕顿（Hugh Paton）",
+  "name_en": "Hugh Paton",
+  "lines": "L388–L388",
+  "desc": "澳大利亚广告经营者，1904 年开设帕顿广告服务，采用英美广告代理体系，并推动成立维多利亚广告研究所。"
+ },
+ {
+  "slug": "james-northfield",
+  "type": "person",
+  "title": "詹姆斯·诺斯菲尔德（James Northfield）",
+  "name_en": "James Northfield",
+  "lines": "L408–L408",
+  "desc": "澳大利亚海报设计师，以彩色平版印刷见长，为维多利亚铁路与澳大利亚国家旅游协会制作大量旅游与商品海报。"
+ },
+ {
+  "slug": "john-murray-gibbon",
+  "type": "person",
+  "title": "约翰·默里·吉本（John Murray Gibbon）",
+  "name_en": "John Murray Gibbon",
+  "lines": "L216–L222",
+  "desc": "苏格兰作家，加入加拿大太平洋铁路后任广告主管，推动法语广告材料、旅游海报与民间节日。"
+ },
+ {
+  "slug": "joseph-armand-bombardier",
+  "type": "person",
+  "title": "约瑟夫-阿曼德·庞巴迪（Joseph-Armand Bombardier）",
+  "name_en": "Joseph-Armand Bombardier",
+  "lines": "L141–L141",
+  "desc": "魁北克自学机械工程师，1937 年制成 B-7 雪地车，1941 年推出 B12，1942 年创办庞巴迪雪地车公司。"
+ },
+ {
+  "slug": "karen-bulow",
+  "type": "person",
+  "title": "卡伦·布洛（Karen Bulow）",
+  "name_en": "Karen Bulow",
+  "lines": "L105–L105",
+  "desc": "丹麦移民纺织设计师，1929 年定居蒙特利尔，创办加拿大家庭纺织工作室，产品从领带、围巾到地毯、挂毯与公共空间织物。"
+ },
+ {
+  "slug": "kjeld-deichmann",
+  "type": "person",
+  "title": "凯尔德·戴希曼（Kjeld Deichmann）",
+  "name_en": "Kjeld Deichmann",
+  "lines": "L103–L103",
+  "desc": "丹麦陶艺家，1934 年与埃里卡·戴希曼在新不伦瑞克创办戴克兰德陶器，以本地混黏土制作简约现代风格的实用器皿。"
+ },
+ {
+  "slug": "laurence-wackett",
+  "type": "person",
+  "title": "劳伦斯·沃克特（Lawrence Wackett）",
+  "name_en": "Lawrence Wackett",
+  "lines": "L327–L327",
+  "desc": "澳大利亚皇家空军军官与航空工程师，主持实验飞机部门，设计野鸭、澳洲野马等机，后任联邦飞机公司总经理并监督维勒威开发。"
+ },
+ {
+  "slug": "leo-bensemann",
+  "type": "person",
+  "title": "利奥·本斯曼（Leo Bensemann）",
+  "name_en": "Leo Bensemann",
+  "lines": "L623–L623",
+  "desc": "新西兰平面艺术家与插画家，与格洛弗共同负责卡克斯顿出版社书籍制作，设计首字母、章节标题、装饰结尾与插图。"
+ },
+ {
+  "slug": "lionel-neate",
+  "type": "person",
+  "title": "莱昂内尔·尼特（Lionel Neate）",
+  "name_en": "Lionel Neate",
+  "lines": "L280–L280",
+  "desc": "澳大利亚工业设计师，领导 AWA 专事收音机外壳与内部设备的小型设计部门，早期聚焦瑞第欧拉硬件需求。"
+ },
+ {
+  "slug": "marcel-parizeau",
+  "type": "person",
+  "title": "马塞尔·帕利苏（Marcel Parizeau）",
+  "name_en": "Marcel Parizeau",
+  "lines": "L51–L51",
+  "desc": "蒙特利尔建筑师兼室内设计师，1936–1945 年主持家具学院室内装潢课程，为蒙特利尔奢侈品市场设计住宅与家具。"
+ },
+ {
+  "slug": "marcus-king",
+  "type": "person",
+  "title": "马库斯·金（Marcus King）",
+  "name_en": "Marcus King",
+  "lines": "L639–L639",
+  "desc": "新西兰商业艺术家，在伊拉姆艺术学校学习绘画，擅长丝网印刷旅游海报，常用高山鹦鹉与拉塔花等图形标志。"
+ },
+ {
+  "slug": "percy-trompf",
+  "type": "person",
+  "title": "珀西·特洛姆普（Percy Trompf）",
+  "name_en": "Percy Trompf",
+  "lines": "L437–L437",
+  "desc": "澳大利亚海报设计师，1923 年加入吉尔斯与理查兹商业艺术公司，后开设工作室，为维多利亚铁路与 ANTA 绘制旅游海报。"
+ },
+ {
+  "slug": "richard-john-seddon",
+  "type": "person",
+  "title": "理查德·约翰·塞登（Richard John Seddon）",
+  "name_en": "Richard John Seddon",
+  "lines": "L540–L540",
+  "desc": "新西兰自由党第二任党首，1893–1906 年任总理，推行大型公共工程与铁路建设，促进手工与技术培训，为福利国家奠定基础。"
+ },
+ {
+  "slug": "richard-pearse",
+  "type": "person",
+  "title": "理查德·皮尔斯（Richard Pearse）",
+  "name_en": "Richard Pearse",
+  "lines": "L577–L577",
+  "desc": "新西兰航空先驱，据载在莱特兄弟首次飞行前约九个月试飞自制重于空气飞行器，后设计供个人使用的倾转旋翼机。"
+ },
+ {
+  "slug": "robert-j-dickie",
+  "type": "person",
+  "title": "罗伯特·J. 迪奇（Robert J. Dickie）",
+  "name_en": "Robert J. Dickie",
+  "lines": "L579–L579",
+  "desc": "新西兰发明家，1905 年发明第一台邮票贩卖机并安装于惠灵顿邮政总局，1907 年推出生产系列。"
+ },
+ {
+  "slug": "robert-lowry",
+  "type": "person",
+  "title": "罗伯特·罗瑞（Robert Lowry）",
+  "name_en": "Robert Lowry",
+  "lines": "L615–L615",
+  "desc": "新西兰印刷师，参与《凤凰》《鹬鸵》与独角兽出版社，后出版实验印刷书籍，以《天空是一个帽贝》的混杂排版著称。"
+ },
+ {
+  "slug": "thoreau-macdonald",
+  "type": "person",
+  "title": "梭罗·麦克唐纳（Thoreau MacDonald）",
+  "name_en": "Thoreau MacDonald",
+  "lines": "L208–L212",
+  "desc": "加拿大书籍设计师与插画家，J.E.H. 麦克唐纳之子，以黑白钢笔插图、刻字与扉页著称，1933 年创办伍德摩克出版社。"
+ },
+ {
+  "slug": "trevor-lloyd",
+  "type": "person",
+  "title": "特雷弗·劳埃德（Trevor Lloyd）",
+  "name_en": "Trevor Lloyd",
+  "lines": "L611–L611",
+  "desc": "新西兰插画师与漫画家，为《新西兰画刊》《新西兰先驱报》《每周新闻》工作，据说是首位绘制鹬鸵卡通形象代表新西兰的人。"
+ },
+ {
+  "slug": "walter-burley-griffin",
+  "type": "person",
+  "title": "瓦尔特·伯利·格里芬（Walter Burley Griffin）",
+  "name_en": "Walter Burley Griffin",
+  "lines": "L351–L351",
+  "desc": "美国建筑师，曾为弗兰克·劳埃德·赖特工作，1916 年与马里恩·马洪·格里芬设计墨尔本“澳大利亚咖啡厅”及纽曼学院室内与家具。"
+ },
+ {
+  "slug": "smiths-weekly",
+  "type": "publication",
+  "title": "《史密斯周报》（Smith's Weekly）",
+  "name_en": "Smith's Weekly",
+  "lines": "L481–L481",
+  "desc": "1919 年创刊的澳大利亚大众兴趣周刊，倚重黑白漫画家讽刺各类澳大利亚人，塑造采矿工国民形象并引入定期连环画。"
+ },
+ {
+  "slug": "the-home",
+  "type": "publication",
+  "title": "《家》（The Home）",
+  "name_en": "The Home",
+  "lines": "L493–L493",
+  "desc": "悉尼·乌尔·史密斯 1920 年创办的女性受众杂志，以室内装饰、时尚、建筑与艺术文章宣扬现代生活方式，封面多由女性设计师创作。"
+ },
+ {
+  "slug": "walkabout",
+  "type": "publication",
+  "title": "《徒步旅行》（Walkabout）",
+  "name_en": "Walkabout",
+  "lines": "L451–L451",
+  "desc": "澳大利亚国家旅游协会 1934 年创办的画报杂志，以文化、地理与科学文章和照片推广旅游，是澳大利亚新闻摄影发展的重要媒介。"
+ },
+ {
+  "slug": "bombardiere-b7",
+  "type": "work",
+  "title": "B-7 雪地车（B-7 Snowmobile, 1937）",
+  "name_en": "B-7 Snowmobile",
+  "lines": "L141–L141",
+  "desc": "庞巴迪 1937 年制成的封闭式履带雪地车，前部有可操纵滑雪板，后部为链轮履带，适应积雪与崎岖路面。"
+ },
+ {
+  "slug": "dominion-howe-grain-unloader",
+  "type": "work",
+  "title": "多米宁-豪粮食卸货机（Dominion-Howe Grain Unloader）",
+  "name_en": "Dominion-Howe Grain Unloader",
+  "lines": "L131–L131",
+  "desc": "豪与弗雷德·纽维尔合作发明的粮食卸货机，可在八分钟内清空粮车，仅需两名操作人员，取代此前约一小时、二十人的作业。"
+ },
+ {
+  "slug": "great-white-train",
+  "type": "work",
+  "title": "白色大火车（Great White Train）",
+  "name_en": "Great White Train",
+  "lines": "L262–L262",
+  "desc": "澳大利亚制造优先联盟 1920 年代中期创办的火车内展览，1925 与 1926 年在新南威尔士长途巡行，停靠小城镇展示本土产品并举办演讲。"
+ },
+ {
+  "slug": "number-20-harvester",
+  "type": "work",
+  "title": "马西-哈里斯第 20 号自走式联合收割机（Number 20 Harvester）",
+  "name_en": "Number 20 Harvester",
+  "lines": "L117–L117",
+  "desc": "1937 年由汤姆·卡罗尔领导的马西-哈里斯团队设计的自走式联合收割机，将电机与全部功能整合，单人操作即可收割、脱粒并喷出谷粒。"
+ },
+ {
+  "slug": "wirraway",
+  "type": "work",
+  "title": "维勒威（Wirraway）",
+  "name_en": "Wirraway",
+  "lines": "L325–L325",
+  "desc": "澳大利亚联邦飞机公司以北美 NA-16 为原型制造的多用途教练机，1936–1945 年生产，主要改进翼面以承受更重炸弹负荷。"
+ }
+]

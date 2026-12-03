@@ -1,0 +1,434 @@
+[
+ {
+  "slug": "1893-worlds-columbian-exposition",
+  "type": "event",
+  "title": "1893 年世界哥伦比亚博览会（World's Columbian Exposition）",
+  "name_en": "World's Columbian Exposition",
+  "lines": "L446–L446",
+  "desc": "芝加哥“怀特城”博览会，伯纳姆领军的学院风格建筑与西屋电气发电厂、爱迪生光之塔标志蒸汽时代终结与电气时代开始。"
+ },
+ {
+  "slug": "new-york-crystal-palace",
+  "type": "event",
+  "title": "纽约水晶宫博览会（New York Crystal Palace）",
+  "name_en": "New York Crystal Palace Exhibition",
+  "lines": "L50–L50",
+  "desc": "继 1851 年伦敦水晶宫之后美国在纽约举办的样板博览会，英国派惠特沃斯与瓦利斯前来评估美国技术与设计水准。"
+ },
+ {
+  "slug": "associated-artists",
+  "type": "institution",
+  "title": "艺术家联盟（Associated Artists）",
+  "name_en": "Associated Artists",
+  "lines": "L213–L213",
+  "desc": "1883 年惠勒与蒂芙尼等合作建立的室内装饰与染织公司，生产高档服装面料与廉价印花棉布。"
+ },
+ {
+  "slug": "herter-brothers",
+  "type": "institution",
+  "title": "赫特兄弟装饰公司（Herter Brothers）",
+  "name_en": "Herter Brothers",
+  "lines": "L175–L175",
+  "desc": "纽约高级家具与室内装饰公司，1870 年代专营伊斯特莱克风格，为古尔德、摩根、范德比尔特等设计整室家具与装修。"
+ },
+ {
+  "slug": "hull-house",
+  "type": "institution",
+  "title": "霍尔馆（Hull-House）",
+  "name_en": "Hull-House",
+  "lines": "L223–L223",
+  "desc": "芝加哥慈善安居会，由简·亚当斯与艾伦·盖茨·斯塔尔建立；设手工艺工坊与装订厂，向移民青年教授木刻、家具与金属工艺。"
+ },
+ {
+  "slug": "merrymount-press",
+  "type": "institution",
+  "title": "乐山印刷所（Merrymount Press）",
+  "name_en": "Merrymount Press",
+  "lines": "L782–L782",
+  "desc": "阿普迪克 1893 年在波士顿创建的印刷所，以《圣坛之书》起步，后转向文艺复兴书籍的理性秩序与高品质商业印刷。"
+ },
+ {
+  "slug": "riverside-press",
+  "type": "institution",
+  "title": "河畔印刷所（Riverside Press）",
+  "name_en": "Riverside Press",
+  "lines": "L770–L770",
+  "desc": "霍顿·米夫林公司旗下的印刷所，1896 年罗杰斯在此开始书籍设计生涯，专攻有限版次并逐书选择字体与装订。"
+ },
+ {
+  "slug": "rookswood-pottery",
+  "type": "institution",
+  "title": "鲁克伍德陶瓷厂（Rookwood Pottery）",
+  "name_en": "Rookwood Pottery",
+  "lines": "L203–L203",
+  "desc": "辛辛那提艺术陶瓷厂，1880 年由尼克尔斯创建，以日本美学与自然主义装饰著称，是女性创业与艺术陶瓷的代表。"
+ },
+ {
+  "slug": "stone-and-kimball",
+  "type": "institution",
+  "title": "斯通和金博尔公司（Stone & Kimball）",
+  "name_en": "Stone & Kimball",
+  "lines": "L746–L746",
+  "desc": "1890 年代由斯通与金博尔领导的小型出版社，先设波士顿后迁芝加哥，出版《小伙子》并委托布拉德利、罗杰斯设计书籍与海报。"
+ },
+ {
+  "slug": "tobey-furniture-company",
+  "type": "institution",
+  "title": "托比家具公司（Tobey Furniture Company）",
+  "name_en": "Tobey Furniture Company",
+  "lines": "L333–L333",
+  "desc": "芝加哥家具公司，销售斯蒂克利的“布道”家具，并由泰曼统领装饰部，在门店设莫里斯纪念室。"
+ },
+ {
+  "slug": "alexander-graham-bell",
+  "type": "person",
+  "title": "亚历山大·格拉汉姆·贝尔（Alexander Graham Bell）",
+  "name_en": "Alexander Graham Bell",
+  "lines": "L360–L360",
+  "desc": "苏格兰裔美国发明家，1876 年获电话专利，1877 年成立贝尔电话公司，并在费城百年博览会上演示电话。"
+ },
+ {
+  "slug": "alexander-jackson-davis",
+  "type": "person",
+  "title": "亚历山大·杰克逊·戴维斯（Alexander Jackson Davis）",
+  "name_en": "Alexander Jackson Davis",
+  "lines": "L155–L155",
+  "desc": "美国建筑师，为哈德逊河畔“林德赫斯特”别墅设计入口桌椅，把哥特教堂的建筑元素转译为民用家具尺度。"
+ },
+ {
+  "slug": "ann-lee",
+  "type": "person",
+  "title": "安·李（Ann Lee）",
+  "name_en": "Ann Lee",
+  "lines": "L26–L26",
+  "desc": "震颤派创始人，出身英国曼彻斯特，1774 年率一小群追随者移居纽约，组织自给自足的宗教团体，以简朴与禁欲为教义。"
+ },
+ {
+  "slug": "b-frank-palmer",
+  "type": "person",
+  "title": "B. 弗兰克·帕尔默（B. Frank Palmer）",
+  "name_en": "B. Frank Palmer",
+  "lines": "L82–L82",
+  "desc": "费城假肢发明家，1846 年为形似人腿的假肢申请专利并于 1849 年改进；内战时联邦政府提供给伤残士兵的假肢约一半由其公司生产。"
+ },
+ {
+  "slug": "bruce-rogers",
+  "type": "person",
+  "title": "布鲁斯·罗杰斯（Bruce Rogers）",
+  "name_en": "Bruce Rogers",
+  "lines": "L748–L772",
+  "desc": "美国书籍设计师，1896 年入河畔印刷所，追求每本书独立的字体、纸张、装饰与装订；设计蒙台涅（1901）与杉多尔（1915）字体。"
+ },
+ {
+  "slug": "candace-wheeler",
+  "type": "person",
+  "title": "坎迪斯·惠勒（Candace Wheeler）",
+  "name_en": "Candace Wheeler",
+  "lines": "L205–L213",
+  "desc": "美国染织与室内设计师，1877 年建立装饰艺术协会，1883 年创建艺术家联盟，为女性提供设计与销售机会，并与蒂芙尼短暂合作。"
+ },
+ {
+  "slug": "catharine-beecher",
+  "type": "person",
+  "title": "凯瑟琳·比切（Catharine Beecher）",
+  "name_en": "Catharine Beecher",
+  "lines": "L407–L407",
+  "desc": "美国家政改革者，与妹妹斯托合著《美国妇女的家》（1869），主张女性以科学管理家务获得权力，并设计省燃料火炉与有序厨房。"
+ },
+ {
+  "slug": "christopher-latham-sholes",
+  "type": "person",
+  "title": "克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes）",
+  "name_en": "Christopher Latham Sholes",
+  "lines": "L432–L438",
+  "desc": "美国机械工程师，1868 年与合伙人取得打字机专利；为减少打印杆卡住而重排键位，形成后来的 qwerty 系统。"
+ },
+ {
+  "slug": "daniel-berkley-updike",
+  "type": "person",
+  "title": "丹尼尔·伯克利·阿普迪克（Daniel Berkeley Updike）",
+  "name_en": "Daniel Berkeley Updike",
+  "lines": "L782–L790",
+  "desc": "美国印刷商，1893 年创建乐山印刷所；早期《圣坛之书》显露工艺美术趣味，后转向文艺复兴书籍的理性秩序，并批评唯美印刷的可读性。"
+ },
+ {
+  "slug": "dard-hunter",
+  "type": "person",
+  "title": "达得·亨特（Dard Hunter）",
+  "name_en": "Dard Hunter",
+  "lines": "L318–L318",
+  "desc": "皇家佃农工匠中的出众者，受哈伯德派遣学习铅条镶嵌玻璃，制作枝形吊灯、壁灯与台灯，装饰图样取自然母题与欧洲杂志图集。"
+ },
+ {
+  "slug": "edward-penfield",
+  "type": "person",
+  "title": "爱德华·潘菲尔德（Edward Penfield）",
+  "name_en": "Edward Penfield",
+  "lines": "L808–L808",
+  "desc": "美国海报艺术家，1881–1901 年任哈珀刊物艺术总监，1893 年起以每月一张海报推广《哈珀月刊》，塑造保守而松弛的女性形象与粗放背景。"
+ },
+ {
+  "slug": "elbert-hubbard",
+  "type": "person",
+  "title": "阿尔伯特·哈伯德（Elbert Hubbard）",
+  "name_en": "Elbert Hubbard",
+  "lines": "L237–L320",
+  "desc": "美国企业家与作家，1894 年访莫里斯的默顿修道院后转向工艺美术，在东奥罗拉建立皇家佃农社群并创办《非利士人》。"
+ },
+ {
+  "slug": "frederick-douglass",
+  "type": "person",
+  "title": "弗雷德里克·道格拉斯（Frederick Douglass）",
+  "name_en": "Frederick Douglass",
+  "lines": "L736–L736",
+  "desc": "美国废奴运动领袖、前奴隶，1847 年起创办《北极星》周报，1858 年创办强烈反奴隶制的《道格拉斯月刊》。"
+ },
+ {
+  "slug": "george-corliss",
+  "type": "person",
+  "title": "乔治·科利斯（George Corliss）",
+  "name_en": "George Corliss",
+  "lines": "L68–L70",
+  "desc": "美国工程师，改进瓦特蒸汽机，为 1876 年费城百年博览会设计世界最大的科利斯蒸汽机。"
+ },
+ {
+  "slug": "george-pullman",
+  "type": "person",
+  "title": "乔治·普尔曼（George Pullman）",
+  "name_en": "George Pullman",
+  "lines": "L96–L96",
+  "desc": "美国铁路车厢设计师与制造商，1863 年在芝加哥生产卧铺车厢，以机械折叠家具与豪华欧式室内装饰塑造长途客运体验。"
+ },
+ {
+  "slug": "jane-addams",
+  "type": "person",
+  "title": "简·亚当斯（Jane Addams）",
+  "name_en": "Jane Addams",
+  "lines": "L223–L223",
+  "desc": "美国社工，与艾伦·盖茨·斯塔尔在芝加哥建立霍尔馆慈善安居会，邀请手工艺者设坊并向移民青年教授木刻、家具与金属工艺。"
+ },
+ {
+  "slug": "john-henry-belter",
+  "type": "person",
+  "title": "约翰·亨利·贝尔特（John Henry Belter）",
+  "name_en": "John Henry Belter",
+  "lines": "L157–L157",
+  "desc": "德裔美国家具师，1844 年移居纽约，成为洛可可复兴领军者；以薄红木板黏合、热蒸模压的层叠工艺制作曲线家具。"
+ },
+ {
+  "slug": "maria-longworth-nichols",
+  "type": "person",
+  "title": "玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols）",
+  "name_en": "Maria Longworth Nichols",
+  "lines": "L203–L203",
+  "desc": "美国艺术陶瓷先驱，1880 年在辛辛那提创建鲁克伍德陶瓷厂，得到父亲资助，以日本美学与自然主义装饰推动艺术陶瓷。"
+ },
+ {
+  "slug": "oscar-lovell-triggs",
+  "type": "person",
+  "title": "奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs）",
+  "name_en": "Oscar Lovell Triggs",
+  "lines": "L225–L225",
+  "desc": "芝加哥大学英文教授、芝加哥工艺美术社团成员，1899 年创建工业艺术联盟，主张以手工艺工坊“跃出工厂阶段”。"
+ },
+ {
+  "slug": "ottmar-mergenthaler",
+  "type": "person",
+  "title": "沃特玛·马金撒勒（Ottmar Mergenthaler）",
+  "name_en": "Ottmar Mergenthaler",
+  "lines": "L466–L466",
+  "desc": "德裔美国发明家，本章记其于 1866 年发明整行铸排机，以键盘激活铜制铸模、一次排出一整行铅字，大幅提速印刷。"
+ },
+ {
+  "slug": "samuel-morse",
+  "type": "person",
+  "title": "萨缪尔·F.B. 摩尔斯（Samuel F. B. Morse）",
+  "name_en": "Samuel F. B. Morse",
+  "lines": "L358–L358",
+  "desc": "美国画家与发明家，19 世纪 30 年代后期取得电报专利，设计点、横与空格组成的莫尔斯电码，1844 年建成华盛顿至巴尔的摩电报线。"
+ },
+ {
+  "slug": "tabitha-babbitt",
+  "type": "person",
+  "title": "塔比瑟·巴比特（Tabitha Babbitt）",
+  "name_en": "Tabitha Babbitt",
+  "lines": "L28–L28",
+  "desc": "震颤派女性发明家，1810 年由手纺车获得灵感发明水能驱动的环形锯，并促生刨床等木工机械。"
+ },
+ {
+  "slug": "theodore-low-de-vinne",
+  "type": "person",
+  "title": "西奥多·娄·德·文尼（Theodore Low De Vinne）",
+  "name_en": "Theodore Low De Vinne",
+  "lines": "L544–L546",
+  "desc": "美国学者型印刷商，以批量杂志的严肃外观著称，主持《世纪词典与百科全书》（1889–1891）的字体、条目样式与插图设计。"
+ },
+ {
+  "slug": "thomas-day",
+  "type": "person",
+  "title": "托马斯·戴（Thomas Day）",
+  "name_en": "Thomas Day",
+  "lines": "L163–L163",
+  "desc": "获得自由的黑人细木工，1820 年代中叶至 1860 年代在北卡罗来纳州密尔顿经营家具企业，作品以激越曲线与雕饰著称。"
+ },
+ {
+  "slug": "thomas-edison",
+  "type": "person",
+  "title": "托马斯·阿尔瓦·爱迪生（Thomas Alva Edison）",
+  "name_en": "Thomas Alva Edison",
+  "lines": "L362–L366",
+  "desc": "美国发明家兼企业家，创立首家产业研究实验室，一生获 1,093 项专利；1879 年展示碳丝白炽灯，并以整体照明系统组织产品与公司。"
+ },
+ {
+  "slug": "thomas-nast",
+  "type": "person",
+  "title": "托马斯·纳斯特（Thomas Nast）",
+  "name_en": "Thomas Nast",
+  "lines": "L518–L518",
+  "desc": "美国政治漫画家，为《哈珀周刊》报道内战并攻击坦慕尼协会的腐败，创造民主驴与共和象等持久政治符号。"
+ },
+ {
+  "slug": "walter-smith",
+  "type": "person",
+  "title": "沃尔特·史密斯（Walter Smith）",
+  "name_en": "Walter Smith",
+  "lines": "L137–L139",
+  "desc": "亨利·科尔设计学校毕业生、利兹艺术学校前校长，1871 年赴波士顿任马萨诸塞州艺术教育总监，推动绘画成为公立学校必修课并建立州立美术师范学校。"
+ },
+ {
+  "slug": "chicago",
+  "type": "place",
+  "title": "芝加哥（Chicago）",
+  "name_en": "Chicago",
+  "lines": "L177–L177",
+  "desc": "19 世纪后期美国中西部工业与设计中心，拥有普尔曼车厢、A.H.安德鲁办公家具、托比家具、斯通和金博尔出版社，并举办 1893 年世界哥伦比亚博览会。"
+ },
+ {
+  "slug": "cincinnati",
+  "type": "place",
+  "title": "辛辛那提（Cincinnati）",
+  "name_en": "Cincinnati",
+  "lines": "L203–L203",
+  "desc": "俄亥俄州城市，19 世纪后期成为美国艺术陶瓷与女性陶瓷画工中心，鲁克伍德陶瓷厂与辛辛那提大学设计学院所在地。"
+ },
+ {
+  "slug": "grand-rapids",
+  "type": "place",
+  "title": "大急流城（Grand Rapids）",
+  "name_en": "Grand Rapids",
+  "lines": "L177–L177",
+  "desc": "密歇根州城市，内战后的美国家具生产中心，拥有凤凰、维德科姆、伯基和盖伊与大急流城座椅等公司，并举办半年一次的家具交易会。"
+ },
+ {
+  "slug": "new-lebanon",
+  "type": "place",
+  "title": "新黎巴嫩（New Lebanon）",
+  "name_en": "New Lebanon",
+  "lines": "L36–L36",
+  "desc": "纽约州震颤派群落所在地，19 世纪震颤派家具制作的中心，罗利等家具匠人在此活动。"
+ },
+ {
+  "slug": "frank-leslies-illustrated-newspaper",
+  "type": "publication",
+  "title": "《弗兰克·莱斯利图报》（Frank Leslie's Illustrated Newspaper）",
+  "name_en": "Frank Leslie's Illustrated Newspaper",
+  "lines": "L540–L540",
+  "desc": "英国人亨利·卡特以“弗兰克·莱斯利”之名于 1855 年末创办的图画报纸，以内战报道与 1858–1859 年猪食牛奶丑闻曝光著称。"
+ },
+ {
+  "slug": "ladies-home-journal",
+  "type": "publication",
+  "title": "《淑女之家杂志》（Ladies' Home Journal）",
+  "name_en": "Ladies' Home Journal",
+  "lines": "L322–L322",
+  "desc": "由爱德华·博克编辑的大众女性杂志，博克借其发起改进火车车厢装饰与居家装饰的运动，并刊行《有品位和没品位》系列册页。"
+ },
+ {
+  "slug": "the-century",
+  "type": "publication",
+  "title": "《世纪》（The Century）",
+  "name_en": "The Century",
+  "lines": "L544–L544",
+  "desc": "1881 年由《斯克里布纳月刊》改组的文学杂志，连载传记与小说、插图精美，由德·文尼在纽约印刷并委托本顿设计更厚重的封面。"
+ },
+ {
+  "slug": "qwerty-keyboard",
+  "type": "term",
+  "title": "QWERTY 键盘（QWERTY Keyboard）",
+  "name_en": "QWERTY Keyboard",
+  "lines": "L436–L436",
+  "desc": "肖尔斯为减少相邻打印杆卡住而重排的键位，以键盘第一排前六个字母命名，并成为打字机专利图样的一部分。"
+ },
+ {
+  "slug": "beecher-stove",
+  "type": "work",
+  "title": "比切炉（Beecher Stove, 1869）",
+  "name_en": "Beecher Stove",
+  "lines": "L407–L407",
+  "desc": "凯瑟琳·比切在《美国妇女的家》中推出的省燃料火炉，兼顾多用与操作简便，并配合有序厨房布局以降低主妇的时间与精力消耗。"
+ },
+ {
+  "slug": "belter-laminated-sofa",
+  "type": "work",
+  "title": "贝尔特镂花层叠红木沙发（Belter Laminated Rosewood Sofa, c. 1856）",
+  "name_en": "Belter Laminated Rosewood Sofa",
+  "lines": "L157–L157",
+  "desc": "贝尔特以薄红木板黏合、热蒸模压成曲线形态的洛可可复兴沙发，椅背镂刻精细，马鬃填充、高档丝绸覆盖，由大批德国雕刻师装饰。"
+ },
+ {
+  "slug": "century-dictionary",
+  "type": "work",
+  "title": "《世纪词典与百科全书》（Century Dictionary and Cyclopedia, 1889–1891）",
+  "name_en": "Century Dictionary and Cyclopedia",
+  "lines": "L546–L546",
+  "desc": "德·文尼印刷的六卷本词典，条目样式、语音拼写、参考与义项层级经成百上千次设计选择，插图涵盖海贝、建筑立面与技术图解，是早期信息设计杰作。"
+ },
+ {
+  "slug": "craftsman-catalog-page",
+  "type": "work",
+  "title": "《手工艺者》家具目录页（Craftsman Catalog Page, c. 1909）",
+  "name_en": "Craftsman Catalog Page",
+  "lines": "L314–L314",
+  "desc": "斯蒂克利 1909 年左右的家具目录页，列出扶手摇椅、扶手椅与长椅的编号、面料、尺寸与价格，是“布道”家具进入中产阶级市场的直接证据。"
+ },
+ {
+  "slug": "levi-strauss-trademark",
+  "type": "work",
+  "title": "李维·斯特劳斯商标（Levi Strauss & Co. Trademark, 1897）",
+  "name_en": "Levi Strauss & Co. Trademark",
+  "lines": "L859–L859",
+  "desc": "1897 年李维·斯特劳斯公司的牛仔裤商标，以两匹马用力拉扯一条牛仔裤的夸张图像强调铜铆钉工装的结实程度。"
+ },
+ {
+  "slug": "pullman-sleeper-car",
+  "type": "work",
+  "title": "普尔曼卧铺车厢（Pullman Sleeper Car）",
+  "name_en": "Pullman Sleeper Car",
+  "lines": "L96–L100",
+  "desc": "普尔曼 1863 年起在芝加哥生产的卧铺车厢，白天收起卧铺、夜间拉开并以锦帐围合，配煤油灯与换气扇；“先锋号”以华贵车垫、枝状吊灯与黑胡桃木内壁著称。"
+ },
+ {
+  "slug": "remington-no-2",
+  "type": "work",
+  "title": "雷明顿 2 号打字机（Remington No. 2, 1878）",
+  "name_en": "Remington No. 2",
+  "lines": "L438–L438",
+  "desc": "雷明顿公司 1878 年量产的打字机，采用肖尔斯专利与 qwerty 键位，增设换档键，以工业外观漆成黑色，成为办公机械的典型。"
+ },
+ {
+  "slug": "singer-sewing-machine",
+  "type": "work",
+  "title": "辛格缝纫机（Singer Sewing Machine）",
+  "name_en": "Singer Sewing Machine",
+  "lines": "L409–L409",
+  "desc": "19 世纪 50 年代起进入家用市场的缝纫机，后期机型把机械置于木桌、踏板两侧设抽屉，外观接近家具；辛格以展示、以旧换新与分期付款取胜。"
+ },
+ {
+  "slug": "thomas-day-rocker",
+  "type": "work",
+  "title": "托马斯·戴摇椅（Thomas Day Rocker, c. 1855–1860）",
+  "name_en": "Thomas Day Rocker",
+  "lines": "L163–L163",
+  "desc": "北卡罗来纳黑人细木工托马斯·戴设计的摇椅，以激越曲线与雕饰著称，见于栏杆球形把手与窗框等细部。"
+ }
+]

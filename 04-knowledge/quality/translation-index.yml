@@ -1,4 +1,4 @@
-generated: '2026-12-01'
+generated: '2026-12-02'
 total: 3992
 index:
 - slug: persons/a-m-cassandre
@@ -10083,7 +10083,7 @@ index:
   language_original: en
 - slug: persons/william-morris-car-maker
   type: persons
-  name_en: William Morris
+  name_en: William Morris (car maker)
   title: 威廉·莫里斯（汽车制造商，William Morris）
   name_original: William Morris
   language_original: en
@@ -13611,8 +13611,8 @@ index:
   language_original: ru
 - slug: publications/cabaret-voltaire-journal
   type: publications
-  name_en: Cabaret Voltaire
-  title: 《伏尔泰酒馆》（Cabaret Voltaire）
+  name_en: Cabaret Voltaire journal
+  title: 《伏尔泰酒馆》杂志（Cabaret Voltaire journal）
   name_original: Cabaret Voltaire
   language_original: de
 - slug: publications/calendarium-1476
@@ -13749,8 +13749,8 @@ index:
   language_original: es
 - slug: publications/dada-journal
   type: publications
-  name_en: Dada
-  title: 《达达》（Dada）
+  name_en: Dada journal
+  title: 《达达》杂志（Dada journal）
   name_original: Dada
   language_original: fr
 - slug: publications/das-plakat
@@ -14133,8 +14133,8 @@ index:
   language_original: el
 - slug: publications/hero-pneumatics
   type: publications
-  name_en: Pneumatics
-  title: 《气体力学》（Pneumatics）
+  name_en: Hero's Pneumatics
+  title: 《气体力学》（Hero’s Pneumatics）
   name_original: Πνευματικά
   language_original: el
 - slug: publications/history-arts-of-design-us-1834
@@ -14751,8 +14751,8 @@ index:
   language_original: el
 - slug: publications/philon-pneumatics
   type: publications
-  name_en: Pneumatics
-  title: 《气体力学》（Pneumatics, Philon）
+  name_en: Philon's Pneumatics
+  title: 《气体力学》（Philon’s Pneumatics）
   name_original: Πνευματικά
   language_original: el
 - slug: publications/picture-post
@@ -15303,8 +15303,8 @@ index:
   language_original: de
 - slug: publications/ulm-journal
   type: publications
-  name_en: ulm
-  title: 《乌尔姆》季刊（ulm）
+  name_en: ulm magazine
+  title: 《乌尔姆》季刊（ulm magazine）
   name_original: ulm
   language_original: de
 - slug: publications/underweysung-der-messung-1525

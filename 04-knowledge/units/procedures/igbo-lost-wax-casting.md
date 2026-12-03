@@ -1,6 +1,6 @@
 ---
-title: 脱蜡铸造（Lost-Wax Casting）
-name_en: Lost-Wax Casting
+title: 伊博族脱蜡铸造（Igbo Lost-Wax Casting）
+name_en: Igbo Lost-Wax Casting
 name_original: cire perdue
 language_original: fr
 type: procedure

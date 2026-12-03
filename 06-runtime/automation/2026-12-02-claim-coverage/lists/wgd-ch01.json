@@ -1,0 +1,442 @@
+[
+ {
+  "slug": "alvise-brothers",
+  "type": "person",
+  "title": "阿尔维斯兄弟（Alvise Brothers）",
+  "name_en": "Alvise Brothers",
+  "lines": "L801–L801",
+  "desc": "15世纪意大利印刷商兄弟，1478年出版意大利文版《死亡的艺术》，以字间装饰图案著称。"
+ },
+ {
+  "slug": "andreas-vesalius",
+  "type": "person",
+  "title": "安德烈·维萨里（Andreas Vesalius）",
+  "name_en": "Andreas Vesalius",
+  "lines": "L909–L909",
+  "desc": "解剖学家（1514—1564），著《人体结构》，以整页精准插图配合说明文字，代表16世纪高水平出版。"
+ },
+ {
+  "slug": "cardinal-richelieu",
+  "type": "person",
+  "title": "黎塞留（Cardinal Richelieu）",
+  "name_en": "Cardinal Richelieu",
+  "lines": "L957–L957",
+  "desc": "法国宰相（1585—1642），劝说路易十三设立皇家印刷处，以提升法国印刷与出版水平。"
+ },
+ {
+  "slug": "charles-ii",
+  "type": "person",
+  "title": "查理二世（Charles II）",
+  "name_en": "Charles II",
+  "lines": "L1029–L1029",
+  "desc": "英国国王（1630—1685），1660年下令把英国印刷厂限制在六所之内，阻碍印刷业发展。"
+ },
+ {
+  "slug": "charles-v-of-france",
+  "type": "person",
+  "title": "查理五世（Charles V）",
+  "name_en": "Charles V",
+  "lines": "L499–L499",
+  "desc": "法国国王（1338—1380），让·贝里公爵之兄，支持林堡兄弟主持的手抄本出版作坊。"
+ },
+ {
+  "slug": "charles-viii",
+  "type": "person",
+  "title": "查理八世（Charles VIII）",
+  "name_en": "Charles VIII",
+  "lines": "L864–L864",
+  "desc": "法国国王（1470—1498），1494年入侵意大利，把意大利文艺复兴文化成果带回法国。"
+ },
+ {
+  "slug": "desiderius-erasmus",
+  "type": "person",
+  "title": "伊拉斯谟（Desiderius Erasmus）",
+  "name_en": "Desiderius Erasmus",
+  "lines": "L907–L907",
+  "desc": "尼德兰人文主义者（1466—1543），1521—1529年间与弗洛本合作设计、组织出版著作。"
+ },
+ {
+  "slug": "ferdinand-magellan",
+  "type": "person",
+  "title": "费迪南·麦哲伦（Ferdinand Magellan）",
+  "name_en": "Ferdinand Magellan",
+  "lines": "L757–L757",
+  "desc": "葡萄牙航海家（1480—1521），环球航行激发欧洲殖民与海外宗教印刷品需求。"
+ },
+ {
+  "slug": "gregory-the-great",
+  "type": "person",
+  "title": "教皇贵格利一世（Gregory the Great）",
+  "name_en": "Gregory the Great",
+  "lines": "L376–L376",
+  "desc": "教皇（540—604），指示制作《工作评论》抄本，推动宗教抄本的装饰与插图传统。"
+ },
+ {
+  "slug": "hans-burgkmair",
+  "type": "person",
+  "title": "汉斯·布克迈尔（Hans Burgkmair）",
+  "name_en": "Hans Burgkmair",
+  "lines": "L725–L725",
+  "desc": "德国木刻插图家（1473—1531），为《图尔丹克》等书籍绘制插图，推动德国书籍插图发展。"
+ },
+ {
+  "slug": "hans-sachs",
+  "type": "person",
+  "title": "汉斯·萨克斯（Hans Sachs）",
+  "name_en": "Hans Sachs",
+  "lines": "L559–L559",
+  "desc": "德国诗人（1494—1576），为《各行各业手册》撰写文字，记录16世纪手工业与印刷业场景。"
+ },
+ {
+  "slug": "henry-viii",
+  "type": "person",
+  "title": "亨利八世（Henry VIII）",
+  "name_en": "Henry VIII",
+  "lines": "L931–L931",
+  "desc": "英国国王，1545年下令盗印英译《人体结构》，反映该书在欧洲的重视程度。"
+ },
+ {
+  "slug": "jacques-kervor",
+  "type": "person",
+  "title": "雅克·克维（Jacques Kervor）",
+  "name_en": "Jacques Kervor",
+  "lines": "L892–L892",
+  "desc": "16世纪法国印刷商、书籍设计师（1535—1583），与科林等同属法国文艺复兴出版群体。"
+ },
+ {
+  "slug": "jesse-glover",
+  "type": "person",
+  "title": "杰西·格洛弗（Jesse Glover）",
+  "name_en": "Jesse Glover",
+  "lines": "L999–L999",
+  "desc": "英国神父（1602—1638），派遣锁匠戴依赴新英格兰设立印刷所，推动北美印刷业起步。"
+ },
+ {
+  "slug": "john-calvin",
+  "type": "person",
+  "title": "约翰·加尔文（John Calvin）",
+  "name_en": "John Calvin",
+  "lines": "L890–L890",
+  "desc": "宗教改革家（1509—1564），在日内瓦会见罗伯特·艾斯坦纳，影响其把印刷厂迁出法国。"
+ },
+ {
+  "slug": "jost-amman",
+  "type": "person",
+  "title": "约斯特·阿曼（Jost Amman）",
+  "name_en": "Jost Amman",
+  "lines": "L559–L559",
+  "desc": "德国木刻家（1539—1591），为《各行各业手册》创作插图，描绘造纸、铸字、排版、印刷与装订工序。"
+ },
+ {
+  "slug": "julius-caesar",
+  "type": "person",
+  "title": "盖乌斯·尤利乌斯·凯撒（Gaius Julius Caesar）",
+  "name_en": "Gaius Julius Caesar",
+  "lines": "L298–L298",
+  "desc": "古罗马统帅、独裁官（公元前100—前44），攻占亚历山大后焚毁图书馆，大量古典抄本散失。"
+ },
+ {
+  "slug": "louis-simonneau",
+  "type": "person",
+  "title": "路易斯·西莫诺（Louis Simonneau）",
+  "name_en": "Louis Simonneau",
+  "lines": "L1007–L1007",
+  "desc": "法国字体设计、铸造专家（1654—1727），制作帝王罗马体的标准字模。"
+ },
+ {
+  "slug": "louis-xiii",
+  "type": "person",
+  "title": "路易十三（Louis XIII）",
+  "name_en": "Louis XIII",
+  "lines": "L957–L957",
+  "desc": "法国国王（1601—1643），受黎塞留劝说在卢浮宫设立皇家印刷处，以恢复法国印刷水平。"
+ },
+ {
+  "slug": "louis-xv",
+  "type": "person",
+  "title": "路易十五（Louis XV）",
+  "name_en": "Louis XV",
+  "lines": "L1019–L1019",
+  "desc": "法国国王（1710—1774），洛可可风格在其宫廷达到顶峰，影响18世纪法国书籍与版面设计。"
+ },
+ {
+  "slug": "miguel-de-cervantes",
+  "type": "person",
+  "title": "米格尔·塞万提斯（Miguel de Cervantes）",
+  "name_en": "Miguel de Cervantes",
+  "lines": "L955–L955",
+  "desc": "西班牙作家（1547—1616），《堂吉诃德》作者，作品发行量大，但当时版面设计水平平庸。"
+ },
+ {
+  "slug": "raoul-le-fevre",
+  "type": "person",
+  "title": "劳尔·勒·费尔热（Raoul Le Fèvre）",
+  "name_en": "Raoul Le Fèvre",
+  "lines": "L753–L753",
+  "desc": "法国作家，著《特洛伊历史》，该书由卡克斯顿译成英文并出版，奠定英文印刷基础。"
+ },
+ {
+  "slug": "rembrandt",
+  "type": "person",
+  "title": "伦勃朗（Rembrandt）",
+  "name_en": "Rembrandt",
+  "lines": "L1001–L1001",
+  "desc": "荷兰画家，17世纪荷兰文化繁荣的代表人物，与维米尔同属荷兰绘画黄金时代。"
+ },
+ {
+  "slug": "roberto-valturio",
+  "type": "person",
+  "title": "罗贝托·瓦图里奥（Roberto Valturio）",
+  "name_en": "Roberto Valturio",
+  "lines": "L803–L803",
+  "desc": "意大利军事作家（1405—1475），著《军事论》，以文字与插图总结历代军事技术与设备。"
+ },
+ {
+  "slug": "simon-de-colines",
+  "type": "person",
+  "title": "西蒙·德·科林（Simon de Colines）",
+  "name_en": "Simon de Colines",
+  "lines": "L892–L892",
+  "desc": "法国印刷商、书籍设计师（1480—1546），设计《算术》等书的木刻装饰插页。"
+ },
+ {
+  "slug": "tariq-ibn-ziyad",
+  "type": "person",
+  "title": "塔里克·伊本·齐亚德（Tariq ibn Ziyad）",
+  "name_en": "Tariq ibn Ziyad",
+  "lines": "L363–L363",
+  "desc": "柏柏尔将领（670—720），711年率摩尔人渡过直布罗陀海峡占领西班牙，促成阿拉伯与基督教文化融合。"
+ },
+ {
+  "slug": "timotheus",
+  "type": "person",
+  "title": "提修斯（Timotheus）",
+  "name_en": "Timotheus",
+  "lines": "L217–L217",
+  "desc": "古希腊诗人，其作品《波斯人》以纸草抄本流传，保存了希腊字母的规范书写样式。"
+ },
+ {
+  "slug": "vincenz-rockner",
+  "type": "person",
+  "title": "文森·洛克奈（Vincenzo Rockner）",
+  "name_en": "Vincenzo Rockner",
+  "lines": "L725–L725",
+  "desc": "16世纪德国书法家、书籍设计师，为《图尔丹克》设计字体，推动版面编排功能化。"
+ },
+ {
+  "slug": "william-shakespeare",
+  "type": "person",
+  "title": "威廉·莎士比亚（William Shakespeare）",
+  "name_en": "William Shakespeare",
+  "lines": "L955–L955",
+  "desc": "英国剧作家、诗人（1564—1616），其剧作广泛出版，推动英国文艺书籍需求与印刷业发展。"
+ },
+ {
+  "slug": "alexandria",
+  "type": "place",
+  "title": "亚历山大（Alexandria）",
+  "name_en": "Alexandria",
+  "lines": "L286–L286",
+  "desc": "埃及地中海沿岸城市，亚历山大图书馆收藏大量埃及抄本与希腊文书，是古典东西方文化汇合地。"
+ },
+ {
+  "slug": "avignon",
+  "type": "place",
+  "title": "亚威农（Avignon）",
+  "name_en": "Avignon",
+  "lines": "L563–L563",
+  "desc": "法国南部城市，1444年金匠沃德弗格在此制造金属字母，是法国印刷起源说的依据。"
+ },
+ {
+  "slug": "cambridge-massachusetts",
+  "type": "place",
+  "title": "剑桥（Cambridge, Massachusetts）",
+  "name_en": "Cambridge, Massachusetts",
+  "lines": "L999–L999",
+  "desc": "马萨诸塞州剑桥，1640年前后戴依与哈佛学院合作设立北美第一家印刷所。"
+ },
+ {
+  "slug": "fabriano",
+  "type": "place",
+  "title": "法布里亚诺（Fabriano）",
+  "name_en": "Fabriano",
+  "lines": "L553–L553",
+  "desc": "意大利中部城市，1276年开设意大利第一家造纸厂，是欧洲造纸术传播的重要节点。"
+ },
+ {
+  "slug": "ireland",
+  "type": "place",
+  "title": "爱尔兰（Ireland）",
+  "name_en": "Ireland",
+  "lines": "L319–L319",
+  "desc": "爱尔兰岛，中世纪早期未受日耳曼蛮族破坏，凯尔特人在此制作大量装饰精美的宗教抄本。"
+ },
+ {
+  "slug": "lyon",
+  "type": "place",
+  "title": "里昂（Lyon）",
+  "name_en": "Lyon",
+  "lines": "L907–L907",
+  "desc": "法国东南部城市，16世纪成为印刷业新中心，拥有40多家印刷厂，图涅斯等在此设厂。"
+ },
+ {
+  "slug": "samarkand",
+  "type": "place",
+  "title": "撒马尔罕（Samarkand）",
+  "name_en": "Samarkand",
+  "lines": "L509–L509",
+  "desc": "中亚古城，751年阿拉伯人俘获中国造纸匠后在此设造纸中心，造纸术由此传向巴格达、大马士革与埃及。"
+ },
+ {
+  "slug": "strasbourg",
+  "type": "place",
+  "title": "斯特拉斯堡（Strasbourg）",
+  "name_en": "Strasbourg",
+  "lines": "L599–L599",
+  "desc": "法国东部城市，古腾堡1428年后迁居于此，并在此试验金属活字与印刷技术。"
+ },
+ {
+  "slug": "troyes",
+  "type": "place",
+  "title": "特鲁瓦（Troyes）",
+  "name_en": "Troyes",
+  "lines": "L553–L553",
+  "desc": "法国北部城市，1348年开设法国第一家造纸厂，标志造纸术正式传入法国。"
+ },
+ {
+  "slug": "watermarking",
+  "type": "procedure",
+  "title": "水纹纸制作（Watermarking）",
+  "name_en": "Watermarking",
+  "lines": "L553–L553",
+  "desc": "在造纸湿纸上压印图案形成水纹的工序，用于标识造纸坊与纸张品质。"
+ },
+ {
+  "slug": "woodcut-illustration",
+  "type": "procedure",
+  "title": "木刻插图制作（Woodcut Illustration）",
+  "name_en": "Woodcut Illustration",
+  "lines": "L557–L557",
+  "desc": "在木板上刻出图像再与活字版面拼合的插图制作工序，是15—16世纪书籍插图的主要方式。"
+ },
+ {
+  "slug": "aeneid",
+  "type": "publication",
+  "title": "《埃涅阿斯游记》（Aeneid）",
+  "name_en": "Aeneid",
+  "lines": "L937–L937",
+  "desc": "维吉尔史诗《埃涅阿斯纪》，1560年图涅斯出版法文版，影响较大。"
+ },
+ {
+  "slug": "biblia-pauperum",
+  "type": "publication",
+  "title": "《贫民圣经》（Biblia Pauperum）",
+  "name_en": "Biblia Pauperum",
+  "lines": "L573–L573",
+  "desc": "1450—1465年间印制的木版书，文字与木刻画面结合，是欧洲早期图文印刷品的代表。"
+ },
+ {
+  "slug": "recuyell-of-troy",
+  "type": "publication",
+  "title": "《特洛伊历史》（Recuyell of the Histories of Troy）",
+  "name_en": "Recuyell of the Histories of Troy",
+  "lines": "L755–L755",
+  "desc": "勒·费尔热《特洛伊历史》，1473—1474年由卡克斯顿与曼逊出版英译本，是首部英文活字印刷书。"
+ },
+ {
+  "slug": "shuowen-jiezi",
+  "type": "publication",
+  "title": "《说文解字》（Shuowen Jiezi）",
+  "name_en": "Shuowen Jiezi",
+  "lines": "L117–L117",
+  "desc": "许慎所著字书，记载仓颉造字传说与六书，是研究中国文字起源与汉字结构的基本文献。"
+ },
+ {
+  "slug": "staendebuch",
+  "type": "publication",
+  "title": "《各行各业手册》（Ständebuch）",
+  "name_en": "Ständebuch",
+  "lines": "L559–L559",
+  "desc": "1568年出版的《各行各业手册》，萨克斯撰文、阿曼木刻，记录造纸、铸字、排版、印刷、装订等工序。"
+ },
+ {
+  "slug": "rococo",
+  "type": "term",
+  "title": "洛可可（Rococo）",
+  "name_en": "Rococo",
+  "lines": "L1017–L1017",
+  "desc": "1720—1770年法国宫廷风格，以C形、S形曲线、淡雅色彩和非对称布局为特征。"
+ },
+ {
+  "slug": "romanesque",
+  "type": "term",
+  "title": "罗马式时期（Romanesque）",
+  "name_en": "Romanesque",
+  "lines": "L402–L402",
+  "desc": "约1000—1150年欧洲艺术时期，宗教抄本需求增加，插图趋于线描与金色背景。"
+ },
+ {
+  "slug": "watermark",
+  "type": "term",
+  "title": "水纹（Watermark）",
+  "name_en": "Watermark",
+  "lines": "L553–L553",
+  "desc": "造纸时压入纸页的水纹标记，1262年意大利人最早使用，兼具产品标识与防伪功能。"
+ },
+ {
+  "slug": "xylography",
+  "type": "term",
+  "title": "木版印刷术（Xylography）",
+  "name_en": "Xylography",
+  "lines": "L505–L505",
+  "desc": "以整块木板雕刻文字与插图再印刷的方法，欧洲早期印刷主要采用此法。"
+ },
+ {
+  "slug": "apocalypse-1498",
+  "type": "work",
+  "title": "丢勒《启示录》木刻（Apocalypse, 1498）",
+  "name_en": "Apocalypse, 1498",
+  "lines": "L706–L706",
+  "desc": "丢勒1498年为《启示录》创作15幅木刻插图，构图紧凑、线条丰富、黑白处理得当。"
+ },
+ {
+  "slug": "de-re-militari",
+  "type": "work",
+  "title": "《军事论》（De Re Militari）",
+  "name_en": "De Re Militari",
+  "lines": "L803–L803",
+  "desc": "瓦图里奥《军事论》，以文字与插图总结历代军事技术与设备，是当时科学技术出版物的代表。"
+ },
+ {
+  "slug": "great-ke-ding",
+  "type": "work",
+  "title": "大克鼎（Great Ke Ding）",
+  "name_en": "Great Ke Ding",
+  "lines": "L111–L111",
+  "desc": "中国西周青铜器，内壁铭文分两段记载克对其祖父师华父的赞誉与周天子的册命赏赐。"
+ },
+ {
+  "slug": "iliad",
+  "type": "work",
+  "title": "《伊利亚特》（Iliad）",
+  "name_en": "Iliad",
+  "lines": "L217–L217",
+  "desc": "荷马史诗《伊利亚特》，与《奥德赛》同为古希腊文学与抄本传统的重要文本。"
+ },
+ {
+  "slug": "odyssey",
+  "type": "work",
+  "title": "《奥德赛》（Odyssey）",
+  "name_en": "Odyssey",
+  "lines": "L217–L217",
+  "desc": "荷马史诗《奥德赛》，公元前700年左右以文字记录流传，是古希腊文学与抄本传统的重要文本。"
+ },
+ {
+  "slug": "papyrus-of-hunefer",
+  "type": "work",
+  "title": "汉尼夫纸草（Papyrus of Hunefer）",
+  "name_en": "Papyrus of Hunefer",
+  "lines": "L73–L73",
+  "desc": "约公元前1370年的埃及纸草文书，属《死亡之书》，插图与纵排文字混合布局，装饰性强。"
+ }
+]

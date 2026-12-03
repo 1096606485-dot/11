@@ -1,6 +1,6 @@
 ---
-title: 《达达》（Dada）
-name_en: Dada
+title: 《达达》杂志（Dada journal）
+name_en: Dada journal
 name_original: Dada
 language_original: fr
 disambiguation: 类型消歧：刊物 vs 同名运动

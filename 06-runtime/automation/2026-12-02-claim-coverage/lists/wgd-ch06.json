@@ -1,0 +1,466 @@
+[
+ {
+  "slug": "adler-sullivan-firm",
+  "type": "institution",
+  "title": "阿德勒与苏利文建筑设计事务所（Adler & Sullivan）",
+  "name_en": "Adler & Sullivan",
+  "lines": "L83–L83",
+  "desc": "芝加哥著名建筑事务所，由阿德勒与苏利文合办，莱特1887年进入工作并深受苏利文现代主义与功能主义思想影响。"
+ },
+ {
+  "slug": "berthold-foundry",
+  "type": "institution",
+  "title": "贝托尔字体铸造厂（Berthold Foundry）",
+  "name_en": "Berthold Foundry",
+  "lines": "L439–L439",
+  "desc": "德国字体铸造厂，1898—1906年开发由十种无饰线体组成的“阿克兹登体”系列，对20世纪平面设计影响很大。"
+ },
+ {
+  "slug": "dusseldorf-art-academy",
+  "type": "institution",
+  "title": "杜塞尔多夫艺术学院（Kunstakademie Düsseldorf）",
+  "name_en": "Kunstakademie Düsseldorf",
+  "lines": "L455–L455",
+  "desc": "德国艺术院校，1903年贝伦斯任院长，推行以几何形态比例分析为核心的视觉基础训练，为包豪斯改革奠基。"
+ },
+ {
+  "slug": "glasgow-art-gallery-kelvingrove",
+  "type": "institution",
+  "title": "格拉斯哥艺术画廊与凯尔温格罗夫博物馆（Glasgow Art Gallery and Kelvingrove Museum）",
+  "name_en": "Glasgow Art Gallery and Kelvingrove Museum",
+  "lines": "L219–L219",
+  "desc": "格拉斯哥的公共艺术展示机构，1902年开幕，为公众提供艺术展示中心，推动格拉斯哥成为设计试验重镇。"
+ },
+ {
+  "slug": "glasgow-boys",
+  "type": "institution",
+  "title": "格拉斯哥男孩（Glasgow Boys）",
+  "name_en": "Glasgow Boys",
+  "lines": "L235–L235",
+  "desc": "19世纪80—90年代活跃于格拉斯哥的画家团体，成员包括格斯里、霍奈、拉弗雷、沃顿等，创作格拉斯哥印象主义风格作品。"
+ },
+ {
+  "slug": "honeyman-keppie",
+  "type": "institution",
+  "title": "霍尼曼与凯柏事务所（Honeyman & Keppie）",
+  "name_en": "Honeyman & Keppie",
+  "lines": "L183–L183",
+  "desc": "格拉斯哥建筑事务所，马金托什毕业后的任职机构，他在此期间获汤姆森旅行奖学金并赴意大利考察。"
+ },
+ {
+  "slug": "liverpool-academy-of-art",
+  "type": "institution",
+  "title": "利物浦艺术学院（Liverpool Academy of Art）",
+  "name_en": "Liverpool Academy of Art",
+  "lines": "L152–L152",
+  "desc": "英国利物浦的艺术学院，1901年其第一次年度展览海报由格拉斯哥四人组的赫伯特·麦克奈尔设计。"
+ },
+ {
+  "slug": "vienna-creative-artists-association",
+  "type": "institution",
+  "title": "维也纳创造性艺术家协会（Viennese Creative Artists' Association）",
+  "name_en": "Viennese Creative Artists' Association",
+  "lines": "L247–L247",
+  "desc": "维也纳正统艺术组织，1897年4月3日会议因传统与发展问题爆发冲突，一批青年艺术家退会另组“分离派”。"
+ },
+ {
+  "slug": "adolf-boehm",
+  "type": "person",
+  "title": "阿道夫·波姆（Adolf Boehm）",
+  "name_en": "Adolf Michael Boehm",
+  "lines": "L287–L287",
+  "desc": "奥地利设计师，1861—1927年，为《神圣的春天》设计插图，以细线描绘森林与湖面倒影，风格浪漫新颖。"
+ },
+ {
+  "slug": "alfred-roller",
+  "type": "person",
+  "title": "阿尔弗雷德·罗勒（Alfred Roller）",
+  "name_en": "Alfred Roller",
+  "lines": "L274–L274",
+  "desc": "奥地利设计师，1864—1935年，维也纳分离派成员，为《神圣的春天》设计封面并参与分离派展览海报与插图。"
+ },
+ {
+  "slug": "annie-french",
+  "type": "person",
+  "title": "安妮·弗朗西（Annie French）",
+  "name_en": "Annie French",
+  "lines": "L239–L239",
+  "desc": "格拉斯哥风格后继女设计师，1872—1965年，继承格拉斯哥四人组奠定的设计传统。"
+ },
+ {
+  "slug": "archibald-mcclellan",
+  "type": "person",
+  "title": "阿奇博尔德·麦克莱伦（Archibald McLellan）",
+  "name_en": "Archibald McLellan",
+  "lines": "L219–L219",
+  "desc": "格拉斯哥富商与艺术赞助人，1795—1854年，广泛收藏艺术品并资助当地艺术家，推动格拉斯哥设计发展。"
+ },
+ {
+  "slug": "bruno-paul",
+  "type": "person",
+  "title": "布鲁诺·保罗（Bruno Paul）",
+  "name_en": "Bruno Paul",
+  "lines": "L474–L474",
+  "desc": "德国建筑师、设计师，1874—1968年，被穆特修斯任命为柏林美术学院院长，参与德国设计教育改革。"
+ },
+ {
+  "slug": "dankmar-adler",
+  "type": "person",
+  "title": "丹克马尔·阿德勒（Dankmar Adler）",
+  "name_en": "Dankmar Adler",
+  "lines": "L83–L83",
+  "desc": "美国建筑师，与苏利文合办阿德勒与苏利文建筑设计事务所，莱特1887年进入该事务所工作并受其影响。"
+ },
+ {
+  "slug": "edward-hornel",
+  "type": "person",
+  "title": "爱德华·霍奈（Edward Hornel）",
+  "name_en": "Edward Atkinson Hornel",
+  "lines": "L235–L235",
+  "desc": "苏格兰画家，“格拉斯哥男孩”画派成员，1864—1933年，以格拉斯哥印象主义风格创作。"
+ },
+ {
+  "slug": "edward-walton",
+  "type": "person",
+  "title": "爱德华·沃顿（Edward Walton）",
+  "name_en": "Edward Arthur Walton",
+  "lines": "L235–L235",
+  "desc": "苏格兰画家，“格拉斯哥男孩”画派成员，1860—1922年，参与格拉斯哥印象主义风格的创作。"
+ },
+ {
+  "slug": "ernst-louis",
+  "type": "person",
+  "title": "恩斯特·路易斯（Ernst Louis）",
+  "name_en": "Ernst Louis",
+  "lines": "L397–L397",
+  "desc": "德国黑森大公爵，1868—1937年，1900年出资建立达姆施塔特艺术家村，聘请贝伦斯、奥布里希等七人各设计一幢建筑。"
+ },
+ {
+  "slug": "fritz-warndorfer",
+  "type": "person",
+  "title": "弗里茨·华恩多夫（Fritz Warndorfer）",
+  "name_en": "Fritz Warndorfer",
+  "lines": "L332–L332",
+  "desc": "奥地利工业家，1868—1939年，1903年资助莫塞与霍夫曼成立“维也纳工作室”，为分离派提供试验场所与宣传阵地。"
+ },
+ {
+  "slug": "georg-fuchs",
+  "type": "person",
+  "title": "乔治·福克斯（Georg Fuchs）",
+  "name_en": "Georg Fuchs",
+  "lines": "L453–L453",
+  "desc": "德国作家、戏剧家，1868—1949年，其《曼弗雷德》由贝伦斯以贝伦斯体设计版面，是新时代平面设计的典型。"
+ },
+ {
+  "slug": "george-walton",
+  "type": "person",
+  "title": "乔治·沃尔顿（George Walton）",
+  "name_en": "George Walton",
+  "lines": "L235–L235",
+  "desc": "格拉斯哥风格设计师，1867—1933年，属格拉斯哥设计传统中的青年一代。"
+ },
+ {
+  "slug": "hans-loubier",
+  "type": "person",
+  "title": "汉斯·卢贝（Hans Loubier）",
+  "name_en": "Hans Loubier",
+  "lines": "L437–L437",
+  "desc": "德国印刷史专家，认为贝伦斯《庆祝艺术与生活》大约是世界上第一本全部采用无饰线体印刷的书籍。"
+ },
+ {
+  "slug": "j-herbert-mcnair",
+  "type": "person",
+  "title": "赫伯特·麦克奈尔（J. Herbert McNair）",
+  "name_en": "J. Herbert McNair",
+  "lines": "L156–L156",
+  "desc": "苏格兰设计师，格拉斯哥四人组成员，与马金托什及麦克唐纳姐妹共同探索几何化新艺术风格，1901年为利物浦艺术学院设计年展海报。"
+ },
+ {
+  "slug": "james-guthrie",
+  "type": "person",
+  "title": "詹姆斯·格斯里（James Guthrie）",
+  "name_en": "James Guthrie",
+  "lines": "L235–L235",
+  "desc": "苏格兰画家，“格拉斯哥男孩”画派成员，1859—1930年，创作大量表现格拉斯哥印象主义风格的新作品。"
+ },
+ {
+  "slug": "jessie-newbury",
+  "type": "person",
+  "title": "茜西·纽伯利（Jessie Newbury）",
+  "name_en": "Jessie Newbury",
+  "lines": "L235–L235",
+  "desc": "格拉斯哥风格女性设计师，1864—1948年，与格拉斯哥四人组及其后继者共同推动当地设计传统。"
+ },
+ {
+  "slug": "john-hutchison",
+  "type": "person",
+  "title": "约翰·哈奇森（John Hutchison）",
+  "name_en": "John Hutchison",
+  "lines": "L179–L179",
+  "desc": "苏格兰建筑师，1841—1908年，马金托什16岁时加入其建筑事务所，是马金托什的第一位雇主。"
+ },
+ {
+  "slug": "john-lavery",
+  "type": "person",
+  "title": "约翰·拉弗雷（John Lavery）",
+  "name_en": "John Lavery",
+  "lines": "L235–L235",
+  "desc": "苏格兰画家，“格拉斯哥男孩”画派成员，1856—1941年，以印象主义风格创作。"
+ },
+ {
+  "slug": "karl-klingspor",
+  "type": "person",
+  "title": "卡尔·克林斯波（Karl Klingspor）",
+  "name_en": "Karl Klingspor",
+  "lines": "L441–L441",
+  "desc": "德国克林斯波字体铸造厂老板，1868—1950年，支持贝伦斯设计新字体，使“贝伦斯体”得以问世。"
+ },
+ {
+  "slug": "mathieu-lauweriks",
+  "type": "person",
+  "title": "马蒂厄·劳威里克斯（Mathieu Lauweriks）",
+  "name_en": "J. L. Mathieu Lauweriks",
+  "lines": "L457–L457",
+  "desc": "荷兰建筑师，1864—1932年，1904年被聘为杜塞尔多夫艺术学院教员，把方格网络与图形分割教学带入贝伦斯的改革。"
+ },
+ {
+  "slug": "rainer-maria-rilke",
+  "type": "person",
+  "title": "赖纳·马利亚·里尔克（Rainer Maria Rilke）",
+  "name_en": "Rainer Maria Rilke",
+  "lines": "L302–L302",
+  "desc": "德语诗人，其诗作被刊于《神圣的春天》内页，体现该刊以文学性内容为主的编辑取向。"
+ },
+ {
+  "slug": "talwin-morris",
+  "type": "person",
+  "title": "塔尔文·莫里斯（Talwin Morris）",
+  "name_en": "Talwin Morris",
+  "lines": "L235–L235",
+  "desc": "格拉斯哥风格后继设计师，以简练对称、黑色线条与象征图案设计书籍封面，任职格拉斯哥印刷出版公司，把该派风格发扬光大。"
+ },
+ {
+  "slug": "tom-wolfe",
+  "type": "person",
+  "title": "汤姆·沃尔夫（Tom Wolfe）",
+  "name_en": "Tom Wolfe",
+  "lines": "L81–L81",
+  "desc": "美国作家，1931年生，在著作中把莱特称作美国人的典范，反映莱特游离于潮流之外的个人英雄形象。"
+ },
+ {
+  "slug": "william-burrell",
+  "type": "person",
+  "title": "威廉·伯勒尔（William Burrell）",
+  "name_en": "William Burrell",
+  "lines": "L219–L219",
+  "desc": "格拉斯哥富商与艺术收藏家，1861—1958年，广泛收藏艺术品，是格拉斯哥设计试验的重要赞助人与支持者。"
+ },
+ {
+  "slug": "william-gannet",
+  "type": "person",
+  "title": "威廉·伽涅特（William Gannet）",
+  "name_en": "William C. Gannet",
+  "lines": "L129–L129",
+  "desc": "美国作家，1840—1923年，撰写《美丽的房子》文字，由莱特设计并由温斯洛合作印刷出版。"
+ },
+ {
+  "slug": "william-winslow",
+  "type": "person",
+  "title": "威廉·温斯洛（William Winslow）",
+  "name_en": "William H. Winslow",
+  "lines": "L129–L129",
+  "desc": "美国印刷出版者，1896—1897年间与莱特合作印刷出版《美丽的房子》，该书体现莱特的平面设计风格。"
+ },
+ {
+  "slug": "in-the-cause-of-architecture",
+  "type": "publication",
+  "title": "《在建筑事业中》（In the Cause of Architecture）",
+  "name_en": "In the Cause of Architecture",
+  "lines": "L93–L93",
+  "desc": "莱特1894年撰写、1908年刊于《建筑记录》杂志的文章，提出有机建筑六原则，是其设计思想的纲领性文献。"
+ },
+ {
+  "slug": "modern-architecture-1895",
+  "type": "publication",
+  "title": "《现代建筑》（Modern Architecture, 1895）",
+  "name_en": "Modern Architecture, 1895",
+  "lines": "L308–L308",
+  "desc": "瓦格纳1895年出版的著作，主张建筑应为现代生活服务、以交通交流系统为核心，功能第一、装饰第二。"
+ },
+ {
+  "slug": "the-house-beautiful",
+  "type": "publication",
+  "title": "《美丽的房子》（The House Beautiful）",
+  "name_en": "The House Beautiful",
+  "lines": "L129–L129",
+  "desc": "莱特亲自设计、伽涅特撰文、温斯洛合作出版的书，以纹理简单的长方形结构与纵向排列母题形成干净利落的版面。"
+ },
+ {
+  "slug": "novecento",
+  "type": "term",
+  "title": "诺维茜托（Novecento）",
+  "name_en": "Novecento",
+  "lines": "L30–L30",
+  "desc": "意大利1932年前后取消现代主义试验后推广的古典复古主义，与构成主义等现代试验相对立。"
+ },
+ {
+  "slug": "ornament-is-crime",
+  "type": "term",
+  "title": "装饰是罪恶（Ornament is Crime）",
+  "name_en": "Ornament is Crime",
+  "lines": "L289–L289",
+  "desc": "路斯在《神圣的春天》撰文提出的立场，认为无用的装饰只会增丑与增费，成为现代主义建筑最早的理论基础之一。"
+ },
+ {
+  "slug": "prairie-house",
+  "type": "term",
+  "title": "草原房屋（Prairie House）",
+  "name_en": "Prairie House",
+  "lines": "L85–L85",
+  "desc": "莱特早期个人风格，建筑低矮、大平屋顶、窗列连续，平面以壁炉为中心，与草原地平线形成视觉和谐。"
+ },
+ {
+  "slug": "anchor-linoleum-pavilion",
+  "type": "work",
+  "title": "安科·林伦展览馆（Anchor Linoleum Exhibition Pavilion）",
+  "name_en": "Anchor Linoleum Exhibition Pavilion",
+  "lines": "L457–L457",
+  "desc": "贝伦斯1906年设计的展览馆，是方形、圆形等简单几何图形重叠与构成的结果，体现其平面构成式设计方法。"
+ },
+ {
+  "slug": "bassett-lowke-christmas-card",
+  "type": "work",
+  "title": "巴塞特—卢克斯圣诞节贺卡（Bassett-Lowke Christmas Card）",
+  "name_en": "Bassett-Lowke Christmas Card",
+  "lines": "L188–L188",
+  "desc": "马金托什1922年为巴塞特—卢克斯模型玩具公司设计的圣诞节贺卡，体现其晚期平面设计中的几何装饰趣味。"
+ },
+ {
+  "slug": "darwin-martin-house",
+  "type": "work",
+  "title": "马丁住宅（Darwin Martin House）",
+  "name_en": "Darwin Martin House",
+  "lines": "L61–L61",
+  "desc": "莱特设计的草原风格住宅，其室内以统一家具与装饰体现有机建筑与总体设计的观念。"
+ },
+ {
+  "slug": "fallingwater",
+  "type": "work",
+  "title": "流水别墅（Fallingwater）",
+  "name_en": "Fallingwater",
+  "lines": "L45–L45",
+  "desc": "莱特1937年设计的住宅，建在瀑布之上，以悬挑平台与自然环境融合，是其有机建筑思想的代表。"
+ },
+ {
+  "slug": "friedenspalast",
+  "type": "work",
+  "title": "弗莱登宫（Friedenspalast）",
+  "name_en": "Friedenspalast",
+  "lines": "L319–L319",
+  "desc": "瓦格纳1906年设计、位于荷兰海牙的弗莱登宫，是其“交通体系”与功能主义建筑思想的代表性作品之一。"
+ },
+ {
+  "slug": "glasgow-school-of-art-building",
+  "type": "work",
+  "title": "格拉斯哥艺术学院大楼（Glasgow School of Art Building）",
+  "name_en": "Glasgow School of Art Building",
+  "lines": "L202–L202",
+  "desc": "马金托什1897—1899、1907—1909年分两期设计的艺术学院建筑，采用简单立体几何形式，内外统一，是格拉斯哥四人组风格的集中体现。"
+ },
+ {
+  "slug": "haus-behrens",
+  "type": "work",
+  "title": "贝伦斯住宅（Haus Behrens）",
+  "name_en": "Haus Behrens",
+  "lines": "L381–L381",
+  "desc": "贝伦斯1901年设计的自家住宅，含家具、纺织品、厨房用具与灯具等统一设计，体现“统一设计”理念。"
+ },
+ {
+  "slug": "high-backed-chair",
+  "type": "work",
+  "title": "高背椅（High-Backed Chair）",
+  "name_en": "High-Backed Chair",
+  "lines": "L215–L215",
+  "desc": "马金托什设计的全黑高背造型椅子，比例夸张，是格拉斯哥四人组风格的集中体现，至今仍广受喜爱。"
+ },
+ {
+  "slug": "house-for-an-art-lover",
+  "type": "work",
+  "title": "艺术爱好者之家（House for an Art Lover）",
+  "name_en": "House for an Art Lover",
+  "lines": "L191–L191",
+  "desc": "马金托什设计的住宅方案，其图册封面与音乐室室内体现直线几何与典雅细节的统一风格。"
+ },
+ {
+  "slug": "karlsplatz-station",
+  "type": "work",
+  "title": "卡普拉茨车站（Karlsplatz Station）",
+  "name_en": "Karlsplatz Station",
+  "lines": "L319–L319",
+  "desc": "瓦格纳1898年根据其“交通体系”思想设计的维也纳车站，体现功能第一、装饰第二的原则。"
+ },
+ {
+  "slug": "liberty-magazine-cover",
+  "type": "work",
+  "title": "《自由》杂志封面（Liberty Magazine Cover）",
+  "name_en": "Liberty Magazine Cover",
+  "lines": "L123–L123",
+  "desc": "莱特1927年为《自由》杂志设计的封面图案，以简单几何与平面装饰体现其平面设计见解。"
+ },
+ {
+  "slug": "manfred-1903",
+  "type": "work",
+  "title": "《曼弗雷德》（Manfred, 1903）",
+  "name_en": "Manfred, 1903",
+  "lines": "L453–L453",
+  "desc": "贝伦斯1903年为福克斯《曼弗雷德》设计的版面，以飞鹰为图案、用贝伦斯体松散编排，是新时代平面设计的典型代表。"
+ },
+ {
+  "slug": "steinhof-church",
+  "type": "work",
+  "title": "斯坦霍夫教堂（Steinhof Church）",
+  "name_en": "Steinhof Church",
+  "lines": "L319–L319",
+  "desc": "瓦格纳1906年设计的教堂，以简单几何形体与少量装饰体现其功能与装饰高度吻合的设计思想。"
+ },
+ {
+  "slug": "summer-mosaic",
+  "type": "work",
+  "title": "《夏天》镶嵌画（Summer Mosaic）",
+  "name_en": "Summer Mosaic",
+  "lines": "L148–L148",
+  "desc": "玛格丽特·麦克唐纳1950年设计的镶嵌画《夏天》，延续格拉斯哥风格的象征性与装饰性语汇。"
+ },
+ {
+  "slug": "the-pond-cover",
+  "type": "work",
+  "title": "《池塘》封面设计稿（The Pond Cover Design）",
+  "name_en": "The Pond Cover Design",
+  "lines": "L142–L142",
+  "desc": "弗朗西斯·麦克唐纳为《池塘》设计的封面稿，以格拉斯哥风格的几何与曲线装饰体现象征主义趣味。"
+ },
+ {
+  "slug": "the-susan-book",
+  "type": "work",
+  "title": "《苏珊》（The Susan）",
+  "name_en": "The Susan",
+  "lines": "L228–L228",
+  "desc": "塔尔文·莫里斯设计的《苏珊》一书封面，仅用黑白线条，流畅而神秘，是格拉斯哥风格书籍装饰的代表。"
+ },
+ {
+  "slug": "villa-karma",
+  "type": "work",
+  "title": "卡玛住宅（Villa Karma）",
+  "name_en": "Villa Karma",
+  "lines": "L304–L304",
+  "desc": "路斯1906年在瑞士设计的住宅，是其“无装饰”建筑思想的集中体现，被视为世界上最早的现代建筑雏形。"
+ },
+ {
+  "slug": "willow-tearooms",
+  "type": "work",
+  "title": "杨柳茶室（Willow Tearooms）",
+  "name_en": "Willow Tearooms",
+  "lines": "L215–L215",
+  "desc": "马金托什设计的著名茶室，其室内、家具与彩色玻璃镶嵌体现直线与黑白为主的统一风格。"
+ }
+]

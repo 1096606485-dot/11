@@ -1,0 +1,357 @@
+# 出版物（353）
+
+> 类型 `publication`；按标题排序。
+
+- [42 行本《圣经》（Gutenberg Bible, 1455）](../../../04-knowledge/units/publications/gutenberg-bible-1455.md) · Gutenberg Bible — 马格林 · 7 关系
+- [《291》杂志（291 Magazine）](../../../04-knowledge/units/publications/291-magazine.md) · 291 — 马格林 · 2 关系
+- [《391》杂志（391 Journal）](../../../04-knowledge/units/publications/391-journal.md) · 391 — 马格林 · 2 关系
+- [《75 HP》杂志（75 HP Magazine）](../../../04-knowledge/units/publications/75-hp-magazine.md) · 75 HP — 马格林 · 1 关系
+- [《SIC》期刊（SIC Review）](../../../04-knowledge/units/publications/sic.md) · SIC — 马格林 · 1 关系
+- [《Vu》杂志（Vu, 1928）](../../../04-knowledge/units/publications/vu-magazine.md) · Vu — 马格林 · 1 关系
+- [《一角钱图书馆》（The Dime Library）](../../../04-knowledge/units/publications/the-dime-library.md) · The Dime Library — 王受之 · 1 关系
+- [《三十一行书信集》（Thirty-One-Line Letters of Indulgence）](../../../04-knowledge/units/publications/thirty-one-line-indulgence.md) · Thirty-One-Line Letters of Indulgence — 王受之 · 1 关系
+- [《上帝之城》（De Civitate Dei）](../../../04-knowledge/units/publications/city-of-god.md) · De Civitate Dei — 马格林 · 2 关系
+- [《下一声呼唤》（The Next Call）](../../../04-knowledge/units/publications/the-next-call.md) · The Next Call — 王受之 · 1 关系
+- [《世界年鉴》（Anales Mundanos）](../../../04-knowledge/units/publications/anales-mundanos.md) · Anales Mundanos — 马格林 · 1 关系
+- [《世界画报》（El Mundo Ilustrado）](../../../04-knowledge/units/publications/el-mundo-ilustrado.md) · El Mundo Ilustrado — 马格林 · 1 关系
+- [《世界艺术》（Mir Iskusstva）](../../../04-knowledge/units/publications/mir-iskusstva.md) · Mir Iskusstva — 马格林 · 1 关系
+- [《世纪》（The Century）](../../../04-knowledge/units/publications/the-century.md) · The Century — 马格林 · 0 关系
+- [《东京小精灵》（Tokyo Puck）](../../../04-knowledge/units/publications/tokyo-puck.md) · Tokyo Puck — 马格林 · 1 关系
+- [《东方杂志》（The Eastern Miscellany）](../../../04-knowledge/units/publications/eastern-miscellany.md) · The Eastern Miscellany — 马格林 · 1 关系
+- [《主题》杂志（Veshch）](../../../04-knowledge/units/publications/veshch-1922.md) · Veshch — 王受之 · 2 关系
+- [《乌尔姆》季刊（ulm magazine）](../../../04-knowledge/units/publications/ulm-journal.md) · ulm magazine — 王受之 · 1 关系
+- [《乌拉圭世界》（Mundo Uruguay）](../../../04-knowledge/units/publications/mundo-uruguay.md) · Mundo Uruguay — 马格林 · 2 关系
+- [《九十五条论纲》（Ninety-five Theses, 1517）](../../../04-knowledge/units/publications/ninety-five-theses-1517.md) · Ninety-five Theses — 马格林 · 2 关系
+- [《五分钱惊醒图书馆》（Five Cents Wide Awake Library）](../../../04-knowledge/units/publications/five-cents-wide-awake-library.md) · Five Cents Wide Awake Library — 王受之 · 2 关系
+- [《亚瑟之死》（Le Morte d'Arthur）](../../../04-knowledge/units/publications/le-morte-darthur.md) · Le Morte d'Arthur — 马格林 · 2 关系
+- [《人类进化过程》（The Transformations of Man）](../../../04-knowledge/units/publications/the-transformations-of-man.md) · The Transformations of Man — 马格林 · 1 关系
+- [《今天》（Ma）](../../../04-knowledge/units/publications/ma-magazine.md) · Ma — 马格林 · 1 关系
+- [《今日伊朗》（Iran-e Emruz）](../../../04-knowledge/units/publications/iran-e-emruz.md) · Iran-e Emruz — 马格林 · 2 关系
+- [《今日装饰艺术》（L'Art décoratif d'aujourd'hui, 1925）](../../../04-knowledge/units/publications/l-art-decoratif-d-aujourd-hui-1925.md) · L'Art décoratif d'aujourd'hui — 马格林 · 1 关系
+- [《从包豪斯到我们的房子》（From Bauhaus to Our House）](../../../04-knowledge/units/publications/from-bauhaus-to-our-house-1981.md) · From Bauhaus to Our House — 王受之 · 1 关系
+- [《伊势物语》（Ise monogatari）](../../../04-knowledge/units/publications/ise-monogatari-1608.md) · Ise monogatari — 马格林 · 2 关系
+- [《伊朗伟大运动》（Doulat-e Elliyeh-e Iran）](../../../04-knowledge/units/publications/doulat-e-elliyeh-e-iran.md) · Doulat-e Elliyeh-e Iran — 马格林 · 2 关系
+- [《伏尔泰酒馆》杂志（Cabaret Voltaire journal）](../../../04-knowledge/units/publications/cabaret-voltaire-journal.md) · Cabaret Voltaire journal — 马格林 · 1 关系
+- [《伟大的复兴》（The Great Instauration）](../../../04-knowledge/units/publications/the-great-instauration.md) · The Great Instauration — 马格林 · 1 关系
+- [《伦敦宪报》（London Gazette）](../../../04-knowledge/units/publications/london-gazette.md) · London Gazette — 马格林 · 0 关系
+- [《伦敦新闻画报》（The Illustrated London News）](../../../04-knowledge/units/publications/illustrated-london-news.md) · The Illustrated London News — 马格林 · 4 关系
+- [《俄国：为世界革命的建筑》（Russia: An Architecture for World Revolution）](../../../04-knowledge/units/publications/russia-an-architecture-for-world-revolution-1930.md) · Russia: An Architecture for World Revolution — 王受之 · 1 关系
+- [《信号》杂志（Signal）](../../../04-knowledge/units/publications/signal-magazine.md) · Signal — 马格林 · 1 关系
+- [《信息》（Ettela'at）](../../../04-knowledge/units/publications/etelaat.md) · Ettela'at — 马格林 · 1 关系
+- [《假日》（Holiday）](../../../04-knowledge/units/publications/holiday-magazine.md) · Holiday — 王受之 · 1 关系
+- [《傻大哥》（Simplicissimus）](../../../04-knowledge/units/publications/simplicissimus.md) · Simplicissimus — 马格林 · 0 关系
+- [《光》（Claridade）](../../../04-knowledge/units/publications/claridade.md) · Claridade — 马格林 · 1 关系
+- [《公报》（The Bulletin）](../../../04-knowledge/units/publications/the-bulletin.md) · The Bulletin — 马格林 · 3 关系
+- [《共产党宣言》（The Communist Manifesto）](../../../04-knowledge/units/publications/the-communist-manifesto.md) · The Communist Manifesto — 王受之 · 1 关系
+- [《关于它》（Pro Eto, 1923）](../../../04-knowledge/units/publications/pro-eto-1923.md) · Pro Eto — 马格林 · 3 关系
+- [《内陆印刷》（The Inland Printer）](../../../04-knowledge/units/publications/the-inland-printer.md) · The Inland Printer — 王受之 · 0 关系
+- [《冰淇淋》（Ice Cream）](../../../04-knowledge/units/publications/ice-cream-book.md) · Ice Cream — 马格林 · 1 关系
+- [《创造月刊》（Creation Monthly）](../../../04-knowledge/units/publications/creation-monthly.md) · Creation Monthly — 马格林 · 1 关系
+- [《利平科特》杂志（Lippincott's Magazine）](../../../04-knowledge/units/publications/lippincott-magazine.md) · Lippincott's Magazine — 王受之 · 1 关系
+- [《制作现代人》（Modern Man in the Making）](../../../04-knowledge/units/publications/modern-man-in-the-making.md) · Modern Man in the Making — 王受之 · 1 关系
+- [《力学》（Mechanics）](../../../04-knowledge/units/publications/hero-mechanics.md) · Mechanics — 马格林 · 1 关系
+- [《力学纲要》（Mechanike Syntaxis）](../../../04-knowledge/units/publications/philon-mechanike-syntaxis.md) · Mechanike Syntaxis — 马格林 · 1 关系
+- [《加拿大新闻画报》（Canadian Illustrated News）](../../../04-knowledge/units/publications/canadian-illustrated-news.md) · Canadian Illustrated News — 马格林 · 5 关系
+- [《包豪斯》校刊（Bauhaus Journal）](../../../04-knowledge/units/publications/bauhaus-journal-1926.md) · Bauhaus Journal — 王受之 · 3 关系
+- [《十七岁》（Seventeen）](../../../04-knowledge/units/publications/seventeen-magazine.md) · Seventeen — 王受之 · 1 关系
+- [《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）](../../../04-knowledge/units/publications/industrial-art-nineteenth-century.md) · The Industrial Art of the Nineteenth Century — 马格林 · 3 关系
+- [《十日谈》（Decameron）](../../../04-knowledge/units/publications/decameron.md) · Decameron — 马格林 · 0 关系
+- [《卡利安》（Kalyan）](../../../04-knowledge/units/publications/kalyan-magazine.md) · Kalyan — 马格林 · 0 关系
+- [《印刷生产》（Poligraficheskoe Proizvodstvo）](../../../04-knowledge/units/publications/poligraficheskoe-proizvodstvo.md) · Poligraficheskoe Proizvodstvo — 马格林 · 0 关系
+- [《印度工业进化》（Industrial Evolution in India, 1912）](../../../04-knowledge/units/publications/industrial-evolution-in-india-1912.md) · Industrial Evolution in India — 马格林 · 1 关系
+- [《印度工匠》（The Indian Craftsman, 1909）](../../../04-knowledge/units/publications/the-indian-craftsman-1909.md) · The Indian Craftsman — 马格林 · 2 关系
+- [《印度的工业艺术》（The Industrial Arts of India）](../../../04-knowledge/units/publications/industrial-arts-of-india-1880.md) · The Industrial Arts of India — 马格林 · 1 关系
+- [《印度的经济史》（Economic History of India, 1902–1904）](../../../04-knowledge/units/publications/economic-history-of-india.md) · Economic History of India — 马格林 · 1 关系
+- [《印度经济发展状态》（The Economic Development of India, 1929）](../../../04-knowledge/units/publications/economic-development-of-india-1929.md) · The Economic Development of India — 马格林 · 1 关系
+- [《印度自治》（Indian Home Rule / Hind Swaraj, 1909）](../../../04-knowledge/units/publications/indian-home-rule-1909.md) · Indian Home Rule — 马格林 · 1 关系
+- [《印度艺术与工业周刊》（Journal of Indian Art and Industry）](../../../04-knowledge/units/publications/journal-of-indian-art-and-industry.md) · Journal of Indian Art and Industry — 马格林 · 1 关系
+- [《印度艺术与工业复兴的基础》（The Basis for Artistic and Industrial Revival in India, 1912）](../../../04-knowledge/units/publications/basis-artistic-industrial-revival-1912.md) · The Basis for Artistic and Industrial Revival in India — 马格林 · 1 关系
+- [《发现美洲》（My Discovery of America）](../../../04-knowledge/units/publications/my-discovery-of-america.md) · My Discovery of America — 王受之 · 1 关系
+- [《古代伊朗》（Iran-e Bastan）](../../../04-knowledge/units/publications/iran-e-bastan.md) · Iran-e Bastan — 马格林 · 2 关系
+- [《古兰经》（Quran）](../../../04-knowledge/units/publications/quran.md) · Quran — 马格林 · 3 关系
+- [《古怪传说》（Weird Tales）](../../../04-knowledge/units/publications/weird-tales.md) · Weird Tales — 王受之 · 1 关系
+- [《史密斯周报》（Smith's Weekly）](../../../04-knowledge/units/publications/smiths-weekly.md) · Smith's Weekly — 马格林 · 1 关系
+- [《号角》（Klaxon）](../../../04-knowledge/units/publications/klaxon-magazine.md) · Klaxon — 马格林 · 2 关系
+- [《各行各业手册》（Ständebuch）](../../../04-knowledge/units/publications/staendebuch.md) · Ständebuch — 王受之 · 2 关系
+- [《名利场》（Vanity Fair）](../../../04-knowledge/units/publications/vanity-fair.md) · Vanity Fair — 王受之 · 0 关系
+- [《周髀算经》（Zhoubi Suanjing）](../../../04-knowledge/units/publications/zhoubi-suanjing.md) · Zhoubi Suanjing — 王受之 · 1 关系
+- [《呼啸平原的故事》（The Story of the Glittering Plain）](../../../04-knowledge/units/publications/the-story-of-the-glittering-plain.md) · The Story of the Glittering Plain — 王受之 · 3 关系
+- [《哈利法克斯公报》（Halifax Gazette）](../../../04-knowledge/units/publications/halifax-gazette.md) · Halifax Gazette — 马格林 · 1 关系
+- [《哈珀周刊》（Harper's Weekly）](../../../04-knowledge/units/publications/harpers-weekly.md) · Harper's Weekly — 马格林 · 1 关系
+- [《哈珀斯·芭莎》（Harper's Bazar）](../../../04-knowledge/units/publications/harpers-bazar.md) · Harper's Bazar — 王受之 · 1 关系
+- [《哈珀新月刊杂志》（Harper New Monthly Magazine）](../../../04-knowledge/units/publications/harper-new-monthly-magazine.md) · Harper New Monthly Magazine — 王受之 · 1 关系
+- [《哈珀版插图本圣经》（Harper Illuminated and New Pictorial Bible）](../../../04-knowledge/units/publications/harper-illuminated-bible.md) · Harper Illuminated and New Pictorial Bible — 王受之 · 2 关系
+- [《商业与政治图解》（Commercial and Political Atlas, 1786）](../../../04-knowledge/units/publications/commercial-political-atlas-1786.md) · Commercial and Political Atlas — 马格林 · 1 关系
+- [《国富论》（The Wealth of Nations）](../../../04-knowledge/units/publications/wealth-of-nations-1776.md) · The Wealth of Nations — 马格林 · 1 关系
+- [《国际图形语言》（International Picture Language）](../../../04-knowledge/units/publications/international-picture-language.md) · International Picture Language — 王受之 · 1 关系
+- [《图形》（El Gráfico）](../../../04-knowledge/units/publications/el-grafico.md) · El Gráfico — 马格林 · 1 关系
+- [《图标手册》（Handbook of Pictorial Symbols）](../../../04-knowledge/units/publications/handbook-of-pictorial-symbols.md) · Handbook of Pictorial Symbols — 王受之 · 1 关系
+- [《图案过程》（Pattern Design Course）](../../../04-knowledge/units/publications/pattern-design-course.md) · Tuan Goucheng — 马格林 · 1 关系
+- [《图片邮报》（Picture Post）](../../../04-knowledge/units/publications/picture-post.md) · Picture Post — 马格林 · 1 关系
+- [《图画周刊》（Semana Ilustrada）](../../../04-knowledge/units/publications/semana-ilustrada.md) · Semana Ilustrada — 马格林 · 3 关系
+- [《图画评论》（Revista Ilustrada）](../../../04-knowledge/units/publications/revista-ilustrada.md) · Revista Ilustrada — 马格林 · 2 关系
+- [《圣春》（Ver Sacrum）](../../../04-knowledge/units/publications/ver-sacrum.md) · Ver Sacrum — 马格林 · 3 关系
+- [《圣诗集》（Psalms）](../../../04-knowledge/units/publications/the-psalm.md) · Psalms — 王受之 · 1 关系
+- [《在建筑事业中》（In the Cause of Architecture）](../../../04-knowledge/units/publications/in-the-cause-of-architecture.md) · In the Cause of Architecture — 王受之 · 1 关系
+- [《坎特伯雷故事集》（Canterbury Tales）](../../../04-knowledge/units/publications/canterbury-tales.md) · Canterbury Tales — 马格林 · 2 关系
+- [《坦克》（Tank）](../../../04-knowledge/units/publications/tank-magazine.md) · Tank — 马格林 · 1 关系
+- [《埃涅阿斯游记》（Aeneid）](../../../04-knowledge/units/publications/aeneid.md) · Aeneid — 王受之 · 1 关系
+- [《基尔萨诺夫拥有“话语权”》（Kirsanov Has the "Right of Word"）](../../../04-knowledge/units/publications/kirsanov-right-of-word.md) · Kirsanov Has the Right of Word — 马格林 · 1 关系
+- [《基马尔主义的土耳其》（La Turquie Kamaliste）](../../../04-knowledge/units/publications/la-turquie-kamaliste.md) · La Turquie Kamaliste — 马格林 · 2 关系
+- [《墨尔本潘趣》（Melbourne Punch）](../../../04-knowledge/units/publications/melbourne-punch.md) · Melbourne Punch — 马格林 · 2 关系
+- [《墨西哥专辑》（El Album Mexicano）](../../../04-knowledge/units/publications/el-album-mexicano.md) · El Album Mexicano — 马格林 · 2 关系
+- [《多样人工机械》（The Diverse and Artifactitious Machines）](../../../04-knowledge/units/publications/diverse-artifactitious-machines.md) · The Diverse and Artifactitious Machines — 马格林 · 1 关系
+- [《天堂》（Champfleury）](../../../04-knowledge/units/publications/champfleury.md) · Champfleury — 王受之 · 1 关系
+- [《天文法》（Calendarium, 1476）](../../../04-knowledge/units/publications/calendarium-1476.md) · Calendarium — 马格林 · 1 关系
+- [《女子公报》（Hanimlara Mahsus Gazette）](../../../04-knowledge/units/publications/hanimlara-mahsus-gazette.md) · Hanimlara Mahsus Gazette — 马格林 · 1 关系
+- [《如何使用图形性统计》（How to Use Pictorial Statistics）](../../../04-knowledge/units/publications/how-to-use-pictorial-statistics.md) · How to Use Pictorial Statistics — 王受之 · 1 关系
+- [《如画杂志》（Magasin Pittoresque）](../../../04-knowledge/units/publications/magasin-pittoresque.md) · Magasin Pittoresque — 马格林 · 2 关系
+- [《威斯特瓦科的启示》（Westvaco Inspirations）](../../../04-knowledge/units/publications/westvaco-inspirations.md) · Westvaco Inspirations — 王受之 · 1 关系
+- [《孟加拉语语法》（A Grammar of the Bengali Language）](../../../04-knowledge/units/publications/bengali-grammar-1778.md) · A Grammar of the Bengali Language — 马格林 · 1 关系
+- [《宗卷》（Portfolio）](../../../04-knowledge/units/publications/portfolio-magazine.md) · Portfolio — 王受之 · 1 关系
+- [《家》（The Home）](../../../04-knowledge/units/publications/the-home.md) · The Home — 马格林 · 2 关系
+- [《家庭和园林》（House and Garden）](../../../04-knowledge/units/publications/house-and-garden.md) · House and Garden — 王受之 · 2 关系
+- [《宾夕法尼亚公报》（Pennsylvania Gazette）](../../../04-knowledge/units/publications/pennsylvania-gazette.md) · Pennsylvania Gazette — 马格林 · 2 关系
+- [《对于声音》（Dlia Golosa, 1923）](../../../04-knowledge/units/publications/dlia-golosa-1923.md) · Dlia Golosa — 马格林 · 2 关系
+- [《对照》（Contrasts, 1836）](../../../04-knowledge/units/publications/contrasts-1836.md) · Contrasts — 马格林 · 2 关系
+- [《寻爱绮梦》（Hypnerotomachia Poliphili, 1499）](../../../04-knowledge/units/publications/hypnerotomachia-poliphili-1499.md) · Hypnerotomachia Poliphili — 马格林 · 3 关系
+- [《小姐》（Mademoiselle）](../../../04-knowledge/units/publications/mademoiselle-magazine.md) · Mademoiselle — 王受之 · 1 关系
+- [《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture, 1841）](../../../04-knowledge/units/publications/true-principles-pointed-architecture-1841.md) · The True Principles of Pointed or Christian Architecture — 马格林 · 1 关系
+- [《展示》（Show）](../../../04-knowledge/units/publications/show-magazine.md) · Show — 王受之 · 1 关系
+- [《岛》（Die Insel）](../../../04-knowledge/units/publications/die-insel.md) · Die Insel — 王受之 · 1 关系
+- [《工业中的艺术》（Művészi Ipar）](../../../04-knowledge/units/publications/muveszi-ipar.md) · Művészi Ipar — 马格林 · 1 关系
+- [《工业设计：实用手册》（Industrial Design: A Practical Guide, 1940）](../../../04-knowledge/units/publications/industrial-design-practical-guide.md) · Industrial Design: A Practical Guide — 马格林 · 0 关系
+- [《工人画报》（Arbeiter Illustrierte Zeitung）](../../../04-knowledge/units/publications/aiz.md) · Arbeiter Illustrierte Zeitung — 马格林 · 3 关系
+- [《工艺美术图形》（Arts et Métiers Graphiques, 1927）](../../../04-knowledge/units/publications/arts-et-metiers-graphiques.md) · Arts et Métiers Graphiques — 马格林 · 2 关系
+- [《左派艺术》（Lef）](../../../04-knowledge/units/publications/lef.md) · Lef — 马格林 · 1 关系
+- [《巴尔的摩太阳报》（The Baltimore Sun）](../../../04-knowledge/units/publications/the-baltimore-sun.md) · The Baltimore Sun — 王受之 · 2 关系
+- [《布迪尔尼克》（Budilnik）](../../../04-knowledge/units/publications/budilnik.md) · Budilnik — 王受之 · 1 关系
+- [《平面设计中的网格系统》（Grid Systems in Graphic Design）](../../../04-knowledge/units/publications/grid-systems-in-graphic-design.md) · Grid Systems in Graphic Design — 王受之 · 1 关系
+- [《平面设计手册：原理与实践》（Graphic Design Manual）](../../../04-knowledge/units/publications/graphic-design-manual.md) · Graphic Design Manual — 王受之 · 1 关系
+- [《年度注册目录》（The Annual Register）](../../../04-knowledge/units/publications/the-annual-register.md) · The Annual Register — 王受之 · 2 关系
+- [《年轻警卫》（Molodaya Gvardya）](../../../04-knowledge/units/publications/young-guard.md) · Molodaya Gvardya — 马格林 · 0 关系
+- [《幸运》（Fortune）](../../../04-knowledge/units/publications/fortune-magazine.md) · Fortune — 王受之 · 0 关系
+- [《广告的编排》（Layout in Advertising）](../../../04-knowledge/units/publications/layout-in-advertising.md) · Layout in Advertising — 王受之 · 1 关系
+- [《庆祝艺术与生活》（Celebration of Life and Art）](../../../04-knowledge/units/publications/celebration-of-life-and-art.md) · Celebration of Life and Art — 王受之 · 1 关系
+- [《度量的艺术》（Underweysung der Messung, 1525）](../../../04-knowledge/units/publications/underweysung-der-messung-1525.md) · Underweysung der Messung — 马格林 · 2 关系
+- [《建筑》（Stavba）](../../../04-knowledge/units/publications/stavba-magazine.md) · Stavba — 马格林 · 1 关系
+- [《开山刀》（El Machete）](../../../04-knowledge/units/publications/el-machete.md) · El Machete — 马格林 · 2 关系
+- [《弗兰克·莱斯利图报》（Frank Leslie's Illustrated Newspaper）](../../../04-knowledge/units/publications/frank-leslies-illustrated-newspaper.md) · Frank Leslie's Illustrated Newspaper — 马格林 · 0 关系
+- [《弗莱·莫克》（Fray Mocho）](../../../04-knowledge/units/publications/fray-mocho.md) · Fray Mocho — 马格林 · 1 关系
+- [《弹弩》（Belopoica）](../../../04-knowledge/units/publications/hero-belopoica.md) · Belopoica — 马格林 · 1 关系
+- [《强势报》（L'Intransigeant）](../../../04-knowledge/units/publications/l-intransigeant-newspaper.md) · L'Intransigeant — 王受之 · 0 关系
+- [《彩色鸟》（Der Bunte Vogel）](../../../04-knowledge/units/publications/der-bunte-vogel.md) · Der Bunte Vogel — 王受之 · 1 关系
+- [《徒步旅行》（Walkabout）](../../../04-knowledge/units/publications/walkabout.md) · Walkabout — 马格林 · 2 关系
+- [《德夫采勒评论》（Revue Devětsil）](../../../04-knowledge/units/publications/revue-devetsil.md) · Revue Devětsil — 马格林 · 1 关系
+- [《德里速写集》（Delhi Sketchbook）](../../../04-knowledge/units/publications/delhi-sketchbook.md) · Delhi Sketchbook — 马格林 · 0 关系
+- [《惊异故事》（Amazing Stories）](../../../04-knowledge/units/publications/amazing-stories.md) · Amazing Stories — 王受之 · 1 关系
+- [《意大利图画》（L'Illustrazione Italiana）](../../../04-knowledge/units/publications/l-illustrazione-italiana.md) · L'Illustrazione Italiana — 马格林 · 2 关系
+- [《成人手艺指南》（Manual de Adultos）](../../../04-knowledge/units/publications/manual-de-adultos-1540.md) · Manual de Adultos — 马格林 · 2 关系
+- [《所罗门的雅歌》（The Song of Songs）](../../../04-knowledge/units/publications/the-song-of-songs.md) · The Song of Songs — 王受之 · 2 关系
+- [《手工艺者》（The Craftsman）](../../../04-knowledge/units/publications/the-craftsman.md) · The Craftsman — 马格林 · 2 关系
+- [《扫把》杂志（Broom）](../../../04-knowledge/units/publications/broom-magazine.md) · Broom — 王受之 · 1 关系
+- [《折光仪》（Dioptra）](../../../04-knowledge/units/publications/hero-dioptra.md) · Dioptra — 马格林 · 1 关系
+- [《抽象数据的平面视觉化》（Graphis Diagrams）](../../../04-knowledge/units/publications/graphis-diagrams.md) · Graphis Diagrams — 王受之 · 1 关系
+- [《拉丁诗集》（Latin Psalter）](../../../04-knowledge/units/publications/latin-psalter.md) · Latin Psalter — 马格林 · 2 关系
+- [《拉谢巴》（Lacerba）](../../../04-knowledge/units/publications/lacerba.md) · Lacerba — 马格林 · 2 关系
+- [《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review）](../../../04-knowledge/units/publications/typo.md) · Typo: A Monthly Newspaper and Literary Review — 马格林 · 3 关系
+- [《排版指南》（Manuale Tipografico, 1818）](../../../04-knowledge/units/publications/manuale-tipografico-1818.md) · Manuale Tipografico — 马格林 · 1 关系
+- [《排版指南》（Manuel Typographique, 1764）](../../../04-knowledge/units/publications/manual-typographique-1764.md) · Manuel Typographique — 马格林 · 1 关系
+- [《描述埃及》（Description de l'Égypte）](../../../04-knowledge/units/publications/description-de-l-egypte.md) · Description de l'Égypte — 马格林 · 3 关系
+- [《插图》（Illustration）](../../../04-knowledge/units/publications/illustration-magazine.md) · Illustration — 王受之 · 1 关系
+- [《插图跛子》（El Cojo Ilustrado）](../../../04-knowledge/units/publications/el-cojo-ilustrado.md) · El Cojo Ilustrado — 马格林 · 1 关系
+- [《插画》（al-Musawwar）](../../../04-knowledge/units/publications/al-musawwar.md) · al-Musawwar — 马格林 · 1 关系
+- [《政府公报》（al-Waqa'i al-Misriyyah）](../../../04-knowledge/units/publications/al-waqai-al-misriyyah.md) · al-Waqa'i al-Misriyyah — 马格林 · 1 关系
+- [《文艺月报》（Literature Monthly）](../../../04-knowledge/units/publications/literature-monthly.md) · Literature Monthly — 马格林 · 1 关系
+- [《斯克利伯纳大众美国史》（Scribner's Popular History of the United States）](../../../04-knowledge/units/publications/scribners-popular-history.md) · Scribner's Popular History of the United States — 王受之 · 1 关系
+- [《斯克里布纳月刊》（Scribner Monthly）](../../../04-knowledge/units/publications/scribner-monthly.md) · Scribner Monthly — 王受之 · 1 关系
+- [《新历史与好政府》（Nueva corónica y buen gobierno）](../../../04-knowledge/units/publications/nueva-coronica-y-buen-gobierno.md) · Nueva corónica y buen gobierno — 马格林 · 1 关系
+- [《新左派艺术》（Novyi Lef）](../../../04-knowledge/units/publications/novyi-lef.md) · Novyi Lef — 马格林 · 0 关系
+- [《新平面设计》杂志（New Graphic Design）](../../../04-knowledge/units/publications/new-graphic-design-magazine.md) · New Graphic Design — 王受之 · 1 关系
+- [《新月》（al-Hilal）](../../../04-knowledge/units/publications/al-hilal.md) · al-Hilal — 马格林 · 1 关系
+- [《新版面设计》（Die Neue Typografie）](../../../04-knowledge/units/publications/die-neue-typografie.md) · Die Neue Typografie — 王受之 · 2 关系
+- [《新精神》杂志（L'Esprit Nouveau, 1920）](../../../04-knowledge/units/publications/l-esprit-nouveau.md) · L'Esprit Nouveau — 马格林 · 1 关系
+- [《新西兰先驱报》（The New Zealand Herald）](../../../04-knowledge/units/publications/new-zealand-herald.md) · The New Zealand Herald — 马格林 · 1 关系
+- [《新西兰图景和妇女杂志》（The New Zealand Graphic and Ladies' Journal）](../../../04-knowledge/units/publications/new-zealand-graphic.md) · The New Zealand Graphic and Ladies' Journal — 马格林 · 1 关系
+- [《新西班牙风物通志》（General History of the Things of New Spain）](../../../04-knowledge/units/publications/general-history-of-the-things-of-new-spain.md) · General History of the Things of New Spain — 马格林 · 1 关系
+- [《新闻周报》（The Weekly News）](../../../04-knowledge/units/publications/weekly-news.md) · The Weekly News — 马格林 · 0 关系
+- [《新青年》（Neue Jugend）](../../../04-knowledge/units/publications/neue-jugend.md) · Neue Jugend — 王受之 · 1 关系
+- [《新青年》（New Youth）](../../../04-knowledge/units/publications/new-youth.md) · New Youth — 马格林 · 1 关系
+- [《方块》（Blok）](../../../04-knowledge/units/publications/blok-magazine.md) · Blok — 马格林 · 3 关系
+- [《方舟》（The Ark）](../../../04-knowledge/units/publications/ark-magazine.md) · The Ark — 马格林 · 1 关系
+- [《日本》杂志（Nippon）](../../../04-knowledge/units/publications/nihon-magazine.md) · Nippon — 马格林 · 3 关系
+- [《时代周刊》（Time）](../../../04-knowledge/units/publications/time-magazine.md) · Time — 王受之 · 1 关系
+- [《时代漫画》（Modern Sketch）](../../../04-knowledge/units/publications/modern-sketch.md) · Modern Sketch — 马格林 · 1 关系
+- [《时尚》（Vogue）](../../../04-knowledge/units/publications/vogue-magazine.md) · Vogue — 王受之 · 2 关系
+- [《时尚公报》（Gazette du Bon Ton）](../../../04-knowledge/units/publications/gazette-du-bon-ton.md) · Gazette du Bon Ton — 马格林 · 1 关系
+- [《时间机器》（The Time Machine）](../../../04-knowledge/units/publications/the-time-machine.md) · The Time Machine — 王受之 · 3 关系
+- [《明星》（Myojo）](../../../04-knowledge/units/publications/myojo.md) · Myojo — 马格林 · 1 关系
+- [《明晰》（Claridad）](../../../04-knowledge/units/publications/claridad-magazine.md) · Claridad — 马格林 · 2 关系
+- [《星期六晚邮报》（The Saturday Evening Post）](../../../04-knowledge/units/publications/the-saturday-evening-post.md) · The Saturday Evening Post — 王受之 · 1 关系
+- [《星期天邮报》（La Domenica del Corriere）](../../../04-knowledge/units/publications/la-domenica-del-corriere.md) · La Domenica del Corriere — 马格林 · 3 关系
+- [《曲折》月刊（Wendingen）](../../../04-knowledge/units/publications/wendingen-magazine.md) · Wendingen — 马格林 · 1 关系
+- [《更多美好的日用物品》（Vackrare vardagsvara）](../../../04-knowledge/units/publications/vackrare-vardagsvara-1919.md) · Vackrare vardagsvara — 马格林 · 1 关系
+- [《最小住宅》（Nejmenší byt, 1932）](../../../04-knowledge/units/publications/nejmensi-byt.md) · Nejmenší byt — 马格林 · 1 关系
+- [《木刻界》（Woodcut World）](../../../04-knowledge/units/publications/woodcut-world.md) · Woodcut World — 马格林 · 1 关系
+- [《木匠与家具商指南》（The Cabinet-Maker and Upholsterer's Guide, 1788）](../../../04-knowledge/units/publications/hepplewhite-guide-1788.md) · The Cabinet-Maker and Upholsterer's Guide — 马格林 · 1 关系
+- [《木匠与家具商绘图册》（Cabinet-Maker and Upholsterer's Drawing Book, 1793–1794）](../../../04-knowledge/units/publications/sheraton-drawing-book-1793.md) · Cabinet-Maker and Upholsterer's Drawing Book — 马格林 · 1 关系
+- [《本草纲目》（Bencao Gangmu）](../../../04-knowledge/units/publications/bencao-gangmu.md) · Bencao Gangmu — 王受之 · 1 关系
+- [《机械博览》（Theater of Machines）](../../../04-knowledge/units/publications/theater-of-machines.md) · Theater of Machines — 马格林 · 1 关系
+- [《构成主义》宣言（Constructivism Manifesto, 1922）](../../../04-knowledge/units/publications/constructivism-manifesto-1922.md) · Constructivism Manifesto — 马格林 · 2 关系
+- [《构成教育大系》（Kosei Kyoku Taikei）](../../../04-knowledge/units/publications/kosei-kyoku-taikei.md) · Kosei Kyoku Taikei — 马格林 · 2 关系
+- [《枕草子》（The Pillow Book）](../../../04-knowledge/units/publications/pillow-book.md) · The Pillow Book — 马格林 · 2 关系
+- [《柏林画报》（Berliner Illustrirte Zeitung）](../../../04-knowledge/units/publications/berliner-illustrirte-zeitung.md) · Berliner Illustrirte Zeitung — 马格林 · 1 关系
+- [《格拉菲斯》杂志（Graphis Magazine）](../../../04-knowledge/units/publications/graphis-magazine.md) · Graphis Magazine — 王受之 · 2 关系
+- [《格里普》（Grip）](../../../04-knowledge/units/publications/grip.md) · Grip — 马格林 · 1 关系
+- [《梅尔茨》杂志（Merz Magazine）](../../../04-knowledge/units/publications/merz-magazine.md) · Merz Magazine — 王受之 · 1 关系
+- [《梦溪笔谈》（Dream Pool Essays）](../../../04-knowledge/units/publications/dream-pool-essays.md) · Dream Pool Essays — 马格林 · 1 关系
+- [《欢笑》（Smekhach）](../../../04-knowledge/units/publications/smekhach.md) · Smekhach — 王受之 · 1 关系
+- [《歌剧》（Opera, 1501）](../../../04-knowledge/units/publications/opera-virgil-1501.md) · Opera, 1501 — 王受之 · 3 关系
+- [《武经总要》（Wujing Zongyao）](../../../04-knowledge/units/publications/wujing-zongyao.md) · Wujing Zongyao — 马格林 · 2 关系
+- [《死亡》（A Tett）](../../../04-knowledge/units/publications/a-tett.md) · A Tett — 马格林 · 1 关系
+- [《死亡系列》（Die Pleite）](../../../04-knowledge/units/publications/die-pleite.md) · Die Pleite — 王受之 · 1 关系
+- [《每日论坛报》（The Daily Herald）](../../../04-knowledge/units/publications/the-daily-herald.md) · The Daily Herald — 王受之 · 0 关系
+- [《气体力学》（Hero’s Pneumatics）](../../../04-knowledge/units/publications/hero-pneumatics.md) · Hero's Pneumatics — 马格林 · 1 关系
+- [《气体力学》（Philon’s Pneumatics）](../../../04-knowledge/units/publications/philon-pneumatics.md) · Philon's Pneumatics — 马格林 · 1 关系
+- [《波士顿新闻通报》（Boston News-Letter）](../../../04-knowledge/units/publications/boston-news-letter.md) · Boston News-Letter — 马格林 · 2 关系
+- [《波希米亚》（Bohemia）](../../../04-knowledge/units/publications/bohemia-magazine.md) · Bohemia — 马格林 · 1 关系
+- [《泰式语法》（A Grammar of the Thai, 1828）](../../../04-knowledge/units/publications/thai-grammar-1828.md) · A Grammar of the Thai — 马格林 · 0 关系
+- [《泰晤士报》（The Times）](../../../04-knowledge/units/publications/the-times.md) · The Times — 王受之 · 3 关系
+- [《海报》（Carteles）](../../../04-knowledge/units/publications/carteles-magazine.md) · Carteles — 马格林 · 1 关系
+- [《海报》（Das Plakat）](../../../04-knowledge/units/publications/das-plakat.md) · Das Plakat — 马格林 · 2 关系
+- [《海报的艺术》（Art of the Poster）](../../../04-knowledge/units/publications/art-of-the-poster.md) · Art of the Poster — 王受之 · 1 关系
+- [《海湾圣诗》（Bay Psalm Book）](../../../04-knowledge/units/publications/bay-psalm-book-1640.md) · Bay Psalm Book — 马格林 · 1 关系
+- [《淑女之家杂志》（Ladies' Home Journal）](../../../04-knowledge/units/publications/ladies-home-journal.md) · Ladies' Home Journal — 马格林 · 0 关系
+- [《源氏物语》（The Tale of Genji）](../../../04-knowledge/units/publications/tale-of-genji.md) · The Tale of Genji — 马格林 · 3 关系
+- [《潘》（Pan）](../../../04-knowledge/units/publications/pan.md) · Pan — 马格林 · 1 关系
+- [《点、线与面》（Punkt und Linie zur Fläche）](../../../04-knowledge/units/publications/punkt-und-linie-zur-flache-1926.md) · Punkt und Linie zur Fläche — 王受之 · 2 关系
+- [《点石斋画报》（Dianshizhai Huabao）](../../../04-knowledge/units/publications/dianshizhai-pictorial.md) · Dianshizhai Huabao — 马格林 · 3 关系
+- [《照明者：国际先锋评论》（Irradiador）](../../../04-knowledge/units/publications/irradiador.md) · Irradiador — 马格林 · 1 关系
+- [《熔炉：批评评论》（Crisol）](../../../04-knowledge/units/publications/crisol-revista.md) · Crisol — 马格林 · 2 关系
+- [《爆炸》（Blast）](../../../04-knowledge/units/publications/blast.md) · Blast — 马格林 · 3 关系
+- [《版面传达设计》（Typographische Mitteilungen）](../../../04-knowledge/units/publications/typographische-mitteilungen.md) · Typographische Mitteilungen — 王受之 · 1 关系
+- [《版面设计：设计手册》（Typography: A Manual of Design）](../../../04-knowledge/units/publications/typography-a-manual-of-design.md) · Typography: A Manual of Design — 王受之 · 1 关系
+- [《特洛伊历史》（Recuyell of the Histories of Troy）](../../../04-knowledge/units/publications/recuyell-of-troy.md) · Recuyell of the Histories of Troy — 王受之 · 2 关系
+- [《犹太法典》（Talmud）](../../../04-knowledge/units/publications/talmud.md) · Talmud — 马格林 · 2 关系
+- [《独立宣言》（Declaration of Independence）](../../../04-knowledge/units/publications/declaration-of-independence-1776.md) · Declaration of Independence — 马格林 · 2 关系
+- [《狮子和公牛》（The Lion and the Bull）](../../../04-knowledge/units/publications/the-lion-and-the-bull.md) · The Lion and the Bull — 王受之 · 1 关系
+- [《玩具马》（The Century Guild Hobby Horse）](../../../04-knowledge/units/publications/the-hobby-horse.md) · The Century Guild Hobby Horse — 王受之 · 2 关系
+- [《现代》（Contimporanul）](../../../04-knowledge/units/publications/contimporanul.md) · Contimporanul — 马格林 · 0 关系
+- [《现代建筑》（Modern Architecture, 1895）](../../../04-knowledge/units/publications/modern-architecture-1895.md) · Modern Architecture, 1895 — 王受之 · 1 关系
+- [《现代艺术》（L'Art Moderne）](../../../04-knowledge/units/publications/lart-moderne.md) · L'Art Moderne — 马格林 · 1 关系
+- [《现代艺术博物馆杂志》（Museum journal Voor Moderne Kunst）](../../../04-knowledge/units/publications/museum-journal-voor-moderne-kunst.md) · Museum journal Voor Moderne Kunst — 王受之 · 1 关系
+- [《现代艺术季刊》（Modern Art Quarterly）](../../../04-knowledge/units/publications/modern-art-quarterly.md) · Modern Art Quarterly — 王受之 · 1 关系
+- [《现代装饰品》（Modern Ornamentation, 1886）](../../../04-knowledge/units/publications/modern-ornamentation-1886.md) · Modern Ornamentation — 马格林 · 1 关系
+- [《现代评论》（Modern Review, 1907）](../../../04-knowledge/units/publications/modern-review-1907.md) · Modern Review — 马格林 · 2 关系
+- [《现代评论》（Revista Moderna）](../../../04-knowledge/units/publications/revista-moderna.md) · Revista Moderna — 马格林 · 1 关系
+- [《班图世界》（Bantu World）](../../../04-knowledge/units/publications/bantu-world.md) · Bantu World — 马格林 · 1 关系
+- [《理想国》（Republic）](../../../04-knowledge/units/publications/platos-republic.md) · Republic — 马格林 · 1 关系
+- [《生活》（Life）](../../../04-knowledge/units/publications/life-magazine.md) · Life — 王受之 · 1 关系
+- [《生活》（Život）](../../../04-knowledge/units/publications/zivot-magazine.md) · Život — 马格林 · 1 关系
+- [《申报》（Shen Bao）](../../../04-knowledge/units/publications/shen-bao.md) · Shen Bao — 马格林 · 1 关系
+- [《电影》（Kino-fot）](../../../04-knowledge/units/publications/kino-fot.md) · Kino-fot — 马格林 · 1 关系
+- [《电影真理》（Kino Pravda）](../../../04-knowledge/units/publications/kino-pravda.md) · Kino Pravda — 马格林 · 1 关系
+- [《白桦》（Shirakaba）](../../../04-knowledge/units/publications/shirakaba.md) · Shirakaba — 马格林 · 1 关系
+- [《盘子从哪来？》（Otkuda posuda?）](../../../04-knowledge/units/publications/otkuda-posuda.md) · Otkuda posuda? — 马格林 · 1 关系
+- [《目录设计》（Catalog Design）](../../../04-knowledge/units/publications/catalog-design.md) · Catalog Design — 王受之 · 3 关系
+- [《目录设计程序》（Catalog Design Progress）](../../../04-knowledge/units/publications/catalog-design-progress.md) · Catalog Design Progress — 王受之 · 2 关系
+- [《盲人》（The Blind Man）](../../../04-knowledge/units/publications/the-blind-man.md) · The Blind Man — 马格林 · 1 关系
+- [《直指》（Jikji）](../../../04-knowledge/units/publications/jikji-1377.md) · Jikji — 马格林 · 1 关系
+- [《真理报》（Pravda）](../../../04-knowledge/units/publications/pravda.md) · Pravda — 马格林 · 0 关系
+- [《真相画报》（The True Record）](../../../04-knowledge/units/publications/true-record.md) · The True Record — 马格林 · 3 关系
+- [《短篇小说杂志》（Short Story Magazine）](../../../04-knowledge/units/publications/short-story-magazine.md) · Short Story Magazine — 马格林 · 2 关系
+- [《社交》（Social）](../../../04-knowledge/units/publications/social-magazine.md) · Social — 马格林 · 1 关系
+- [《祈祷书》（Books of Hours）](../../../04-knowledge/units/publications/books-of-hours.md) · Books of Hours — 马格林 · 1 关系
+- [《福音护教论》（De Evangelica Praeparatione）](../../../04-knowledge/units/publications/de-evangelica-praeparatione.md) · De Evangelica Praeparatione — 马格林 · 2 关系
+- [《科学、工业与艺术》（Wissenschaft, Industrie und Kunst, 1852）](../../../04-knowledge/units/publications/wissenschaft-industrie-kunst-1852.md) · Wissenschaft, Industrie und Kunst — 马格林 · 1 关系
+- [《科洛莫斯》（Cromos）](../../../04-knowledge/units/publications/cromos.md) · Cromos — 马格林 · 1 关系
+- [《科里尔》（Collier's）](../../../04-knowledge/units/publications/the-collier.md) · Collier's — 王受之 · 1 关系
+- [《精英》（Elite）](../../../04-knowledge/units/publications/elite-magazine.md) · Elite — 马格林 · 2 关系
+- [《红》杂志（Red）](../../../04-knowledge/units/publications/red-magazine-1930.md) · Red — 王受之 · 1 关系
+- [《纽伦堡纪事》（Nuremberg Chronicle, 1493）](../../../04-knowledge/units/publications/nuremberg-chronicle-1493.md) · Nuremberg Chronicle — 马格林 · 4 关系
+- [《纽约侦探图书馆》（The New York Detective Library）](../../../04-knowledge/units/publications/the-new-york-detective-library.md) · The New York Detective Library — 王受之 · 1 关系
+- [《纽约公报》（New York Gazette）](../../../04-knowledge/units/publications/new-york-gazette.md) · New York Gazette — 马格林 · 2 关系
+- [《纽约画报》（New York Daily Graphic）](../../../04-knowledge/units/publications/new-york-daily-graphic.md) · New York Daily Graphic — 王受之 · 3 关系
+- [《纽约论坛报》（New York Tribune）](../../../04-knowledge/units/publications/new-york-tribune.md) · New York Tribune — 王受之 · 3 关系
+- [《绅士》（Esquire）](../../../04-knowledge/units/publications/esquire-magazine.md) · Esquire — 王受之 · 1 关系
+- [《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director, 1754）](../../../04-knowledge/units/publications/gentleman-cabinet-makers-director-1754.md) · Gentleman and Cabinet-Maker's Director — 马格林 · 1 关系
+- [《经营策略的设计系统》（Design Coordination as a Management Strategy）](../../../04-knowledge/units/publications/design-coordination-as-a-management-strategy.md) · Design Coordination as a Management Strategy — 王受之 · 1 关系
+- [《罗托图像》（Rotofoto）](../../../04-knowledge/units/publications/rotofoto.md) · Rotofoto — 马格林 · 1 关系
+- [《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）](../../../04-knowledge/units/publications/ruz-al-yusuf.md) · Ruz al-Yusuf — 马格林 · 1 关系
+- [《美丽的房子》（The House Beautiful）](../../../04-knowledge/units/publications/the-house-beautiful.md) · The House Beautiful — 王受之 · 2 关系
+- [《美国设计艺术的起源与发展史》（History of the Rise and Progress of the Arts of Design in the United States, 1834）](../../../04-knowledge/units/publications/history-arts-of-design-us-1834.md) · History of the Rise and Progress of the Arts of Design in the United States — 马格林 · 1 关系
+- [《美国：一部图形历史》（The United States: A Graphic History）](../../../04-knowledge/units/publications/the-united-states-a-graphic-history.md) · The United States: A Graphic History — 王受之 · 1 关系
+- [《美术生活》（Art Life）](../../../04-knowledge/units/publications/art-life.md) · Art Life — 马格林 · 1 关系
+- [《老友杂志》（The Chap Book）](../../../04-knowledge/units/publications/the-chap-book.md) · The Chap Book — 王受之 · 1 关系
+- [《考工记》（Kaogongji）](../../../04-knowledge/units/publications/kaogongji.md) · Kaogongji — 马格林 · 1 关系
+- [《自助和扩张》（Self-Help and Expansion）](../../../04-knowledge/units/publications/self-help-and-expansion.md) · Self-Help and Expansion — 马格林 · 1 关系
+- [《自然之笔》（The Pencil of Nature）](../../../04-knowledge/units/publications/the-pencil-of-nature.md) · The Pencil of Nature — 王受之 · 1 关系
+- [《良友画报》（The Young Companion）](../../../04-knowledge/units/publications/young-companion-pictorial.md) · The Young Companion — 马格林 · 0 关系
+- [《艺术与斯瓦黛西》（Art and Swadeshi, 1911）](../../../04-knowledge/units/publications/art-and-swadeshi-1911.md) · Art and Swadeshi — 马格林 · 1 关系
+- [《艺术的主义：1914—1924》（The Isms of Art）](../../../04-knowledge/units/publications/isms-of-art-1924.md) · The Isms of Art — 王受之 · 2 关系
+- [《英国鸟类史》（History of British Birds, 1797/1804）](../../../04-knowledge/units/publications/history-british-birds-1797.md) · History of British Birds — 马格林 · 2 关系
+- [《苹果》（A Maçã）](../../../04-knowledge/units/publications/a-maca-magazine.md) · A Maçã — 马格林 · 1 关系
+- [《莱斯利周刊》（Leslie Weekly）](../../../04-knowledge/units/publications/leslie-weekly.md) · Leslie Weekly — 王受之 · 0 关系
+- [《萨梯利孔》（Satirikon）](../../../04-knowledge/units/publications/satirikon.md) · Satirikon — 王受之 · 1 关系
+- [《萨沃》（The Savoy）](../../../04-knowledge/units/publications/the-savoy.md) · The Savoy — 王受之 · 1 关系
+- [《蜿蜒》（Zig-Zag）](../../../04-knowledge/units/publications/revista-zig-zag.md) · Zig-Zag — 马格林 · 2 关系
+- [《装饰法则》（The Grammar of Ornament, 1856）](../../../04-knowledge/units/publications/grammar-of-ornament-1856.md) · The Grammar of Ornament — 马格林 · 3 关系
+- [《装饰艺术》（Dekorative Kunst）](../../../04-knowledge/units/publications/dekorative-kunst.md) · Dekorative Kunst — 马格林 · 0 关系
+- [《装饰艺术》（The Art of Decoration, 1862）](../../../04-knowledge/units/publications/art-of-decoration-1862.md) · The Art of Decoration — 马格林 · 1 关系
+- [《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）](../../../04-knowledge/units/publications/vocabulario-en-lengua-castellana-y-mexicano-1571.md) · Vocabulario en Lengua Castellana y Mexicano — 马格林 · 2 关系
+- [《西洋事情》（Seiyō Jijō）](../../../04-knowledge/units/publications/seiyo-jijo.md) · Seiyō Jijō — 马格林 · 2 关系
+- [《西线无战事》（All Quiet on the Western Front）](../../../04-knowledge/units/publications/all-quiet-on-the-western-front.md) · All Quiet on the Western Front — 马格林 · 0 关系
+- [《视觉传达史》（A History of Visual Communication）](../../../04-knowledge/units/publications/a-history-of-visual-communication.md) · A History of Visual Communication — 王受之 · 1 关系
+- [《许多颜色的书》（Book of Many Colours）](../../../04-knowledge/units/publications/book-of-many-colours.md) · Book of Many Colours — 王受之 · 1 关系
+- [《论合作制》（On Co-operation）](../../../04-knowledge/units/publications/on-co-operation-1923.md) · On Co-operation — 王受之 · 1 关系
+- [《论建筑艺术》（On the Art of Building）](../../../04-knowledge/units/publications/on-the-art-of-building.md) · On the Art of Building — 马格林 · 1 关系
+- [《论责任》（De Officiis）](../../../04-knowledge/units/publications/de-officiis.md) · De Officiis — 马格林 · 2 关系
+- [《论雄辩家》（De Oratore）](../../../04-knowledge/units/publications/de-oratore.md) · De Oratore — 马格林 · 2 关系
+- [《设计与制造学报》（Journal of Design and Manufactures, 1849）](../../../04-knowledge/units/publications/journal-of-design-and-manufactures.md) · Journal of Design and Manufactures — 马格林 · 1 关系
+- [《设计的思想》（Thoughts on Design）](../../../04-knowledge/units/publications/thoughts-on-design.md) · Thoughts on Design — 王受之 · 1 关系
+- [《诗歌号》（Poesia）](../../../04-knowledge/units/publications/poesia.md) · Poesia — 马格林 · 2 关系
+- [《说文解字》（Shuowen Jiezi）](../../../04-knowledge/units/publications/shuowen-jiezi.md) · Shuowen Jiezi — 王受之 · 0 关系
+- [《贫民圣经》（Biblia Pauperum）](../../../04-knowledge/units/publications/biblia-pauperum.md) · Biblia Pauperum — 王受之 · 2 关系
+- [《走向新建筑》（Vers une architecture, 1923）](../../../04-knowledge/units/publications/vers-une-architecture-1923.md) · Vers une architecture — 马格林 · 1 关系
+- [《达达》杂志（Dada journal）](../../../04-knowledge/units/publications/dada-journal.md) · Dada journal — 马格林 · 1 关系
+- [《迈赫尔甘》（Mehregan）](../../../04-knowledge/units/publications/mehregan-magazine.md) · Mehregan — 马格林 · 1 关系
+- [《近代工艺美术》（Modern Applied Arts）](../../../04-knowledge/units/publications/modern-applied-arts.md) · Modern Applied Arts — 马格林 · 1 关系
+- [《通告——报道或新闻报》（Avisa Relation oder Zeitung）](../../../04-knowledge/units/publications/avis-relation-oder-zeitung.md) · Avisa Relation oder Zeitung — 马格林 · 1 关系
+- [《速写教学法》（Pädagogisches Skizzenbuch）](../../../04-knowledge/units/publications/padagogisches-skizzenbuch-1924.md) · Pädagogisches Skizzenbuch — 王受之 · 2 关系
+- [《金刚经》（Diamond Sutra, 868）](../../../04-knowledge/units/publications/diamond-sutra-868.md) · Diamond Sutra — 马格林 · 2 关系
+- [《金色传说》（The Golden Legend）](../../../04-knowledge/units/publications/the-golden-legend.md) · The Golden Legend — 王受之 · 3 关系
+- [《针线活的艺术》（Art in Needlework）](../../../04-knowledge/units/publications/art-in-needlework.md) · Art in Needlework — 王受之 · 1 关系
+- [《门德小姐》丛书（Miss Mend）](../../../04-knowledge/units/publications/miss-mend-1924.md) · Miss Mend — 王受之 · 1 关系
+- [《闲情偶寄》（Xianqing ouji）](../../../04-knowledge/units/publications/xianqing-ouji.md) · Xianqing ouji — 马格林 · 1 关系
+- [《阿尔汉布拉宫的平面、立面、截面与细节》（Plans, Elevations, Sections and Details of the Alhambra）](../../../04-knowledge/units/publications/alhambra-plans-elevations.md) · Plans, Elevations, Sections and Details of the Alhambra — 马格林 · 1 关系
+- [《阿布·纳达拉》（Abou Naddara）](../../../04-knowledge/units/publications/abou-naddara.md) · Abou Naddara — 马格林 · 2 关系
+- [《阿戈茜》（Argosy）](../../../04-knowledge/units/publications/argosy-magazine.md) · Argosy — 王受之 · 1 关系
+- [《青年》（El Peneca）](../../../04-knowledge/units/publications/el-peneca.md) · El Peneca — 马格林 · 1 关系
+- [《青年》（Jugend）](../../../04-knowledge/units/publications/jugend.md) · Jugend — 马格林 · 2 关系
+- [《非洲字母表》（Afrikan Alphabets）](../../../04-knowledge/units/publications/afrikan-alphabets.md) · Afrikan Alphabets — 马格林 · 1 关系
+- [《非洲的观点》（Imvo Zabantsundu）](../../../04-knowledge/units/publications/imvo-zabantsundu.md) · Imvo Zabantsundu — 马格林 · 2 关系
+- [《非洲艺术与手工艺：在学校的发展》（African Art and Craft）](../../../04-knowledge/units/publications/african-art-and-craft-trowell.md) · African Art and Craft — 马格林 · 1 关系
+- [《面具》（Fantoches）](../../../04-knowledge/units/publications/fantoches.md) · Fantoches — 马格林 · 2 关系
+- [《面孔与面具》（Caras y Caretas）](../../../04-knowledge/units/publications/caras-y-caretas-rioplatense.md) · Caras y Caretas — 马格林 · 4 关系
+- [《顶点》（Zenit）](../../../04-knowledge/units/publications/zenit-magazine.md) · Zenit — 马格林 · 1 关系
+- [《风景如画的加拿大》（Picturesque Canada）](../../../04-knowledge/units/publications/pictures-canada.md) · Picturesque Canada — 马格林 · 2 关系
+- [《风格》杂志（De Stijl）](../../../04-knowledge/units/publications/de-stijl-journal.md) · De Stijl Journal — 马格林 · 1 关系
+- [《飞翔：航空节》（Flight: Aviation Verse）](../../../04-knowledge/units/publications/flight-aviation-verse.md) · Flight: Aviation Verse — 马格林 · 0 关系
+- [《食人族评论》（Revista de Antropofagia）](../../../04-knowledge/units/publications/revista-de-antropofagia.md) · Revista de Antropofagia — 马格林 · 1 关系
+- [《马戏团》（The Circus）](../../../04-knowledge/units/publications/circus-book.md) · The Circus — 马格林 · 1 关系
+- [《马雅科夫斯基微笑》（Mayakovsky Smiles）](../../../04-knowledge/units/publications/mayakovsky-smiles.md) · Mayakovsky Smiles — 马格林 · 1 关系
+- [《鲜花遍野》（Champ Fleury, 1529）](../../../04-knowledge/units/publications/champ-fleury-1529.md) · Champ Fleury — 马格林 · 3 关系
+- [《鳄鱼》（Krokodil）](../../../04-knowledge/units/publications/krokodil.md) · Krokodil — 王受之 · 1 关系
+- [《麦考尔》（McCall）](../../../04-knowledge/units/publications/mccall-s-magazine.md) · McCall — 王受之 · 1 关系
+- [《麻雀》（Sparrow）](../../../04-knowledge/units/publications/sparrow-magazine.md) · Sparrow — 马格林 · 0 关系
+- [《黄书》（The Yellow Book）](../../../04-knowledge/units/publications/the-yellow-book.md) · The Yellow Book — 王受之 · 1 关系
+- [《黄玉》（Topaze）](../../../04-knowledge/units/publications/topaze.md) · Topaze — 马格林 · 2 关系
+- [《黄蜂》（al-Dabbur）](../../../04-knowledge/units/publications/al-dabbur.md) · al-Dabbur — 马格林 · 1 关系
+- [《黎明》（Dawn, 1897–1913）](../../../04-knowledge/units/publications/dawn-journal-1897.md) · Dawn — 马格林 · 2 关系
+- [《黑色拜占庭》（A Black Byzantium）](../../../04-knowledge/units/publications/a-black-byzantium.md) · A Black Byzantium — 马格林 · 1 关系
+- [企鹅丛书（Penguin Books）](../../../04-knowledge/units/publications/penguin-books.md) · Penguin Books — 王受之 · 1 关系
+- [八卷多语种《圣经》（Polyglot Bible, 1573）](../../../04-knowledge/units/publications/polyglot-bible-1573.md) · Polyglot Bible — 马格林 · 2 关系
+- [包豪斯丛书（Bauhausbucher）](../../../04-knowledge/units/publications/bauhausbucher.md) · Bauhausbucher — 马格林 · 4 关系
+- [欧几里得《几何原理》（Elementa Geometriae, 1482）](../../../04-knowledge/units/publications/elementa-geometriae-1482.md) · Elementa Geometriae — 马格林 · 1 关系
+- [维吉尔诗集（Bucolica / Georgica / Aeneis, 1757）](../../../04-knowledge/units/publications/baskerville-virgil-1757.md) · Virgil: Bucolica, Georgica, Aeneis — 马格林 · 2 关系
+- [路德《新约》译本（Luther's New Testament, 1522）](../../../04-knowledge/units/publications/luther-new-testament-1522.md) · Luther's New Testament — 马格林 · 2 关系

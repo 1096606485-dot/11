@@ -1,0 +1,434 @@
+[
+ {
+  "slug": "salon-des-independants",
+  "type": "event",
+  "title": "巴黎独立沙龙（Salon des Indépendants）",
+  "name_en": "Salon des Indépendants",
+  "lines": "L162–L162",
+  "desc": "巴黎的前卫艺术展览，1909年沃克塞尔在此评论布拉克作品，促成“立体主义”名称的流传。"
+ },
+ {
+  "slug": "pelikan",
+  "type": "institution",
+  "title": "百利金公司（Pelikan）",
+  "name_en": "Pelikan",
+  "lines": "L324–L324",
+  "desc": "德国办公设备生产厂家，1920年代与施威特斯合作开设平面设计事务所，应用其设计思路。"
+ },
+ {
+  "slug": "albert-gleizes",
+  "type": "person",
+  "title": "阿尔伯特·格列兹（Albert Gleizes）",
+  "name_en": "Albert Gleizes",
+  "lines": "L177–L177",
+  "desc": "法国画家、理论家，1910年前后投入立体主义探索，是立体主义运动的重要成员。"
+ },
+ {
+  "slug": "alexander-archipenko",
+  "type": "person",
+  "title": "亚历山大·阿尔西品科（Alexander Archipenko）",
+  "name_en": "Alexander Archipenko",
+  "lines": "L179–L179",
+  "desc": "立体主义雕塑家，1909年后受毕加索影响，以几何化形体探索雕塑的空间结构。"
+ },
+ {
+  "slug": "alexej-von-jawlensky",
+  "type": "person",
+  "title": "阿列克谢·冯·雅夫伦斯基（Alexej von Jawlensky）",
+  "name_en": "Alexej von Jawlensky",
+  "lines": "L104–L104",
+  "desc": "旅居德国的俄国画家，蓝骑士创始成员，以强烈色彩和简化面部形象探索精神性表达。"
+ },
+ {
+  "slug": "alvin-langdon-coburn",
+  "type": "person",
+  "title": "阿尔文·兰登·科伯恩（Alvin Langdon Coburn）",
+  "name_en": "Alvin Langdon Coburn",
+  "lines": "L403–L403",
+  "desc": "摄影家，1917年起用万花筒创作抽象摄影，完成大量抽象图案系列，是现代主义摄影的探索者。"
+ },
+ {
+  "slug": "amedee-ozenfant",
+  "type": "person",
+  "title": "阿梅德·奥占芳（Amédée Ozenfant）",
+  "name_en": "Amédée Ozenfant",
+  "lines": "L177–L177",
+  "desc": "法国画家，1910年前后受立体主义影响，后来参与纯粹主义等现代艺术探索。"
+ },
+ {
+  "slug": "andre-breton",
+  "type": "person",
+  "title": "安德烈·布勒东（André Breton）",
+  "name_en": "André Breton",
+  "lines": "L361–L361",
+  "desc": "法国作家、诗人，超现实主义运动领袖，1924年发表《超现实主义宣言》，主张自动书写与潜意识。"
+ },
+ {
+  "slug": "andre-masson",
+  "type": "person",
+  "title": "安德烈·马森（André Masson）",
+  "name_en": "André Masson",
+  "lines": "L379–L379",
+  "desc": "法国画家，超现实主义成员，以抽象几何形式和自动绘画表现潜在意识。"
+ },
+ {
+  "slug": "august-macke",
+  "type": "person",
+  "title": "奥古斯特·麦克（August Macke）",
+  "name_en": "August Macke",
+  "lines": "L104–L104",
+  "desc": "德国画家，蓝骑士成员，以明快色彩描绘都市生活，把表现主义与立体主义因素结合。"
+ },
+ {
+  "slug": "benjamin-peret",
+  "type": "person",
+  "title": "本杰明·佩雷特（Benjamin Péret）",
+  "name_en": "Benjamin Péret",
+  "lines": "L377–L377",
+  "desc": "法国诗人，超现实主义早期成员，以自动写作和超现实意象参与运动。"
+ },
+ {
+  "slug": "carlo-carra",
+  "type": "person",
+  "title": "卡洛·卡拉（Carlo Carrà）",
+  "name_en": "Carlo Carrà",
+  "lines": "L200–L200",
+  "desc": "意大利画家，1910年参与未来主义运动，与波丘尼等共同发表《未来主义画家宣言》。"
+ },
+ {
+  "slug": "chaim-soutine",
+  "type": "person",
+  "title": "柴姆·苏丁（Chaim Soutine）",
+  "name_en": "Chaim Soutine",
+  "lines": "L100–L100",
+  "desc": "法国表现主义画家，以扭曲的形体和强烈色彩表达内心情绪，扩大了表现主义的国际影响。"
+ },
+ {
+  "slug": "christian-schad",
+  "type": "person",
+  "title": "克里斯蒂安·沙德（Christian Schad）",
+  "name_en": "Christian Schad",
+  "lines": "L403–L403",
+  "desc": "摄影家、艺术家，把摄影与绘画结合，利用线条、琴弦与纺织品组合制作抽象摄影。"
+ },
+ {
+  "slug": "egon-schiele",
+  "type": "person",
+  "title": "埃贡·席勒（Egon Schiele）",
+  "name_en": "Egon Schiele",
+  "lines": "L100–L100",
+  "desc": "奥地利画家，与柯克西卡同为奥地利表现主义代表，以强烈变形和情绪化线条加强表现主义影响。"
+ },
+ {
+  "slug": "ernst-barlach",
+  "type": "person",
+  "title": "恩斯特·巴拉赫（Ernst Barlach）",
+  "name_en": "Ernst Barlach",
+  "lines": "L106–L106",
+  "desc": "德国雕塑家，作品以凝重形体表现宗教与社会主题，是德国表现主义雕塑的代表。"
+ },
+ {
+  "slug": "fritz-bleyl",
+  "type": "person",
+  "title": "弗里茨·布莱尔（Fritz Bleyl）",
+  "name_en": "Fritz Bleyl",
+  "lines": "L98–L98",
+  "desc": "德国建筑系学生、画家，1905年与柯克纳等共同创立桥社，是四位创始成员之一。"
+ },
+ {
+  "slug": "georges-rouault",
+  "type": "person",
+  "title": "乔治·卢奥（Georges Rouault）",
+  "name_en": "Georges Rouault",
+  "lines": "L100–L100",
+  "desc": "法国画家，以强烈色彩和粗放笔触表达宗教与社会情感，是法国表现主义的重要人物。"
+ },
+ {
+  "slug": "gino-severini",
+  "type": "person",
+  "title": "吉诺·塞维里尼（Gino Severini）",
+  "name_en": "Gino Severini",
+  "lines": "L200–L200",
+  "desc": "意大利画家，未来主义核心成员，以分解的光色与运动感表现都市和舞蹈。"
+ },
+ {
+  "slug": "giorgio-de-chirico",
+  "type": "person",
+  "title": "乔治·德·契里科（Giorgio de Chirico）",
+  "name_en": "Giorgio de Chirico",
+  "lines": "L379–L379",
+  "desc": "意大利画家，以冷漠严峻的都市幻景描绘知识分子心理，被视为超现实主义的重要先驱。"
+ },
+ {
+  "slug": "giovanni-papini",
+  "type": "person",
+  "title": "乔万尼·帕皮尼（Giovanni Papini）",
+  "name_en": "Giovanni Papini",
+  "lines": "L229–L229",
+  "desc": "意大利出版家、作家，1913年出版《拉谢巴》杂志，使其成为未来主义平面设计的理论阵地。"
+ },
+ {
+  "slug": "henri-laurens",
+  "type": "person",
+  "title": "亨利·劳伦斯（Henri Laurens）",
+  "name_en": "Henri Laurens",
+  "lines": "L179–L179",
+  "desc": "法国雕塑家，受毕加索立体主义雕塑影响，成为立体主义雕塑派的重要成员。"
+ },
+ {
+  "slug": "jacques-lipchitz",
+  "type": "person",
+  "title": "雅克·利普希茨（Jacques Lipchitz）",
+  "name_en": "Jacques Lipchitz",
+  "lines": "L179–L179",
+  "desc": "立体主义雕塑家，以几何化块面处理人体，是立体主义雕塑派的重要代表。"
+ },
+ {
+  "slug": "jean-metzinger",
+  "type": "person",
+  "title": "让·梅金杰（Jean Metzinger）",
+  "name_en": "Jean Metzinger",
+  "lines": "L177–L177",
+  "desc": "法国画家，1910年前后参与立体主义探索，与格列兹同为立体主义理论的重要阐发者。"
+ },
+ {
+  "slug": "joan-miro",
+  "type": "person",
+  "title": "胡安·米罗（Joan Miró）",
+  "name_en": "Joan Miró",
+  "lines": "L379–L379",
+  "desc": "西班牙画家，早期受立体主义影响，后以抽象几何形式表现潜意识，是超现实主义代表。"
+ },
+ {
+  "slug": "kathe-kollwitz",
+  "type": "person",
+  "title": "凯特·柯勒惠支（Käthe Kollwitz）",
+  "name_en": "Käthe Kollwitz",
+  "lines": "L126–L126",
+  "desc": "德国版画家、雕塑家，以版画表现底层民众的苦难与抗争，是德国表现主义的重要代表。"
+ },
+ {
+  "slug": "louis-aragon",
+  "type": "person",
+  "title": "路易斯·阿拉贡（Louis Aragon）",
+  "name_en": "Louis Aragon",
+  "lines": "L308–L308",
+  "desc": "法国作家、诗人，早期参与达达主义，后与布勒东等转向超现实主义创作。"
+ },
+ {
+  "slug": "louis-vauxcelles",
+  "type": "person",
+  "title": "路易斯·沃克塞尔（Louis Vauxcelles）",
+  "name_en": "Louis Vauxcelles",
+  "lines": "L162–L162",
+  "desc": "法国艺术评论家，1909年在巴黎独立沙龙评论布拉克作品，催生了“立体主义”这一名称。"
+ },
+ {
+  "slug": "luigi-russolo",
+  "type": "person",
+  "title": "路易吉·鲁索罗（Luigi Russolo）",
+  "name_en": "Luigi Russolo",
+  "lines": "L200–L200",
+  "desc": "意大利画家、作曲家，未来主义成员，把噪音与机械节奏引入艺术，创作《音乐》等作品。"
+ },
+ {
+  "slug": "marianne-von-werefkin",
+  "type": "person",
+  "title": "玛丽安·冯·韦雷夫金（Marianne von Werefkin）",
+  "name_en": "Marianne von Werefkin",
+  "lines": "L104–L104",
+  "desc": "旅居德国的俄国画家，1911年蓝骑士创始成员之一，推动表现主义与抽象艺术的发展。"
+ },
+ {
+  "slug": "max-beckmann",
+  "type": "person",
+  "title": "马克斯·贝克曼（Max Beckmann）",
+  "name_en": "Max Beckmann",
+  "lines": "L126–L126",
+  "desc": "德国画家，第一次世界大战后新一代表现主义大师，以扭曲造型和沉重色彩表现社会与心理状态。"
+ },
+ {
+  "slug": "max-ernst",
+  "type": "person",
+  "title": "马克斯·恩斯特（Max Ernst）",
+  "name_en": "Max Ernst",
+  "lines": "L379–L379",
+  "desc": "德国画家，超现实主义代表，以维多利亚版画插图的自由拼贴表现潜意识与偶然性。"
+ },
+ {
+  "slug": "max-pechstein",
+  "type": "person",
+  "title": "马克斯·佩克斯坦（Max Pechstein）",
+  "name_en": "Max Pechstein",
+  "lines": "L98–L98",
+  "desc": "德国画家，桥社早期加入的成员之一，参与德国表现主义的形成。"
+ },
+ {
+  "slug": "max-weber",
+  "type": "person",
+  "title": "马克斯·韦伯（Max Weber）",
+  "name_en": "Max Weber",
+  "lines": "L177–L177",
+  "desc": "美国画家，1913年军火库画展后接受立体主义影响，成为美国本土立体主义画家。"
+ },
+ {
+  "slug": "otto-dix",
+  "type": "person",
+  "title": "奥托·迪克斯（Otto Dix）",
+  "name_en": "Otto Dix",
+  "lines": "L124–L124",
+  "desc": "德国画家，第一次世界大战后新一代表现主义大师，以尖锐写实的手法批判社会现实。"
+ },
+ {
+  "slug": "otto-muller",
+  "type": "person",
+  "title": "奥托·缪勒（Otto Müller）",
+  "name_en": "Otto Müller",
+  "lines": "L98–L98",
+  "desc": "德国画家，桥社早期加入的成员之一，与诺尔德、佩克斯坦共同壮大德国表现主义。"
+ },
+ {
+  "slug": "paul-eluard",
+  "type": "person",
+  "title": "保罗·埃吕雅（Paul Éluard）",
+  "name_en": "Paul Éluard",
+  "lines": "L308–L308",
+  "desc": "法国诗人，早期参与达达主义文学活动，后成为超现实主义诗歌的重要代表。"
+ },
+ {
+  "slug": "philippe-soupault",
+  "type": "person",
+  "title": "菲利普·苏帕特（Philippe Soupault）",
+  "name_en": "Philippe Soupault",
+  "lines": "L361–L361",
+  "desc": "法国作家，与布勒东以自动书写合作完成《磁场》，是超现实主义早期的核心人物。"
+ },
+ {
+  "slug": "rene-magritte",
+  "type": "person",
+  "title": "勒内·马格利特（René Magritte）",
+  "name_en": "René Magritte",
+  "lines": "L379–L379",
+  "desc": "比利时画家，超现实主义代表，以写实的日常物象组合制造荒诞与哲思。"
+ },
+ {
+  "slug": "roger-vitrac",
+  "type": "person",
+  "title": "罗杰·维特拉克（Roger Vitrac）",
+  "name_en": "Roger Vitrac",
+  "lines": "L377–L377",
+  "desc": "法国剧作家，超现实主义早期成员，参与该运动的文学与戏剧探索。"
+ },
+ {
+  "slug": "salvador-dali",
+  "type": "person",
+  "title": "萨尔瓦多·达利（Salvador Dalí）",
+  "name_en": "Salvador Dalí",
+  "lines": "L379–L379",
+  "desc": "西班牙画家，超现实主义代表，以写实手法描绘荒诞梦境与潜意识意象。"
+ },
+ {
+  "slug": "stuart-davis",
+  "type": "person",
+  "title": "斯图亚特·戴维斯（Stuart Davis）",
+  "name_en": "Stuart Davis",
+  "lines": "L177–L177",
+  "desc": "美国画家，受1913年军火库画展介绍的影响，成为美国立体主义绘画的代表。"
+ },
+ {
+  "slug": "wilhelm-lehmbruck",
+  "type": "person",
+  "title": "威廉·伦布鲁克（Wilhelm Lehmbruck）",
+  "name_en": "Wilhelm Lehmbruck",
+  "lines": "L126–L126",
+  "desc": "德国雕塑家，以拉长的人体与内省姿态表现情绪，是德国表现主义雕塑的重要人物。"
+ },
+ {
+  "slug": "yves-tanguy",
+  "type": "person",
+  "title": "伊夫·唐吉（Yves Tanguy）",
+  "name_en": "Yves Tanguy",
+  "lines": "L379–L379",
+  "desc": "法国画家，超现实主义代表，以写实手法描绘梦幻般的荒凉景象。"
+ },
+ {
+  "slug": "bateau-lavoir",
+  "type": "place",
+  "title": "洗衣船（Bateau-Lavoir）",
+  "name_en": "Bateau-Lavoir",
+  "lines": "L162–L162",
+  "desc": "巴黎蒙马特高地一幢陈旧公寓，1900年代聚集毕加索等立体主义画家，被称为立体主义发展的大本营。"
+ },
+ {
+  "slug": "die-pleite",
+  "type": "publication",
+  "title": "《死亡系列》（Die Pleite）",
+  "name_en": "Die Pleite",
+  "lines": "L353–L353",
+  "desc": "乔治·格罗斯参与设计的达达主义杂志，封面以黑白线描与拼贴讽刺社会的颓废与堕落。"
+ },
+ {
+  "slug": "merz-magazine",
+  "type": "publication",
+  "title": "《梅尔茨》杂志（Merz Magazine）",
+  "name_en": "Merz Magazine",
+  "lines": "L324–L324",
+  "desc": "库尔特·施威特斯1923—1932年间出版24期的杂志，其中11期为广告版面设计专集，是达达平面设计的重要载体。"
+ },
+ {
+  "slug": "neue-jugend",
+  "type": "publication",
+  "title": "《新青年》（Neue Jugend）",
+  "name_en": "Neue Jugend",
+  "lines": "L343–L343",
+  "desc": "维兰德·赫兹菲尔德在第一次世界大战前出版的杂志，1914年因遭德国政府查禁而使出版者入狱。"
+ },
+ {
+  "slug": "vanity-fair",
+  "type": "publication",
+  "title": "《名利场》（Vanity Fair）",
+  "name_en": "Vanity Fair",
+  "lines": "L258–L258",
+  "desc": "美国重要杂志，德佩罗1930年为其设计封面，布拉贵尔也曾为其拍摄封面和插图。"
+ },
+ {
+  "slug": "fauvism",
+  "type": "term",
+  "title": "野兽派（Fauvism）",
+  "name_en": "Fauvism",
+  "lines": "L38–L38",
+  "desc": "19世纪末在法国出现的绘画流派，以强烈主观色彩和粗放笔触进行形式实验，是表现主义等现代艺术潮流的先声。"
+ },
+ {
+  "slug": "dada-manifesto",
+  "type": "work",
+  "title": "《达达宣言》（Dada Manifesto）",
+  "name_en": "Dada Manifesto",
+  "lines": "L302–L302",
+  "desc": "1918年由特里斯坦·查拉为达达主义运动撰写，阐述达达反理性、反艺术与偶然性的主张。"
+ },
+ {
+  "slug": "les-champs-magnetiques",
+  "type": "work",
+  "title": "《磁场》（Les Champs magnétiques）",
+  "name_en": "Les Champs magnétiques",
+  "lines": "L361–L361",
+  "desc": "布勒东与苏帕特以自动书写方法完成的第一篇超现实主义文章，1921年出版。"
+ },
+ {
+  "slug": "manifesto-of-futurist-architecture",
+  "type": "work",
+  "title": "《未来主义建筑宣言》（Manifesto of Futurist Architecture）",
+  "name_en": "Manifesto of Futurist Architecture",
+  "lines": "L225–L225",
+  "desc": "圣埃利亚发表的未来主义建筑文件，是其大量未来主义建筑设计图的理论纲领。"
+ },
+ {
+  "slug": "surrealist-manifesto",
+  "type": "work",
+  "title": "《超现实主义宣言》（Surrealist Manifesto）",
+  "name_en": "Surrealist Manifesto",
+  "lines": "L363–L363",
+  "desc": "布勒东1924年发表，提倡“思想的真实功能”，以弗洛伊德潜意识理论为超现实主义奠定纲领。"
+ }
+]

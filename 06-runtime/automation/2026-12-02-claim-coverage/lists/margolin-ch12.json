@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "congo-exhibition-1897",
+  "type": "event",
+  "title": "1897 年布鲁塞尔国际博览会刚果展（Congo Exhibition）",
+  "name_en": "Congo Exhibition at the 1897 Brussels International Exposition",
+  "lines": "L65–L67",
+  "desc": "1897 年布鲁塞尔国际博览会中的刚果专展，凡·德·维尔德与瑟瑞-博威设计展厅，展示象牙、橡胶与异国木材制品。"
+ },
+ {
+  "slug": "turin-exhibition-1902",
+  "type": "event",
+  "title": "1902 年都灵博览会（Turin Exhibition）",
+  "name_en": "Turin Exhibition of 1902",
+  "lines": "L511–L515",
+  "desc": "1902 年都灵举办的国际装饰艺术博览会；布加迪“蜗牛屋”获金牌，麦金托什、伯恩斯、奥布里兹与凡·德·维尔德亦有室内展出。"
+ },
+ {
+  "slug": "godollo-colony",
+  "type": "institution",
+  "title": "葛德乐艺术家聚居地（Gödöllő Colony）",
+  "name_en": "Gödöllő Artists' Colony",
+  "lines": "L455–L459",
+  "desc": "约 1901 年由克洛索夫-克里奇在布达佩斯附近葛德乐创办的聚居地，雇佣手工艺人，1906 年编织工坊已有 40–50 名当地女孩。"
+ },
+ {
+  "slug": "kunstler-kolonie-darmstadt",
+  "type": "institution",
+  "title": "达姆施塔特艺术家领地（Künstler-Kolonie）",
+  "name_en": "Künstler-Kolonie Darmstadt",
+  "lines": "L375–L377",
+  "desc": "1898–1899 年黑森大公在达姆施塔特郊外马蒂登荷亥邀请七名艺术家建立的聚居地，奥布里兹设计婚礼塔，伯恩斯设计自家住宅。"
+ },
+ {
+  "slug": "vereinigte-werkstatten",
+  "type": "institution",
+  "title": "手工艺术工作室联合会（Vereinigte Werkstätten）",
+  "name_en": "Vereinigte Werkstätten für Kunst im Handwerk",
+  "lines": "L361–L365",
+  "desc": "1897 年慕尼黑“玻璃宫”应用艺术展后成立的工作室联合会，以手工或机器生产高质量家具与日用品，1907 年约 600 名雇员。"
+ },
+ {
+  "slug": "wmf",
+  "type": "institution",
+  "title": "符腾堡金属制品厂（WMF）",
+  "name_en": "Württembergische Metallwarenfabrik",
+  "lines": "L377–L379",
+  "desc": "盖斯林根的金属制品企业，雇约 3,000 人；1900 年后把酒壶、高脚杯、餐具、镜子、烛架等产品线转为新艺术风格。"
+ },
+ {
+  "slug": "zsolnay-factory",
+  "type": "institution",
+  "title": "乔纳伊陶瓷公司（Zsolnay）",
+  "name_en": "Zsolnay",
+  "lines": "L461–L461",
+  "desc": "米克洛斯·乔纳伊 1853 年创办的陶瓷公司，以对比色与“伊红”虹彩釉著称，生产建筑嵌板、瓷砖、花瓶与餐具。"
+ },
+ {
+  "slug": "adolf-loos",
+  "type": "person",
+  "title": "阿道夫·卢斯（Adolf Loos）",
+  "name_en": "Adolf Loos",
+  "lines": "L433–L435",
+  "desc": "维也纳建筑师与评论家，反对分离派的整体艺术与装饰做作，著文讽刺霍夫曼；设计美国酒吧与斯坦纳住宅。"
+ },
+ {
+  "slug": "adolfo-hohenstein",
+  "type": "person",
+  "title": "阿道夫·海恩斯坦（Adolfo Hohenstein）",
+  "name_en": "Adolfo Hohenstein",
+  "lines": "L524–L526",
+  "desc": "生于圣彼得堡、定居米兰的德国裔海报设计师，任利卡迪印刷厂艺术指导，为《托斯卡》等歌剧设计海报。"
+ },
+ {
+  "slug": "aladar-korosfoi-kriesch",
+  "type": "person",
+  "title": "阿拉达·克洛索夫-克里奇（Aladár Körösfői-Kriesch）",
+  "name_en": "Aladár Körösfői-Kriesch",
+  "lines": "L455–L459",
+  "desc": "匈牙利艺术家，1901 年创办葛德乐艺术家聚居地，把拉斯金/莫里斯理想与匈牙利民间传统结合。"
+ },
+ {
+  "slug": "august-endell",
+  "type": "person",
+  "title": "奥古斯特·恩代尔（August Endell）",
+  "name_en": "August Endell",
+  "lines": "L359–L359",
+  "desc": "德国艺术家/建筑师，受奥布里斯特影响转向艺术；设计慕尼黑艾薇拉工作室的石膏“龙”装饰立面与起伏楼梯。"
+ },
+ {
+  "slug": "carlo-bugatti",
+  "type": "person",
+  "title": "卡罗·布加迪（Carlo Bugatti）",
+  "name_en": "Carlo Bugatti",
+  "lines": "L513–L515",
+  "desc": "意大利家具设计师，融合日本、伊斯兰、罗马与非洲装饰元素；1902 年都灵博览会“蜗牛屋”获金牌。"
+ },
+ {
+  "slug": "catherine-cranston",
+  "type": "person",
+  "title": "凯瑟琳·克兰斯顿（Catherine Cranston）",
+  "name_en": "Catherine Cranston",
+  "lines": "L275–L275",
+  "desc": "格拉斯哥茶室经营者与赞助人，1901–1917 年间委托麦金托什设计四间公共茶室。"
+ },
+ {
+  "slug": "chris-lebeau",
+  "type": "person",
+  "title": "克里斯·勒博（Chris Lebeau）",
+  "name_en": "Chris Lebeau",
+  "lines": "L240–L240",
+  "desc": "荷兰书籍设计师，以爪哇蜡染风格为库佩勒斯《隐藏的力量》设计封面与装帧。"
+ },
+ {
+  "slug": "elena-polenova",
+  "type": "person",
+  "title": "艾琳娜·泼勒诺娃（Elena Polenova）",
+  "name_en": "Elena Polenova",
+  "lines": "L489–L489",
+  "desc": "俄罗斯艺术家，主持阿布拉姆采沃木工工作室，以俄罗斯民间艺术为基础设计新家具。"
+ },
+ {
+  "slug": "eliel-saarinen",
+  "type": "person",
+  "title": "埃利尔·沙里宁（Eliel Saarinen）",
+  "name_en": "Eliel Saarinen",
+  "lines": "L501–L507",
+  "desc": "芬兰建筑师，与格塞利乌斯、林格伦合作设计 1900 年巴黎博览会芬兰馆中央大厅与维特拉斯科工作室住宅。"
+ },
+ {
+  "slug": "eugene-grasset",
+  "type": "person",
+  "title": "尤金·格拉谢特（Eugène Grasset）",
+  "name_en": "Eugène Grasset",
+  "lines": "L186–L194",
+  "desc": "瑞士出生的巴黎平面艺术家，融合日本与中世纪艺术；1883 年《埃蒙四子之史》为法国书籍设计建立新标准。"
+ },
+ {
+  "slug": "georg-jensen",
+  "type": "person",
+  "title": "乔治·杰森（Georg Jensen）",
+  "name_en": "Georg Jensen",
+  "lines": "L499–L499",
+  "desc": "丹麦银匠，1904 年在哥本哈根开设工作室，以直接取自自然的雕刻细节装饰银器与餐具。"
+ },
+ {
+  "slug": "gustav-klimt",
+  "type": "person",
+  "title": "古斯塔夫·克里姆特（Gustav Klimt）",
+  "name_en": "Gustav Klimt",
+  "lines": "L385–L441",
+  "desc": "维也纳分离派首任领袖；第一届分离派展览海报以特修斯与米诺陶罗斯比喻世代斗争，后为斯托克雷特宫作马赛克壁画。"
+ },
+ {
+  "slug": "hendrik-petrus-berlage",
+  "type": "person",
+  "title": "亨德里克·贝尔拉格（Hendrik Petrus Berlage）",
+  "name_en": "Hendrik Petrus Berlage",
+  "lines": "L228–L232",
+  "desc": "荷兰建筑师，阿姆斯特丹证券交易所强调建造结构而非装饰；视建筑为总体艺术，并亲自设计交易所家具。"
+ },
+ {
+  "slug": "hermann-obrist",
+  "type": "person",
+  "title": "赫曼·奥布里斯特（Hermann Obrist）",
+  "name_en": "Hermann Obrist",
+  "lines": "L357–L371",
+  "desc": "慕尼黑刺绣艺术家，长期研究自然形态；1897 年参与创建手工艺术工作室联合会，其刺绣被称为“新应用艺术的诞生”。"
+ },
+ {
+  "slug": "jan-kotera",
+  "type": "person",
+  "title": "扬·科特拉（Jan Kotěra）",
+  "name_en": "Jan Kotěra",
+  "lines": "L471–L473",
+  "desc": "捷克建筑师，瓦格纳学生；在布拉格应用艺术学院执教，推动捷克建筑与装饰艺术向现代风格发展。"
+ },
+ {
+  "slug": "jan-toorop",
+  "type": "person",
+  "title": "扬·托罗普（Jan Toorop）",
+  "name_en": "Jan Toorop",
+  "lines": "L228–L240",
+  "desc": "生于爪哇的荷兰象征主义画家；代尔夫特色拉油海报以拉长的爪哇木偶式人物与曲线构成，影响麦金托什与麦克唐纳。"
+ },
+ {
+  "slug": "joseph-maria-olbrich",
+  "type": "person",
+  "title": "约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich）",
+  "name_en": "Joseph Maria Olbrich",
+  "lines": "L375–L393",
+  "desc": "奥地利建筑师，维也纳分离派展馆设计者；后到达姆施塔特艺术家领地设计婚礼塔与多数住宅。"
+ },
+ {
+  "slug": "leon-bakst",
+  "type": "person",
+  "title": "雷奥·巴克斯特（Léon Bakst）",
+  "name_en": "Léon Bakst",
+  "lines": "L495–L495",
+  "desc": "俄罗斯艺术家，为佳吉列夫芭蕾舞团设计舞台布景与服装；《彼得鲁什卡》《火鸟》常以俄罗斯民间传说为基础。"
+ },
+ {
+  "slug": "otto-wagner",
+  "type": "person",
+  "title": "奥托·瓦格纳（Otto Wagner）",
+  "name_en": "Otto Wagner",
+  "lines": "L387–L395",
+  "desc": "维也纳建筑师与教师，1894–1901 设计城市铁路车站，以理性秩序取代历史主义，深刻影响奥布里兹与霍夫曼。"
+ },
+ {
+  "slug": "privat-livemont",
+  "type": "person",
+  "title": "普里瓦·利弗曼特（Privat Livemont）",
+  "name_en": "Privat Livemont",
+  "lines": "L103–L109",
+  "desc": "比利时海报艺术家，以魅力女性形象与平板石印技术著称；Rajah 咖啡海报让热气形成产品名称。"
+ },
+ {
+  "slug": "raimondo-daronco",
+  "type": "person",
+  "title": "雷蒙德·达让可（Raimondo D'Aronco）",
+  "name_en": "Raimondo D'Aronco",
+  "lines": "L546–L546",
+  "desc": "意大利建筑师，1893 年受邀到伊斯坦布尔；融合西方与伊斯兰形式，设计伊尔迪兹宫扩建与皇家瓷器厂。"
+ },
+ {
+  "slug": "richard-riemerschmid",
+  "type": "person",
+  "title": "理查德·瑞莫施密特（Richard Riemerschmid）",
+  "name_en": "Richard Riemerschmid",
+  "lines": "L283–L371",
+  "desc": "慕尼黑青年风格“功能主义”分支领袖；1899 年音乐室椅与“机器家具”以简洁线形和合理价格著称。"
+ },
+ {
+  "slug": "sergei-diaghilev",
+  "type": "person",
+  "title": "谢尔盖·佳吉列夫（Sergei Diaghilev）",
+  "name_en": "Sergei Diaghilev",
+  "lines": "L493–L495",
+  "desc": "俄罗斯艺术推动者，《世界艺术》创办人之一；1909 年在巴黎推出俄罗斯芭蕾，把异域元素带入法国文化圈。"
+ },
+ {
+  "slug": "sergei-maliutin",
+  "type": "person",
+  "title": "谢尔盖·马留汀（Sergei Maliutin）",
+  "name_en": "Sergei Maliutin",
+  "lines": "L491–L491",
+  "desc": "俄罗斯艺术家，1891 年设计并绘制第一套俄罗斯套娃，指导塔拉什基诺工坊的木工、刺绣与陶瓷。"
+ },
+ {
+  "slug": "stanislaw-wyspianski",
+  "type": "person",
+  "title": "斯坦尼斯拉夫·沃斯皮安斯基（Stanisław Wyspiański）",
+  "name_en": "Stanisław Wyspiański",
+  "lines": "L477–L477",
+  "desc": "波兰艺术家、剧作家，克拉科夫新艺术中心人物；设计教堂彩绘玻璃、壁画与《生活》杂志花卉图案。"
+ },
+ {
+  "slug": "torvald-bindesboll",
+  "type": "person",
+  "title": "托瓦尔·宾德斯波尔（Torvald Bindesbøll）",
+  "name_en": "Torvald Bindesbøll",
+  "lines": "L499–L499",
+  "desc": "丹麦设计师，以强烈色彩的粗犷旋曲陶器样式挑战餐具的典雅传统，先后在乌特斯莱乌与渥尔比陶厂工作。"
+ },
+ {
+  "slug": "dekorative-kunst",
+  "type": "publication",
+  "title": "《装饰艺术》（Dekorative Kunst）",
+  "name_en": "Dekorative Kunst",
+  "lines": "L355–L355",
+  "desc": "麦耶-格拉非 1897 年在慕尼黑开办的杂志，传播德国及国外新艺术文章，曾发表宾论结构优先的三部分文章。"
+ },
+ {
+  "slug": "lart-moderne",
+  "type": "publication",
+  "title": "《现代艺术》（L'Art Moderne）",
+  "name_en": "L'Art Moderne",
+  "lines": "L29–L29",
+  "desc": "麦斯 1881 年创办的比利时评论，倡导艺术渗透生活各层面，为“二十人”提供舆论阵地。"
+ },
+ {
+  "slug": "mir-iskusstva",
+  "type": "publication",
+  "title": "《世界艺术》（Mir Iskusstva）",
+  "name_en": "Mir Iskusstva",
+  "lines": "L493–L493",
+  "desc": "1898 年由贝诺斯、佳吉列夫等创办的杂志与同名团体，主张消除美术与应用艺术边界，视觉风格借鉴 18 世纪书籍艺术。"
+ },
+ {
+  "slug": "ver-sacrum",
+  "type": "publication",
+  "title": "《圣春》（Ver Sacrum）",
+  "name_en": "Ver Sacrum",
+  "lines": "L439–L439",
+  "desc": "维也纳分离派 1897–1903 年出版的艺术杂志，封面由不同艺术家设计，正文以浓重衬线体排印并环绕几何装饰。"
+ },
+ {
+  "slug": "gesamtkunstwerk",
+  "type": "term",
+  "title": "总体艺术（Gesamtkunstwerk）",
+  "name_en": "Gesamtkunstwerk",
+  "lines": "L228–L228",
+  "desc": "把建筑、家具、器物与装饰统一为单一美学整体的观念；贝尔拉格、伯恩斯、霍夫曼与麦金托什均以此组织室内。"
+ },
+ {
+  "slug": "jugendstil",
+  "type": "term",
+  "title": "青年风格（Jugendstil）",
+  "name_en": "Jugendstil",
+  "lines": "L279–L279",
+  "desc": "德国的新艺术变体，得名于 1896 年慕尼黑《青年》杂志；在字体、装饰与家具中发展出德国特有的现代感性。"
+ },
+ {
+  "slug": "neue-kunst",
+  "type": "term",
+  "title": "新艺术（Nieuwe Kunst）",
+  "name_en": "Nieuwe Kunst",
+  "lines": "L226–L226",
+  "desc": "荷兰的新艺术变体，从荷属东印度的蜡染图案与爪哇瓦扬影子戏中吸收视觉母题。"
+ },
+ {
+  "slug": "auriol-typeface",
+  "type": "work",
+  "title": "奥理奥勒体（Auriol）",
+  "name_en": "Auriol",
+  "lines": "L217–L217",
+  "desc": "奥理奥勒为佩诺铸造厂设计、1901 年铸造销售的字体；先用毛笔与墨水绘字，再与印刷工人协作制模。"
+ },
+ {
+  "slug": "bloemenwerf",
+  "type": "work",
+  "title": "布鲁门维尔夫住宅（Bloemenwerf）",
+  "name_en": "Bloemenwerf",
+  "lines": "L59–L63",
+  "desc": "凡·德·维尔德 1895–1896 年在于克勒乡间为自己设计的住宅；从家具、室内到妻子长裙均由他统一设计。"
+ },
+ {
+  "slug": "delftsche-slaolie-poster",
+  "type": "work",
+  "title": "代尔夫特色拉油海报（Delftsche Slaolie）",
+  "name_en": "Delftsche Slaolie Poster",
+  "lines": "L236–L236",
+  "desc": "托罗普为代尔夫特色拉油设计的海报；两个长发飘拂、长袍拖地的女人以曲线组合，源于爪哇木偶与象征主义。"
+ },
+ {
+  "slug": "haus-eines-kunstfreunds",
+  "type": "work",
+  "title": "艺术爱好者之家（Haus eines Kunstfreundes）",
+  "name_en": "Haus eines Kunstfreundes",
+  "lines": "L265–L265",
+  "desc": "1901 年科赫《室内设计杂志》发起的竞赛项目，麦金托什与玛格丽特·麦克唐纳获胜；音乐室以直线理性与玫瑰图案结合。"
+ },
+ {
+  "slug": "hill-house",
+  "type": "work",
+  "title": "希尔住宅（Hill House）",
+  "name_en": "Hill House",
+  "lines": "L267–L275",
+  "desc": "麦金托什为出版商瓦尔特·布兰奇设计的住宅；外观简洁而不规则，室内家具、嵌板、窗帘与大钟统一设计。"
+ }
+]

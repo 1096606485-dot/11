@@ -1,0 +1,418 @@
+[
+ {
+  "slug": "wilson-1851-prehistory-publication",
+  "type": "event",
+  "title": "1851 年威尔逊史前专著（Wilson's 1851 Prehistory Book）",
+  "name_en": "Wilson's 1851 Prehistory Book",
+  "lines": "L65–L65",
+  "desc": "丹尼尔·威尔逊 1851 年发表专著，向英语读者介绍“史前”一词与三时代分类。"
+ },
+ {
+  "slug": "british-museum",
+  "type": "institution",
+  "title": "大英博物馆（British Museum）",
+  "name_en": "British Museum",
+  "lines": "L81–L81",
+  "desc": "伦敦的大英博物馆，藏有图1.05 所示早期绳文文化陶制炊具，是史前器物的重要收藏机构。"
+ },
+ {
+  "slug": "danish-national-museum",
+  "type": "institution",
+  "title": "丹麦国家博物馆（Danish National Museum）",
+  "name_en": "Danish National Museum",
+  "lines": "L65–L65",
+  "desc": "哥本哈根的丹麦国家博物馆，托姆森在此以三时代体系组织史前器物，威尔逊也在此复刻其排列方式。"
+ },
+ {
+  "slug": "lewis-mumford",
+  "type": "person",
+  "title": "刘易斯·芒福德（Lewis Mumford）",
+  "name_en": "Lewis Mumford",
+  "lines": "L15–L15",
+  "desc": "美国技术史与城市史学者，在《人类进化过程》中区分文明与组织化生活方式，为史前设计叙述提供框架。"
+ },
+ {
+  "slug": "louis-leakey",
+  "type": "person",
+  "title": "路易斯·利基（Louis Leakey）",
+  "name_en": "Louis Leakey",
+  "lines": "L37–L37",
+  "desc": "考古学家，20 世纪 30 年代在坦桑尼亚奥杜韦峡谷发现首批奥杜韦文化石器。"
+ },
+ {
+  "slug": "milford-wolpoff",
+  "type": "person",
+  "title": "米尔福德·沃尔波夫（Milford Wolpoff）",
+  "name_en": "Milford Wolpoff",
+  "lines": "L29–L29",
+  "desc": "美国古人类学家，提出与“走出非洲”相对的多地区演化理论，主张人类在世界各地由早期物种独立演化。"
+ },
+ {
+  "slug": "altamira",
+  "type": "place",
+  "title": "阿尔塔米拉（Altamira）",
+  "name_en": "Altamira",
+  "lines": "L89–L89",
+  "desc": "西班牙北部的洞穴遗址，以旧石器时代晚期野牛壁画闻名。"
+ },
+ {
+  "slug": "arnhem-land",
+  "type": "place",
+  "title": "阿纳姆地（Arnhem Land）",
+  "name_en": "Arnhem Land",
+  "lines": "L87–L87",
+  "desc": "澳大利亚北部地区，原住民艺术家留下数百处遗迹、上千幅岩画，以绘画为主。"
+ },
+ {
+  "slug": "auditorium-cave",
+  "type": "place",
+  "title": "礼堂洞穴（Auditorium Cave）",
+  "name_en": "Auditorium Cave",
+  "lines": "L87–L87",
+  "desc": "印度中央邦的洞穴遗址，学者认为其石刻至少有 290,000 年历史，可能是最古老的岩石艺术之一。"
+ },
+ {
+  "slug": "australia",
+  "type": "place",
+  "title": "澳大利亚（Australia）",
+  "name_en": "Australia",
+  "lines": "L87–L87",
+  "desc": "大洋洲国家，欧莱里与阿纳姆地保存早期石刻与原住民岩画。"
+ },
+ {
+  "slug": "denmark",
+  "type": "place",
+  "title": "丹麦（Denmark）",
+  "name_en": "Denmark",
+  "lines": "L63–L65",
+  "desc": "北欧国家，托姆森在哥本哈根以三时代体系整理史前器物；候姆皋弓亦发现于此。"
+ },
+ {
+  "slug": "el-castillo",
+  "type": "place",
+  "title": "卡斯蒂约（El Castillo）",
+  "name_en": "El Castillo",
+  "lines": "L89–L89",
+  "desc": "西班牙北部的洞穴遗址，与阿尔塔米拉同属旧石器时代晚期岩画地点。"
+ },
+ {
+  "slug": "england",
+  "type": "place",
+  "title": "英格兰（England）",
+  "name_en": "England",
+  "lines": "L70–L70",
+  "desc": "英国构成国，湖区兰代尔派克是绿岩斧原料与斧头工场所在地区。"
+ },
+ {
+  "slug": "font-de-gaume",
+  "type": "place",
+  "title": "哥姆洞穴（Font-de-Gaume）",
+  "name_en": "Font-de-Gaume",
+  "lines": "L89–L89",
+  "desc": "法国西南部的洞穴遗址，以旧石器时代晚期彩色动物壁画著称。"
+ },
+ {
+  "slug": "france",
+  "type": "place",
+  "title": "法国（France）",
+  "name_en": "France",
+  "lines": "L41–L89",
+  "desc": "西欧国家，圣阿舍利、拉斯科、佩什摩尔与哥姆洞穴等重要史前遗址所在地。"
+ },
+ {
+  "slug": "india",
+  "type": "place",
+  "title": "印度（India）",
+  "name_en": "India",
+  "lines": "L87–L87",
+  "desc": "南亚国家，中央邦礼堂洞穴保存可能是最古老的石刻艺术。"
+ },
+ {
+  "slug": "japan",
+  "type": "place",
+  "title": "日本（Japan）",
+  "name_en": "Japan",
+  "lines": "L83–L83",
+  "desc": "东亚岛国，绳文时代（约公元前 12000–前 300 年）留下世界最古老的陶器之一。"
+ },
+ {
+  "slug": "langdale-pike",
+  "type": "place",
+  "title": "兰代尔派克（Langdale Pike）",
+  "name_en": "Langdale Pike",
+  "lines": "L70–L70",
+  "desc": "英国湖区的绿岩产地与斧头工场，为新石器时代抛光斧头提供原材料。"
+ },
+ {
+  "slug": "lascaux",
+  "type": "place",
+  "title": "拉斯科（Lascaux）",
+  "name_en": "Lascaux",
+  "lines": "L89–L89",
+  "desc": "法国西南部的洞穴遗址，以旧石器时代晚期动物与狩猎壁画闻名。"
+ },
+ {
+  "slug": "london",
+  "type": "place",
+  "title": "伦敦（London）",
+  "name_en": "London",
+  "lines": "L81–L81",
+  "desc": "英国首都，大英博物馆所在地；图1.05 绳文陶器由大英博物馆收藏。"
+ },
+ {
+  "slug": "olary",
+  "type": "place",
+  "title": "欧莱里（Olary）",
+  "name_en": "Olary",
+  "lines": "L87–L87",
+  "desc": "澳大利亚南部地区，发现圆形、轨道形与杯形等早期石刻几何图形。"
+ },
+ {
+  "slug": "olduvai-gorge",
+  "type": "place",
+  "title": "奥杜韦峡谷（Olduvai Gorge）",
+  "name_en": "Olduvai Gorge",
+  "lines": "L37–L37",
+  "desc": "坦桑尼亚的考古遗址，奥杜韦文化得名于此；路易斯·利基 1930 年代在此发现首批奥杜韦石器。"
+ },
+ {
+  "slug": "pech-merle",
+  "type": "place",
+  "title": "佩什摩尔（Pech Merle）",
+  "name_en": "Pech Merle",
+  "lines": "L89–L89",
+  "desc": "法国西南部的洞穴遗址，与拉斯科、哥姆洞穴同属旧石器时代晚期岩画地点。"
+ },
+ {
+  "slug": "sahara",
+  "type": "place",
+  "title": "撒哈拉（Sahara）",
+  "name_en": "Sahara",
+  "lines": "L99–L99",
+  "desc": "北非沙漠，阿杰尔高原保存公元前 2500–前 1500 年的畜牧与人物岩画。"
+ },
+ {
+  "slug": "saint-acheul",
+  "type": "place",
+  "title": "圣阿舍利（Saint-Acheul）",
+  "name_en": "Saint-Acheul",
+  "lines": "L41–L41",
+  "desc": "法国亚眠的郊区，19 世纪在此发现阿舍利石器样品，阿舍利文化因此得名。"
+ },
+ {
+  "slug": "scotland",
+  "type": "place",
+  "title": "苏格兰（Scotland）",
+  "name_en": "Scotland",
+  "lines": "L65–L65",
+  "desc": "英国北部地区，威尔逊在此以三时代系统整理古器，并于 1851 年发表史前专著。"
+ },
+ {
+  "slug": "spain",
+  "type": "place",
+  "title": "西班牙（Spain）",
+  "name_en": "Spain",
+  "lines": "L89–L89",
+  "desc": "西南欧国家，阿尔塔米拉与卡斯蒂约洞穴保存旧石器时代晚期岩画。"
+ },
+ {
+  "slug": "tanzania",
+  "type": "place",
+  "title": "坦桑尼亚（Tanzania）",
+  "name_en": "Tanzania",
+  "lines": "L37–L37",
+  "desc": "东非国家，奥杜韦峡谷所在地，奥杜韦文化石器的最早发现地。"
+ },
+ {
+  "slug": "tassili-n-ajjer",
+  "type": "place",
+  "title": "阿杰尔高原（Tassili n'Ajjer）",
+  "name_en": "Tassili n'Ajjer",
+  "lines": "L99–L99",
+  "desc": "撒哈拉沙漠中的岩石艺术区，保存公元前 2500–前 1500 年的畜牧与人物岩画。"
+ },
+ {
+  "slug": "blade-production",
+  "type": "procedure",
+  "title": "石叶生产（Blade Production）",
+  "name_en": "Blade Production",
+  "lines": "L61–L61",
+  "desc": "从预制石核上剥取细长规整石叶的技术，是奥瑞纳 Mode 4 工具的核心。"
+ },
+ {
+  "slug": "cave-painting",
+  "type": "procedure",
+  "title": "洞穴绘画（Cave Painting）",
+  "name_en": "Cave Painting",
+  "lines": "L89–L89",
+  "desc": "以矿物颜料在洞穴岩壁上绘制动物、人物与狩猎场景的史前图像制作方法。"
+ },
+ {
+  "slug": "composite-tool-hafting",
+  "type": "procedure",
+  "title": "复合工具装柄（Composite Tool Hafting）",
+  "name_en": "Composite Tool Hafting",
+  "lines": "L63–L63",
+  "desc": "用树脂、筋腱或皮条把石刃、细石器固定在木/骨柄上的装配技术。"
+ },
+ {
+  "slug": "dugout-canoe-making",
+  "type": "procedure",
+  "title": "独木舟制作（Dugout Canoe Making）",
+  "name_en": "Dugout Canoe Making",
+  "lines": "L63–L63",
+  "desc": "以空心树干削凿成舟体的水上交通工具制作技术，学者认为出现于旧石器时代。"
+ },
+ {
+  "slug": "levallois-technique",
+  "type": "procedure",
+  "title": "勒瓦卢瓦技术（Levallois Technique）",
+  "name_en": "Levallois Technique",
+  "lines": "L54–L54",
+  "desc": "先预制龟甲状石核、再一次性剥取规整石片的复杂打制技术，是莫斯特文化的标志。"
+ },
+ {
+  "slug": "stone-knapping",
+  "type": "procedure",
+  "title": "打制石器（Stone Knapping）",
+  "name_en": "Stone Knapping",
+  "lines": "L39–L39",
+  "desc": "用石锤击打石核、剥取鳞片石以制造刃具的技术，是奥杜韦与阿舍利工具的核心工艺。"
+ },
+ {
+  "slug": "stone-polishing",
+  "type": "procedure",
+  "title": "磨制石器（Stone Polishing）",
+  "name_en": "Stone Polishing",
+  "lines": "L75–L75",
+  "desc": "新石器时代对玄武岩、绿岩等石材通体打磨、抛光成斧、扁斧等工具的技术。"
+ },
+ {
+  "slug": "the-transformations-of-man",
+  "type": "publication",
+  "title": "《人类进化过程》（The Transformations of Man）",
+  "name_en": "The Transformations of Man",
+  "lines": "L15–L15",
+  "desc": "刘易斯·芒福德的著作，区分文明与组织化生活方式，为史前设计叙述提供文明史框架。"
+ },
+ {
+  "slug": "adze",
+  "type": "term",
+  "title": "扁斧（Adze）",
+  "name_en": "Adze",
+  "lines": "L75–L75",
+  "desc": "带横向石片的斧具，用于磨平或雕刻木材，是新石器时代定居社群的重要复合工具。"
+ },
+ {
+  "slug": "biface",
+  "type": "term",
+  "title": "两面器（Biface）",
+  "name_en": "Biface",
+  "lines": "L43–L43",
+  "desc": "两面加工、边缘对称的石器，是阿舍利手斧的核心技术特征。"
+ },
+ {
+  "slug": "handaxe",
+  "type": "term",
+  "title": "手斧（Handaxe）",
+  "name_en": "Handaxe",
+  "lines": "L41–L43",
+  "desc": "阿舍利文化中以心形、锥形、卵形等形状分类的两面石器，可能兼具实用与象征功能。"
+ },
+ {
+  "slug": "neanderthal",
+  "type": "term",
+  "title": "尼安德特人（Neanderthal）",
+  "name_en": "Neanderthal",
+  "lines": "L59–L59",
+  "desc": "约 60 万–35 万年前出现、与智人共存逾十万年后约 3 万年前消失的早期人类种群。"
+ },
+ {
+  "slug": "paleolithic",
+  "type": "term",
+  "title": "旧石器时代（Paleolithic）",
+  "name_en": "Paleolithic",
+  "lines": "L67–L67",
+  "desc": "石器时代的最早阶段，约从 200 万年前延续到公元前 10000 年，又分早、中、晚期。"
+ },
+ {
+  "slug": "petroglyph",
+  "type": "term",
+  "title": "岩刻（Petroglyph）",
+  "name_en": "Petroglyph",
+  "lines": "L87–L87",
+  "desc": "在岩壁上凿刻或磨刻出的图像，与洞穴绘画同属早期岩石艺术。"
+ },
+ {
+  "slug": "sickle",
+  "type": "term",
+  "title": "镰刀（Sickle）",
+  "name_en": "Sickle",
+  "lines": "L76–L76",
+  "desc": "用于割草或谷物的弯刀工具，早期为火石锯齿刃嵌入木/骨柄的复合工具，可追溯至 18,000–8,000 年前。"
+ },
+ {
+  "slug": "arnhem-land-rock-art",
+  "type": "work",
+  "title": "阿纳姆地岩画（Arnhem Land Rock Art）",
+  "name_en": "Arnhem Land Rock Art",
+  "lines": "L87–L87",
+  "desc": "澳大利亚北领地阿纳姆地的原住民岩画群，数百处遗迹、上千幅图画，以绘画为主。"
+ },
+ {
+  "slug": "auditorium-cave-petroglyphs",
+  "type": "work",
+  "title": "礼堂洞穴石刻（Auditorium Cave Petroglyphs）",
+  "name_en": "Auditorium Cave Petroglyphs",
+  "lines": "L87–L87",
+  "desc": "印度中央邦礼堂洞穴的石刻，学者估计至少 290,000 年历史，可能是最古老岩石艺术之一。"
+ },
+ {
+  "slug": "aurignacian-blade",
+  "type": "work",
+  "title": "奥瑞纳长石刀（Aurignacian Blade）",
+  "name_en": "Aurignacian Blade",
+  "lines": "L56–L56",
+  "desc": "图1.03 所示公元前 37,000–前 28,000 年的奥瑞纳 Mode 4 长火石刀，由精制石核剥取。"
+ },
+ {
+  "slug": "el-castillo-cave-paintings",
+  "type": "work",
+  "title": "卡斯蒂约洞穴壁画（El Castillo Cave Paintings）",
+  "name_en": "El Castillo Cave Paintings",
+  "lines": "L89–L89",
+  "desc": "西班牙卡斯蒂约洞穴的旧石器时代晚期岩画，与阿尔塔米拉同属西班牙北部岩画群。"
+ },
+ {
+  "slug": "font-de-gaume-cave-paintings",
+  "type": "work",
+  "title": "哥姆洞穴壁画（Font-de-Gaume Cave Paintings）",
+  "name_en": "Font-de-Gaume Cave Paintings",
+  "lines": "L89–L89",
+  "desc": "法国哥姆洞穴的旧石器时代晚期彩色动物壁画。"
+ },
+ {
+  "slug": "olary-rock-art",
+  "type": "work",
+  "title": "欧莱里岩画（Olary Rock Art）",
+  "name_en": "Olary Rock Art",
+  "lines": "L87–L87",
+  "desc": "澳大利亚南部欧莱里地区的早期石刻，包含圆形、轨道形与杯形等几何图形。"
+ },
+ {
+  "slug": "pech-merle-cave-paintings",
+  "type": "work",
+  "title": "佩什摩尔洞穴壁画（Pech Merle Cave Paintings）",
+  "name_en": "Pech Merle Cave Paintings",
+  "lines": "L89–L89",
+  "desc": "法国佩什摩尔洞穴的旧石器时代晚期壁画，与拉斯科等同属早期岩画群。"
+ },
+ {
+  "slug": "tassili-n-ajjer-paintings",
+  "type": "work",
+  "title": "阿杰尔高原岩画（Tassili n'Ajjer Paintings）",
+  "name_en": "Tassili n'Ajjer Paintings",
+  "lines": "L99–L99",
+  "desc": "撒哈拉阿杰尔高原公元前 2500–前 1500 年的岩画，描绘畜牧场景与人物。"
+ }
+]

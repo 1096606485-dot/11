@@ -1,0 +1,90 @@
+[
+ {
+  "slug": "bki",
+  "type": "institution",
+  "title": "工业艺术协会（BKI）",
+  "name_en": "BKI",
+  "lines": "L26–L28",
+  "desc": "1924 年成立的荷兰工业艺术协会，主张以机器生产实现美的工业产品。"
+ },
+ {
+  "slug": "de-opbouw",
+  "type": "institution",
+  "title": "基建（De Opbouw）",
+  "name_en": "De Opbouw",
+  "lines": "L102–L102",
+  "desc": "1920 年成立的荷兰功能主义建筑俱乐部，成员包括 Oud、van der Vlugt、Gispen、Stam。"
+ },
+ {
+  "slug": "fokker",
+  "type": "institution",
+  "title": "福克飞机公司（Fokker）",
+  "name_en": "Fokker",
+  "lines": "L151–L155",
+  "desc": "安东尼·福克创立的飞机公司，生产三翼机、F-7 与 Fokker-7B 等机型。"
+ },
+ {
+  "slug": "leerdam",
+  "type": "institution",
+  "title": "莱尔丹玻璃公司（Leerdam）",
+  "name_en": "Leerdam",
+  "lines": "L117–L119",
+  "desc": "1875 年成立的荷兰玻璃公司，聘请 de Bazel、Jongert、Copier 等设计标准化玻璃器皿。"
+ },
+ {
+  "slug": "bart-van-der-leck",
+  "type": "person",
+  "title": "巴特·范·德·列克（Bart van der Leck）",
+  "name_en": "Bart van der Leck",
+  "lines": "L75–L75",
+  "desc": "风格派相关画家，早期仅用原色作画，后为 Metz 设计地毯与宣传字体。"
+ },
+ {
+  "slug": "hendricus-wijdeveld",
+  "type": "person",
+  "title": "亨利迪克斯·韦德维尔德（Hendricus Wijdeveld）",
+  "name_en": "Hendricus Wijdeveld",
+  "lines": "L50–L55",
+  "desc": "建筑师与平面设计师，创办《曲折》月刊，设计独特字体与封面。"
+ },
+ {
+  "slug": "j-j-p-oud",
+  "type": "person",
+  "title": "J. J. P. 奥德（J. J. P. Oud）",
+  "name_en": "J. J. P. Oud",
+  "lines": "L102–L125",
+  "desc": "荷兰功能主义建筑师，De Opbouw 成员，以社会住宅与钢管家具设计著称。"
+ },
+ {
+  "slug": "jan-van-krimpen",
+  "type": "person",
+  "title": "扬·凡·科里本（Jan van Krimpen）",
+  "name_en": "Jan van Krimpen",
+  "lines": "L159–L186",
+  "desc": "荷兰书籍与字体设计师，借鉴历史字体并改造为现代书籍排版。"
+ },
+ {
+  "slug": "sjoerd-de-roos",
+  "type": "person",
+  "title": "舒尔德·亨德里克·德·鲁斯（Sjoerd de Roos）",
+  "name_en": "Sjoerd de Roos",
+  "lines": "L159–L159",
+  "desc": "荷兰书籍与印刷设计师，反对装饰性 Wendingen 风格与建筑式新版面。"
+ },
+ {
+  "slug": "belgium",
+  "type": "place",
+  "title": "比利时（Belgium）",
+  "name_en": "Belgium",
+  "lines": "L318–L318",
+  "desc": "西欧国家，凡·德·威尔德、7 Arts 与 1930 年代现代设计运动的重要所在地。"
+ },
+ {
+  "slug": "de-stijl-journal",
+  "type": "publication",
+  "title": "《风格》杂志（De Stijl）",
+  "name_en": "De Stijl Journal",
+  "lines": "L73–L73",
+  "desc": "凡·杜斯伯格 1917 年创办的风格派期刊，刊载蒙德里安新造型主义理论并传播运动理念。"
+ }
+]

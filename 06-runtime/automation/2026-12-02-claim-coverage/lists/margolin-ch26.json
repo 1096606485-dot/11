@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "dansk-snedkerlaug-exhibition-1927",
+  "type": "event",
+  "title": "丹麦橱柜制造商协会年展（Dansk Snedkerlaug Exhibitions）",
+  "name_en": "Dansk Snedkerlaug Exhibitions",
+  "lines": "L98–L98",
+  "desc": "哥本哈根橱柜制造商协会自 1927 年起举办的年度家具展览，推动丹麦新式家具设计。"
+ },
+ {
+  "slug": "arabia-porcelain",
+  "type": "institution",
+  "title": "阿拉伯公司（Arabia）",
+  "name_en": "Arabia",
+  "lines": "L195–L203",
+  "desc": "芬兰阿拉伯公司陶瓷厂，1873 年建立，原为瑞典罗斯特兰子单位，1916 年由芬兰投资人买下，1930 年代成为欧洲最大瓷器厂之一。"
+ },
+ {
+  "slug": "bo-store",
+  "type": "institution",
+  "title": "BO 商店（BO）",
+  "name_en": "BO",
+  "lines": "L144–L148",
+  "desc": "丹麦哥本哈根 BO 家居用品商店，由德绍创办，1928–1941 年间以网格化商品与创意展览推动现代设计。"
+ },
+ {
+  "slug": "gustavsberg-porcelain",
+  "type": "institution",
+  "title": "古斯塔夫斯贝里陶瓷厂（Gustavsberg Porcelain Factory）",
+  "name_en": "Gustavsberg Porcelain Factory",
+  "lines": "L17–L90",
+  "desc": "瑞典古斯塔夫斯贝里陶瓷厂，1917 年起聘科格，1937 年被瑞典合作联盟收购后转向社会需求与卫浴陶瓷。"
+ },
+ {
+  "slug": "norsk-brukskunst",
+  "type": "institution",
+  "title": "挪威工艺和设计协会（Landsforbundet Norsk Brukskunst）",
+  "name_en": "Landsforbundet Norsk Brukskunst",
+  "lines": "L152–L154",
+  "desc": "挪威工艺和设计协会，1918 年成立，通过展览、出版与工业合作成为战间期设计论坛。"
+ },
+ {
+  "slug": "porsgrund-porcelain",
+  "type": "institution",
+  "title": "波斯格伦德瓷器厂（Porsgrund Porcelain Factory）",
+  "name_en": "Porsgrund Porcelain Factory",
+  "lines": "L158–L158",
+  "desc": "挪威波斯格伦德瓷器厂，1928–1945 年由古尔布兰森任艺术总监。"
+ },
+ {
+  "slug": "stockmann",
+  "type": "institution",
+  "title": "斯多克曼百货公司（Stockmann）",
+  "name_en": "Stockmann",
+  "lines": "L213–L215",
+  "desc": "芬兰赫尔辛基斯多克曼百货公司，1919 年收购凯拉瓦家具厂并设设计室，韦斯特任主任。"
+ },
+ {
+  "slug": "svenskt-tenn",
+  "type": "institution",
+  "title": "瑞典锡（Svenskt Tenn）",
+  "name_en": "Svenskt Tenn",
+  "lines": "L56–L56",
+  "desc": "瑞典斯德哥尔摩室内设计与家居公司，1924 年由埃里克森创立，1935 年起弗兰克任首席设计师。"
+ },
+ {
+  "slug": "taito-oy",
+  "type": "institution",
+  "title": "塔伊托·奥伊（Taito Oy）",
+  "name_en": "Taito Oy",
+  "lines": "L211–L211",
+  "desc": "芬兰塔伊托·奥伊金属与照明制造商，1918 年由工匠、艺术家与厂主成立，泰内尔任总设计师。"
+ },
+ {
+  "slug": "andreas-gron-olufsen",
+  "type": "person",
+  "title": "安德烈亚斯·格林·奥拉夫森（Andreas Grøn Olufsen）",
+  "name_en": "Andreas Grøn Olufsen",
+  "lines": "L138–L140",
+  "desc": "丹麦工程师，1925 年与彼得·邦共同创办邦 & 奥拉夫森，推动技术与优雅外观结合的收音机设计。"
+ },
+ {
+  "slug": "armas-lindgren",
+  "type": "person",
+  "title": "阿玛斯·林格伦（Armas Lindgren）",
+  "name_en": "Armas Lindgren",
+  "lines": "L173–L175",
+  "desc": "芬兰民族浪漫主义建筑师，1902–1912 年主持国家工业艺术中心学校。"
+ },
+ {
+  "slug": "bruno-mathsson",
+  "type": "person",
+  "title": "布鲁诺·马森（Bruno Mathsson）",
+  "name_en": "Bruno Mathsson",
+  "lines": "L82–L82",
+  "desc": "瑞典木匠与家具设计师，1934 年设计弯曲压层木与网状织物的 Eva 椅。"
+ },
+ {
+  "slug": "carl-gustaf-estlander",
+  "type": "person",
+  "title": "卡尔·古斯塔夫·耶斯特兰达（Carl Gustaf Estlander）",
+  "name_en": "Carl Gustaf Estlander",
+  "lines": "L173–L173",
+  "desc": "芬兰教育家，1871 年建立艺术与工艺品学校，1875 年协助创立芬兰工艺品与设计协会。"
+ },
+ {
+  "slug": "estrid-ericson",
+  "type": "person",
+  "title": "艾斯特里德·埃里克森（Estrid Ericson）",
+  "name_en": "Estrid Ericson",
+  "lines": "L56–L56",
+  "desc": "瑞典室内设计师，1924 年创立瑞典锡（Svenskt Tenn）室内设计公司。"
+ },
+ {
+  "slug": "folke-mannerstedt",
+  "type": "person",
+  "title": "福克·曼纳斯特（Folke Mannerstedt）",
+  "name_en": "Folke Mannerstedt",
+  "lines": "L72–L72",
+  "desc": "瑞典工程师与设计师，1929 年加入富世华，以轻质合金改进摩托车发动机与车身。"
+ },
+ {
+  "slug": "goran-hongell",
+  "type": "person",
+  "title": "格伦·洪格尔（Göran Hongell）",
+  "name_en": "Göran Hongell",
+  "lines": "L187–L191",
+  "desc": "芬兰装饰艺术家，1932 年受聘卡尔胡拉，1938 年推出压制玻璃系列丝绸（Silko）。"
+ },
+ {
+  "slug": "harald-nielsen",
+  "type": "person",
+  "title": "哈拉尔德·尼尔森（Harald Nielsen）",
+  "name_en": "Harald Nielsen",
+  "lines": "L122–L122",
+  "desc": "丹麦银器设计师，乔治·詹森公司主要设计师，1927 年设计金字塔餐具。"
+ },
+ {
+  "slug": "herman-munthe-kaas",
+  "type": "person",
+  "title": "赫曼·蒙西-卡斯（Herman Munthe-Kaas）",
+  "name_en": "Herman Munthe-Kaas",
+  "lines": "L156–L156",
+  "desc": "挪威建筑师与家具设计师，1929 年设计沿用布劳耶 Cesca 框架的 F-17 悬臂椅。"
+ },
+ {
+  "slug": "hjalmar-olson",
+  "type": "person",
+  "title": "亚尔莫·奥尔森（Hjalmar Olson）",
+  "name_en": "Hjalmar Olson",
+  "lines": "L90–L90",
+  "desc": "瑞典古斯塔夫斯贝里经理，1930 年代推动卫浴陶瓷与设计管理，强调社会责任。"
+ },
+ {
+  "slug": "ilmari-tapiovaara",
+  "type": "person",
+  "title": "伊尔马里·塔皮瓦拉（Ilmari Tapiovaara）",
+  "name_en": "Ilmari Tapiovaara",
+  "lines": "L219–L219",
+  "desc": "芬兰家具设计师，1937–1940 年任阿斯克艺术总监，推动现代功能主义生产线。"
+ },
+ {
+  "slug": "jacob-jacobsen",
+  "type": "person",
+  "title": "雅各布·雅各布森（Jacob Jacobsen）",
+  "name_en": "Jacob Jacobsen",
+  "lines": "L165–L165",
+  "desc": "挪威工程师与照明设计师，1937 年推出基于 Anglepoise 平衡原理的 Luxo L-1 工作灯。"
+ },
+ {
+  "slug": "jean-heiberg",
+  "type": "person",
+  "title": "让·海博格（Jean Heiberg）",
+  "name_en": "Jean Heiberg",
+  "lines": "L42–L52",
+  "desc": "挪威画家，与工程师布赫克利斯合作设计爱立信 DHB 1001 胶木手摇电话。"
+ },
+ {
+  "slug": "kaj-bojesen",
+  "type": "person",
+  "title": "卡耶·博乔森（Kaj Bojesen）",
+  "name_en": "Kaj Bojesen",
+  "lines": "L114–L144",
+  "desc": "丹麦银匠，受训于乔治·詹森工作坊，1931 年自开作坊，设计适于批量生产的平板餐具与不锈钢器皿。"
+ },
+ {
+  "slug": "kaj-dessau",
+  "type": "person",
+  "title": "卡耶·德绍（Kaj Dessau）",
+  "name_en": "Kaj Dessau",
+  "lines": "L144–L148",
+  "desc": "丹麦零售商，在哥本哈根创建 BO 商店，以精心设计、价格合理的家居用品推动丹麦现代设计接受。"
+ },
+ {
+  "slug": "kay-fisker",
+  "type": "person",
+  "title": "凯·费舍尔（Kay Fisker）",
+  "name_en": "Kay Fisker",
+  "lines": "L114–L120",
+  "desc": "丹麦建筑师与银器设计师，1919–1927 年为《建筑》杂志撰稿，为 A. 米克尔森设计银茶具与瓶樽。"
+ },
+ {
+  "slug": "kurt-ekholm",
+  "type": "person",
+  "title": "库尔特·耶克霍姆（Kurt Ekholm）",
+  "name_en": "Kurt Ekholm",
+  "lines": "L201–L203",
+  "desc": "芬兰陶艺设计师，1932 年任阿拉伯公司艺术总监，推出 AH 与 AR 简化餐具系列。"
+ },
+ {
+  "slug": "marie-gudme-leth",
+  "type": "person",
+  "title": "玛丽·古德梅·莱斯（Marie Gudme Leth）",
+  "name_en": "Marie Gudme Leth",
+  "lines": "L148–L148",
+  "desc": "丹麦纺织品设计师，创办丹麦花布印刷厂，以绘制民俗母题而非抽象图案的布料著称。"
+ },
+ {
+  "slug": "nora-gulbrandsen",
+  "type": "person",
+  "title": "诺拉·古尔布兰森（Nora Gulbrandsen）",
+  "name_en": "Nora Gulbrandsen",
+  "lines": "L158–L158",
+  "desc": "挪威陶艺家，1928–1945 年任波斯格伦德艺术总监，研究构成主义与包豪斯语言。"
+ },
+ {
+  "slug": "paavo-tynell",
+  "type": "person",
+  "title": "帕沃·泰内尔（Paavo Tynell）",
+  "name_en": "Paavo Tynell",
+  "lines": "L211–L211",
+  "desc": "芬兰金属艺术家，塔伊托·奥伊总设计师，1930 年代主导照明灯具设计。"
+ },
+ {
+  "slug": "peder-a-fisker",
+  "type": "person",
+  "title": "佩德·A. 菲斯克（Peder A. Fisker）",
+  "name_en": "Peder A. Fisker",
+  "lines": "L128–L136",
+  "desc": "丹麦工程师与企业家，1906 年共同创办费舍尔 & 尼尔森公司，设计尼巴斯摩托车与 Nilfisk 吸尘器。"
+ },
+ {
+  "slug": "thorvald-bindesboll",
+  "type": "person",
+  "title": "托瓦德·宾斯保尔（Thorvald Bindesbøll）",
+  "name_en": "Thorvald Bindesbøll",
+  "lines": "L289–L289",
+  "desc": "丹麦建筑师与陶瓷艺术家，1904 年为嘉士伯设计标识与啤酒标签。"
+ },
+ {
+  "slug": "vicke-lindstrand",
+  "type": "person",
+  "title": "维克·林德斯特兰（Vicke Lindstrand）",
+  "name_en": "Vicke Lindstrand",
+  "lines": "L23–L30",
+  "desc": "瑞典雕塑家与玻璃设计师，1920 年代后期加入奥列佛，强调器形与玻璃材料的反射特性。"
+ },
+ {
+  "slug": "werner-west",
+  "type": "person",
+  "title": "沃纳·韦斯特（Werner West）",
+  "name_en": "Werner West",
+  "lines": "L213–L215",
+  "desc": "芬兰家具设计师，1924 年起任斯多克曼百货设计室主任，强调设计服务批量生产。"
+ },
+ {
+  "slug": "wilhelm-kage",
+  "type": "person",
+  "title": "威廉·科格（Wilhelm Kåge）",
+  "name_en": "Wilhelm Kåge",
+  "lines": "L19–L19",
+  "desc": "瑞典陶艺家与海报设计师，1917 年加入古斯塔夫斯贝里，设计平民价格成套餐具“蓝色百合”。"
+ },
+ {
+  "slug": "stockholm",
+  "type": "place",
+  "title": "斯德哥尔摩（Stockholm）",
+  "name_en": "Stockholm",
+  "lines": "L13–L56",
+  "desc": "瑞典首都，瑞典手工艺与设计协会、瑞典锡、1930 年博览会与多家出版社所在地。"
+ },
+ {
+  "slug": "beolit-39-1939",
+  "type": "work",
+  "title": "Beolit 39 收音机（Beolit 39 Radio）",
+  "name_en": "Beolit 39 Radio",
+  "lines": "L138–L140",
+  "desc": "邦 & 奥拉夫森 1939 年推出的流线型胶木收音机，体现技术复杂性与优雅视觉的结合。"
+ },
+ {
+  "slug": "blue-lily-tableware-1917",
+  "type": "work",
+  "title": "蓝色百合餐具（Blue Lily Tableware）",
+  "name_en": "Blue Lily Tableware",
+  "lines": "L19–L19",
+  "desc": "科格 1917 年为古斯塔夫斯贝里设计的平民价格成套餐具，蓝花与边饰令人想起 19 世纪早期设计。"
+ },
+ {
+  "slug": "carlsberg-beer-label-1904",
+  "type": "work",
+  "title": "嘉士伯啤酒标识（Carlsberg Beer Label）",
+  "name_en": "Carlsberg Beer Label",
+  "lines": "L289–L289",
+  "desc": "宾斯保尔 1904 年为嘉士伯设计的标识与啤酒标签，是丹麦商业艺术传统的源头之一。"
+ },
+ {
+  "slug": "elektrolux-l1-refrigerator-1931",
+  "type": "work",
+  "title": "伊莱克斯 L1 冰箱（Elektrolux L1）",
+  "name_en": "Elektrolux L1",
+  "lines": "L65–L65",
+  "desc": "伊莱克斯 1931–1937 年生产的第一台冰箱，源于两名瑞典工程学生的高温转低温机器专利。"
+ },
+ {
+  "slug": "ericsson-dhb-1001-1932",
+  "type": "work",
+  "title": "爱立信 DHB 1001 电话（Ericsson DHB 1001）",
+  "name_en": "Ericsson DHB 1001",
+  "lines": "L52–L52",
+  "desc": "海博格与布赫克利斯设计的胶木手摇电话，1932 年投产，弯曲底座内置拨号机构。"
+ },
+ {
+  "slug": "eva-chair-1934",
+  "type": "work",
+  "title": "Eva 椅（Eva Chair）",
+  "name_en": "Eva Chair",
+  "lines": "L82–L82",
+  "desc": "马森 1934 年设计的弯曲压层木与网状织物椅，因无厂商能生产而由本人作坊制造。"
+ },
+ {
+  "slug": "husqvarna-motorcycle-1938",
+  "type": "work",
+  "title": "富世华摩托车（Husqvarna Motorcycle, 1938）",
+  "name_en": "Husqvarna Motorcycle",
+  "lines": "L72–L72",
+  "desc": "富世华 1938 年的大型四冲程摩托车，与哈雷、宝马同类，后转向二冲程小排量。"
+ },
+ {
+  "slug": "luxo-l1-1937",
+  "type": "work",
+  "title": "Luxo L-1 台灯（Luxo L-1 Lamp）",
+  "name_en": "Luxo L-1 Lamp",
+  "lines": "L165–L165",
+  "desc": "雅各布森 1937 年推出的可调工作灯，改造自卡沃丁 1934 年 Anglepoise 的弹性张力结构。"
+ },
+ {
+  "slug": "praktika-tableware-1933",
+  "type": "work",
+  "title": "布拉格提卡餐具（Praktika Tableware）",
+  "name_en": "Praktika Tableware",
+  "lines": "L80–L82",
+  "desc": "科格 1933 年为古斯塔夫斯贝里设计的餐具，每件有绿色圆环、可嵌套存放，刻意不参照民族传统。"
+ },
+ {
+  "slug": "savoy-vase-1936",
+  "type": "work",
+  "title": "萨沃伊花瓶（Savoy Vase）",
+  "name_en": "Savoy Vase",
+  "lines": "L193–L193",
+  "desc": "阿尔托 1936 年卡尔胡拉-伊塔拉竞赛获奖花瓶，波形轮廓源自芬兰海岸线，因赫尔辛基萨沃伊饭店得名。"
+ }
+]

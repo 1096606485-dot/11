@@ -1,6 +1,6 @@
 ---
 title: 威廉·莫里斯（汽车制造商，William Morris）
-name_en: William Morris
+name_en: William Morris (car maker)
 name_original: William Morris
 language_original: en
 type: person

@@ -1,0 +1,306 @@
+[
+ {
+  "slug": "armistice-1918",
+  "type": "event",
+  "title": "1918 年停战（Armistice of 1918）",
+  "name_en": "Armistice of 1918",
+  "lines": "L7–L7",
+  "desc": "1918 年底协约国击败同盟国后的停战，结束第一次世界大战。"
+ },
+ {
+  "slug": "assassination-of-archduke-franz-ferdinand",
+  "type": "event",
+  "title": "萨拉热窝刺杀事件（Assassination of Archduke Franz Ferdinand）",
+  "name_en": "Assassination of Archduke Franz Ferdinand",
+  "lines": "L7–L7",
+  "desc": "1914 年塞尔维亚民族主义者在萨拉热窝刺杀奥匈帝国王位继承人斐迪南大公，成为一战导火索。"
+ },
+ {
+  "slug": "luddendorf-fund",
+  "type": "institution",
+  "title": "鲁登道夫残疾人基金（Luddendorf Fund）",
+  "name_en": "Luddendorf Fund",
+  "lines": "L81–L81",
+  "desc": "德国为战争致残人士设立的基金，霍尔维恩为其设计伤残士兵海报；书中拼作 Luddendorf。"
+ },
+ {
+  "slug": "poster-friends-association",
+  "type": "institution",
+  "title": "海报之友协会（Poster Friends Association）",
+  "name_en": "Poster Friends Association",
+  "lines": "L79–L79",
+  "desc": "德国战前推广“适当的海报派”运动的协会，委托伯恩哈德、尔特等设计师创作战时海报。"
+ },
+ {
+  "slug": "vickers",
+  "type": "institution",
+  "title": "维克斯父子公司（Vickers, Sons & Company）",
+  "name_en": "Vickers, Sons & Company",
+  "lines": "L15–L15",
+  "desc": "英国军备企业，1896 年收购生产马克沁机枪的公司；1912 年其维氏机枪被英军采用，并用于飞机、坦克与高射炮。"
+ },
+ {
+  "slug": "abel-faivre",
+  "type": "person",
+  "title": "亚伯·费夫雷（Abel Faivre）",
+  "name_en": "Abel Faivre",
+  "lines": "L85–L85",
+  "desc": "法国艺术家，参与法国一战海报宣传。"
+ },
+ {
+  "slug": "alfred-leete",
+  "type": "person",
+  "title": "艾尔弗雷德·利特（Alfred Leete）",
+  "name_en": "Alfred Leete",
+  "lines": "L69–L69",
+  "desc": "英国插画师，1916 年创作基奇纳勋爵手指指向观者的征兵海报《你的国家需要你》。"
+ },
+ {
+  "slug": "archduke-franz-ferdinand",
+  "type": "person",
+  "title": "斐迪南大公（Archduke Franz Ferdinand）",
+  "name_en": "Archduke Franz Ferdinand",
+  "lines": "L7–L7",
+  "desc": "奥匈帝国王位继承人，1914 年在萨拉热窝被塞尔维亚民族主义者刺杀，成为第一次世界大战的导火索。"
+ },
+ {
+  "slug": "barnes-wallis",
+  "type": "person",
+  "title": "巴恩斯·沃利斯（Barnes Wallis）",
+  "name_en": "Barnes Wallis",
+  "lines": "L59–L59",
+  "desc": "英国飞艇设计师，战时为维克斯公司设计三种飞艇，并与普拉特设计 R80。"
+ },
+ {
+  "slug": "e-v-kealy",
+  "type": "person",
+  "title": "E.V. 凯利（E.V. Kealy）",
+  "name_en": "E.V. Kealy",
+  "lines": "L69–L69",
+  "desc": "英国海报设计者，设计标语为“英国女性的呼吁——向前进！”的征兵海报。"
+ },
+ {
+  "slug": "erich-maria-remarque",
+  "type": "person",
+  "title": "埃里希·玛丽亚·雷马克（Erich Maria Remarque）",
+  "name_en": "Erich Maria Remarque",
+  "lines": "L11–L11",
+  "desc": "德国作家，小说《西线无战事》回忆第一次世界大战的堑壕战经历。"
+ },
+ {
+  "slug": "frank-brangwyn",
+  "type": "person",
+  "title": "弗兰克·布兰格温（Frank Brangwyn）",
+  "name_en": "Frank Brangwyn",
+  "lines": "L69–L69",
+  "desc": "英国画家与绘图员，以严酷战争暴行图像促使公众购买战争债券。"
+ },
+ {
+  "slug": "geoffrey-de-havilland",
+  "type": "person",
+  "title": "杰弗里·德·哈维兰（Geoffrey De Havilland）",
+  "name_en": "Geoffrey De Havilland",
+  "lines": "L31–L39",
+  "desc": "英国飞机设计师，设计 BE2 与 DH4 双翼飞机；DH4 设计成功，美国选择生产近 5000 架。"
+ },
+ {
+  "slug": "h-b-pratt",
+  "type": "person",
+  "title": "H.B. 普拉特（H.B. Pratt）",
+  "name_en": "H.B. Pratt",
+  "lines": "L59–L59",
+  "desc": "英国飞艇设计者，与沃利斯合作设计流线型 R80 飞艇。"
+ },
+ {
+  "slug": "h-r-hopps",
+  "type": "person",
+  "title": "H.R. 霍普斯（H. R. Hopps）",
+  "name_en": "H. R. Hopps",
+  "lines": "L73–L73",
+  "desc": "美国插画家，绘制《毁灭这只怪兽》，以戴德军头盔的猿猴抱晕倒女子表现敌人。"
+ },
+ {
+  "slug": "henry-raleigh",
+  "type": "person",
+  "title": "亨利·罗利（Henry Raleigh）",
+  "name_en": "Henry Raleigh",
+  "lines": "L73–L73",
+  "desc": "美国插画家，绘制《野人或家庭》，表现德国士兵攻击抱婴妇女。"
+ },
+ {
+  "slug": "howard-chandler-christy",
+  "type": "person",
+  "title": "霍华德·钱德勒·克里斯蒂（Howard Chandler Christy）",
+  "name_en": "Howard Chandler Christy",
+  "lines": "L71–L73",
+  "desc": "美国插画家，以“克里斯蒂女孩”形象绘制海军招募海报。"
+ },
+ {
+  "slug": "hugo-junkers",
+  "type": "person",
+  "title": "雨果·容克斯（Hugo Junkers）",
+  "name_en": "Hugo Junkers",
+  "lines": "L39–L51",
+  "desc": "德国飞机设计师，在德绍建立飞机制造厂，以硬铝制造容克斯 J1 单翼机。"
+ },
+ {
+  "slug": "john-warren-norton",
+  "type": "person",
+  "title": "约翰·沃伦·诺顿（John Warren Norton）",
+  "name_en": "John Warren Norton",
+  "lines": "L73–L73",
+  "desc": "美国插画家，设计《远离美国》海报，以血染的德国军靴表现德国劫掠欲望。"
+ },
+ {
+  "slug": "joseph-c-leyendecker",
+  "type": "person",
+  "title": "约瑟夫·C. 里因德克（Joseph C. Leyendecker）",
+  "name_en": "Joseph C. Leyendecker",
+  "lines": "L71–L71",
+  "desc": "美国插画家，绘画宣传部招募的主要海报艺术家之一。"
+ },
+ {
+  "slug": "jules-jean-louis-forain",
+  "type": "person",
+  "title": "朱尔斯·让·路易·福兰（Jules Jean-Louis Forain）",
+  "name_en": "Jules Jean-Louis Forain",
+  "lines": "L85–L85",
+  "desc": "法国艺术家，参与法国一战海报宣传。"
+ },
+ {
+  "slug": "lord-beaverbrook",
+  "type": "person",
+  "title": "比弗布鲁克勋爵（Lord Beaverbrook）",
+  "name_en": "Lord Beaverbrook",
+  "lines": "L67–L67",
+  "desc": "加拿大报业大亨，负责英国国家级政府信息部，专事对敌国宣传。"
+ },
+ {
+  "slug": "lord-northcliffe",
+  "type": "person",
+  "title": "诺斯克利夫勋爵（Lord Northcliffe）",
+  "name_en": "Lord Northcliffe",
+  "lines": "L67–L67",
+  "desc": "英国报业大亨，拥有《伦敦时报》等报纸，参与信息部领导。"
+ },
+ {
+  "slug": "louis-charles-breguet",
+  "type": "person",
+  "title": "路易斯-夏尔·布雷盖（Louis-Charles Breguet）",
+  "name_en": "Louis-Charles Breguet",
+  "lines": "L31–L41",
+  "desc": "法国飞机设计师，以硬铝与铝合金制造宝玑 14 多用途飞机，战后创立航空运输公司。"
+ },
+ {
+  "slug": "louis-raemakers",
+  "type": "person",
+  "title": "路易斯·雷马克斯（Louis Raemakers）",
+  "name_en": "Louis Raemakers",
+  "lines": "L67–L67",
+  "desc": "荷兰画家、漫画家，为英国战时宣传部首本小册子绘制贬抑德国士兵的漫画。"
+ },
+ {
+  "slug": "marcello-dudovich",
+  "type": "person",
+  "title": "马尔切洛·达多维奇（Marcello Dudovich）",
+  "name_en": "Marcello Dudovich",
+  "lines": "L85–L85",
+  "desc": "意大利海报设计师，参与意大利一战海报宣传。"
+ },
+ {
+  "slug": "mihaly-biro",
+  "type": "person",
+  "title": "米哈利·比罗（Mihaly Biró）",
+  "name_en": "Mihaly Biró",
+  "lines": "L85–L85",
+  "desc": "匈牙利海报设计师，参与本国一战海报宣传。"
+ },
+ {
+  "slug": "savile-lumley",
+  "type": "person",
+  "title": "萨维尔·卢姆利（Savile Lumley）",
+  "name_en": "Savile Lumley",
+  "lines": "L69–L69",
+  "desc": "英国插画师，创作《爸爸，你在战争中做了什么？》海报，以父亲与子女的家庭场景动员参军。"
+ },
+ {
+  "slug": "sarajevo",
+  "type": "place",
+  "title": "萨拉热窝（Sarajevo）",
+  "name_en": "Sarajevo",
+  "lines": "L7–L7",
+  "desc": "波斯尼亚城市，1914 年斐迪南大公在此遇刺，触发第一次世界大战。"
+ },
+ {
+  "slug": "all-quiet-on-the-western-front",
+  "type": "publication",
+  "title": "《西线无战事》（All Quiet on the Western Front）",
+  "name_en": "All Quiet on the Western Front",
+  "lines": "L11–L11",
+  "desc": "雷马克的小说，回忆第一次世界大战的堑壕战经历。"
+ },
+ {
+  "slug": "recruitment-poster",
+  "type": "term",
+  "title": "征兵海报（Recruitment Poster）",
+  "name_en": "Recruitment Poster",
+  "lines": "L69–L69",
+  "desc": "一战期间用于招募志愿兵的海报类型，常以权威人物指认、羞耻或情感诉求动员男性参军。"
+ },
+ {
+  "slug": "war-bond-poster",
+  "type": "term",
+  "title": "战争债券海报（War Bond Poster）",
+  "name_en": "War Bond Poster",
+  "lines": "L69–L81",
+  "desc": "一战期间宣传购买战争债券/战争贷款的海报类型，德英美等国均大量使用。"
+ },
+ {
+  "slug": "char-schneider-tank",
+  "type": "work",
+  "title": "焦施耐德坦克（Char Schneider）",
+  "name_en": "Char Schneider",
+  "lines": "L21–L21",
+  "desc": "法国施耐德公司生产的坦克，1917 年引进时表现不佳，法军遂改用英国马克 V 型。"
+ },
+ {
+  "slug": "junkers-j1",
+  "type": "work",
+  "title": "容克斯 J1（Junkers J1）",
+  "name_en": "Junkers J1",
+  "lines": "L49–L51",
+  "desc": "1916 年底完成的容克斯单翼机，机身采用硬铝，沉重装甲可抵御地面火力。"
+ },
+ {
+  "slug": "keep-these-off-usa-poster",
+  "type": "work",
+  "title": "《远离美国》海报（Keep These off the USA）",
+  "name_en": "Keep These off the USA",
+  "lines": "L73–L73",
+  "desc": "诺顿设计的海报，以一双血染的德国军靴表现德国劫掠欲望。"
+ },
+ {
+  "slug": "nieuport-11",
+  "type": "work",
+  "title": "纽波特 11（Nieuport 11）",
+  "name_en": "Nieuport 11",
+  "lines": "L41–L41",
+  "desc": "法国小型战斗机，因体积小巧被称为“宝宝”或“婴儿”。"
+ },
+ {
+  "slug": "r80-airship",
+  "type": "work",
+  "title": "R80 飞艇（R80 Airship）",
+  "name_en": "R80 Airship",
+  "lines": "L59–L59",
+  "desc": "沃利斯与普拉特在现有飞艇基础上设计的流线型飞艇，具子弹头与超薄气动外形，使用有限次数后退役。"
+ },
+ {
+  "slug": "vickers-machine-gun",
+  "type": "work",
+  "title": "维氏机枪（Vickers Machine Gun）",
+  "name_en": "Vickers Machine Gun",
+  "lines": "L15–L15",
+  "desc": "维克斯公司在马克沁机枪基础上改良的机枪，1912 年被英军采用，1916 年后装于飞机，并用于坦克与高射炮。"
+ }
+]

@@ -1,0 +1,370 @@
+[
+ {
+  "slug": "1388-anti-pollution-act",
+  "type": "event",
+  "title": "1388 年英国反污染法案（1388 English Anti-Pollution Act）",
+  "name_en": "1388 English Anti-Pollution Act",
+  "lines": "L80–L80",
+  "desc": "英国议会通过的第一个国家性反污染法案，禁止向河道或城市公共空间倾倒垃圾，要求运至城外。"
+ },
+ {
+  "slug": "crusades",
+  "type": "event",
+  "title": "十字军东征（Crusades）",
+  "name_en": "Crusades",
+  "lines": "L177–L177",
+  "desc": "11 世纪起欧洲基督教势力对近东的军事远征；文本以其为伊斯兰世界广泛使用水磨的时间参照。"
+ },
+ {
+  "slug": "abbasid-dynasty",
+  "type": "institution",
+  "title": "阿拔斯王朝（Abbasid Dynasty）",
+  "name_en": "Abbasid Dynasty",
+  "lines": "L169–L169",
+  "desc": "750—1258 年伊斯兰哈里发王朝，以巴格达为中心，与中国大量贸易并推动造纸、学术与书籍生产。"
+ },
+ {
+  "slug": "benedictine-order",
+  "type": "institution",
+  "title": "本笃会（Benedictine Order）",
+  "name_en": "Benedictine Order",
+  "lines": "L19–L19",
+  "desc": "中世纪西欧修道会，强调体力劳动与冥想、礼拜诵读之间的兼容，并在修道院中发展手工艺与缮写。"
+ },
+ {
+  "slug": "cistercian-order",
+  "type": "institution",
+  "title": "西多会（Cistercian Order）",
+  "name_en": "Cistercian Order",
+  "lines": "L19–L19",
+  "desc": "12 世纪具有远见的改革修道会，因采用机械装置组合而声名远播。"
+ },
+ {
+  "slug": "herakh-school",
+  "type": "institution",
+  "title": "赫拉特书法与细密画学院（Herat School）",
+  "name_en": "Herat School",
+  "lines": "L151–L151",
+  "desc": "14 世纪晚期至 16 世纪早期在呼罗珊赫拉特建立的书法与袖珍画学院。"
+ },
+ {
+  "slug": "scriptorium",
+  "type": "institution",
+  "title": "缮写室（Scriptorium）",
+  "name_en": "Scriptorium",
+  "lines": "L17–L17",
+  "desc": "修道院内制作与装饰手抄本的专门工坊，内部分工包括抄写员、饰稿员与负责编排的作家。"
+ },
+ {
+  "slug": "abd-al-malik",
+  "type": "person",
+  "title": "阿卜杜勒·麦利克（Abd al-Malik）",
+  "name_en": "Abd al-Malik",
+  "lines": "L139–L139",
+  "desc": "7 世纪末哈里发，宣布阿拉伯语为伊斯兰教官方语言，并下令以文字替换硬币上的统治者肖像。"
+ },
+ {
+  "slug": "bint-al-ibari",
+  "type": "person",
+  "title": "本特·艾巴瑞（Bint al-Ibari）",
+  "name_en": "Bint al-Ibari",
+  "lines": "L149–L149",
+  "desc": "12 世纪杰出女性书法家，曾随伊本·巴瓦卜学习，据说抄写《古兰经》达数千卷。"
+ },
+ {
+  "slug": "dagobert",
+  "type": "person",
+  "title": "达戈贝特（Dagobert I）",
+  "name_en": "Dagobert I",
+  "lines": "L55–L55",
+  "desc": "墨洛温王朝法兰克国王，其铁质折叠椅被视为 7 世纪早期金属工艺的代表。"
+ },
+ {
+  "slug": "duc-de-berry",
+  "type": "person",
+  "title": "贝里公爵（Duc de Berry）",
+  "name_en": "Duc de Berry",
+  "lines": "L119–L119",
+  "desc": "法国贵族赞助人，15 世纪早期开办书写室并委托林堡兄弟制作《豪华时祷书》。"
+ },
+ {
+  "slug": "ibn-al-bawwab",
+  "type": "person",
+  "title": "伊本·巴瓦卜（Ibn al-Bawwab）",
+  "name_en": "Ibn al-Bawwab",
+  "lines": "L149–L149",
+  "desc": "10—11 世纪书法家，以学者体与雷哈尼体丰富伊本·穆格莱的规则，并挑战其权威。"
+ },
+ {
+  "slug": "kamal-ud-din-behzad",
+  "type": "person",
+  "title": "卡马尔·丁·博扎德（Kamal ud-Din Behzad）",
+  "name_en": "Kamal ud-Din Behzad",
+  "lines": "L151–L151",
+  "desc": "赫拉特学院最著名的细密画家，在袖珍画中加入现实主义元素并深刻影响后世。"
+ },
+ {
+  "slug": "konrad-keyser",
+  "type": "person",
+  "title": "康拉德·凯泽（Konrad Keyser）",
+  "name_en": "Konrad Keyser",
+  "lines": "L31–L31",
+  "desc": "15 世纪军事作家，《战争防御工事》记述攻城锤、大炮、战车、火箭与刑具，并强调枪支生产的标准方法。"
+ },
+ {
+  "slug": "limbourg-brothers",
+  "type": "person",
+  "title": "林堡兄弟（Limbourg Brothers）",
+  "name_en": "Limbourg Brothers",
+  "lines": "L119–L119",
+  "desc": "来自荷兰的三兄弟画师，受贝里公爵招募，1412—1416 年间绘制《豪华时祷书》但未及完成。"
+ },
+ {
+  "slug": "roger-bacon",
+  "type": "person",
+  "title": "罗吉尔·培根（Roger Bacon）",
+  "name_en": "Roger Bacon",
+  "lines": "L82–L82",
+  "desc": "英国方济会修士，预言无桨船、汽车、飞行器与潜水器，并在《论艺术和自然界的秘密》中记录欧洲最早火药配方。"
+ },
+ {
+  "slug": "villard-de-honnecourt",
+  "type": "person",
+  "title": "维拉尔·德·奥内库尔（Villard de Honnecourt）",
+  "name_en": "Villard de Honnecourt",
+  "lines": "L82–L82",
+  "desc": "13 世纪建筑师与绘图师，其画集涵盖建筑、机械、动物与人体，展现以素描探索万物的广泛好奇心。"
+ },
+ {
+  "slug": "yaqut-al-mustasimi",
+  "type": "person",
+  "title": "雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi）",
+  "name_en": "Yaqut al-Mustasimi",
+  "lines": "L149–L149",
+  "desc": "13 世纪书法家，改良书法笔笔尖以写出更精细多变的线条，被称为书法家“苏丹”。"
+ },
+ {
+  "slug": "baghdad",
+  "type": "place",
+  "title": "巴格达（Baghdad）",
+  "name_en": "Baghdad",
+  "lines": "L179–L179",
+  "desc": "阿拔斯王朝都城，巴努·穆萨兄弟受哈里发委任编著《精巧装置之书》的中心。"
+ },
+ {
+  "slug": "chartres",
+  "type": "place",
+  "title": "沙特尔（Chartres）",
+  "name_en": "Chartres",
+  "lines": "L90–L90",
+  "desc": "法国城市，哥特式沙特尔大教堂所在地。"
+ },
+ {
+  "slug": "faenza",
+  "type": "place",
+  "title": "法恩扎（Faenza）",
+  "name_en": "Faenza",
+  "lines": "L173–L173",
+  "desc": "意大利陶器生产城市，15 世纪上半叶起生产阿尔巴雷洛药罐。"
+ },
+ {
+  "slug": "iona",
+  "type": "place",
+  "title": "爱奥那岛（Iona）",
+  "name_en": "Iona",
+  "lines": "L110–L110",
+  "desc": "苏格兰西海岸岛屿，其 8 世纪修道院可能是《凯尔经》的编撰地。"
+ },
+ {
+  "slug": "kells",
+  "type": "place",
+  "title": "凯尔斯（Kells）",
+  "name_en": "Kells",
+  "lines": "L110–L110",
+  "desc": "爱尔兰修道院城镇，《凯尔经》约在编成一个世纪后传入此地。"
+ },
+ {
+  "slug": "khurasan",
+  "type": "place",
+  "title": "呼罗珊（Khurasan）",
+  "name_en": "Khurasan",
+  "lines": "L151–L151",
+  "desc": "伊朗东部历史地区，赫拉特书法与细密画学院所在区域。"
+ },
+ {
+  "slug": "moorish-spain",
+  "type": "place",
+  "title": "摩尔西班牙（Moorish Spain）",
+  "name_en": "Moorish Spain",
+  "lines": "L173–L173",
+  "desc": "穆斯林统治下的伊比利亚地区，摩尔陶器与阿尔巴雷洛罐的产地。"
+ },
+ {
+  "slug": "rouen",
+  "type": "place",
+  "title": "鲁昂（Rouen）",
+  "name_en": "Rouen",
+  "lines": "L90–L90",
+  "desc": "法国诺曼底城市，鲁昂大教堂所在地。"
+ },
+ {
+  "slug": "books-of-hours",
+  "type": "publication",
+  "title": "《祈祷书》（Books of Hours）",
+  "name_en": "Books of Hours",
+  "lines": "L114–L114",
+  "desc": "13 世纪末起流行的私人祷告书，含每日每时诵读的经文、祷告词与圣徒日历，推动修道院外的书写编辑室。"
+ },
+ {
+  "slug": "albarello",
+  "type": "term",
+  "title": "阿尔巴雷洛罐（Albarello）",
+  "name_en": "Albarello",
+  "lines": "L173–L173",
+  "desc": "源自摩尔西班牙药罐、15 世纪在佛罗伦萨与法恩扎生产的圆柱形药罐，意大利样式装饰更丰富。"
+ },
+ {
+  "slug": "chain-mail",
+  "type": "term",
+  "title": "锁子甲（Chain Mail）",
+  "name_en": "Chain Mail",
+  "lines": "L29–L29",
+  "desc": "由小铁环相连形成网格曲面的盔甲，13 世纪末至 14 世纪初被板甲与头盔取代。"
+ },
+ {
+  "slug": "epigraphic-ware",
+  "type": "term",
+  "title": "铭文器（Epigraphic Ware）",
+  "name_en": "Epigraphic Ware",
+  "lines": "L169–L169",
+  "desc": "9—11 世纪以阿拉伯铭文为主要装饰的陶器风格。"
+ },
+ {
+  "slug": "eyeglasses",
+  "type": "term",
+  "title": "眼镜（Eyeglasses）",
+  "name_en": "Eyeglasses",
+  "lines": "L84–L84",
+  "desc": "1286 年前后已在比萨常见，核心发明是包绕镜片、以金属拱连接置于鼻梁的镜架。"
+ },
+ {
+  "slug": "feudal-manor",
+  "type": "term",
+  "title": "封建庄园（Feudal Manor）",
+  "name_en": "Feudal Manor",
+  "lines": "L17–L17",
+  "desc": "西欧农业经济围绕封建领主的大型庄园组织，农民以耕种与部分收成换取领主庇护。"
+ },
+ {
+  "slug": "lustreware",
+  "type": "term",
+  "title": "光瓷（Lustreware）",
+  "name_en": "Lustreware",
+  "lines": "L169–L169",
+  "desc": "表面金属光泽产生虹彩效果的釉陶，9 世纪后在伊斯兰世界十分流行。"
+ },
+ {
+  "slug": "mechanical-clock",
+  "type": "term",
+  "title": "机械钟（Mechanical Clock）",
+  "name_en": "Mechanical Clock",
+  "lines": "L21–L21",
+  "desc": "13 世纪末已有记录、1370 年巴黎制成现代时钟的计时装置；芒福德视其为时间量化与劳动商品化的关键。"
+ },
+ {
+  "slug": "muhaqqaq",
+  "type": "term",
+  "title": "学者体（Muhaqqaq）",
+  "name_en": "Muhaqqaq",
+  "lines": "L149–L149",
+  "desc": "伊本·巴瓦卜发明的典雅书体，通常用于抄写《古兰经》。"
+ },
+ {
+  "slug": "plate-armour",
+  "type": "term",
+  "title": "板甲（Plate Armour）",
+  "name_en": "Plate Armour",
+  "lines": "L29–L29",
+  "desc": "由连接金属板组成的胸甲、腿甲与头盔；15 世纪枪支成为主武器后失去效力，多用于仪式。"
+ },
+ {
+  "slug": "stirrup",
+  "type": "term",
+  "title": "马镫（Stirrup）",
+  "name_en": "Stirrup",
+  "lines": "L27–L27",
+  "desc": "悬挂马鞍两侧的轻型吊环，固定骑手脚部；怀特认为它使骑手在投掷或挥剑时保持稳定。"
+ },
+ {
+  "slug": "trebuchet",
+  "type": "term",
+  "title": "抛石机（Trebuchet）",
+  "name_en": "Trebuchet",
+  "lines": "L70–L70",
+  "desc": "以配重投掷巨石摧毁城堡或城墙的攻城机，概念可追溯至中国周朝，法国早在公元 500 年已使用。"
+ },
+ {
+  "slug": "uncial-script",
+  "type": "term",
+  "title": "安色尔字体（Uncial Script）",
+  "name_en": "Uncial Script",
+  "lines": "L121–L121",
+  "desc": "约 3 世纪复兴的随性大写字母，比罗马方正体与粗糙大写体更适合书写与快速构建文本。"
+ },
+ {
+  "slug": "bellifortis",
+  "type": "work",
+  "title": "《战争防御工事》（Bellifortis）",
+  "name_en": "Bellifortis",
+  "lines": "L31–L31",
+  "desc": "康拉德·凯泽的 15 世纪军事技术手册，涵盖攻城锤、大炮、战车、火箭、战舰与刑具，并强调枪支标准方法。"
+ },
+ {
+  "slug": "dagobert-folding-chair",
+  "type": "work",
+  "title": "达戈贝特铁质折叠椅（Dagobert's Folding Chair）",
+  "name_en": "Dagobert's Folding Chair",
+  "lines": "L55–L55",
+  "desc": "7 世纪墨洛温王朝铁质折叠椅，椅背书扶手饰以复杂纹饰，椅腿作动物造型。"
+ },
+ {
+  "slug": "epistola-de-secretis",
+  "type": "work",
+  "title": "《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis Operibus Artis et Naturae）",
+  "name_en": "Epistola de Secretis Operibus Artis et Naturae",
+  "lines": "L82–L82",
+  "desc": "罗吉尔·培根 1250 年论著，预言无桨船、汽车、飞行器与潜水器，并给出欧洲最早火药配方。"
+ },
+ {
+  "slug": "lindisfarne-gospels",
+  "type": "work",
+  "title": "《林迪斯法恩福音书》（Lindisfarne Gospels）",
+  "name_en": "Lindisfarne Gospels",
+  "lines": "L110–L110",
+  "desc": "凯尔特福音书代表之一，与《凯尔经》《杜若经》共同标志饰稿员艺术的顶峰。"
+ },
+ {
+  "slug": "oak-bedside-cabinet",
+  "type": "work",
+  "title": "橡木床头柜（Oak Bedside Cabinet）",
+  "name_en": "Oak Bedside Cabinet",
+  "lines": "L57–L63",
+  "desc": "13 世纪英国橡木床头柜，可移动、带锁，部分饰有圆形或环形雕刻，是移动家具的经典。"
+ },
+ {
+  "slug": "viking-longship",
+  "type": "work",
+  "title": "维京长船（Viking Longship）",
+  "name_en": "Viking Longship",
+  "lines": "L15–L15",
+  "desc": "维京人带桅杆与方帆、船首弯曲且饰以复杂抽象雕刻的战船；造船业是维京经济的中心。"
+ },
+ {
+  "slug": "villard-portfolio",
+  "type": "work",
+  "title": "维拉尔画集（Villard de Honnecourt Portfolio）",
+  "name_en": "Villard de Honnecourt Portfolio",
+  "lines": "L98–L98",
+  "desc": "13 世纪维拉尔的绘画集，描绘建筑平面、立面、装饰、家具与机械装置，也观察动物与人体。"
+ }
+]

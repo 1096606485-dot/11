@@ -76188,7 +76188,7 @@
     {
       "id": "persons:william-morris-car-maker",
       "title": "威廉·莫里斯（汽车制造商，William Morris）",
-      "name_en": "William Morris",
+      "name_en": "William Morris (car maker)",
       "type": "person",
       "type_zh": "人物",
       "color": "#3B82F6",
@@ -86152,8 +86152,8 @@
     },
     {
       "id": "procedures:igbo-lost-wax-casting",
-      "title": "脱蜡铸造（Lost-Wax Casting）",
-      "name_en": "Lost-Wax Casting",
+      "title": "伊博族脱蜡铸造（Igbo Lost-Wax Casting）",
+      "name_en": "Igbo Lost-Wax Casting",
       "type": "procedure",
       "type_zh": "程序",
       "color": "#EC4899",
@@ -89586,8 +89586,8 @@
     },
     {
       "id": "publications:cabaret-voltaire-journal",
-      "title": "《伏尔泰酒馆》（Cabaret Voltaire）",
-      "name_en": "Cabaret Voltaire",
+      "title": "《伏尔泰酒馆》杂志（Cabaret Voltaire journal）",
+      "name_en": "Cabaret Voltaire journal",
       "type": "publication",
       "type_zh": "出版物",
       "color": "#6366F1",
@@ -90276,8 +90276,8 @@
     },
     {
       "id": "publications:dada-journal",
-      "title": "《达达》（Dada）",
-      "name_en": "Dada",
+      "title": "《达达》杂志（Dada journal）",
+      "name_en": "Dada journal",
       "type": "publication",
       "type_zh": "出版物",
       "color": "#6366F1",
@@ -92191,8 +92191,8 @@
     },
     {
       "id": "publications:hero-pneumatics",
-      "title": "《气体力学》（Pneumatics）",
-      "name_en": "Pneumatics",
+      "title": "《气体力学》（Hero’s Pneumatics）",
+      "name_en": "Hero's Pneumatics",
       "type": "publication",
       "type_zh": "出版物",
       "color": "#6366F1",
@@ -95269,8 +95269,8 @@
     },
     {
       "id": "publications:philon-pneumatics",
-      "title": "《气体力学》（Pneumatics, Philon）",
-      "name_en": "Pneumatics",
+      "title": "《气体力学》（Philon’s Pneumatics）",
+      "name_en": "Philon's Pneumatics",
       "type": "publication",
       "type_zh": "出版物",
       "color": "#6366F1",
@@ -98028,8 +98028,8 @@
     },
     {
       "id": "publications:ulm-journal",
-      "title": "《乌尔姆》季刊（ulm）",
-      "name_en": "ulm",
+      "title": "《乌尔姆》季刊（ulm magazine）",
+      "name_en": "ulm magazine",
       "type": "publication",
       "type_zh": "出版物",
       "color": "#6366F1",
@@ -135332,6 +135332,19 @@
       }
     },
     {
+      "source": "persons:achille-mauzan",
+      "target": "persons:achille-mauzan-argentina",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "2015-margolin-world-history-design-ch19",
+        "source_file": "02-sources/2015-margolin-world-history-design-ch19/original.md",
+        "source_span": "—"
+      }
+    },
+    {
       "source": "persons:adam-poltawski",
       "target": "works:antekwa-poltawskiego",
       "relation_type": "associated_work",
@@ -136945,7 +136958,7 @@
     },
     {
       "source": "persons:austin-cooper",
-      "target": "institutions:lner",
+      "target": "institutions:london-and-north-eastern-railway",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -138882,7 +138895,7 @@
     },
     {
       "source": "persons:dard-hunter",
-      "target": "institutions:roycrafters",
+      "target": "institutions:roycrofters",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -139203,6 +139216,19 @@
         "doc_id": "2017-margolin-world-history-design-ch23",
         "source_file": "02-sources/2017-margolin-world-history-design-ch23/original.md",
         "source_span": "L131"
+      }
+    },
+    {
+      "source": "persons:e-mcknight-kauffer",
+      "target": "persons:edward-mcknight-kauffer",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "2017-margolin-world-history-design-ch23",
+        "source_file": "02-sources/2017-margolin-world-history-design-ch23/original.md",
+        "source_span": "—"
       }
     },
     {
@@ -139649,7 +139675,7 @@
     },
     {
       "source": "persons:elbert-hubbard",
-      "target": "institutions:roycrafters",
+      "target": "institutions:roycrofters",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -145014,6 +145040,19 @@
         "doc_id": "2015-margolin-world-history-design-ch17",
         "source_file": "02-sources/2015-margolin-world-history-design-ch17/original.md",
         "source_span": "L545"
+      }
+    },
+    {
+      "source": "persons:jc-leyendecker",
+      "target": "persons:j-c-leyendecker",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "2015-margolin-world-history-design-ch17",
+        "source_file": "02-sources/2015-margolin-world-history-design-ch17/original.md",
+        "source_span": "—"
       }
     },
     {
@@ -150842,7 +150881,7 @@
     },
     {
       "source": "persons:nigel-gresley",
-      "target": "institutions:lner",
+      "target": "institutions:london-and-north-eastern-railway",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -154469,7 +154508,7 @@
     },
     {
       "source": "persons:theyre-lee-elliott",
-      "target": "persons:e-mcknight-kauffer",
+      "target": "persons:edward-mcknight-kauffer",
       "relation_type": "influenced_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -154742,7 +154781,7 @@
     },
     {
       "source": "persons:tom-purvis",
-      "target": "institutions:lner",
+      "target": "institutions:london-and-north-eastern-railway",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -161241,6 +161280,19 @@
       }
     },
     {
+      "source": "institutions:general-motors-1908",
+      "target": "institutions:general-motors",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "2015-margolin-world-history-design-ch17",
+        "source_file": "02-sources/2015-margolin-world-history-design-ch17/original.md",
+        "source_span": "—"
+      }
+    },
+    {
       "source": "institutions:general-motors",
       "target": "persons:harley-earl",
       "relation_type": "associated_person",
@@ -163357,6 +163409,19 @@
         "doc_id": "2017-margolin-world-history-design-ch23",
         "source_file": "02-sources/2017-margolin-world-history-design-ch23/original.md",
         "source_span": "L217"
+      }
+    },
+    {
+      "source": "institutions:lner",
+      "target": "institutions:london-and-north-eastern-railway",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "2017-margolin-world-history-design-ch23",
+        "source_file": "02-sources/2017-margolin-world-history-design-ch23/original.md",
+        "source_span": "—"
       }
     },
     {
@@ -165671,6 +165736,19 @@
         "doc_id": "2015-margolin-world-history-design-ch13",
         "source_file": "02-sources/2015-margolin-world-history-design-ch13/original.md",
         "source_span": "L318"
+      }
+    },
+    {
+      "source": "institutions:roycrafters",
+      "target": "institutions:roycrofters",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "2015-margolin-world-history-design-ch13",
+        "source_file": "02-sources/2015-margolin-world-history-design-ch13/original.md",
+        "source_span": "—"
       }
     },
     {
@@ -169393,7 +169471,7 @@
     },
     {
       "source": "works:a4-silver-jubilee-1936",
-      "target": "institutions:lner",
+      "target": "institutions:london-and-north-eastern-railway",
       "relation_type": "member_of",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -170832,6 +170910,19 @@
         "doc_id": "wang-shouzhi-world-graphic-design-ch09",
         "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch09/original.md",
         "source_span": "L204"
+      }
+    },
+    {
+      "source": "works:beat-the-whites-with-the-red-wedge-1920",
+      "target": "works:beat-the-whites-1920",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch09",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch09/original.md",
+        "source_span": "—"
       }
     },
     {
@@ -173540,7 +173631,7 @@
     },
     {
       "source": "works:dukw",
-      "target": "institutions:general-motors-1908",
+      "target": "institutions:general-motors",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -176920,7 +177011,7 @@
     },
     {
       "source": "works:kauffer-power-poster-1931",
-      "target": "persons:e-mcknight-kauffer",
+      "target": "persons:edward-mcknight-kauffer",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -178064,7 +178155,7 @@
     },
     {
       "source": "works:m4-sherman",
-      "target": "institutions:general-motors-1908",
+      "target": "institutions:general-motors",
       "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -185005,6 +185096,19 @@
       }
     },
     {
+      "source": "publications:avisa-relation",
+      "target": "publications:avis-relation-oder-zeitung",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "wang-shouzhi-world-graphic-design-ch01",
+        "source_file": "02-sources/wang-shouzhi-world-graphic-design-ch01/original.md",
+        "source_span": "—"
+      }
+    },
+    {
       "source": "publications:bantu-world",
       "target": "persons:solomon-plaatje",
       "relation_type": "associated_person",
@@ -185574,6 +185678,19 @@
         "doc_id": "2015-margolin-world-history-design-ch15",
         "source_file": "02-sources/2015-margolin-world-history-design-ch15/original.md",
         "source_span": "L254"
+      }
+    },
+    {
+      "source": "publications:caras-y-caretas",
+      "target": "publications:caras-y-caretas-rioplatense",
+      "relation_type": "merged_into",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "2015-margolin-world-history-design-ch15",
+        "source_file": "02-sources/2015-margolin-world-history-design-ch15/original.md",
+        "source_span": "—"
       }
     },
     {
@@ -211525,7 +211642,7 @@
       }
     },
     {
-      "source": "persons:e-mcknight-kauffer",
+      "source": "persons:edward-mcknight-kauffer",
       "target": "persons:theyre-lee-elliott",
       "relation_type": "influenced",
       "relation_source": "inferred_by_rule",
@@ -220612,7 +220729,7 @@
       }
     },
     {
-      "source": "institutions:lner",
+      "source": "institutions:london-and-north-eastern-railway",
       "target": "works:a4-silver-jubilee-1936",
       "relation_type": "contains",
       "relation_source": "inferred_by_rule",
@@ -224291,7 +224408,7 @@
       }
     },
     {
-      "source": "institutions:general-motors-1908",
+      "source": "institutions:general-motors",
       "target": "works:dukw",
       "relation_type": "creator_of",
       "relation_source": "inferred_by_rule",
@@ -227281,7 +227398,7 @@
       }
     },
     {
-      "source": "persons:e-mcknight-kauffer",
+      "source": "persons:edward-mcknight-kauffer",
       "target": "works:kauffer-power-poster-1931",
       "relation_type": "creator_of",
       "relation_source": "inferred_by_rule",
@@ -245034,9 +245151,9 @@
   },
   "stats": {
     "total_nodes": 4516,
-    "total_links": 8446,
-    "relation_index_total": 12934,
-    "skipped_non_unit_relations": 4488,
+    "total_links": 8455,
+    "relation_index_total": 18023,
+    "skipped_non_unit_relations": 9568,
     "by_type": {
       "person": 1738,
       "institution": 682,

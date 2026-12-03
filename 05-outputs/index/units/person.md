@@ -1,0 +1,1739 @@
+# 人物（1735）
+
+> 类型 `person`；按标题排序。
+
+- [A. W. N. 普金（A. W. N. Pugin）](../../../04-knowledge/units/persons/a-w-n-pugin.md) · A. W. N. Pugin — 马格林 · 0 关系
+- [A.M. 卡桑德拉（A.M. Cassandre）](../../../04-knowledge/units/persons/a-m-cassandre.md) · A.M. Cassandre — 马格林 · 3 关系
+- [B. 弗兰克·帕尔默（B. Frank Palmer）](../../../04-knowledge/units/persons/b-frank-palmer.md) · B. Frank Palmer — 马格林 · 0 关系
+- [B. 扎利安尼辛（B. Zemlyanitsyn）](../../../04-knowledge/units/persons/b-zemlyanitsyn.md) · B. Zemlyanitsyn — 马格林 · 0 关系
+- [C.D. 豪（C.D. Howe）](../../../04-knowledge/units/persons/c-d-howe.md) · C.D. Howe — 马格林 · 1 关系
+- [C.R.W. 内文森（C. R. W. Nevinson）](../../../04-knowledge/units/persons/c-r-w-nevinson.md) · C. R. W. Nevinson — 马格林 · 2 关系
+- [D. G. 帕克（D. G. Phalke）](../../../04-knowledge/units/persons/d-g-phalke.md) · D. G. Phalke — 马格林 · 1 关系
+- [E. B. 哈弗尔（E. B. Havell）](../../../04-knowledge/units/persons/e-b-havell.md) · E. B. Havell — 马格林 · 3 关系
+- [E. 麦克奈特·考夫（E. McKnight Kauffer）](../../../04-knowledge/units/persons/edward-mcknight-kauffer.md) · E. McKnight Kauffer — 马格林 · 1 关系
+- [E.T.（鲍勃）·格里高利（E. T. Gregorie）](../../../04-knowledge/units/persons/e-t-gregorie.md) · E. T. Gregorie — 马格林 · 1 关系
+- [E.V. 凯利（E.V. Kealy）](../../../04-knowledge/units/persons/e-v-kealy.md) · E.V. Kealy — 马格林 · 0 关系
+- [G. V. 乔什（G. V. Joshi）](../../../04-knowledge/units/persons/g-v-joshi.md) · G. V. Joshi — 马格林 · 0 关系
+- [H. V. 迈耶罗维茨（H. V. Meyerowitz）](../../../04-knowledge/units/persons/h-v-meyerowitz.md) · H. V. Meyerowitz — 马格林 · 1 关系
+- [H.B. 普拉特（H.B. Pratt）](../../../04-knowledge/units/persons/h-b-pratt.md) · H.B. Pratt — 马格林 · 0 关系
+- [H.G. 威尔斯（H.G. Wells）](../../../04-knowledge/units/persons/h-g-wells.md) · H.G. Wells — 马格林 · 1 关系
+- [H.R. 霍普斯（H. R. Hopps）](../../../04-knowledge/units/persons/h-r-hopps.md) · H. R. Hopps — 马格林 · 0 关系
+- [J. B. 丹卡（J. B. Danquah）](../../../04-knowledge/units/persons/j-b-danquah.md) · J. B. Danquah — 马格林 · 0 关系
+- [J. B. 邓禄普（J.B. Dunlop）](../../../04-knowledge/units/persons/j-b-dunlop.md) · J.B. Dunlop — 马格林 · 0 关系
+- [J. C. 莱恩德克（J. C. Leyendecker）](../../../04-knowledge/units/persons/j-c-leyendecker.md) · J. C. Leyendecker — 马格林 · 0 关系
+- [J. J. P. 奥德（J. J. P. Oud）](../../../04-knowledge/units/persons/j-j-p-oud.md) · J. J. P. Oud — 马格林 · 1 关系
+- [J. 卡洛斯（J. Carlos）](../../../04-knowledge/units/persons/j-carlos.md) · J. Carlos — 马格林 · 1 关系
+- [J.E.H. 麦克唐纳（J.E.H. MacDonald）](../../../04-knowledge/units/persons/j-e-h-macdonald.md) · J.E.H. MacDonald — 马格林 · 2 关系
+- [M. V. 杜兰代（M. V. Dhurandhar, 1867–1944）](../../../04-knowledge/units/persons/m-v-dhurandhar.md) · M. V. Dhurandhar — 马格林 · 2 关系
+- [M. 布拉诺夫（M. Bulanov）](../../../04-knowledge/units/persons/m-bulanov.md) · M. Bulanov — 马格林 · 0 关系
+- [N. G. 斯米尔诺夫（N. G. Smirnov）](../../../04-knowledge/units/persons/n-g-smirnov.md) · N. G. Smirnov — 马格林 · 0 关系
+- [N.C.韦思（N.C. Wyeth）](../../../04-knowledge/units/persons/n-c-wyeth.md) · N.C. Wyeth — 王受之 · 0 关系
+- [P. S. 斯特拉霍夫（P. S. Strakhov）](../../../04-knowledge/units/persons/p-s-strakhov.md) · P. S. Strakhov — 马格林 · 0 关系
+- [P.W.弗莱（P.W. Fry）](../../../04-knowledge/units/persons/p-w-fry.md) · P.W. Fry — 王受之 · 0 关系
+- [R. C. 达特（R. C. Dutt）](../../../04-knowledge/units/persons/r-c-dutt.md) · R. C. Dutt — 马格林 · 1 关系
+- [R. J. 米切尔（R. J. Mitchell）](../../../04-knowledge/units/persons/rj-mitchell.md) · R. J. Mitchell — 马格林 · 0 关系
+- [R.D. 拉塞尔（R. D. Russell）](../../../04-knowledge/units/persons/r-d-russell.md) · R. D. Russell — 马格林 · 1 关系
+- [R.M. 万纳（R.M. Wanzer）](../../../04-knowledge/units/persons/rm-wanzer.md) · R.M. Wanzer — 马格林 · 1 关系
+- [R.巴克敏斯特·富勒（R. Buckminster Fuller）](../../../04-knowledge/units/persons/buckminster-fuller.md) · R. Buckminster Fuller — 马格林 · 0 关系
+- [S. F. 纳德尔（S. F. Nadel）](../../../04-knowledge/units/persons/s-f-nadel.md) · S. F. Nadel — 马格林 · 0 关系
+- [S. 巴拉拉姆（S. Balaram）](../../../04-knowledge/units/persons/s-balaram.md) · S. Balaram — 马格林 · 0 关系
+- [T.M.克莱兰（T. M. Cleland）](../../../04-knowledge/units/persons/t-m-cleland.md) · T. M. Cleland — 马格林 · 1 关系
+- [W. A. S. 本森（W. A. S. Benson）](../../../04-knowledge/units/persons/w-a-s-benson.md) · W. A. S. Benson — 马格林 · 1 关系
+- [W. H. 吉斯本（W. H. Gispen）](../../../04-knowledge/units/persons/w-h-gispen.md) · W. H. Gispen — 马格林 · 2 关系
+- [W. 安苏明·维拉（W. Essuman Gwira）](../../../04-knowledge/units/persons/w-essuman-gwira.md) · W. Essuman Gwira — 马格林 · 1 关系
+- [W.E.B. 杜波依斯（W. E. B. Du Bois）](../../../04-knowledge/units/persons/w-e-b-du-bois.md) · W. E. B. Du Bois — 马格林 · 0 关系
+- [W.O. 宾利（W. O. Bentley）](../../../04-knowledge/units/persons/w-o-bentley.md) · W. O. Bentley — 马格林 · 0 关系
+- [万尼瓦尔·布什（Vannevar Bush）](../../../04-knowledge/units/persons/vannevar-bush.md) · Vannevar Bush — 马格林 · 1 关系
+- [世宗大王（Sejong the Great）](../../../04-knowledge/units/persons/sejong-the-great.md) · Sejong the Great — 马格林 · 1 关系
+- [严裕棠（Yan Yutang）](../../../04-knowledge/units/persons/yan-yutang.md) · Yan Yutang — 马格林 · 0 关系
+- [中田真之介（Nakata Sadanosuke）](../../../04-knowledge/units/persons/nakata-sadanosuke.md) · Nakata Sadanosuke — 马格林 · 2 关系
+- [丰口克平（Toyoguchi Katsuhei）](../../../04-knowledge/units/persons/toyoguchi-katsuhei.md) · Toyoguchi Katsuhei — 马格林 · 2 关系
+- [丰子恺（Feng Zikai）](../../../04-knowledge/units/persons/feng-zikai.md) · Feng Zikai — 马格林 · 4 关系
+- [丰田喜一郎（Toyoda Kiichiro）](../../../04-knowledge/units/persons/toyoda-kiichiro.md) · Toyoda Kiichiro — 马格林 · 1 关系
+- [丰臣秀吉（Toyotomi Hideyoshi）](../../../04-knowledge/units/persons/toyotomi-hideyoshi.md) · Toyotomi Hideyoshi — 马格林 · 0 关系
+- [丹·比奇·布莱德利（Dan Beach Bradley）](../../../04-knowledge/units/persons/dan-beach-bradley.md) · Dan Beach Bradley — 马格林 · 2 关系
+- [丹克马尔·阿德勒（Dankmar Adler）](../../../04-knowledge/units/persons/dankmar-adler.md) · Dankmar Adler — 王受之 · 1 关系
+- [丹尼尔·伯克利·阿普迪克（Daniel Berkeley Updike）](../../../04-knowledge/units/persons/daniel-berkley-updike.md) · Daniel Berkeley Updike — 马格林 · 1 关系
+- [丹尼尔·威尔逊（Daniel Wilson）](../../../04-knowledge/units/persons/daniel-wilson.md) · Daniel Wilson — 马格林 · 1 关系
+- [丹尼尔·鲍姆博格（Daniel Bomberg）](../../../04-knowledge/units/persons/daniel-bomberg.md) · Daniel Bomberg — 马格林 · 0 关系
+- [丹尼斯·格洛弗（Denis Glover）](../../../04-knowledge/units/persons/denis-glover.md) · Denis Glover — 马格林 · 1 关系
+- [丹特·吉奥科萨（Dante Giacosa）](../../../04-knowledge/units/persons/dante-giacosa.md) · Dante Giacosa — 马格林 · 1 关系
+- [丽丽·莱许（Lilly Reich）](../../../04-knowledge/units/persons/lilly-reich.md) · Lilly Reich — 马格林 · 3 关系
+- [乌美·辛格（Umaid Singh）](../../../04-knowledge/units/persons/umaid-singh.md) · Umaid Singh — 马格林 · 1 关系
+- [乌诺·阿伦（Uno Åhrén）](../../../04-knowledge/units/persons/uno-ahren.md) · Uno Åhrén — 马格林 · 2 关系
+- [乔万尼·帕皮尼（Giovanni Papini）](../../../04-knowledge/units/persons/giovanni-papini.md) · Giovanni Papini — 王受之 · 1 关系
+- [乔尔乔·瓦萨里（Giorgio Vasari）](../../../04-knowledge/units/persons/giorgio-vasari.md) · Giorgio Vasari — 马格林 · 0 关系
+- [乔恩·亚当斯·捷得（Jon Adams Jerde）](../../../04-knowledge/units/persons/jon-adams-jerde.md) · Jon Adams Jerde — 王受之 · 0 关系
+- [乔斯·克莱芒特·奥罗兹科（José Clemente Orozco）](../../../04-knowledge/units/persons/jose-clemente-orozco.md) · José Clemente Orozco — 马格林 · 0 关系
+- [乔斯·瓦斯康塞洛斯（José Vasconcelos）](../../../04-knowledge/units/persons/jose-vasconcelos.md) · José Vasconcelos — 马格林 · 2 关系
+- [乔格·穆赫（Georg Muche）](../../../04-knowledge/units/persons/georg-muche.md) · Georg Muche — 马格林 · 1 关系
+- [乔治-欧仁·奥斯曼（Georges-Eugène Haussmann）](../../../04-knowledge/units/persons/georges-eugene-haussmann.md) · Georges-Eugène Haussmann — 马格林 · 2 关系
+- [乔治·伊士曼（George Eastman）](../../../04-knowledge/units/persons/george-eastman.md) · George Eastman — 马格林 · 0 关系
+- [乔治·伯德伍德（George Birdwood）](../../../04-knowledge/units/persons/george-birdwood.md) · George Birdwood — 马格林 · 3 关系
+- [乔治·克瑞尔（George Creel）](../../../04-knowledge/units/persons/george-creel.md) · George Creel — 马格林 · 1 关系
+- [乔治·克鲁克山（George Cruikshank）](../../../04-knowledge/units/persons/george-cruikshank.md) · George Cruikshank — 马格林 · 0 关系
+- [乔治·博伊德（George Boyd）](../../../04-knowledge/units/persons/george-boyd.md) · George Boyd — 马格林 · 1 关系
+- [乔治·卡沃丹（George Carwardine）](../../../04-knowledge/units/persons/george-carwardine.md) · George Carwardine — 马格林 · 0 关系
+- [乔治·卢奥（Georges Rouault）](../../../04-knowledge/units/persons/georges-rouault.md) · Georges Rouault — 王受之 · 1 关系
+- [乔治·史蒂芬孙（George Stephenson）](../../../04-knowledge/units/persons/george-stephenson.md) · George Stephenson — 马格林 · 0 关系
+- [乔治·吉斯提（George Giusti）](../../../04-knowledge/units/persons/george-giusti.md) · George Giusti — 王受之 · 3 关系
+- [乔治·埃德蒙·斯特里特（George Edmund Street）](../../../04-knowledge/units/persons/george-edmund-street.md) · George Edmund Street — 王受之 · 1 关系
+- [乔治·契尼（George Tscherny）](../../../04-knowledge/units/persons/george-tscherny.md) · George Tscherny — 王受之 · 1 关系
+- [乔治·奥理奥勒（Georges Auriol）](../../../04-knowledge/units/persons/georges-auriol.md) · Georges Auriol — 马格林 · 1 关系
+- [乔治·布拉克（Georges Braque）](../../../04-knowledge/units/persons/georges-braque.md) · Georges Braque — 马格林 · 1 关系
+- [乔治·弗瑞德·凯克（George Fred Keck）](../../../04-knowledge/units/persons/george-fred-keck.md) · George Fred Keck — 马格林 · 2 关系
+- [乔治·德·契里科（Giorgio de Chirico）](../../../04-knowledge/units/persons/giorgio-de-chirico.md) · Giorgio de Chirico — 王受之 · 1 关系
+- [乔治·德·弗尔（Georges de Feure）](../../../04-knowledge/units/persons/georges-de-feure.md) · Georges de Feure — 王受之 · 1 关系
+- [乔治·斯坦伯格（Georgy Stenberg）](../../../04-knowledge/units/persons/georgy-stenberg.md) · Georgy Stenberg — 王受之 · 1 关系
+- [乔治·普尔曼（George Pullman）](../../../04-knowledge/units/persons/george-pullman.md) · George Pullman — 马格林 · 1 关系
+- [乔治·杰森（Georg Jensen）](../../../04-knowledge/units/persons/georg-jensen.md) · Georg Jensen — 马格林 · 1 关系
+- [乔治·格罗兹（George Grosz）](../../../04-knowledge/units/persons/george-grosz.md) · George Grosz — 马格林 · 2 关系
+- [乔治·梵顿格勒（Georges Vantongerloo）](../../../04-knowledge/units/persons/georges-vantongerloo.md) · Georges Vantongerloo — 王受之 · 1 关系
+- [乔治·沃尔顿（George Walton）](../../../04-knowledge/units/persons/george-walton.md) · George Walton — 王受之 · 1 关系
+- [乔治·爱德华·德巴拉茨（Georges-Édouard Desbarats）](../../../04-knowledge/units/persons/georges-desbarats.md) · Georges-Édouard Desbarats — 马格林 · 2 关系
+- [乔治·瓦利斯（George Wallis）](../../../04-knowledge/units/persons/george-wallis.md) · George Wallis — 马格林 · 0 关系
+- [乔治·福克斯（Georg Fuchs）](../../../04-knowledge/units/persons/georg-fuchs.md) · Georg Fuchs — 王受之 · 1 关系
+- [乔治·福德·福斯（George Foote Foss）](../../../04-knowledge/units/persons/george-foote-foss.md) · George Foote Foss — 马格林 · 1 关系
+- [乔治·科利斯（George Corliss）](../../../04-knowledge/units/persons/george-corliss.md) · George Corliss — 马格林 · 0 关系
+- [乔治·萨尔特（George Salter）](../../../04-knowledge/units/persons/george-salter.md) · George Salter — 王受之 · 1 关系
+- [乔治·道（George Dow）](../../../04-knowledge/units/persons/george-dow.md) · George Dow — 王受之 · 2 关系
+- [乔治三世（George III）](../../../04-knowledge/units/persons/george-iii.md) · George III — 王受之 · 0 关系
+- [乔泽·普尔克尼克（Jože Plečnik）](../../../04-knowledge/units/persons/joze-plecnik.md) · Jože Plečnik — 马格林 · 0 关系
+- [乔瓦尼·阿涅利（Giovanni Agnelli）](../../../04-knowledge/units/persons/giovanni-agnelli.md) · Giovanni Agnelli — 马格林 · 0 关系
+- [井上福一郎（Inoue Fusaichiro）](../../../04-knowledge/units/persons/inoue-fusaichiro.md) · Inoue Fusaichiro — 马格林 · 1 关系
+- [井原西鹤（Ihara Saikaku）](../../../04-knowledge/units/persons/ihara-saikaku.md) · Ihara Saikaku — 王受之 · 0 关系
+- [亚伯·古铁雷斯（Abel Gutiérrez）](../../../04-knowledge/units/persons/abel-gutierrez.md) · Abel Gutiérrez — 马格林 · 1 关系
+- [亚伯·尼埃普斯·圣·维克托（Abel Niepce de Saint Victor）](../../../04-knowledge/units/persons/abel-niepce-de-saint-victor.md) · Abel Niepce de Saint Victor — 王受之 · 1 关系
+- [亚伯·费夫雷（Abel Faivre）](../../../04-knowledge/units/persons/abel-faivre.md) · Abel Faivre — 马格林 · 0 关系
+- [亚伯拉罕·嘉顿（Abraham Garton）](../../../04-knowledge/units/persons/abraham-garton.md) · Abraham Garton — 马格林 · 0 关系
+- [亚伯拉罕·林肯（Abraham Lincoln）](../../../04-knowledge/units/persons/abraham-lincoln.md) · Abraham Lincoln — 王受之 · 0 关系
+- [亚历山大·亨特（Alexander Hunter）](../../../04-knowledge/units/persons/alexander-hunter.md) · Alexander Hunter — 马格林 · 1 关系
+- [亚历山大·加德纳（Alexander Gardner）](../../../04-knowledge/units/persons/alexander-gardner.md) · Alexander Gardner — 王受之 · 0 关系
+- [亚历山大·安德雷伊斯（Alexandre de Andreis）](../../../04-knowledge/units/persons/alexandre-de-andreis.md) · Alexandre de Andreis — 马格林 · 0 关系
+- [亚历山大·弗雷（Alejandro Fauré）](../../../04-knowledge/units/persons/alejandro-faure.md) · Alejandro Fauré — 马格林 · 1 关系
+- [亚历山大·托尔梅（Alexander Tolmer）](../../../04-knowledge/units/persons/alexander-tolmer.md) · Alexander Tolmer — 马格林 · 0 关系
+- [亚历山大·斯坦维斯（Alexander Steinweiss）](../../../04-knowledge/units/persons/alexander-steinweiss.md) · Alexander Steinweiss — 王受之 · 1 关系
+- [亚历山大·杰克逊·戴维斯（Alexander Jackson Davis）](../../../04-knowledge/units/persons/alexander-jackson-davis.md) · Alexander Jackson Davis — 马格林 · 1 关系
+- [亚历山大·格拉汉姆·贝尔（Alexander Graham Bell）](../../../04-knowledge/units/persons/alexander-graham-bell.md) · Alexander Graham Bell — 马格林 · 0 关系
+- [亚历山大·泰罗夫（Alexander Tairov）](../../../04-knowledge/units/persons/alexander-tairov.md) · Alexander Tairov — 马格林 · 1 关系
+- [亚历山大·泽尔（Alexander Ezer）](../../../04-knowledge/units/persons/alexander-ezer.md) · Alexander Ezer — 马格林 · 1 关系
+- [亚历山大·瓦特（Aleksander Wat）](../../../04-knowledge/units/persons/aleksander-wat.md) · Aleksander Wat — 王受之 · 1 关系
+- [亚历山大·维斯宁（Alexander Vesnin）](../../../04-knowledge/units/persons/alexander-vesnin.md) · Alexander Vesnin — 马格林 · 0 关系
+- [亚历山大·罗德琴科（Alexander Rodchenko）](../../../04-knowledge/units/persons/alexander-rodchenko.md) · Alexander Rodchenko — 马格林 · 3 关系
+- [亚历山大·莫洛佐夫（Alexander Morozov）](../../../04-knowledge/units/persons/alexander-morozov.md) · Alexander Morozov — 马格林 · 0 关系
+- [亚历山大·萨罗汉恩（Alexander Saroukhan）](../../../04-knowledge/units/persons/alexander-saroukhan.md) · Alexander Saroukhan — 马格林 · 1 关系
+- [亚历山大·里伯曼（Alexander Liberman）](../../../04-knowledge/units/persons/alexander-liberman.md) · Alexander Liberman — 王受之 · 1 关系
+- [亚历山大·阿尔西品科（Alexander Archipenko）](../../../04-knowledge/units/persons/alexander-archipenko.md) · Alexander Archipenko — 王受之 · 1 关系
+- [亚历山大·阿普西特（Alexander P. Apsit）](../../../04-knowledge/units/persons/alexander-apsit.md) · Alexander Apsit — 王受之 · 1 关系
+- [亚历山大的希罗（Hero of Alexandria）](../../../04-knowledge/units/persons/hero-of-alexandria.md) · Hero of Alexandria — 马格林 · 1 关系
+- [亚历山大的特西比乌斯（Ctesibius of Alexandria）](../../../04-knowledge/units/persons/ctesibius.md) · Ctesibius of Alexandria — 马格林 · 1 关系
+- [亚历山德拉·埃克斯特（Alexandra Ekster）](../../../04-knowledge/units/persons/alexandra-ekster.md) · Alexandra Ekster — 马格林 · 0 关系
+- [亚历杭德罗·布斯蒂略（Alejandro Bustillo）](../../../04-knowledge/units/persons/alejandro-bustillo.md) · Alejandro Bustillo — 马格林 · 1 关系
+- [亚历杭德罗·西里奥（Alejandro Sirio）](../../../04-knowledge/units/persons/alejandro-sirio.md) · Alejandro Sirio — 马格林 · 1 关系
+- [亚尔莫·奥尔森（Hjalmar Olson）](../../../04-knowledge/units/persons/hjalmar-olson.md) · Hjalmar Olson — 马格林 · 0 关系
+- [亚布拉罕·达比（Abraham Darby）](../../../04-knowledge/units/persons/abraham-darby.md) · Abraham Darby — 马格林 · 1 关系
+- [亚当·卢卡斯（Adam Lucas）](../../../04-knowledge/units/persons/adam-lucas.md) · Adam Lucas — 马格林 · 0 关系
+- [亚当·斯密（Adam Smith）](../../../04-knowledge/units/persons/adam-smith.md) · Adam Smith — 马格林 · 0 关系
+- [亚森·亚历山大（Arsène Alexandre）](../../../04-knowledge/units/persons/arsene-alexandre.md) · Arsène Alexandre — 马格林 · 1 关系
+- [亚瑟·弗罗斯特（Arthur B. Frost）](../../../04-knowledge/units/persons/arthur-b-frost.md) · Arthur B. Frost — 王受之 · 1 关系
+- [亚瑟·杜赫斯特·赖利（Arthur Dewhurst Riley）](../../../04-knowledge/units/persons/arthur-dewhurst-riley.md) · Arthur Dewhurst Riley — 马格林 · 0 关系
+- [亚瑟·莱森比·利伯提（Arthur Lasenby Liberty）](../../../04-knowledge/units/persons/arthur-lasenby-liberty.md) · Arthur Lasenby Liberty — 马格林 · 1 关系
+- [亚里士多德（Aristotle）](../../../04-knowledge/units/persons/aristotle.md) · Aristotle — 王受之 · 0 关系
+- [亨·维察孔（Hem Wetchakon）](../../../04-knowledge/units/persons/hem-wetchakon.md) · Hem Wetchakon — 马格林 · 1 关系
+- [亨利-罗索·希区柯克（Henry-Russell Hitchcock）](../../../04-knowledge/units/persons/henry-russell-hitchcock.md) · Henry-Russell Hitchcock — 王受之 · 0 关系
+- [亨利·凡·德·维尔德（Henry van de Velde）](../../../04-knowledge/units/persons/henry-van-de-velde.md) · Henry van de Velde — 马格林 · 3 关系
+- [亨利·凯泽（Henry Kaiser）](../../../04-knowledge/units/persons/henry-kaiser.md) · Henry Kaiser — 马格林 · 0 关系
+- [亨利·利兰（Henry Leland）](../../../04-knowledge/units/persons/henry-leland.md) · Henry Leland — 马格林 · 0 关系
+- [亨利·劳伦斯（Henri Laurens）](../../../04-knowledge/units/persons/henri-laurens.md) · Henri Laurens — 王受之 · 1 关系
+- [亨利·卡斯隆（Henry Caslon）](../../../04-knowledge/units/persons/henry-caslon.md) · Henry Caslon — 王受之 · 2 关系
+- [亨利·卡蒂尔-布雷松（Henri Cartier-Bresson）](../../../04-knowledge/units/persons/henri-cartier-bresson.md) · Henri Cartier-Bresson — 王受之 · 1 关系
+- [亨利·厄尔（Harley Earl）](../../../04-knowledge/units/persons/harley-earl.md) · Harley Earl — 马格林 · 1 关系
+- [亨利·弗德利奈（Henry Fourdrinier）](../../../04-knowledge/units/persons/henry-fourdrinier.md) · Henry Fourdrinier — 王受之 · 1 关系
+- [亨利·德·图卢兹-劳特累克（Henri de Toulouse-Lautrec）](../../../04-knowledge/units/persons/henri-de-toulouse-lautrec.md) · Henri de Toulouse-Lautrec — 马格林 · 2 关系
+- [亨利·德雷夫斯（Henry Dreyfuss）](../../../04-knowledge/units/persons/henry-dreyfuss.md) · Henry Dreyfuss — 马格林 · 1 关系
+- [亨利·拉坦（Henry Ruttan）](../../../04-knowledge/units/persons/henry-ruttan.md) · Henry Ruttan — 马格林 · 0 关系
+- [亨利·沃尔夫（Henry Wolf）](../../../04-knowledge/units/persons/henry-wolf.md) · Henry Wolf — 王受之 · 3 关系
+- [亨利·皮雷纳（Henri Pirenne）](../../../04-knowledge/units/persons/henri-pirenne.md) · Henri Pirenne — 马格林 · 0 关系
+- [亨利·福特（Henry Ford）](../../../04-knowledge/units/persons/henry-ford.md) · Henry Ford — 马格林 · 0 关系
+- [亨利·科尔（Henry Cole）](../../../04-knowledge/units/persons/henry-cole.md) · Henry Cole — 马格林 · 5 关系
+- [亨利·罗利（Henry Raleigh）](../../../04-knowledge/units/persons/henry-raleigh.md) · Henry Raleigh — 马格林 · 0 关系
+- [亨利·艾斯提艾尼（Henri Estienne）](../../../04-knowledge/units/persons/henri-estienne.md) · Henri Estienne — 马格林 · 0 关系
+- [亨利·贝克（Henry Beck）](../../../04-knowledge/units/persons/henry-beck.md) · Henry Beck — 马格林 · 1 关系
+- [亨利·马瑟·格林（Henry Mather Greene）](../../../04-knowledge/units/persons/henry-mather-greene.md) · Henry Mather Greene — 王受之 · 0 关系
+- [亨利克·贝勒维（Henryk Berlewi）](../../../04-knowledge/units/persons/henryk-berlewi.md) · Henryk Berlewi — 马格林 · 1 关系
+- [亨利八世（Henry VIII）](../../../04-knowledge/units/persons/henry-viii.md) · Henry VIII — 王受之 · 1 关系
+- [亨利迪克斯·韦德维尔德（Hendricus Wijdeveld）](../../../04-knowledge/units/persons/hendricus-wijdeveld.md) · Hendricus Wijdeveld — 马格林 · 1 关系
+- [亨德里克·维德曼（Hendrik N. Werkman）](../../../04-knowledge/units/persons/hendrik-werkman.md) · Hendrik Werkman — 王受之 · 2 关系
+- [亨德里克·贝尔拉格（Hendrik Petrus Berlage）](../../../04-knowledge/units/persons/hendrik-petrus-berlage.md) · Hendrik Petrus Berlage — 马格林 · 1 关系
+- [仓颉（Cangjie）](../../../04-knowledge/units/persons/cangjie.md) · Cangjie — 王受之 · 1 关系
+- [以法谨·摩西·利林（Ephraim Moshe Lilien）](../../../04-knowledge/units/persons/ephraim-moses-lilien.md) · Ephraim Moshe Lilien — 马格林 · 2 关系
+- [伊万·切尔马耶夫（Ivan Chermayeff）](../../../04-knowledge/units/persons/ivan-chermayeff.md) · Ivan Chermayeff — 王受之 · 3 关系
+- [伊凡·伊里奇·列昂尼多夫（Ivan Leonidov）](../../../04-knowledge/units/persons/ivan-leonidov.md) · Ivan Leonidov — 王受之 · 1 关系
+- [伊凡·马留丁（Ivan Maliutin）](../../../04-knowledge/units/persons/ivan-maliutin.md) · Ivan Maliutin — 王受之 · 1 关系
+- [伊利亚·兹达涅维奇（Ilia Zdanevich）](../../../04-knowledge/units/persons/ilia-zdanevich.md) · Ilia Zdanevich — 王受之 · 0 关系
+- [伊利亚·戈洛索夫（Ilya Golosov）](../../../04-knowledge/units/persons/ilya-golosov.md) · Ilya Golosov — 王受之 · 2 关系
+- [伊利亚·查什尼克（Ilya Chashnik）](../../../04-knowledge/units/persons/ilya-chashnik.md) · Ilya Chashnik — 马格林 · 2 关系
+- [伊利亚·爱伦堡（Ilya Ehrenburg）](../../../04-knowledge/units/persons/ilya-ehrenburg.md) · Ilya Ehrenburg — 王受之 · 0 关系
+- [伊利娅·列平（Ilya Repin）](../../../04-knowledge/units/persons/ilya-repin.md) · Ilya Repin — 马格林 · 0 关系
+- [伊哈珀·胡鲁斯·戈里（İhap Hulusi Görey）](../../../04-knowledge/units/persons/ihap-hulusi-gorey.md) · İhap Hulusi Görey — 马格林 · 4 关系
+- [伊塔洛·巴尔博（Italo Balbo）](../../../04-knowledge/units/persons/italo-balbo.md) · Italo Balbo — 马格林 · 1 关系
+- [伊夫·唐吉（Yves Tanguy）](../../../04-knowledge/units/persons/yves-tanguy.md) · Yves Tanguy — 王受之 · 1 关系
+- [伊妮德·马克思（Enid Marx）](../../../04-knowledge/units/persons/enid-marx.md) · Enid Marx — 马格林 · 1 关系
+- [伊娃·齐塞尔（Eva Zeisel）](../../../04-knowledge/units/persons/eva-zeisel.md) · Eva Zeisel — 马格林 · 0 关系
+- [伊尔马里·塔皮瓦拉（Ilmari Tapiovaara）](../../../04-knowledge/units/persons/ilmari-tapiovaara.md) · Ilmari Tapiovaara — 马格林 · 0 关系
+- [伊戈尔·西科斯基（Igor Sikorsky）](../../../04-knowledge/units/persons/igor-sikorsky.md) · Igor Sikorsky — 马格林 · 1 关系
+- [伊拉克利·托伊泽（Irakli Toidze）](../../../04-knowledge/units/persons/irakli-toidze.md) · Irakli Toidze — 王受之 · 0 关系
+- [伊拉斯谟（Desiderius Erasmus）](../../../04-knowledge/units/persons/desiderius-erasmus.md) · Desiderius Erasmus — 王受之 · 1 关系
+- [伊曼努尔·奥拉兹（Emmanuel Orazi）](../../../04-knowledge/units/persons/emmanuel-orazi.md) · Emmanuel Orazi — 王受之 · 2 关系
+- [伊本·巴瓦卜（Ibn al-Bawwab）](../../../04-knowledge/units/persons/ibn-al-bawwab.md) · Ibn al-Bawwab — 马格林 · 1 关系
+- [伊本·穆格莱（Ibn Muqlah）](../../../04-knowledge/units/persons/ibn-muqla.md) · Ibn Muqlah — 马格林 · 0 关系
+- [伊格纳西奥·甘布里多（Ignacio Cumplido）](../../../04-knowledge/units/persons/ignacio-cumplido.md) · Ignacio Cumplido — 马格林 · 1 关系
+- [伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel）](../../../04-knowledge/units/persons/isambard-kingdom-brunel.md) · Isambard Kingdom Brunel — 马格林 · 1 关系
+- [伊莎贝拉一世（Isabella I of Castile）](../../../04-knowledge/units/persons/isabella-i-of-castile.md) · Isabella I of Castile — 马格林 · 0 关系
+- [伊莱·惠特尼（Eli Whitney）](../../../04-knowledge/units/persons/eli-whitney.md) · Eli Whitney — 马格林 · 0 关系
+- [伊隆卡·卡拉兹（Ilonka Karasz）](../../../04-knowledge/units/persons/ilonka-karasz.md) · Ilonka Karasz — 马格林 · 1 关系
+- [休·帕顿（Hugh Paton）](../../../04-knowledge/units/persons/hugh-paton.md) · Hugh Paton — 马格林 · 1 关系
+- [休·斯科菲尔德（J. Hugh J. Schonfield）](../../../04-knowledge/units/persons/j-hugh-schonfield.md) · J. Hugh J. Schonfield — 马格林 · 0 关系
+- [休·维克多·麦凯（Hugh Victor McKay）](../../../04-knowledge/units/persons/hugh-victor-mckay.md) · Hugh Victor McKay — 马格林 · 1 关系
+- [伦勃朗（Rembrandt）](../../../04-knowledge/units/persons/rembrandt.md) · Rembrandt — 王受之 · 1 关系
+- [伦纳德·米切尔（Leonard Mitchell）](../../../04-knowledge/units/persons/leonard-mitchell.md) · Leonard Mitchell — 马格林 · 1 关系
+- [伦道夫·考尔德科特（Randolph Caldecott）](../../../04-knowledge/units/persons/randolph-caldecott.md) · Randolph Caldecott — 王受之 · 3 关系
+- [伯纳德·梅贝克（Bernard Ralph Maybeck）](../../../04-knowledge/units/persons/bernard-maybeck.md) · Bernard Ralph Maybeck — 王受之 · 1 关系
+- [伯纳德·里奇（Bernard Leach）](../../../04-knowledge/units/persons/bernard-leach.md) · Bernard Leach — 马格林 · 2 关系
+- [伯里克利（Pericles）](../../../04-knowledge/units/persons/pericles.md) · Pericles — 马格林 · 0 关系
+- [伽利略·伽利莱（Galileo Galilei）](../../../04-knowledge/units/persons/galileo-galilei.md) · Galileo Galilei — 马格林 · 0 关系
+- [但丁·迦百利·罗塞蒂（Dante Gabriel Rossetti）](../../../04-knowledge/units/persons/dante-gabriel-rossetti.md) · Dante Gabriel Rossetti — 马格林 · 1 关系
+- [何塞·佩罗蒂（José Perotti）](../../../04-knowledge/units/persons/jose-perotti.md) · José Perotti — 马格林 · 2 关系
+- [何塞·巴特列·奥多涅斯（José Batlle y Ordóñez）](../../../04-knowledge/units/persons/jose-batlle-y-ordonez.md) · José Batlle y Ordóñez — 马格林 · 1 关系
+- [何塞·本尼迪克特·蒙泰罗·洛巴托（José Bento Monteiro Lobato）](../../../04-knowledge/units/persons/jose-bento-monteiro-lobato.md) · José Bento Monteiro Lobato — 马格林 · 1 关系
+- [何塞·波萨达·埃切维里（José Posada Echeverri）](../../../04-knowledge/units/persons/jose-posada-echeverri.md) · José Posada Echeverri — 马格林 · 1 关系
+- [何塞·瓜达卢佩·波萨达（José Guadalupe Posada）](../../../04-knowledge/units/persons/jose-guadalupe-posada.md) · José Guadalupe Posada — 马格林 · 1 关系
+- [何塞·迪兰（José Delano）](../../../04-knowledge/units/persons/jose-delano.md) · José Delano — 马格林 · 0 关系
+- [何塞·马利亚·曹（José María Cao）](../../../04-knowledge/units/persons/jose-maria-cao.md) · José María Cao — 马格林 · 1 关系
+- [佩佩·墨西亚（Pepe Mexía）](../../../04-knowledge/units/persons/pepe-mexia.md) · Pepe Mexía — 马格林 · 1 关系
+- [佩奥·科利瓦迪诺（Pío Collivadino）](../../../04-knowledge/units/persons/pio-collivadino.md) · Pío Collivadino — 马格林 · 1 关系
+- [佩德·A. 菲斯克（Peder A. Fisker）](../../../04-knowledge/units/persons/peder-a-fisker.md) · Peder A. Fisker — 马格林 · 1 关系
+- [佩德罗·欧恰特（Pedro Ocharte）](../../../04-knowledge/units/persons/pedro-ocharte.md) · Pedro Ocharte — 马格林 · 1 关系
+- [佩德罗·菲加里（Pedro Figari）](../../../04-knowledge/units/persons/pedro-figari.md) · Pedro Figari — 马格林 · 1 关系
+- [佩德罗·阿吉雷尔·塞尔达（Pedro Aguirre Cerda）](../../../04-knowledge/units/persons/pedro-aguirre-cerda.md) · Pedro Aguirre Cerda — 马格林 · 1 关系
+- [保罗·伦纳（Paul Renner）](../../../04-knowledge/units/persons/paul-renner.md) · Paul Renner — 马格林 · 2 关系
+- [保罗·伯顿（Paul Berthon）](../../../04-knowledge/units/persons/paul-berthon.md) · Paul Berthon — 王受之 · 1 关系
+- [保罗·伽瓦尔尼（Paul Gavarni）](../../../04-knowledge/units/persons/paul-gavarni.md) · Paul Gavarni — 王受之 · 1 关系
+- [保罗·克利（Paul Klee）](../../../04-knowledge/units/persons/paul-klee.md) · Paul Klee — 王受之 · 1 关系
+- [保罗·兰德（Paul Rand）](../../../04-knowledge/units/persons/paul-rand.md) · Paul Rand — 马格林 · 2 关系
+- [保罗·博德里（Paul Baudry）](../../../04-knowledge/units/persons/paul-baudry.md) · Paul Baudry — 王受之 · 1 关系
+- [保罗·埃吕雅（Paul Éluard）](../../../04-knowledge/units/persons/paul-eluard.md) · Paul Éluard — 王受之 · 1 关系
+- [保罗·塞尚（Paul Cézanne）](../../../04-knowledge/units/persons/paul-cezanne.md) · Paul Cézanne — 马格林 · 0 关系
+- [保罗·弗兰克尔（Paul Frankl）](../../../04-knowledge/units/persons/paul-frankl.md) · Paul Frankl — 马格林 · 2 关系
+- [保罗·弗兰克尔（Paul T. Frankl）](../../../04-knowledge/units/persons/paul-t-frankl.md) · Paul T. Frankl — 王受之 · 0 关系
+- [保罗·普里扎（Paul Prejza）](../../../04-knowledge/units/persons/paul-prejza.md) · Paul Prejza — 王受之 · 0 关系
+- [保罗·杜梅（Paul Doumer）](../../../04-knowledge/units/persons/paul-doumer.md) · Paul Doumer — 马格林 · 1 关系
+- [保罗·柯林（Paul Colin）](../../../04-knowledge/units/persons/paul-colin.md) · Paul Colin — 马格林 · 1 关系
+- [保罗·波烈（Paul Poiret）](../../../04-knowledge/units/persons/paul-poiret.md) · Paul Poiret — 马格林 · 2 关系
+- [保罗·泰尔施（Paul Tiersch）](../../../04-knowledge/units/persons/paul-tiersch.md) · Paul Tiersch — 马格林 · 1 关系
+- [保罗·福洛（Paul Follot）](../../../04-knowledge/units/persons/paul-follot.md) · Paul Follot — 马格林 · 1 关系
+- [保罗·纳什（Paul Nash）](../../../04-knowledge/units/persons/paul-nash.md) · Paul Nash — 马格林 · 1 关系
+- [保罗·纳达（Paul Nadar）](../../../04-knowledge/units/persons/paul-nadar.md) · Paul Nadar — 王受之 · 0 关系
+- [保罗·舒特玛（Paul Schuitema）](../../../04-knowledge/units/persons/paul-schuitema.md) · Paul Schuitema — 王受之 · 3 关系
+- [保罗·艾里布（Paul Iribe）](../../../04-knowledge/units/persons/paul-iribe.md) · Paul Iribe — 马格林 · 0 关系
+- [保罗·菲利普·克瑞特（Paul Philippe Cret）](../../../04-knowledge/units/persons/paul-philippe-cret.md) · Paul Philippe Cret — 马格林 · 0 关系
+- [保罗·高更（Paul Gauguin）](../../../04-knowledge/units/persons/paul-gauguin.md) · Paul Gauguin — 马格林 · 0 关系
+- [修·阿德赛-威廉斯（Hugh Aldersey-Williams）](../../../04-knowledge/units/persons/hugh-aldersey-williams.md) · Hugh Aldersey-Williams — 王受之 · 0 关系
+- [克利夫·霍华德（Cliff Howard）](../../../04-knowledge/units/persons/cliff-howard.md) · Cliff Howard — 马格林 · 1 关系
+- [克努德·V. 因格哈特（Knud V. Engelhardt）](../../../04-knowledge/units/persons/knud-v-engelhardt.md) · Knud V. Engelhardt — 马格林 · 1 关系
+- [克努德·朗德堡-霍尔姆（Knud Lønberg-Holm）](../../../04-knowledge/units/persons/knud-lonberg-holm.md) · Knud Lønberg-Holm — 王受之 · 1 关系
+- [克劳德·加拉蒙蒂（Claude Garamond）](../../../04-knowledge/units/persons/claude-garamond.md) · Claude Garamond — 马格林 · 0 关系
+- [克劳德·德彪西（Claude Debussy）](../../../04-knowledge/units/persons/claude-debussy.md) · Claude Debussy — 王受之 · 1 关系
+- [克姆·韦伯（Kem Weber）](../../../04-knowledge/units/persons/kem-weber.md) · Kem Weber — 马格林 · 0 关系
+- [克拉德·曼森（Colard Mansion）](../../../04-knowledge/units/persons/colard-mansion.md) · Colard Mansion — 马格林 · 0 关系
+- [克拉拉·波塞特（Clara Porset）](../../../04-knowledge/units/persons/clara-porset.md) · Clara Porset — 马格林 · 3 关系
+- [克拉里斯·克利夫（Clarice Cliff）](../../../04-knowledge/units/persons/clarice-cliff.md) · Clarice Cliff — 马格林 · 0 关系
+- [克斯纳什·米斯特里（Kashinath Mistry）](../../../04-knowledge/units/persons/kashinath-mistry.md) · Kashinath Mistry — 马格林 · 0 关系
+- [克罗伊斯（Croesus）](../../../04-knowledge/units/persons/croesus.md) · Croesus — 马格林 · 1 关系
+- [克莱芒蒂娜·埃莱娜·杜芙（Clémentine-Hélène Dufau）](../../../04-knowledge/units/persons/clementine-helene-dufau.md) · Clémentine-Hélène Dufau — 马格林 · 0 关系
+- [克里斯·勒博（Chris Lebeau）](../../../04-knowledge/units/persons/chris-lebeau.md) · Chris Lebeau — 马格林 · 1 关系
+- [克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes）](../../../04-knowledge/units/persons/christopher-latham-sholes.md) · Christopher Latham Sholes — 马格林 · 0 关系
+- [克里斯托弗·万·迪克（Christopher van Dyck）](../../../04-knowledge/units/persons/christopher-van-dyck.md) · Christopher van Dyck — 马格林 · 1 关系
+- [克里斯托弗·哥伦布（Christopher Columbus）](../../../04-knowledge/units/persons/christopher-columbus.md) · Christopher Columbus — 马格林 · 0 关系
+- [克里斯托弗·德雷瑟（Christopher Dresser）](../../../04-knowledge/units/persons/christopher-dresser.md) · Christopher Dresser — 马格林 · 2 关系
+- [克里斯托弗·斯特林格（Christopher Stringer）](../../../04-knowledge/units/persons/christopher-stringer.md) · Christopher Stringer — 马格林 · 0 关系
+- [克里斯托弗·普拉丁（Christophe Plantin）](../../../04-knowledge/units/persons/christophe-plantin.md) · Christophe Plantin — 马格林 · 2 关系
+- [克里斯汀·巴曼（Christian Barman）](../../../04-knowledge/units/persons/christian-barman.md) · Christian Barman — 马格林 · 0 关系
+- [克里斯汀·弗雷德里克（Christine Frederick）](../../../04-knowledge/units/persons/christine-frederick.md) · Christine Frederick — 马格林 · 0 关系
+- [克里斯蒂安·托姆森（Jurgensen Thomsen）](../../../04-knowledge/units/persons/jurgensen-thomsen.md) · Jurgensen Thomsen — 马格林 · 1 关系
+- [克里斯蒂安·沙德（Christian Schad）](../../../04-knowledge/units/persons/christian-schad.md) · Christian Schad — 王受之 · 1 关系
+- [兰塞姆·奥茨（Ransom Olds）](../../../04-knowledge/units/persons/ranson-olds.md) · Ransom Olds — 马格林 · 0 关系
+- [兰斯·威曼（Lance Wyman）](../../../04-knowledge/units/persons/lance-wyman.md) · Lance Wyman — 王受之 · 1 关系
+- [关伟农（Kwan Wai-nung）](../../../04-knowledge/units/persons/kwan-wai-nung.md) · Kwan Wai-nung — 马格林 · 1 关系
+- [冈纳·阿斯普朗德（Gunnar Asplund）](../../../04-knowledge/units/persons/gunnar-asplund.md) · Gunnar Asplund — 马格林 · 1 关系
+- [凯·费舍尔（Kay Fisker）](../../../04-knowledge/units/persons/kay-fisker.md) · Kay Fisker — 马格林 · 1 关系
+- [凯尔德·戴希曼（Kjeld Deichmann）](../../../04-knowledge/units/persons/kjeld-deichmann.md) · Kjeld Deichmann — 马格林 · 1 关系
+- [凯特·柯勒惠支（Käthe Kollwitz）](../../../04-knowledge/units/persons/kathe-kollwitz.md) · Käthe Kollwitz — 王受之 · 1 关系
+- [凯特·格林纳威（Kate Greenaway）](../../../04-knowledge/units/persons/kate-greenaway.md) · Kate Greenaway — 马格林 · 1 关系
+- [凯特·道格拉斯·维金（Kate Douglas Wiggin）](../../../04-knowledge/units/persons/kate-douglas-wiggin.md) · Kate Douglas Wiggin — 王受之 · 1 关系
+- [凯瑟琳·克兰斯顿（Catherine Cranston）](../../../04-knowledge/units/persons/catherine-cranston.md) · Catherine Cranston — 马格林 · 0 关系
+- [凯瑟琳·比切（Catharine Beecher）](../../../04-knowledge/units/persons/catharine-beecher.md) · Catharine Beecher — 马格林 · 0 关系
+- [凯萨·多米拉（Cesar Domela）](../../../04-knowledge/units/persons/cesar-domela.md) · Cesar Domela — 王受之 · 2 关系
+- [列昂尼德·格洛瓦诺夫（Leonid Golovanov）](../../../04-knowledge/units/persons/leonid-golovanov.md) · Leonid Golovanov — 王受之 · 0 关系
+- [列昂尼德·维斯宁（Leonid Vesnin）](../../../04-knowledge/units/persons/leonid-vesnin.md) · Leonid Vesnin — 王受之 · 1 关系
+- [列维·库勒修（Lev Kuleshov）](../../../04-knowledge/units/persons/lev-kuleshov.md) · Lev Kuleshov — 马格林 · 0 关系
+- [刘易斯·芒福德（Lewis Mumford）](../../../04-knowledge/units/persons/lewis-mumford.md) · Lewis Mumford — 马格林 · 0 关系
+- [刘海粟（Liu Haisu）](../../../04-knowledge/units/persons/liu-haisu.md) · Liu Haisu — 马格林 · 2 关系
+- [利奥·本斯曼（Leo Bensemann）](../../../04-knowledge/units/persons/leo-bensemann.md) · Leo Bensemann — 马格林 · 1 关系
+- [利文斯顿·“跳”·霍普金斯（Livingston “Hop” Hopkins）](../../../04-knowledge/units/persons/livingston-hopkins.md) · Livingston Hopkins — 马格林 · 2 关系
+- [剑持勇（Kenmochi Isamu）](../../../04-knowledge/units/persons/kenmochi-isamu.md) · Kenmochi Isamu — 马格林 · 1 关系
+- [加勒特·摩根（Garrett Morgan）](../../../04-knowledge/units/persons/garrett-morgan.md) · Garrett Morgan — 马格林 · 0 关系
+- [加布里埃尔·穆特（Gabriele Münter）](../../../04-knowledge/units/persons/gabriele-munter.md) · Gabriele Münter — 王受之 · 2 关系
+- [加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma）](../../../04-knowledge/units/persons/gabriel-fernandez-ledesma.md) · Gabriel Fernández Ledesma — 马格林 · 2 关系
+- [加瑞特·简森（Gerrit Jensen）](../../../04-knowledge/units/persons/gerrit-jensen.md) · Gerrit Jensen — 马格林 · 1 关系
+- [劳伦·简思龙·科斯特（Laurens Janszoon Coster）](../../../04-knowledge/units/persons/laurens-janszoon-coster.md) · Laurens Janszoon Coster — 马格林 · 0 关系
+- [劳伦斯·沃克特（Lawrence Wackett）](../../../04-knowledge/units/persons/laurence-wackett.md) · Lawrence Wackett — 马格林 · 1 关系
+- [劳伦斯·豪斯曼（Laurence Housman）](../../../04-knowledge/units/persons/laurence-housman.md) · Laurence Housman — 王受之 · 1 关系
+- [劳尔·勒·费尔热（Raoul Le Fèvre）](../../../04-knowledge/units/persons/raoul-le-fevre.md) · Raoul Le Fèvre — 王受之 · 1 关系
+- [劳尔·桑塔纳（Raúl Santana）](../../../04-knowledge/units/persons/raul-santana.md) · Raúl Santana — 马格林 · 1 关系
+- [劳尔·豪斯曼（Raoul Hausmann）](../../../04-knowledge/units/persons/raoul-hausmann.md) · Raoul Hausmann — 马格林 · 2 关系
+- [勒·柯布西耶（Le Corbusier）](../../../04-knowledge/units/persons/le-corbusier.md) · Le Corbusier — 马格林 · 3 关系
+- [勒内·马格利特（René Magritte）](../../../04-knowledge/units/persons/rene-magritte.md) · René Magritte — 王受之 · 1 关系
+- [北尾重政（Kitao Shigemasa）](../../../04-knowledge/units/persons/kitao-shigemasa.md) · Kitao Shigemasa — 王受之 · 0 关系
+- [北泽乐天（Kitazawa Rakuten）](../../../04-knowledge/units/persons/kitazawa-rakuten.md) · Kitazawa Rakuten — 马格林 · 1 关系
+- [千利休（Sen Rikyu）](../../../04-knowledge/units/persons/sen-rikyu.md) · Sen Rikyu — 马格林 · 1 关系
+- [华金·托雷斯-加西亚（Joaquín Torres-García）](../../../04-knowledge/units/persons/joaquin-torres-garcia.md) · Joaquín Torres-García — 马格林 · 1 关系
+- [卡伦·布洛（Karen Bulow）](../../../04-knowledge/units/persons/karen-bulow.md) · Karen Bulow — 马格林 · 1 关系
+- [卡尔·克劳（Carl Crow）](../../../04-knowledge/units/persons/carl-crow.md) · Carl Crow — 马格林 · 2 关系
+- [卡尔·克林斯波（Karl Klingspor）](../../../04-knowledge/units/persons/karl-klingspor.md) · Karl Klingspor — 王受之 · 1 关系
+- [卡尔·古斯塔夫·耶斯特兰达（Carl Gustaf Estlander）](../../../04-knowledge/units/persons/carl-gustaf-estlander.md) · Carl Gustaf Estlander — 马格林 · 1 关系
+- [卡尔·施密特-劳特劳夫（Karl Schmidt-Rottluff）](../../../04-knowledge/units/persons/karl-schmidt-rottluff.md) · Karl Schmidt-Rottluff — 马格林 · 1 关系
+- [卡尔·施密特（Karl Schmidt）](../../../04-knowledge/units/persons/karl-schmidt.md) · Karl Schmidt — 马格林 · 1 关系
+- [卡尔·本茨（Karl Benz）](../../../04-knowledge/units/persons/karl-benz.md) · Karl Benz — 马格林 · 0 关系
+- [卡尔·格特（Karl Gerth）](../../../04-knowledge/units/persons/karl-gerth.md) · Karl Gerth — 马格林 · 1 关系
+- [卡尔·玛姆斯登（Carl Malmsten）](../../../04-knowledge/units/persons/carl-malmsten.md) · Carl Malmsten — 马格林 · 1 关系
+- [卡尔·雅各布·尤克尔（Karl Jacob Jucker）](../../../04-knowledge/units/persons/karl-jucker.md) · Karl Jacob Jucker — 马格林 · 0 关系
+- [卡尔·马克思（Karl Marx）](../../../04-knowledge/units/persons/karl-marx.md) · Karl Marx — 王受之 · 1 关系
+- [卡希米尔·马列维奇（Kazimir Malevich）](../../../04-knowledge/units/persons/kazimir-malevich.md) · Kazimir Malevich — 马格林 · 1 关系
+- [卡拉·梅米（Kara Memi）](../../../04-knowledge/units/persons/kara-memi.md) · Kara Memi — 马格林 · 1 关系
+- [卡拉曼·穆萨（Koloman Moser）](../../../04-knowledge/units/persons/koloman-moser.md) · Koloman Moser — 马格林 · 3 关系
+- [卡梅尔·斯诺（Carmel Snow）](../../../04-knowledge/units/persons/carmel-snow.md) · Carmel Snow — 王受之 · 1 关系
+- [卡洛·卡拉（Carlo Carrà）](../../../04-knowledge/units/persons/carlo-carra.md) · Carlo Carrà — 王受之 · 2 关系
+- [卡洛·恩里科·拉瓦（Carlo Enrico Rava）](../../../04-knowledge/units/persons/carlo-enrico-rava.md) · Carlo Enrico Rava — 马格林 · 0 关系
+- [卡洛斯·伊斯米特（Carlos Isamitt）](../../../04-knowledge/units/persons/carlos-isamitt.md) · Carlos Isamitt — 马格林 · 1 关系
+- [卡洛斯·伊瓦涅斯·德尔坎波（Carlos Ibáñez del Campo）](../../../04-knowledge/units/persons/carlos-ibanez-del-campo.md) · Carlos Ibáñez del Campo — 马格林 · 1 关系
+- [卡洛里·齐博洛夫斯基（Károly Zipernowsky）](../../../04-knowledge/units/persons/karoly-zipernowsky.md) · Károly Zipernowsky — 马格林 · 1 关系
+- [卡米洛·莫里（Camilo Mori）](../../../04-knowledge/units/persons/camilo-mori.md) · Camilo Mori — 马格林 · 1 关系
+- [卡米约·奥利维蒂（Camillo Olivetti）](../../../04-knowledge/units/persons/camillo-olivetti.md) · Camillo Olivetti — 马格林 · 0 关系
+- [卡米耶·毕沙罗（Camille Pissarro）](../../../04-knowledge/units/persons/camille-pissarro.md) · Camille Pissarro — 王受之 · 1 关系
+- [卡维留斯（Spurius Carvilius Ruga）](../../../04-knowledge/units/persons/spurius-carvilius-ruga.md) · Spurius Carvilius Ruga — 王受之 · 1 关系
+- [卡罗·布加迪（Carlo Bugatti）](../../../04-knowledge/units/persons/carlo-bugatti.md) · Carlo Bugatti — 马格林 · 0 关系
+- [卡耶·博乔森（Kaj Bojesen）](../../../04-knowledge/units/persons/kaj-bojesen.md) · Kaj Bojesen — 马格林 · 0 关系
+- [卡耶·德绍（Kaj Dessau）](../../../04-knowledge/units/persons/kaj-dessau.md) · Kaj Dessau — 马格林 · 1 关系
+- [卡贾力·杰恩（Kajri Jain）](../../../04-knowledge/units/persons/kajri-jain.md) · Kajri Jain — 马格林 · 1 关系
+- [卡达热娜·卡波洛（Katarzyna Kobro）](../../../04-knowledge/units/persons/katarzyna-kobro.md) · Katarzyna Kobro — 马格林 · 2 关系
+- [卡雷·克林特（Kaare Klint）](../../../04-knowledge/units/persons/kaare-klint.md) · Kaare Klint — 马格林 · 1 关系
+- [卡雷尔·泰格（Karel Teige）](../../../04-knowledge/units/persons/karel-teige.md) · Karel Teige — 马格林 · 2 关系
+- [卡马尔·丁·博扎德（Kamal ud-Din Behzad）](../../../04-knowledge/units/persons/kamal-ud-din-behzad.md) · Kamal ud-Din Behzad — 马格林 · 0 关系
+- [卢·多夫曼（Lou Dorfsman）](../../../04-knowledge/units/persons/lou-dorfsman.md) · Lou Dorfsman — 王受之 · 2 关系
+- [卢多维克·斯福尔扎（Ludovico Sforza）](../../../04-knowledge/units/persons/ludovico-sforza.md) · Ludovico Sforza — 马格林 · 0 关系
+- [卢西奥·科斯塔（Lúcio Costa）](../../../04-knowledge/units/persons/lucio-costa.md) · Lúcio Costa — 马格林 · 2 关系
+- [卢西安·毕沙罗（Lucien Pissarro）](../../../04-knowledge/units/persons/lucien-pissarro.md) · Lucien Pissarro — 王受之 · 2 关系
+- [卢西恩·伯恩哈德（Lucian Bernhard）](../../../04-knowledge/units/persons/lucian-bernhard.md) · Lucian Bernhard — 马格林 · 1 关系
+- [原弘（Hara Hiromu）](../../../04-knowledge/units/persons/hara-hiromu.md) · Hara Hiromu — 马格林 · 2 关系
+- [古斯塔夫·克里姆特（Gustav Klimt）](../../../04-knowledge/units/persons/gustav-klimt.md) · Gustav Klimt — 马格林 · 2 关系
+- [古斯塔夫·克鲁特西斯（Gustav Klutsis）](../../../04-knowledge/units/persons/gustav-klutsis.md) · Gustav Klutsis — 马格林 · 1 关系
+- [古斯塔夫·埃菲尔（Gustave Eiffel）](../../../04-knowledge/units/persons/gustave-eiffel.md) · Gustave Eiffel — 马格林 · 0 关系
+- [古斯塔夫·德·拉瓦尔（Gustaf de Laval）](../../../04-knowledge/units/persons/gustaf-de-laval.md) · Gustaf de Laval — 马格林 · 0 关系
+- [古斯塔夫·斯蒂克利（Gustav Stickley）](../../../04-knowledge/units/persons/gustav-stickley.md) · Gustav Stickley — 马格林 · 3 关系
+- [古斯塔夫·瑟瑞-博威（Gustave Serrurier-Bovy）](../../../04-knowledge/units/persons/gustave-serrurier-bovy.md) · Gustave Serrurier-Bovy — 马格林 · 1 关系
+- [古斯塔夫·莫罗（Gustave Moreau）](../../../04-knowledge/units/persons/gustave-moreau.md) · Gustave Moreau — 王受之 · 0 关系
+- [古斯塔夫·达伦（Gustav Dalén）](../../../04-knowledge/units/persons/gustav-dalen.md) · Gustav Dalén — 马格林 · 0 关系
+- [史蒂芬·塔伦茨（Stephen Tallents）](../../../04-knowledge/units/persons/stephen-tallents.md) · Stephen Tallents — 马格林 · 1 关系
+- [史蒂芬·戴（Stephen Day）](../../../04-knowledge/units/persons/stephen-day.md) · Stephen Day — 马格林 · 0 关系
+- [史蒂芬·米森（Steven Mithen）](../../../04-knowledge/units/persons/steven-mithen.md) · Steven Mithen — 马格林 · 0 关系
+- [史蒂芬·霍根（Stephen H. Horgan）](../../../04-knowledge/units/persons/stephen-h-horgan.md) · Stephen H. Horgan — 王受之 · 1 关系
+- [史蒂芬·马拉美（Stéphane Mallarmé）](../../../04-knowledge/units/persons/stephane-mallarme.md) · Stéphane Mallarmé — 马格林 · 0 关系
+- [叶什旺特·饶·霍尔卡尔二世（Yeshwant Rao Holkar II）](../../../04-knowledge/units/persons/yeshwant-rao-holkar-ii.md) · Yeshwant Rao Holkar II — 马格林 · 1 关系
+- [叶浅予（Ye Qianyu）](../../../04-knowledge/units/persons/ye-qianyu.md) · Ye Qianyu — 马格林 · 1 关系
+- [叶灵凤（Ye Lingfeng）](../../../04-knowledge/units/persons/ye-lingfeng.md) · Ye Lingfeng — 马格林 · 1 关系
+- [吉列尔莫·拉博德（Guillermo Laborde）](../../../04-knowledge/units/persons/guillermo-laborde.md) · Guillermo Laborde — 马格林 · 2 关系
+- [吉加·维尔托夫（Dziga Vertov）](../../../04-knowledge/units/persons/dziga-vertov.md) · Dziga Vertov — 马格林 · 1 关系
+- [吉奥·庞蒂（Gio Ponti）](../../../04-knowledge/units/persons/gio-ponti.md) · Gio Ponti — 马格林 · 1 关系
+- [吉奥基·基伯斯（György Kepes）](../../../04-knowledge/units/persons/gyorgy-kepes.md) · György Kepes — 王受之 · 1 关系
+- [吉奥梵·巴蒂斯塔·雷蒙迪（Giovanni Battista Raimondi）](../../../04-knowledge/units/persons/giovanni-battista-raimondi.md) · Giovanni Battista Raimondi — 马格林 · 1 关系
+- [吉奥瓦尼·平托里（Giovanni Pintori）](../../../04-knowledge/units/persons/giovanni-pintori.md) · Giovanni Pintori — 王受之 · 2 关系
+- [吉姆·佩尔（Jean Gimpel）](../../../04-knowledge/units/persons/jean-gimpel.md) · Jean Gimpel — 马格林 · 0 关系
+- [吉尔伯特·罗德（Gilbert Rohde）](../../../04-knowledge/units/persons/gilbert-rohde.md) · Gilbert Rohde — 马格林 · 2 关系
+- [吉尔吉·斯坦伯格（Gyorgy Stenberg）](../../../04-knowledge/units/persons/gyorgy-stenberg.md) · Gyorgy Stenberg — 马格林 · 1 关系
+- [吉尔德·安茨（Gerd Arntz）](../../../04-knowledge/units/persons/gerd-arntz.md) · Gerd Arntz — 马格林 · 2 关系
+- [吉诺·塞维里尼（Gino Severini）](../../../04-knowledge/units/persons/gino-severini.md) · Gino Severini — 王受之 · 1 关系
+- [吉野信次（Yoshino Shinji）](../../../04-knowledge/units/persons/yoshino-shinji.md) · Yoshino Shinji — 马格林 · 1 关系
+- [名取洋之助（Natori Yonosuke）](../../../04-knowledge/units/persons/natori-yonosuke.md) · Natori Yonosuke — 马格林 · 2 关系
+- [吕本·瓦茨（Reuben Watts）](../../../04-knowledge/units/persons/reuben-watts.md) · Reuben Watts — 马格林 · 1 关系
+- [吕西安·亨利（Lucien Henry）](../../../04-knowledge/units/persons/lucien-henry.md) · Lucien Henry — 马格林 · 1 关系
+- [吕西安·沃格尔（Lucien Vogel）](../../../04-knowledge/units/persons/lucien-vogel.md) · Lucien Vogel — 马格林 · 0 关系
+- [吴友如（Wu Youru）](../../../04-knowledge/units/persons/wu-youru.md) · Wu Youru — 马格林 · 1 关系
+- [周慕桥（Zhou Muqiao）](../../../04-knowledge/units/persons/zhou-muqiao.md) · Zhou Muqiao — 马格林 · 3 关系
+- [哈利·朱利叶斯（Harry Julius）](../../../04-knowledge/units/persons/harry-julius.md) · Harry Julius — 马格林 · 1 关系
+- [哈康·鲁道夫·“鲁迪”·伦齐乌斯（Håkon Rudolph “Rudy” Renzius）](../../../04-knowledge/units/persons/hakon-renzius.md) · Håkon Rudolph Renzius — 马格林 · 1 关系
+- [哈拉尔德·尼尔森（Harald Nielsen）](../../../04-knowledge/units/persons/harald-nielsen.md) · Harald Nielsen — 马格林 · 1 关系
+- [哈特曼·斯科德（Hartmann Schedel）](../../../04-knowledge/units/persons/hartmann-schedel.md) · Hartmann Schedel — 马格林 · 1 关系
+- [哈米德·伊尔布（Hamid Irbouh）](../../../04-knowledge/units/persons/hamid-irbouh.md) · Hamid Irbouh — 马格林 · 1 关系
+- [哈维·艾利斯（Harvey Ellis）](../../../04-knowledge/units/persons/harvey-ellis.md) · Harvey Ellis — 王受之 · 1 关系
+- [哈里·吉尔（Harry Gill）](../../../04-knowledge/units/persons/harry-gill.md) · Harry Gill — 马格林 · 0 关系
+- [哈里·戴维斯（Harry Davis）](../../../04-knowledge/units/persons/harry-davis.md) · Harry Davis — 马格林 · 2 关系
+- [哈里·贝尔托亚（Harry Bertoia）](../../../04-knowledge/units/persons/harry-bertoia.md) · Harry Bertoia — 王受之 · 1 关系
+- [唐·商诺斯基（Don Shanosky）](../../../04-knowledge/units/persons/don-shanosky.md) · Don Shanosky — 王受之 · 0 关系
+- [唐纳德·戴斯凯（Donald Deskey）](../../../04-knowledge/units/persons/donald-deskey.md) · Donald Deskey — 马格林 · 3 关系
+- [唐英伟（Tang Yingwei）](../../../04-knowledge/units/persons/tang-yingwei.md) · Tang Yingwei — 马格林 · 1 关系
+- [喜多川歌磨（Kitagawa Utamaro）](../../../04-knowledge/units/persons/kitagawa-utamaro.md) · Kitagawa Utamaro — 王受之 · 1 关系
+- [嘉里·沃拉（Carrie Waara）](../../../04-knowledge/units/persons/carrie-waara.md) · Carrie Waara — 马格林 · 1 关系
+- [因杰克·施德斯基（Jindřich Štyrský）](../../../04-knowledge/units/persons/jindrich-styrsky.md) · Jindřich Štyrský — 马格林 · 2 关系
+- [国井喜太郎（Kunii Kitaro）](../../../04-knowledge/units/persons/kunii-kitaro.md) · Kunii Kitaro — 马格林 · 2 关系
+- [图坦卡蒙（Tutankhamen）](../../../04-knowledge/units/persons/tutankhamun.md) · Tutankhamen — 马格林 · 1 关系
+- [图桑卡·罗伊（Tirthankar Roy）](../../../04-knowledge/units/persons/tirthankar-roy.md) · Tirthankar Roy — 马格林 · 0 关系
+- [图维亚·阿哈若尼（Tuvia Aharoni）](../../../04-knowledge/units/persons/tuvia-aharoni.md) · Tuvia Aharoni — 马格林 · 1 关系
+- [圣帕特里克（St. Patrick）](../../../04-knowledge/units/persons/saint-patrick.md) · St. Patrick — 王受之 · 1 关系
+- [坂仓准三（Sakakura Junzo）](../../../04-knowledge/units/persons/sakakura-junzo.md) · Sakakura Junzo — 马格林 · 2 关系
+- [坎迪斯·惠勒（Candace Wheeler）](../../../04-knowledge/units/persons/candace-wheeler.md) · Candace Wheeler — 马格林 · 3 关系
+- [埃克塞基亚斯（Exekias）](../../../04-knowledge/units/persons/exekias.md) · Exekias — 马格林 · 0 关系
+- [埃兹拉·庞德（Ezra Pound）](../../../04-knowledge/units/persons/ezra-pound.md) · Ezra Pound — 马格林 · 1 关系
+- [埃内斯托·加西亚·卡布拉尔（Ernesto García Cabral）](../../../04-knowledge/units/persons/ernesto-garcia-cabral.md) · Ernesto García Cabral — 马格林 · 1 关系
+- [埃利尔·沙里宁（Eliel Saarinen）](../../../04-knowledge/units/persons/eliel-saarinen.md) · Eliel Saarinen — 马格林 · 0 关系
+- [埃利尼·维德（Elini Vedder）](../../../04-knowledge/units/persons/elini-vedder.md) · Elini Vedder — 王受之 · 0 关系
+- [埃卡特·穆特修斯（Eckart Muthesius, 1904–1989）](../../../04-knowledge/units/persons/eckart-muthesius.md) · Eckart Muthesius — 马格林 · 1 关系
+- [埃塞尔·里德（Ethel Reed）](../../../04-knowledge/units/persons/ethel-reed.md) · Ethel Reed — 王受之 · 1 关系
+- [埃尔·利西茨基（El Lissitzky）](../../../04-knowledge/units/persons/el-lissitzky.md) · El Lissitzky — 马格林 · 1 关系
+- [埃尔扎·苏西（Elzéar Soucy）](../../../04-knowledge/units/persons/elzear-soucy.md) · Elzéar Soucy — 马格林 · 1 关系
+- [埃尔西·麦吉尔（Elsie McGill）](../../../04-knowledge/units/persons/elsie-mcgill.md) · Elsie McGill — 马格林 · 1 关系
+- [埃尔默·马斯·奥尔（Helmer Mas Olle）](../../../04-knowledge/units/persons/helmer-mas-olle.md) · Helmer Mas Olle — 马格林 · 0 关系
+- [埃德加·F.威特马克（Edgar Franklin Wittmack）](../../../04-knowledge/units/persons/edgar-franklin-wittmack.md) · Edgar Franklin Wittmack — 王受之 · 0 关系
+- [埃德加·安斯沃思（Edgar Ainsworth）](../../../04-knowledge/units/persons/edgar-ainsworth.md) · Edgar Ainsworth — 马格林 · 0 关系
+- [埃德加·德加（Edgar Degas）](../../../04-knowledge/units/persons/edgar-degas.md) · Edgar Degas — 王受之 · 1 关系
+- [埃德塞尔·福特（Edsel Ford）](../../../04-knowledge/units/persons/edsel-ford.md) · Edsel Ford — 马格林 · 1 关系
+- [埃德沃德·迈布里奇（Eadweard Muybridge）](../../../04-knowledge/units/persons/eadweard-muybridge.md) · Eadweard Muybridge — 王受之 · 0 关系
+- [埃德温·奥斯丁·阿比（Edwin Austin Abbey）](../../../04-knowledge/units/persons/edwin-austin-abbey.md) · Edwin Austin Abbey — 王受之 · 1 关系
+- [埃德蒙·安斯科姆（Edmund Anscombe）](../../../04-knowledge/units/persons/edmund-anscombe.md) · Edmund Anscombe — 马格林 · 1 关系
+- [埃托雷·布加蒂（Ettore Bugatti）](../../../04-knowledge/units/persons/ettore-bugatti.md) · Ettore Bugatti — 马格林 · 1 关系
+- [埃拉泽尔·洛佩斯·孔特雷拉斯（Eleazar López Contreras）](../../../04-knowledge/units/persons/eleazar-lopez-contreras.md) · Eleazar López Contreras — 马格林 · 1 关系
+- [埃拉迪奥·里瓦达拉（Eladio Rivadulla）](../../../04-knowledge/units/persons/eladio-rivadulla.md) · Eladio Rivadulla — 马格林 · 1 关系
+- [埃格博特·雅各布森（Egbert Jacobson）](../../../04-knowledge/units/persons/egbert-jacobson.md) · Egbert Jacobson — 王受之 · 1 关系
+- [埃格蒙特·阿伦斯（Egmont Arens）](../../../04-knowledge/units/persons/egmont-arens.md) · Egmont Arens — 马格林 · 1 关系
+- [埃米·拉斯劳（Emil Rathenau）](../../../04-knowledge/units/persons/emil-rathenau.md) · Emil Rathenau — 王受之 · 1 关系
+- [埃米利亚诺·萨帕塔（Emiliano Zapata）](../../../04-knowledge/units/persons/emiliano-zapata.md) · Emiliano Zapata — 马格林 · 0 关系
+- [埃米利亚诺·迪·卡瓦尔坎蒂（Emiliano Di Cavalcanti）](../../../04-knowledge/units/persons/emiliano-di-cavalcanti.md) · Emiliano Di Cavalcanti — 马格林 · 1 关系
+- [埃米尔·利维（Emile Levy）](../../../04-knowledge/units/persons/emile-levy.md) · Emile Levy — 王受之 · 1 关系
+- [埃米尔·诺尔德（Emil Nolde）](../../../04-knowledge/units/persons/emil-nolde.md) · Emil Nolde — 王受之 · 2 关系
+- [埃米尔·鲁道夫·韦斯（Emil Rudolf Weiss）](../../../04-knowledge/units/persons/emil-rudolf-weiss.md) · Emil Rudolf Weiss — 马格林 · 1 关系
+- [埃罗·沙里宁（Eero Saarinen）](../../../04-knowledge/units/persons/eero-saarinen.md) · Eero Saarinen — 马格林 · 1 关系
+- [埃贡·席勒（Egon Schiele）](../../../04-knowledge/units/persons/egon-schiele.md) · Egon Schiele — 王受之 · 2 关系
+- [埃里克·吉尔（Eric Gill）](../../../04-knowledge/units/persons/eric-gill.md) · Eric Gill — 马格林 · 2 关系
+- [埃里克·马格努森（Erik Magnussen）](../../../04-knowledge/units/persons/erik-magnussen.md) · Erik Magnussen — 马格林 · 0 关系
+- [埃里希·玛丽亚·雷马克（Erich Maria Remarque）](../../../04-knowledge/units/persons/erich-maria-remarque.md) · Erich Maria Remarque — 马格林 · 0 关系
+- [埃里希·黑克尔（Erich Heckel）](../../../04-knowledge/units/persons/erich-heckel.md) · Erich Heckel — 马格林 · 1 关系
+- [基利·陶费尔（Jiri Taufer）](../../../04-knowledge/units/persons/jiri-taufer.md) · Jiri Taufer — 王受之 · 1 关系
+- [基思·莫里（Keith Murray）](../../../04-knowledge/units/persons/keith-murray.md) · Keith Murray — 马格林 · 0 关系
+- [基诺·博卡赛尔（Gino Boccasile）](../../../04-knowledge/units/persons/gino-boccasile.md) · Gino Boccasile — 马格林 · 2 关系
+- [堀越二郎（Horikoshi Jiro）](../../../04-knowledge/units/persons/horikoshi-jiro.md) · Horikoshi Jiro — 马格林 · 0 关系
+- [堀野正雄（Horino Masao）](../../../04-knowledge/units/persons/horino-masao.md) · Horino Masao — 马格林 · 1 关系
+- [塔尔文·莫里斯（Talwin Morris）](../../../04-knowledge/units/persons/talwin-morris.md) · Talwin Morris — 王受之 · 2 关系
+- [塔比瑟·巴比特（Tabitha Babbitt）](../../../04-knowledge/units/persons/tabitha-babbitt.md) · Tabitha Babbitt — 马格林 · 1 关系
+- [塔迪乌斯·格诺夫斯基（Tadeusz Gronowski）](../../../04-knowledge/units/persons/tadeusz-gronowski.md) · Tadeusz Gronowski — 马格林 · 0 关系
+- [塔里克·伊本·齐亚德（Tariq ibn Ziyad）](../../../04-knowledge/units/persons/tariq-ibn-ziyad.md) · Tariq ibn Ziyad — 王受之 · 1 关系
+- [塔马拉·杜·阿马拉尔（Tarsila do Amaral）](../../../04-knowledge/units/persons/tarsila-do-amaral.md) · Tarsila do Amaral — 马格林 · 1 关系
+- [塞利姆一世（Selim I）](../../../04-knowledge/units/persons/selim-i.md) · Selim I — 马格林 · 0 关系
+- [塞吉·希玛耶夫（Serge Chermayeff）](../../../04-knowledge/units/persons/serge-chermayeff.md) · Serge Chermayeff — 马格林 · 1 关系
+- [塞奇·切霍宁（Sergei Chekhonin）](../../../04-knowledge/units/persons/sergei-chekhonin.md) · Sergei Chekhonin — 马格林 · 2 关系
+- [塞奇·森金（Sergei Senkin）](../../../04-knowledge/units/persons/sergei-senkin.md) · Sergei Senkin — 马格林 · 0 关系
+- [塞奇·艾森斯坦（Sergei Eisenstein）](../../../04-knowledge/units/persons/sergei-eisenstein.md) · Sergei Eisenstein — 马格林 · 0 关系
+- [塞尔吉奥·特鲁希略·马格纳特（Sergio Trujillo Magnenat）](../../../04-knowledge/units/persons/sergio-trujillo-magnenat.md) · Sergio Trujillo Magnenat — 马格林 · 1 关系
+- [塞缪尔·A.雅各布斯（Samuel Aiwaz Jacobs）](../../../04-knowledge/units/persons/samuel-jacobs.md) · Samuel Aiwaz Jacobs — 王受之 · 3 关系
+- [塞缪尔·克罗塞（Samuel Crowther）](../../../04-knowledge/units/persons/samuel-crowther.md) · Samuel Crowther — 马格林 · 0 关系
+- [塞缪尔·华纳（Samuel Warner）](../../../04-knowledge/units/persons/samuel-warner.md) · Samuel Warner — 王受之 · 1 关系
+- [塞缪尔·托马斯·吉尔（Samuel Thomas Gill）](../../../04-knowledge/units/persons/samuel-thomas-gill.md) · Samuel Thomas Gill — 马格林 · 1 关系
+- [塞缪尔·马尔沙克（Samuil Marshak）](../../../04-knowledge/units/persons/samuil-marshak.md) · Samuil Marshak — 马格林 · 1 关系
+- [塞西尔·罗兹（Cecil Rhodes）](../../../04-knowledge/units/persons/cecil-rhodes.md) · Cecil Rhodes — 马格林 · 2 关系
+- [塞门·基尔萨诺夫（Semen Kirsanov）](../../../04-knowledge/units/persons/semen-kirsanov.md) · Semen Kirsanov — 马格林 · 0 关系
+- [墨尔本爵士（Lord Melbourne）](../../../04-knowledge/units/persons/lord-melbourne.md) · Lord Melbourne — 王受之 · 1 关系
+- [夏尔·维努尔（Charles Verneau）](../../../04-knowledge/units/persons/charles-verneau.md) · Charles Verneau — 王受之 · 0 关系
+- [夏洛特·贝里安（Charlotte Perriand）](../../../04-knowledge/units/persons/charlotte-perriand.md) · Charlotte Perriand — 马格林 · 2 关系
+- [多茵·卡米洛（Doyen Camillo）](../../../04-knowledge/units/persons/doyen-camillo.md) · Doyen Camillo — 王受之 · 1 关系
+- [多萝西·谢帕德（Dorothy Shepard）](../../../04-knowledge/units/persons/dorothy-shepard.md) · Dorothy Shepard — 王受之 · 1 关系
+- [大卫·希尔（David Octavius Hill）](../../../04-knowledge/units/persons/david-octavius-hill.md) · David Octavius Hill — 王受之 · 1 关系
+- [大卫·波里克（David Burliuk）](../../../04-knowledge/units/persons/david-burliuk.md) · David Burliuk — 马格林 · 1 关系
+- [奈吉尔·格雷斯利（Nigel Gresley）](../../../04-knowledge/units/persons/nigel-gresley.md) · Nigel Gresley — 马格林 · 1 关系
+- [奥克塔夫·麦斯（Octave Maus）](../../../04-knowledge/units/persons/octave-maus.md) · Octave Maus — 马格林 · 1 关系
+- [奥博利·比亚兹莱（Aubrey Beardsley）](../../../04-knowledge/units/persons/aubrey-beardsley.md) · Aubrey Beardsley — 马格林 · 2 关系
+- [奥古斯丁·爱德华兹·马克-克鲁尔（Agustín Edwards Mac-Clure）](../../../04-knowledge/units/persons/agustin-edwards-mac-clure.md) · Agustín Edwards Mac-Clure — 马格林 · 1 关系
+- [奥古斯塔·萨维奇（Augusta Savage）](../../../04-knowledge/units/persons/augusta-savage.md) · Augusta Savage — 马格林 · 0 关系
+- [奥古斯塔斯·威尔比·诺斯摩尔·普金（A.W.N. Pugin）](../../../04-knowledge/units/persons/augustus-pugin.md) · Augustus Welby Northmore Pugin — 马格林 · 0 关系
+- [奥古斯特·切尔尼格杰（August Černigoj）](../../../04-knowledge/units/persons/august-cernigoj.md) · August Černigoj — 马格林 · 1 关系
+- [奥古斯特·恩代尔（August Endell）](../../../04-knowledge/units/persons/august-endell.md) · August Endell — 马格林 · 1 关系
+- [奥古斯特·麦克（August Macke）](../../../04-knowledge/units/persons/august-macke.md) · August Macke — 王受之 · 1 关系
+- [奥古斯都·博西格（August Borsig）](../../../04-knowledge/units/persons/august-borsig.md) · August Borsig — 马格林 · 1 关系
+- [奥尔加·罗扎诺瓦（Olga Rozanova）](../../../04-knowledge/units/persons/olga-rozanova.md) · Olga Rozanova — 马格林 · 1 关系
+- [奥尔德里奇·门哈特（Oldřich Menhart）](../../../04-knowledge/units/persons/oldrich-menhart.md) · Oldřich Menhart — 马格林 · 1 关系
+- [奥山仪八郎（Okuyama Gihachiro）](../../../04-knowledge/units/persons/okuyama-gihachiro.md) · Okuyama Gihachiro — 马格林 · 1 关系
+- [奥希普·布里克（Osip Brik）](../../../04-knowledge/units/persons/osip-brik.md) · Osip Brik — 马格林 · 0 关系
+- [奥托·安东尼尼（Otto Antonini）](../../../04-knowledge/units/persons/otto-antonini.md) · Otto Antonini — 马格林 · 0 关系
+- [奥托·库勒（Otto Kuhler）](../../../04-knowledge/units/persons/otto-kuhler.md) · Otto Kuhler — 马格林 · 1 关系
+- [奥托·斯托奇（Otto Storch）](../../../04-knowledge/units/persons/otto-storch.md) · Otto Storch — 王受之 · 2 关系
+- [奥托·普雷明格（Otto Preminger）](../../../04-knowledge/units/persons/otto-preminger.md) · Otto Preminger — 王受之 · 1 关系
+- [奥托·瓦格纳（Otto Wagner）](../../../04-knowledge/units/persons/otto-wagner.md) · Otto Wagner — 马格林 · 1 关系
+- [奥托·纽拉特（Otto Neurath）](../../../04-knowledge/units/persons/otto-neurath.md) · Otto Neurath — 马格林 · 2 关系
+- [奥托·缪勒（Otto Müller）](../../../04-knowledge/units/persons/otto-muller.md) · Otto Müller — 王受之 · 1 关系
+- [奥托·艾克曼（Otto Eckmann）](../../../04-knowledge/units/persons/otto-eckmann.md) · Otto Eckmann — 马格林 · 0 关系
+- [奥托·艾舍（Otl Aicher）](../../../04-knowledge/units/persons/otto-aicher.md) · Otl Aicher — 王受之 · 2 关系
+- [奥托·迪克斯（Otto Dix）](../../../04-knowledge/units/persons/otto-dix.md) · Otto Dix — 王受之 · 1 关系
+- [奥托国王（King Otto of Greece）](../../../04-knowledge/units/persons/otto-of-greece.md) · King Otto of Greece — 马格林 · 1 关系
+- [奥提斯·谢帕德（Otis Shepard）](../../../04-knowledge/units/persons/otis-shepard.md) · Otis Shepard — 王受之 · 3 关系
+- [奥斯丁·库珀（Austin Cooper）](../../../04-knowledge/units/persons/austin-cooper.md) · Austin Cooper — 王受之 · 3 关系
+- [奥斯卡·尼迈耶（Oscar Niemeyer）](../../../04-knowledge/units/persons/oscar-niemeyer.md) · Oscar Niemeyer — 马格林 · 2 关系
+- [奥斯卡·施莱默（Oskar Schlemmer）](../../../04-knowledge/units/persons/oskar-schlemmer.md) · Oskar Schlemmer — 马格林 · 1 关系
+- [奥斯卡·柯克西卡（Oskar Kokoschka）](../../../04-knowledge/units/persons/oskar-kokoschka.md) · Oskar Kokoschka — 马格林 · 1 关系
+- [奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs）](../../../04-knowledge/units/persons/oscar-lovell-triggs.md) · Oscar Lovell Triggs — 马格林 · 2 关系
+- [奥斯卡·王尔德（Oscar Wilde）](../../../04-knowledge/units/persons/oscar-wilde.md) · Oscar Wilde — 马格林 · 0 关系
+- [奥斯曼一世（Osman I）](../../../04-knowledge/units/persons/osman-i.md) · Osman I — 马格林 · 0 关系
+- [奥斯瓦尔德·德·安德拉德（Oswald de Andrade）](../../../04-knowledge/units/persons/oswald-de-andrade.md) · Oswald de Andrade — 马格林 · 1 关系
+- [奥特·万里斯（Otte Wallish）](../../../04-knowledge/units/persons/otte-wallish.md) · Otte Wallish — 马格林 · 2 关系
+- [奥班（Orban）](../../../04-knowledge/units/persons/orban.md) · Orban — 马格林 · 0 关系
+- [奥迪隆·雷东（Odilon Redon）](../../../04-knowledge/units/persons/odilon-redon.md) · Odilon Redon — 王受之 · 1 关系
+- [威利·明岑贝格（Willi Munzenberg）](../../../04-knowledge/units/persons/willi-munzenberg.md) · Willi Munzenberg — 马格林 · 2 关系
+- [威尔·伯丁（Will Burtin）](../../../04-knowledge/units/persons/will-burtin.md) · Will Burtin — 王受之 · 3 关系
+- [威尔·布拉德利（Will Bradley）](../../../04-knowledge/units/persons/will-bradley.md) · Will Bradley — 马格林 · 3 关系
+- [威尔弗里德·劳雷尔（Wilfrid Laurier）](../../../04-knowledge/units/persons/wilfrid-laurier.md) · Wilfrid Laurier — 马格林 · 0 关系
+- [威尔斯·科茨（Wells Coates）](../../../04-knowledge/units/persons/wells-coates.md) · Wells Coates — 马格林 · 4 关系
+- [威尔海姆·普莱登沃夫（Wilhelm Pleydenwurff）](../../../04-knowledge/units/persons/wilhelm-pleydenwurff.md) · Wilhelm Pleydenwurff — 马格林 · 0 关系
+- [威廉·F. 德法克（Wilhelm F. Deffke）](../../../04-knowledge/units/persons/wilhelm-deffke.md) · Wilhelm F. Deffke — 马格林 · 1 关系
+- [威廉·“比尔”·多诺万（William "Bill" Donovan）](../../../04-knowledge/units/persons/william-donovan.md) · William Donovan — 马格林 · 1 关系
+- [威廉·亨利·塔尔博特（William Henry Fox Talbot）](../../../04-knowledge/units/persons/william-henry-fox-talbot.md) · William Henry Fox Talbot — 王受之 · 2 关系
+- [威廉·伦布鲁克（Wilhelm Lehmbruck）](../../../04-knowledge/units/persons/wilhelm-lehmbruck.md) · Wilhelm Lehmbruck — 王受之 · 1 关系
+- [威廉·伦道夫·赫斯特（William Randolph Hearst）](../../../04-knowledge/units/persons/william-randolph-hearst.md) · William Randolph Hearst — 王受之 · 1 关系
+- [威廉·伯勒尔（William Burrell）](../../../04-knowledge/units/persons/william-burrell.md) · William Burrell — 王受之 · 1 关系
+- [威廉·伽涅特（William Gannet）](../../../04-knowledge/units/persons/william-gannet.md) · William C. Gannet — 王受之 · 0 关系
+- [威廉·佩吉（William Page）](../../../04-knowledge/units/persons/william-page.md) · William Page — 马格林 · 1 关系
+- [威廉·佩蒂（William Petty）](../../../04-knowledge/units/persons/william-petty.md) · William Petty — 马格林 · 0 关系
+- [威廉·克劳威尔（Willem Crouwel）](../../../04-knowledge/units/persons/willem-crouwel.md) · Willem Crouwel — 王受之 · 0 关系
+- [威廉·克劳福德（William Crawford）](../../../04-knowledge/units/persons/william-crawford.md) · William Crawford — 马格林 · 2 关系
+- [威廉·克里（William Carey）](../../../04-knowledge/units/persons/william-carey.md) · William Carey — 马格林 · 2 关系
+- [威廉·利华（William Lever）](../../../04-knowledge/units/persons/william-lever.md) · William Lever — 马格林 · 1 关系
+- [威廉·华根菲尔德（Wilhelm Wagenfeld）](../../../04-knowledge/units/persons/wilhelm-wagenfeld.md) · Wilhelm Wagenfeld — 马格林 · 0 关系
+- [威廉·卡克斯顿（William Caxton）](../../../04-knowledge/units/persons/william-caxton.md) · William Caxton — 马格林 · 2 关系
+- [威廉·卡奎维尔（William Carqueville）](../../../04-knowledge/units/persons/william-carqueville.md) · William Carqueville — 王受之 · 0 关系
+- [威廉·卡斯隆四世（William Caslon IV）](../../../04-knowledge/units/persons/william-caslon-iv.md) · William Caslon IV — 王受之 · 4 关系
+- [威廉·卡斯隆（William Caslon）](../../../04-knowledge/units/persons/william-caslon.md) · William Caslon — 马格林 · 0 关系
+- [威廉·夏普（William Sharp）](../../../04-knowledge/units/persons/william-sharp.md) · William Sharp — 王受之 · 2 关系
+- [威廉·奥姆斯比-戈尔（William Ormsby-Gore）](../../../04-knowledge/units/persons/william-ormsby-gore.md) · William Ormsby-Gore — 马格林 · 0 关系
+- [威廉·尤尔特·格莱斯顿（William Ewart Gladstone）](../../../04-knowledge/units/persons/william-ewart-gladstone.md) · William Ewart Gladstone — 王受之 · 1 关系
+- [威廉·尼古尔森（William Nicholson）](../../../04-knowledge/units/persons/william-nicholson.md) · William Nicholson — 马格林 · 0 关系
+- [威廉·布拉德福特（William Bradford）](../../../04-knowledge/units/persons/william-bradford.md) · William Bradford — 马格林 · 1 关系
+- [威廉·布洛克（William Bullock）](../../../04-knowledge/units/persons/william-bullock.md) · William Bullock — 王受之 · 0 关系
+- [威廉·布莱克（William Blake）](../../../04-knowledge/units/persons/william-blake.md) · William Blake — 王受之 · 0 关系
+- [威廉·希普利（William Shipley）](../../../04-knowledge/units/persons/william-shipley.md) · William Shipley — 马格林 · 2 关系
+- [威廉·库珀（William Cowper）](../../../04-knowledge/units/persons/william-cowper.md) · William Cowper — 王受之 · 0 关系
+- [威廉·德·摩根（William de Morgan）](../../../04-knowledge/units/persons/william-de-morgan.md) · William de Morgan — 马格林 · 1 关系
+- [威廉·戈登（William Golden）](../../../04-knowledge/units/persons/william-golden.md) · William Golden — 王受之 · 1 关系
+- [威廉·戴斯（William Dyce）](../../../04-knowledge/units/persons/william-dyce.md) · William Dyce — 马格林 · 1 关系
+- [威廉·戴维森（William Davidson）](../../../04-knowledge/units/persons/william-davidson.md) · William Davidson — 马格林 · 2 关系
+- [威廉·普莱费尔（William Playfair）](../../../04-knowledge/units/persons/william-playfair.md) · William Playfair — 马格林 · 1 关系
+- [威廉·桑德伯格（Willem Sandberg）](../../../04-knowledge/units/persons/willem-sandberg.md) · Willem Sandberg — 马格林 · 1 关系
+- [威廉·沃姆斯利（William Walmsley）](../../../04-knowledge/units/persons/william-walmsley.md) · William Walmsley — 马格林 · 0 关系
+- [威廉·温斯洛（William Winslow）](../../../04-knowledge/units/persons/william-winslow.md) · William H. Winslow — 王受之 · 1 关系
+- [威廉·特威德（William Tweed）](../../../04-knowledge/units/persons/william-tweed.md) · William Tweed — 王受之 · 1 关系
+- [威廉·理查德·瓦格纳（Wilhelm Richard Wagner）](../../../04-knowledge/units/persons/richard-wagner.md) · Wilhelm Richard Wagner — 王受之 · 1 关系
+- [威廉·理查德·莱斯比（William Richard Lethaby）](../../../04-knowledge/units/persons/william-richard-lethaby.md) · William Richard Lethaby — 马格林 · 3 关系
+- [威廉·皮克林（William Pickering）](../../../04-knowledge/units/persons/william-pickering.md) · William Pickering — 马格林 · 0 关系
+- [威廉·皮纳特（Willem Penaat）](../../../04-knowledge/units/persons/willem-penaat.md) · Willem Penaat — 马格林 · 1 关系
+- [威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne）](../../../04-knowledge/units/persons/william-van-horne.md) · William Cornelius Van Horne — 马格林 · 2 关系
+- [威廉·科格（Wilhelm Kåge）](../../../04-knowledge/units/persons/wilhelm-kage.md) · Wilhelm Kåge — 马格林 · 2 关系
+- [威廉·索罗古德（William Thorowgood）](../../../04-knowledge/units/persons/william-thorowgood.md) · William Thorowgood — 王受之 · 2 关系
+- [威廉·艾迪生·德威金斯（William Addison Dwiggins）](../../../04-knowledge/units/persons/william-addison-dwiggins.md) · William Addison Dwiggins — 马格林 · 1 关系
+- [威廉·荷加斯（William Hogarth）](../../../04-knowledge/units/persons/william-hogarth.md) · William Hogarth — 马格林 · 2 关系
+- [威廉·莎士比亚（William Shakespeare）](../../../04-knowledge/units/persons/william-shakespeare.md) · William Shakespeare — 王受之 · 1 关系
+- [威廉·莫里斯（William Morris）](../../../04-knowledge/units/persons/william-morris.md) · William Morris — 马格林 · 0 关系
+- [威廉·莫里斯（汽车制造商，William Morris）](../../../04-knowledge/units/persons/william-morris-car-maker.md) · William Morris (car maker) — 马格林 · 0 关系
+- [威廉·莱戈（William Leggo）](../../../04-knowledge/units/persons/william-leggo.md) · William Leggo — 马格林 · 0 关系
+- [威廉·莱文沃斯（William Leavenworth）](../../../04-knowledge/units/persons/william-leavenworth.md) · William Leavenworth — 王受之 · 2 关系
+- [威廉·邓拉普（William Dunlap）](../../../04-knowledge/units/persons/william-dunlap.md) · William Dunlap — 马格林 · 0 关系
+- [威廉·里昂斯（William Lyons）](../../../04-knowledge/units/persons/william-lyons.md) · William Lyons — 马格林 · 0 关系
+- [威廉·霍尔曼·亨特（William Holman Hunt）](../../../04-knowledge/units/persons/william-holman-hunt.md) · William Holman Hunt — 王受之 · 1 关系
+- [威廉三世（William III）](../../../04-knowledge/units/persons/william-iii.md) · William III — 马格林 · 0 关系
+- [威廉二世（Wilhelm II）](../../../04-knowledge/units/persons/wilhelm-ii.md) · Wilhelm II — 王受之 · 1 关系
+- [威廉四世（William IV）](../../../04-knowledge/units/persons/william-iv.md) · William IV — 王受之 · 0 关系
+- [孙中山（Sun Yat-sen）](../../../04-knowledge/units/persons/sun-yat-sen.md) · Sun Yat-sen — 马格林 · 0 关系
+- [孝谦天皇（Empress Kōken）](../../../04-knowledge/units/persons/empress-koken.md) · Empress Kōken — 马格林 · 2 关系
+- [安·斯文森（Ann Swainson）](../../../04-knowledge/units/persons/ann-swainson.md) · Ann Swainson — 马格林 · 1 关系
+- [安·李（Ann Lee）](../../../04-knowledge/units/persons/ann-lee.md) · Ann Lee — 马格林 · 1 关系
+- [安东·克伯格（Anton Koberger）](../../../04-knowledge/units/persons/anton-koberger.md) · Anton Koberger — 马格林 · 2 关系
+- [安东·拉温斯基（Anton Lavinsky）](../../../04-knowledge/units/persons/anton-lavinsky.md) · Anton Lavinsky — 马格林 · 0 关系
+- [安东·斯坦科夫斯基（Anton Stankowski）](../../../04-knowledge/units/persons/anton-stankowski.md) · Anton Stankowski — 王受之 · 4 关系
+- [安东尼·弗洛绍（Anthony Froshaug）](../../../04-knowledge/units/persons/anthony-froshaug.md) · Anthony Froshaug — 王受之 · 1 关系
+- [安东尼·波内特（Antoni Bonet）](../../../04-knowledge/units/persons/antoni-bonet.md) · Antoni Bonet — 马格林 · 1 关系
+- [安东尼·福克（Anthony Fokker）](../../../04-knowledge/units/persons/anthony-fokker.md) · Anthony Fokker — 马格林 · 0 关系
+- [安东尼·霍普金斯（Anthony Hopkins）](../../../04-knowledge/units/persons/anthony-hopkins.md) · Anthony Hopkins — 马格林 · 2 关系
+- [安东尼·高迪（Antoni Gaudí）](../../../04-knowledge/units/persons/antoni-gaudi.md) · Antoni Gaudí — 马格林 · 1 关系
+- [安东尼奥·圣埃利亚（Antonio Sant'Elia）](../../../04-knowledge/units/persons/antonio-sant-elia.md) · Antonio Sant'Elia — 马格林 · 1 关系
+- [安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa）](../../../04-knowledge/units/persons/antonio-de-espinosa.md) · Antonio de Espinosa — 马格林 · 1 关系
+- [安东尼奥·盖德斯·穆尼斯（Antônio Guedes Muniz）](../../../04-knowledge/units/persons/antonio-guedes-muniz.md) · Antônio Guedes Muniz — 马格林 · 1 关系
+- [安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo）](../../../04-knowledge/units/persons/antonio-vanegas-arroyo.md) · Antonio Vanegas Arroyo — 马格林 · 0 关系
+- [安东尼奥·里卡多（Antonio Ricardo）](../../../04-knowledge/units/persons/antonio-ricardo.md) · Antonio Ricardo — 马格林 · 0 关系
+- [安吉拉·萨马拉奇（Angelo Salmoiraghi）](../../../04-knowledge/units/persons/angelo-salmoiraghi.md) · Angelo Salmoiraghi — 马格林 · 0 关系
+- [安吉洛·阿格斯蒂尼（Ângelo Agostini）](../../../04-knowledge/units/persons/angelo-agostini.md) · Ângelo Agostini — 马格林 · 0 关系
+- [安妮·弗朗西（Annie French）](../../../04-knowledge/units/persons/annie-french.md) · Annie French — 王受之 · 1 关系
+- [安布罗斯·希尔（Ambrose Heal）](../../../04-knowledge/units/persons/ambrose-heal.md) · Ambrose Heal — 马格林 · 1 关系
+- [安布罗斯·阿普加斯（Ambrose Applegath）](../../../04-knowledge/units/persons/ambrose-applegath.md) · Ambrose Applegath — 王受之 · 0 关系
+- [安德斯·贝克曼（Anders Beckman）](../../../04-knowledge/units/persons/anders-beckman.md) · Anders Beckman — 马格林 · 1 关系
+- [安德烈-查尔斯·布勒（André-Charles Boulle）](../../../04-knowledge/units/persons/andre-charles-boulle.md) · André-Charles Boulle — 马格林 · 1 关系
+- [安德烈·勒费布尔（André Lefebvre）](../../../04-knowledge/units/persons/andre-lefebvre.md) · André Lefebvre — 马格林 · 1 关系
+- [安德烈·图波列夫（Andrei Tupolev）](../../../04-knowledge/units/persons/andrei-tupolev.md) · Andrei Tupolev — 马格林 · 1 关系
+- [安德烈·布勒东（André Breton）](../../../04-knowledge/units/persons/andre-breton.md) · André Breton — 王受之 · 1 关系
+- [安德烈·杰克逊·希金斯（Andrew Jackson Higgins）](../../../04-knowledge/units/persons/andrew-higgins.md) · Andrew Jackson Higgins — 马格林 · 0 关系
+- [安德烈·柯特兹（André Kertész）](../../../04-knowledge/units/persons/andre-kertesz.md) · André Kertész — 王受之 · 0 关系
+- [安德烈·格鲁特（André Groult）](../../../04-knowledge/units/persons/andre-groult.md) · André Groult — 马格林 · 0 关系
+- [安德烈·维萨里（Andreas Vesalius）](../../../04-knowledge/units/persons/andreas-vesalius.md) · Andreas Vesalius — 王受之 · 1 关系
+- [安德烈·雪铁龙（André Citroën）](../../../04-knowledge/units/persons/andre-citroen.md) · André Citroën — 马格林 · 1 关系
+- [安德烈·马森（André Masson）](../../../04-knowledge/units/persons/andre-masson.md) · André Masson — 王受之 · 1 关系
+- [安德烈亚·韦罗基奥（Andrea del Verrocchio）](../../../04-knowledge/units/persons/andrea-del-verrocchio.md) · Andrea del Verrocchio — 马格林 · 1 关系
+- [安德烈亚斯·格林·奥拉夫森（Andreas Grøn Olufsen）](../../../04-knowledge/units/persons/andreas-gron-olufsen.md) · Andreas Grøn Olufsen — 马格林 · 0 关系
+- [安德烈斯·德·圣塔·马利亚（Andrés de Santa María）](../../../04-knowledge/units/persons/andres-de-santa-maria.md) · Andrés de Santa María — 马格林 · 0 关系
+- [安德雷斯·鲍尔（Andreas Bauer）](../../../04-knowledge/units/persons/andreas-bauer.md) · Andreas Bauer — 王受之 · 0 关系
+- [安森·麦基姆（Anson McKim）](../../../04-knowledge/units/persons/anson-mckim.md) · Anson McKim — 马格林 · 1 关系
+- [安纳达·普拉萨·巴各吉（Annada Prasad Bagchi）](../../../04-knowledge/units/persons/annada-prasad-bagchi.md) · Annada Prasad Bagchi — 马格林 · 3 关系
+- [富兰克林·D.罗斯福（Franklin Delano Roosevelt）](../../../04-knowledge/units/persons/franklin-d-roosevelt.md) · Franklin Delano Roosevelt — 王受之 · 0 关系
+- [富尔亨西奥·巴蒂斯塔（Fulgencio Batista）](../../../04-knowledge/units/persons/fulgencio-batista.md) · Fulgencio Batista — 马格林 · 1 关系
+- [富本宪吉（Tomimoto Kenkichi）](../../../04-knowledge/units/persons/tomimoto-kenkichi.md) · Tomimoto Kenkichi — 马格林 · 2 关系
+- [小暮穰一（Kogure Joichi）](../../../04-knowledge/units/persons/kogure-joichi.md) · Kogure Joichi — 马格林 · 2 关系
+- [小林恩·怀特（Lynn White Jr.）](../../../04-knowledge/units/persons/lynn-white.md) · Lynn White Jr. — 马格林 · 0 关系
+- [小汉斯·霍尔拜因（Hans Holbein the Younger）](../../../04-knowledge/units/persons/hans-holbein-the-younger.md) · Hans Holbein the Younger — 马格林 · 0 关系
+- [小野道风（Ono Michikaze）](../../../04-knowledge/units/persons/ono-michikaze.md) · Ono Michikaze — 马格林 · 2 关系
+- [小阿尔弗雷德·H.巴瑞（Alfred H. Barr Jr.）](../../../04-knowledge/units/persons/alfred-barr.md) · Alfred H. Barr Jr. — 马格林 · 1 关系
+- [尤利乌斯·莱辛（Julius Lessing）](../../../04-knowledge/units/persons/julius-lessing.md) · Julius Lessing — 马格林 · 2 关系
+- [尤利西斯·格兰特（Ulysses S. Grant）](../../../04-knowledge/units/persons/ulysses-s-grant.md) · Ulysses S. Grant — 王受之 · 1 关系
+- [尤金·格拉谢特（Eugène Grasset）](../../../04-knowledge/units/persons/eugene-grasset.md) · Eugène Grasset — 马格林 · 1 关系
+- [尤金·芮谜（Eugène Rimmel）](../../../04-knowledge/units/persons/eugene-rimmel.md) · Eugène Rimmel — 王受之 · 1 关系
+- [尤金诺·卡西诺（Eugenio Cassina）](../../../04-knowledge/units/persons/eugenio-cassina.md) · Eugenio Cassina — 马格林 · 0 关系
+- [尼克·库提斯（Nick Curtis）](../../../04-knowledge/units/persons/nick-curtis.md) · Nick Curtis — 王受之 · 1 关系
+- [尼古劳斯·佩夫斯纳（Nikolaus Pevsner）](../../../04-knowledge/units/persons/nikolaus-pevsner.md) · Nikolaus Pevsner — 马格林 · 0 关系
+- [尼古拉·丹尼索夫斯基（Nikolai Denisovskii）](../../../04-knowledge/units/persons/nikolai-denisovskii.md) · Nikolai Denisovskii — 王受之 · 0 关系
+- [尼古拉·库普里亚诺夫（Nikolai Kuprianov）](../../../04-knowledge/units/persons/nikolai-kuprianov.md) · Nikolai Kuprianov — 马格林 · 0 关系
+- [尼古拉·拉多夫斯基（Nikolai Ladovsky）](../../../04-knowledge/units/persons/nikolai-ladovsky.md) · Nikolai Ladovsky — 马格林 · 1 关系
+- [尼古拉·普鲁萨科夫（Nikolai Prusakov）](../../../04-knowledge/units/persons/nikolai-prusakov.md) · Nikolai Prusakov — 马格林 · 0 关系
+- [尼古拉·皮姆诺夫（Nikolai Pimenov）](../../../04-knowledge/units/persons/nikolai-pimenov.md) · Nikolai Pimenov — 马格林 · 1 关系
+- [尼古拉·米卢廷（Nikolai Milutin）](../../../04-knowledge/units/persons/nikolai-milutin.md) · Nikolai Milutin — 王受之 · 0 关系
+- [尼古拉·苏丁（Nikolai Suetin）](../../../04-knowledge/units/persons/nikolai-suetin.md) · Nikolai Suetin — 马格林 · 2 关系
+- [尼古拉·茹科夫斯基（Nikolai Zhukovsky）](../../../04-knowledge/units/persons/nikolai-zhukovsky.md) · Nikolai Zhukovsky — 马格林 · 0 关系
+- [尼古拉二世（Nicholas II）](../../../04-knowledge/units/persons/nicholas-ii.md) · Nicholas II — 马格林 · 0 关系
+- [尼古拉斯·凯斯（Nicolas Kis）](../../../04-knowledge/units/persons/nicolas-kis.md) · Nicolas Kis — 马格林 · 0 关系
+- [尼古拉斯·加宗（Nicolas Jaugeon）](../../../04-knowledge/units/persons/nicolas-jaugeon.md) · Nicolas Jaugeon — 马格林 · 0 关系
+- [尼古拉斯·简森（Nicolas Jenson）](../../../04-knowledge/units/persons/nicolas-jenson.md) · Nicolas Jenson — 马格林 · 1 关系
+- [尼古拉斯·约瑟夫·古诺（Nicolas-Joseph Cugnot）](../../../04-knowledge/units/persons/nicolas-joseph-cugnot.md) · Nicolas-Joseph Cugnot — 马格林 · 1 关系
+- [尼古拉斯·路易斯·罗伯特（Nicolas Louis Robert）](../../../04-knowledge/units/persons/nicolas-louis-robert.md) · Nicolas Louis Robert — 王受之 · 0 关系
+- [居鲁士大帝（Cyrus the Great）](../../../04-knowledge/units/persons/cyrus-the-great.md) · Cyrus the Great — 马格林 · 1 关系
+- [山名文夫（Yamana Akiyoshi）](../../../04-knowledge/units/persons/yamana-akiyoshi.md) · Yamana Akiyoshi — 马格林 · 1 关系
+- [山本鼎（Yamamoto Tei）](../../../04-knowledge/units/persons/yamamoto-tei.md) · Yamamoto Tei — 马格林 · 1 关系
+- [山胁岩（Yamawaki Iwao）](../../../04-knowledge/units/persons/yamawaki-iwao.md) · Yamawaki Iwao — 马格林 · 2 关系
+- [山胁道子（Yamawaki Michiko）](../../../04-knowledge/units/persons/yamawaki-michiko.md) · Yamawaki Michiko — 马格林 · 2 关系
+- [川喜田炼七郎（Kawakita Renshichiro）](../../../04-knowledge/units/persons/kawakita-renshichiro.md) · Kawakita Renshichiro — 马格林 · 2 关系
+- [巴伯拉·佩因特（Baburao Painter）](../../../04-knowledge/units/persons/baburao-painter.md) · Baburao Painter — 马格林 · 2 关系
+- [巴努·穆萨兄弟（Banu Musa）](../../../04-knowledge/units/persons/banu-musa.md) · Banu Musa — 马格林 · 1 关系
+- [巴勃罗·毕加索（Pablo Picasso）](../../../04-knowledge/units/persons/pablo-picasso.md) · Pablo Picasso — 马格林 · 1 关系
+- [巴恩斯·沃利斯（Barnes Wallis）](../../../04-knowledge/units/persons/barnes-wallis.md) · Barnes Wallis — 马格林 · 0 关系
+- [巴托罗梅奥·克里昂（Bartolomeo Colleoni）](../../../04-knowledge/units/persons/bartolomeo-colleoni.md) · Bartolomeo Colleoni — 马格林 · 0 关系
+- [巴特·范·德·列克（Bart van der Leck）](../../../04-knowledge/units/persons/bart-van-der-leck.md) · Bart van der Leck — 马格林 · 0 关系
+- [巴蒂斯塔·平尼·法拉利（Battista Pinin Farina）](../../../04-knowledge/units/persons/battista-pinin-farina.md) · Battista Pinin Farina — 马格林 · 1 关系
+- [巴里·司各特（M. H. Baillie Scott）](../../../04-knowledge/units/persons/m-h-baillie-scott.md) · M. H. Baillie Scott — 马格林 · 2 关系
+- [布克·T. 华盛顿（Booker T. Washington）](../../../04-knowledge/units/persons/booker-t-washington.md) · Booker T. Washington — 马格林 · 2 关系
+- [布拉德伯里·汤普森（Bradbury Thompson）](../../../04-knowledge/units/persons/bradbury-thompson.md) · Bradbury Thompson — 王受之 · 1 关系
+- [布拉迈尔·杨（Blamire Young）](../../../04-knowledge/units/persons/blamire-young.md) · Blamire Young — 马格林 · 1 关系
+- [布朗诺·陶特（Bruno Taut）](../../../04-knowledge/units/persons/bruno-taut.md) · Bruno Taut — 马格林 · 2 关系
+- [布莱斯·桑德拉尔（Blaise Cendrars）](../../../04-knowledge/units/persons/blaise-cendrars.md) · Blaise Cendrars — 马格林 · 0 关系
+- [布里恩·萨默维尔（Brehon B. Somervell）](../../../04-knowledge/units/persons/brehon-somervell.md) · Brehon B. Somervell — 马格林 · 0 关系
+- [布鲁斯·布拉克伯恩（Bruce Blackburn）](../../../04-knowledge/units/persons/bruce-blackburn.md) · Bruce Blackburn — 王受之 · 0 关系
+- [布鲁斯·罗杰斯（Bruce Rogers）](../../../04-knowledge/units/persons/bruce-rogers.md) · Bruce Rogers — 马格林 · 1 关系
+- [布鲁诺·保罗（Bruno Paul）](../../../04-knowledge/units/persons/bruno-paul.md) · Bruno Paul — 王受之 · 1 关系
+- [布鲁诺·马森（Bruno Mathsson）](../../../04-knowledge/units/persons/bruno-mathsson.md) · Bruno Mathsson — 马格林 · 0 关系
+- [希文·伊米奇（Selwyn Image）](../../../04-knowledge/units/persons/selwyn-image.md) · Selwyn Image — 马格林 · 1 关系
+- [希格弗里德·宾（Siegfried Bing）](../../../04-knowledge/units/persons/siegfried-bing.md) · Siegfried Bing — 马格林 · 2 关系
+- [帕拉马森纳·博斯（Pramathanath Bose）](../../../04-knowledge/units/persons/pramathanath-bose.md) · Pramathanath Bose — 马格林 · 1 关系
+- [帕沃·泰内尔（Paavo Tynell）](../../../04-knowledge/units/persons/paavo-tynell.md) · Paavo Tynell — 马格林 · 1 关系
+- [帕特里克·布莱克特（Patrick Blackett）](../../../04-knowledge/units/persons/patrick-blackett.md) · Patrick Blackett — 马格林 · 0 关系
+- [帕维尔·索科洛夫-斯卡利亚（Pavel Sokolov-Skalia）](../../../04-knowledge/units/persons/pavel-sokolov-skalia.md) · Pavel Sokolov-Skalia — 王受之 · 0 关系
+- [帕维尔·诺维茨基（Pavel Novitsky）](../../../04-knowledge/units/persons/pavel-novitsky.md) · Pavel Novitsky — 马格林 · 0 关系
+- [帕维尔·贾尼亚克（Pavel Janák）](../../../04-knowledge/units/persons/pavel-janak.md) · Pavel Janák — 马格林 · 3 关系
+- [帕默斯顿爵士（Lord Palmerston）](../../../04-knowledge/units/persons/lord-palmerston.md) · Lord Palmerston — 王受之 · 1 关系
+- [库尔特·施维特斯（Kurt Schwitters）](../../../04-knowledge/units/persons/kurt-schwitters.md) · Kurt Schwitters — 马格林 · 3 关系
+- [库尔特·耶克霍姆（Kurt Ekholm）](../../../04-knowledge/units/persons/kurt-ekholm.md) · Kurt Ekholm — 马格林 · 2 关系
+- [库恩·贝拉（Kun Béla）](../../../04-knowledge/units/persons/kun-bela.md) · Kun Béla — 王受之 · 1 关系
+- [康德·纳斯特（Condé Nast）](../../../04-knowledge/units/persons/conde-nast.md) · Condé Nast — 王受之 · 1 关系
+- [康拉德·凯泽（Konrad Keyser）](../../../04-knowledge/units/persons/konrad-keyser.md) · Konrad Keyser — 马格林 · 0 关系
+- [康拉德·斯温海姆（Conrad Sweynheym）](../../../04-knowledge/units/persons/conrad-sweynheym.md) · Conrad Sweynheym — 马格林 · 0 关系
+- [康拉德·楚泽（Konrad Zuse）](../../../04-knowledge/units/persons/konrad-zuse.md) · Konrad Zuse — 马格林 · 0 关系
+- [康斯坦丁·梅尔尼科夫（Konstantin Melnikov）](../../../04-knowledge/units/persons/konstantin-melnikov.md) · Konstantin Melnikov — 马格林 · 1 关系
+- [康斯坦丁·耶昂（Konstantin Yuon）](../../../04-knowledge/units/persons/konstantin-yuon.md) · Konstantin Yuon — 马格林 · 1 关系
+- [康斯坦丁大帝（Constantine the Great）](../../../04-knowledge/units/persons/constantine.md) · Constantine the Great — 马格林 · 1 关系
+- [康有为（Kang Youwei）](../../../04-knowledge/units/persons/kang-youwei.md) · Kang Youwei — 马格林 · 1 关系
+- [康纳德·马萨格尔（Conrado Massaguer）](../../../04-knowledge/units/persons/conrado-massaguer.md) · Conrado Massaguer — 马格林 · 1 关系
+- [弗兰克·R.保罗（Frank R. Paul）](../../../04-knowledge/units/persons/frank-r-paul.md) · Frank R. Paul — 王受之 · 1 关系
+- [弗兰克·劳埃德·赖特（Frank Lloyd Wright）](../../../04-knowledge/units/persons/frank-lloyd-wright.md) · Frank Lloyd Wright — 马格林 · 2 关系
+- [弗兰克·博特里尔（Frank Bottrill）](../../../04-knowledge/units/persons/frank-bottrill.md) · Frank Bottrill — 马格林 · 1 关系
+- [弗兰克·吉尔布雷斯（Frank Gilbreth）](../../../04-knowledge/units/persons/frank-gilbreth.md) · Frank Gilbreth — 马格林 · 1 关系
+- [弗兰克·图西（Frank Tousey）](../../../04-knowledge/units/persons/frank-tousey.md) · Frank Tousey — 王受之 · 0 关系
+- [弗兰克·布兰格温（Frank Brangwyn）](../../../04-knowledge/units/persons/frank-brangwyn.md) · Frank Brangwyn — 马格林 · 0 关系
+- [弗兰克·斯坦顿（Frank Stanton）](../../../04-knowledge/units/persons/frank-stanton.md) · Frank Stanton — 王受之 · 1 关系
+- [弗兰克·皮克（Frank Pick）](../../../04-knowledge/units/persons/frank-pick.md) · Frank Pick — 马格林 · 1 关系
+- [弗兰西斯科·克罗纳（Francesco Colonna）](../../../04-knowledge/units/persons/francesco-colonna.md) · Francesco Colonna — 马格林 · 0 关系
+- [弗兰西斯科·格里夫（Francesco Griffo）](../../../04-knowledge/units/persons/francesco-griffo.md) · Francesco Griffo — 马格林 · 1 关系
+- [弗拉基米尔·克林斯基（Vladimir Krinsky）](../../../04-knowledge/units/persons/vladimir-krinsky.md) · Vladimir Krinsky — 王受之 · 1 关系
+- [弗拉基米尔·列宁（Vladimir Lenin）](../../../04-knowledge/units/persons/vladimir-lenin.md) · Vladimir Lenin — 马格林 · 1 关系
+- [弗拉基米尔·勒布德夫（Vladimir Lebedev）](../../../04-knowledge/units/persons/vladimir-lebedev.md) · Vladimir Lebedev — 马格林 · 2 关系
+- [弗拉基米尔·塔特林（Vladimir Tatlin）](../../../04-knowledge/units/persons/vladimir-tatlin.md) · Vladimir Tatlin — 马格林 · 1 关系
+- [弗拉基米尔·布留克（Wladimir Burliuk）](../../../04-knowledge/units/persons/wladimir-burliuk.md) · Wladimir Burliuk — 王受之 · 1 关系
+- [弗拉基米尔·斯坦伯格（Vladimir Stenberg）](../../../04-knowledge/units/persons/vladimir-stenberg.md) · Vladimir Stenberg — 马格林 · 1 关系
+- [弗拉基米尔·法沃尔斯基（Vladimir Favorsky）](../../../04-knowledge/units/persons/vladimir-favorsky.md) · Vladimir Favorsky — 马格林 · 0 关系
+- [弗拉基米尔·谢门诺夫（Vladimir Semenov）](../../../04-knowledge/units/persons/vladimir-semenov.md) · Vladimir Semenov — 王受之 · 0 关系
+- [弗拉基米尔·马雅科夫斯基（Vladimir Mayakovsky）](../../../04-knowledge/units/persons/vladimir-mayakovsky.md) · Vladimir Mayakovsky — 马格林 · 2 关系
+- [弗拉米尼奥·贝托尼（Flaminio Bertoni）](../../../04-knowledge/units/persons/flaminio-bertoni.md) · Flaminio Bertoni — 马格林 · 1 关系
+- [弗拉迪米尔·亚克维奇（Vladimir Yourkevitch）](../../../04-knowledge/units/persons/vladimir-yourkevitch.md) · Vladimir Yourkevitch — 马格林 · 0 关系
+- [弗朗切斯科·坎吉洛（Francesco Cangiullo）](../../../04-knowledge/units/persons/francesco-cangiullo.md) · Francesco Cangiullo — 马格林 · 1 关系
+- [弗朗索瓦·戈德-斯梅（Françoise Gaudet-Smet）](../../../04-knowledge/units/persons/francoise-gaudet-smet.md) · Françoise Gaudet-Smet — 马格林 · 1 关系
+- [弗朗索瓦·迪铎（François Didot）](../../../04-knowledge/units/persons/francois-didot.md) · François Didot — 王受之 · 1 关系
+- [弗朗茨·克劳兹（Franz Krausz）](../../../04-knowledge/units/persons/franz-krausz.md) · Franz Krausz — 马格林 · 2 关系
+- [弗朗茨·施耐德（Franz Schneider）](../../../04-knowledge/units/persons/franz-schneider.md) · Franz Schneider — 马格林 · 0 关系
+- [弗朗茨·马尔克（Franz Marc）](../../../04-knowledge/units/persons/franz-marc.md) · Franz Marc — 王受之 · 3 关系
+- [弗朗西斯·培根（Francis Bacon）](../../../04-knowledge/units/persons/francis-bacon.md) · Francis Bacon — 马格林 · 0 关系
+- [弗朗西斯·安布鲁瓦兹·迪多（François-Ambroise Didot）](../../../04-knowledge/units/persons/francois-ambroise-didot.md) · François-Ambroise Didot — 马格林 · 2 关系
+- [弗朗西斯·布拉贵尔（Francis Bruguière）](../../../04-knowledge/units/persons/francis-bruguiere.md) · Francis Bruguière — 王受之 · 2 关系
+- [弗朗西斯·皮比亚（Francis Picabia）](../../../04-knowledge/units/persons/francis-picabia.md) · Francis Picabia — 马格林 · 1 关系
+- [弗朗西斯·纽伯瑞（Francis Newbery）](../../../04-knowledge/units/persons/francis-newbery.md) · Francis Newbery — 马格林 · 1 关系
+- [弗朗西斯·韦兰·艾耶（Francis Wayland Ayer）](../../../04-knowledge/units/persons/francis-wayland-ayer.md) · Francis Wayland Ayer — 王受之 · 1 关系
+- [弗朗西斯·麦克唐纳（Frances Macdonald）](../../../04-knowledge/units/persons/frances-macdonald.md) · Frances Macdonald — 马格林 · 2 关系
+- [弗朗西斯一世（Francis I）](../../../04-knowledge/units/persons/francis-i.md) · Francis I — 马格林 · 0 关系
+- [弗朗西斯卡·巴鲁克（Francesca Baruch）](../../../04-knowledge/units/persons/francesca-baruch.md) · Francesca Baruch — 马格林 · 2 关系
+- [弗朗西斯科·彭斯（Francisco Eppens）](../../../04-knowledge/units/persons/francisco-eppens.md) · Francisco Eppens — 马格林 · 1 关系
+- [弗朗西斯科·德·保拉·布里托（Francisco de Paula Brito）](../../../04-knowledge/units/persons/francisco-de-paula-brito.md) · Francisco de Paula Brito — 马格林 · 1 关系
+- [弗朗西斯科·德·宝拉·拉莫斯·德·阿泽维多（Francisco de Paula Ramos de Azevedo）](../../../04-knowledge/units/persons/francisco-de-paula-ramos-de-azevedo.md) · Francisco de Paula Ramos de Azevedo — 马格林 · 1 关系
+- [弗朗西斯科·德·汉兰达（Francesco de Hollanda）](../../../04-knowledge/units/persons/francesco-de-hollanda.md) · Francesco de Hollanda — 马格林 · 0 关系
+- [弗朗西斯科·皮萨罗（Francisco Pizarro）](../../../04-knowledge/units/persons/francisco-pizarro.md) · Francisco Pizarro — 马格林 · 0 关系
+- [弗朗西斯科·迪亚斯·德·莱昂（Francisco Díaz de León）](../../../04-knowledge/units/persons/francisco-diaz-de-leon.md) · Francisco Díaz de León — 马格林 · 3 关系
+- [弗朗西斯科·马德罗（Francisco Madero）](../../../04-knowledge/units/persons/francisco-madero.md) · Francisco Madero — 马格林 · 0 关系
+- [弗罗伦斯·伦德伯格（Florence Lundborg）](../../../04-knowledge/units/persons/florence-lundborg.md) · Florence Lundborg — 王受之 · 1 关系
+- [弗莱彻·哈珀（Fletcher Harper）](../../../04-knowledge/units/persons/fletcher-harper.md) · Fletcher Harper — 王受之 · 1 关系
+- [弗谢沃洛德·普多夫金（Vsevolod Pudovkin）](../../../04-knowledge/units/persons/vsevolod-pudovkin.md) · Vsevolod Pudovkin — 马格林 · 0 关系
+- [弗谢沃洛德·梅耶赫德（Vsevolod Meyerhold）](../../../04-knowledge/units/persons/vsevolod-meyerhold.md) · Vsevolod Meyerhold — 马格林 · 1 关系
+- [弗里兹·托德（Fritz Todt）](../../../04-knowledge/units/persons/fritz-todt.md) · Fritz Todt — 马格林 · 2 关系
+- [弗里德里希·尼采（Friedrich Nietzsche）](../../../04-knowledge/units/persons/friedrich-nietzsche.md) · Friedrich Nietzsche — 王受之 · 1 关系
+- [弗里德里希·海因里希·卡尔（Friedrich Heinrich Carls）](../../../04-knowledge/units/persons/friedrich-heinrich-carls.md) · Friedrich Heinrich Carls — 马格林 · 1 关系
+- [弗里德里希·瑙曼（Friedrich Naumann）](../../../04-knowledge/units/persons/friedrich-naumann.md) · Friedrich Naumann — 马格林 · 1 关系
+- [弗里茨·华恩多夫（Fritz Warndorfer）](../../../04-knowledge/units/persons/fritz-warndorfer.md) · Fritz Warndorfer — 王受之 · 1 关系
+- [弗里茨·布莱尔（Fritz Bleyl）](../../../04-knowledge/units/persons/fritz-bleyl.md) · Fritz Bleyl — 王受之 · 1 关系
+- [弗里茨·海尔姆斯·艾姆克（Fritz Hellmuth Ehmcke）](../../../04-knowledge/units/persons/fritz-hellmuth-ehmcke.md) · Fritz Hellmuth Ehmcke — 马格林 · 1 关系
+- [弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）](../../../04-knowledge/units/persons/fritz-helmuth-ehmcke.md) · Fritz Hellmut Ehmcke — 马格林 · 1 关系
+- [弗里茨·赫斯（Fritz Hesse）](../../../04-knowledge/units/persons/fritz-hesse.md) · Fritz Hesse — 王受之 · 1 关系
+- [弗雷德里克·W. 高迪（Frederic W. Goudy）](../../../04-knowledge/units/persons/frederic-goudy.md) · Frederic W. Goudy — 马格林 · 2 关系
+- [弗雷德里克·亨特·瑞德（Frederick Hurten Rhead）](../../../04-knowledge/units/persons/frederick-hurten-rhead.md) · Frederick Hurten Rhead — 马格林 · 0 关系
+- [弗雷德里克·卡德（Frederick Carder）](../../../04-knowledge/units/persons/frederick-carder.md) · Frederick Carder — 马格林 · 0 关系
+- [弗雷德里克·尤金·艾夫斯（Frederic Eugene Ives）](../../../04-knowledge/units/persons/frederic-eugene-ives.md) · Frederic Eugene Ives — 王受之 · 1 关系
+- [弗雷德里克·布里格登（Frederick Brigden Sr.）](../../../04-knowledge/units/persons/frederick-brigden.md) · Frederick Brigden Sr. — 马格林 · 3 关系
+- [弗雷德里克·沃克（Frederick Walker）](../../../04-knowledge/units/persons/frederick-walker.md) · Frederick Walker — 马格林 · 0 关系
+- [弗雷德里克·沃德（Frederick Ward）](../../../04-knowledge/units/persons/frederick-ward.md) · Frederick Ward — 马格林 · 1 关系
+- [弗雷德里克·泰勒（Frederick Winslow Taylor）](../../../04-knowledge/units/persons/frederick-taylor.md) · Frederick Winslow Taylor — 马格林 · 0 关系
+- [弗雷德里克·道格拉斯（Frederick Douglass）](../../../04-knowledge/units/persons/frederick-douglass.md) · Frederick Douglass — 马格林 · 0 关系
+- [弗雷德里克·阿切尔（Frederick Archer）](../../../04-knowledge/units/persons/frederick-archer.md) · Frederick Archer — 王受之 · 1 关系
+- [弗雷德里希·康尼格（Friedrich Koenig）](../../../04-knowledge/units/persons/friedrich-koenig.md) · Friedrich Koenig — 马格林 · 1 关系
+- [张光宇（Zhang Guangyu）](../../../04-knowledge/units/persons/zhang-guangyu.md) · Zhang Guangyu — 马格林 · 5 关系
+- [张旭（Zhang Xu）](../../../04-knowledge/units/persons/zhang-xu.md) · Zhang Xu — 马格林 · 1 关系
+- [彼得·穆多什（Peter Murdoch）](../../../04-knowledge/units/persons/peter-murdoch.md) · Peter Murdoch — 王受之 · 0 关系
+- [彼得大帝（Peter the Great）](../../../04-knowledge/units/persons/peter-the-great.md) · Peter the Great — 马格林 · 1 关系
+- [彼得罗·瓦兹贵兹（Pedro Ramírez Vázquez）](../../../04-knowledge/units/persons/pedro-ramirez-vazquez.md) · Pedro Ramírez Vázquez — 王受之 · 0 关系
+- [彼特·穆勒-芒克（Peter Müller-Munk）](../../../04-knowledge/units/persons/peter-muller-munk.md) · Peter Müller-Munk — 马格林 · 1 关系
+- [徐咏青（Xu Yongqing）](../../../04-knowledge/units/persons/xu-yongqing.md) · Xu Yongqing — 马格林 · 0 关系
+- [德克·沃斯肯斯（Dirk Voskens）](../../../04-knowledge/units/persons/dirk-voskens.md) · Dirk Voskens — 马格林 · 0 关系
+- [德川家康（Tokugawa Ieyasu）](../../../04-knowledge/units/persons/tokugawa-ieyasu.md) · Tokugawa Ieyasu — 马格林 · 1 关系
+- [德曼提·施马里诺夫（Dementy Shmarinov）](../../../04-knowledge/units/persons/dementy-shmarinov.md) · Dementy Shmarinov — 王受之 · 0 关系
+- [德波拉·苏斯曼（Deborah Sussman）](../../../04-knowledge/units/persons/deborah-sussman.md) · Deborah Sussman — 王受之 · 0 关系
+- [德米特里·穆尔（Dmitry Moor）](../../../04-knowledge/units/persons/dmitry-moor.md) · Dmitry Moor — 王受之 · 0 关系
+- [德米特里·维诺格拉多夫（Dmitri Vinogradov）](../../../04-knowledge/units/persons/dmitri-vinogradov.md) · Dmitri Vinogradov — 马格林 · 2 关系
+- [德里奥克斯（Claude-Joseph Drioux）](../../../04-knowledge/units/persons/claude-joseph-drioux.md) · Claude-Joseph Drioux — 王受之 · 1 关系
+- [忽必烈（Kublai Khan）](../../../04-knowledge/units/persons/kublai-khan.md) · Kublai Khan — 马格林 · 1 关系
+- [恩地孝四郎（Onchi Koshiro）](../../../04-knowledge/units/persons/onchi-koshiro.md) · Onchi Koshiro — 马格林 · 1 关系
+- [恩斯特·凯勒（Ernst Keller）](../../../04-knowledge/units/persons/ernst-keller.md) · Ernst Keller — 王受之 · 0 关系
+- [恩斯特·吉姆森（Ernest Gimson）](../../../04-knowledge/units/persons/ernest-gimson.md) · Ernest Gimson — 马格林 · 2 关系
+- [恩斯特·巴拉赫（Ernst Barlach）](../../../04-knowledge/units/persons/ernst-barlach.md) · Ernst Barlach — 王受之 · 1 关系
+- [恩斯特·梅（Ernst May）](../../../04-knowledge/units/persons/ernst-may.md) · Ernst May — 马格林 · 3 关系
+- [恩斯特·泽恩（Ernst Zeuner）](../../../04-knowledge/units/persons/ernst-zeuner.md) · Ernst Zeuner — 马格林 · 2 关系
+- [恩斯特·艾莫·卡尔金斯（Earnest Elmo Calkins）](../../../04-knowledge/units/persons/earnest-elmo-calkins.md) · Earnest Elmo Calkins — 马格林 · 1 关系
+- [恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner）](../../../04-knowledge/units/persons/ernst-ludwig-kirchner.md) · Ernst Ludwig Kirchner — 马格林 · 1 关系
+- [恩斯特·路易斯（Ernst Louis）](../../../04-knowledge/units/persons/ernst-louis.md) · Ernst Louis — 王受之 · 1 关系
+- [恩里克·加西亚·卡布雷拉（Enrique García Cabrera）](../../../04-knowledge/units/persons/enrique-garcia-cabrera.md) · Enrique García Cabrera — 马格林 · 1 关系
+- [恩里克·弗洛伊士（Henrique Fleuiss）](../../../04-knowledge/units/persons/henrique-fleuiss.md) · Henrique Fleuiss — 马格林 · 0 关系
+- [悉尼·乌尔·史密斯（Sydney Ure Smith）](../../../04-knowledge/units/persons/sydney-ure-smith.md) · Sydney Ure Smith — 马格林 · 1 关系
+- [戈德弗罗伊·恩格尔曼（Godefroy Engelmann）](../../../04-knowledge/units/persons/godefroy-engelmann.md) · Godefroy Engelmann — 王受之 · 2 关系
+- [戈特利布·戴姆勒（Gottlieb Daimler）](../../../04-knowledge/units/persons/gottlieb-daimler.md) · Gottlieb Daimler — 马格林 · 1 关系
+- [戈特弗里德·森佩尔（Gottfried Semper）](../../../04-knowledge/units/persons/gottfried-semper.md) · Gottfried Semper — 马格林 · 1 关系
+- [戈登·布厄瑞格（Gordon Buehrig）](../../../04-knowledge/units/persons/gordon-buehrig.md) · Gordon Buehrig — 马格林 · 0 关系
+- [戈登·拉塞尔（Gordon Russell）](../../../04-knowledge/units/persons/gordon-russell.md) · Gordon Russell — 马格林 · 4 关系
+- [戴维·欧迪安（David Ohannessian）](../../../04-knowledge/units/persons/david-ohannessian.md) · David Ohannessian — 马格林 · 1 关系
+- [戴维·阿尔法罗·锡奎罗斯（David Alfaro Siqueiros）](../../../04-knowledge/units/persons/david-alfaro-siqueiros.md) · David Alfaro Siqueiros — 马格林 · 1 关系
+- [所罗门·普拉特耶（Solomon Tshekisho Plaatje）](../../../04-knowledge/units/persons/solomon-plaatje.md) · Solomon Tshekisho Plaatje — 马格林 · 2 关系
+- [所罗门·特林格特（Solomon Telingater）](../../../04-knowledge/units/persons/solomon-telingater.md) · Solomon Telingater — 马格林 · 0 关系
+- [扎卡尔·贝科夫（Zakhar Bykov）](../../../04-knowledge/units/persons/zakhar-bykov.md) · Zakhar Bykov — 马格林 · 0 关系
+- [托尔克马达红衣主教（Cardinal Torquemada）](../../../04-knowledge/units/persons/cardinal-torquemada.md) · Cardinal Torquemada — 马格林 · 0 关系
+- [托尼·杜奎特（Tony Duquette）](../../../04-knowledge/units/persons/tony-duquette.md) · Tony Duquette — 王受之 · 0 关系
+- [托尼·约翰诺（Tony Johannot）](../../../04-knowledge/units/persons/tony-johannot.md) · Tony Johannot — 马格林 · 0 关系
+- [托恩（Toyen / Marie Čermínová）](../../../04-knowledge/units/persons/toyen.md) · Toyen — 马格林 · 1 关系
+- [托瓦尔·宾德斯波尔（Torvald Bindesbøll）](../../../04-knowledge/units/persons/torvald-bindesboll.md) · Torvald Bindesbøll — 马格林 · 1 关系
+- [托瓦德·宾斯保尔（Thorvald Bindesbøll）](../../../04-knowledge/units/persons/thorvald-bindesboll.md) · Thorvald Bindesbøll — 马格林 · 1 关系
+- [托马斯·亨德里克斯（Thomas Hendricks）](../../../04-knowledge/units/persons/thomas-hendricks.md) · Thomas Hendricks — 王受之 · 0 关系
+- [托马斯·克里斯托弗·法尔克（Thomas Christopher Falck）](../../../04-knowledge/units/persons/thomas-christopher-falck.md) · Thomas Christopher Falck — 马格林 · 0 关系
+- [托马斯·卡莱尔（Thomas Carlyle）](../../../04-knowledge/units/persons/thomas-carlyle.md) · Thomas Carlyle — 马格林 · 1 关系
+- [托马斯·圣·罗沙（Tomás Santa Rosa）](../../../04-knowledge/units/persons/thomas-santa-rosa.md) · Tomás Santa Rosa — 马格林 · 1 关系
+- [托马斯·巴塔（Tomáš Baťa）](../../../04-knowledge/units/persons/tomas-bata.md) · Tomáš Baťa — 马格林 · 1 关系
+- [托马斯·布雷德伍德（Thomas Braidwood）](../../../04-knowledge/units/persons/thomas-braidwood.md) · Thomas Braidwood — 马格林 · 2 关系
+- [托马斯·戴（Thomas Day）](../../../04-knowledge/units/persons/thomas-day.md) · Thomas Day — 马格林 · 0 关系
+- [托马斯·本斯利（Thomas Bensley）](../../../04-knowledge/units/persons/thomas-bensley.md) · Thomas Bensley — 王受之 · 0 关系
+- [托马斯·比威克（Thomas Bewick）](../../../04-knowledge/units/persons/thomas-bewick.md) · Thomas Bewick — 马格林 · 1 关系
+- [托马斯·盖斯玛（Thomas H. Geismar）](../../../04-knowledge/units/persons/thomas-geismar.md) · Thomas H. Geismar — 王受之 · 1 关系
+- [托马斯·科特雷尔（Thomas Cotterell）](../../../04-knowledge/units/persons/thomas-cotterell.md) · Thomas Cotterell — 王受之 · 0 关系
+- [托马斯·纳斯特（Thomas Nast）](../../../04-knowledge/units/persons/thomas-nast.md) · Thomas Nast — 马格林 · 1 关系
+- [托马斯·纽克曼（Thomas Newcomen）](../../../04-knowledge/units/persons/thomas-newcomen.md) · Thomas Newcomen — 马格林 · 1 关系
+- [托马斯·罗斯基（Thomas Rawski）](../../../04-knowledge/units/persons/thomas-rawski.md) · Thomas Rawski — 马格林 · 1 关系
+- [托马斯·阿尔瓦·爱迪生（Thomas Alva Edison）](../../../04-knowledge/units/persons/thomas-edison.md) · Thomas Alva Edison — 马格林 · 0 关系
+- [托马斯·霍尔本·亨得利（Thomas Holbein Hendley）](../../../04-knowledge/units/persons/thomas-holbein-hendley.md) · Thomas Holbein Hendley — 马格林 · 2 关系
+- [托马斯·马尔多纳多（Thomas Maldonado）](../../../04-knowledge/units/persons/thomas-maldonado.md) · Thomas Maldonado — 王受之 · 1 关系
+- [托马斯·马洛里（Thomas Malory）](../../../04-knowledge/units/persons/thomas-malory.md) · Thomas Malory — 王受之 · 0 关系
+- [托马斯·齐本德尔（Thomas Chippendale）](../../../04-knowledge/units/persons/thomas-chippendale.md) · Thomas Chippendale — 马格林 · 2 关系
+- [扬·凡·科里本（Jan van Krimpen）](../../../04-knowledge/units/persons/jan-van-krimpen.md) · Jan van Krimpen — 马格林 · 0 关系
+- [扬·勒维特（Jan LeWitt）](../../../04-knowledge/units/persons/jan-lewitt.md) · Jan LeWitt — 马格林 · 1 关系
+- [扬·奇肖尔德（Jan Tschichold）](../../../04-knowledge/units/persons/jan-tschichold.md) · Jan Tschichold — 马格林 · 2 关系
+- [扬·托罗普（Jan Toorop）](../../../04-knowledge/units/persons/jan-toorop.md) · Jan Toorop — 马格林 · 1 关系
+- [扬·科特拉（Jan Kotěra）](../../../04-knowledge/units/persons/jan-kotera.md) · Jan Kotěra — 马格林 · 1 关系
+- [拉乌尔·多特里（Raoul Dautry）](../../../04-knowledge/units/persons/raoul-dautry.md) · Raoul Dautry — 马格林 · 0 关系
+- [拉亚·拉维·瓦尔玛（Raja Ravi Varma）](../../../04-knowledge/units/persons/raja-ravi-varma.md) · Raja Ravi Varma — 马格林 · 2 关系
+- [拉兹洛·莫霍利-纳吉（Laszlo Moholy-Nagy）](../../../04-knowledge/units/persons/laszlo-moholy-nagy.md) · Laszlo Moholy-Nagy — 马格林 · 2 关系
+- [拉利斯王子（Prince Naris）](../../../04-knowledge/units/persons/prince-naris.md) · Prince Naris — 马格林 · 2 关系
+- [拉塞尔·赖特（Russel Wright）](../../../04-knowledge/units/persons/russel-wright.md) · Russel Wright — 马格林 · 0 关系
+- [拉尔夫·依克斯特朗姆（Ralph Eckerstrom）](../../../04-knowledge/units/persons/ralph-eckerstrom.md) · Ralph Eckerstrom — 王受之 · 1 关系
+- [拉扎罗·卡德纳斯（Lázaro Cárdenas）](../../../04-knowledge/units/persons/lazaro-cardenas.md) · Lázaro Cárdenas — 马格林 · 1 关系
+- [拉拉·斯里·拉姆（Lala Shri Ram, 1884–1963）](../../../04-knowledge/units/persons/lala-shri-ram.md) · Lala Shri Ram — 马格林 · 1 关系
+- [拉斐尔·弗兰克（Raphael Frank）](../../../04-knowledge/units/persons/raphael-frank.md) · Raphael Frank — 马格林 · 0 关系
+- [拉斐尔·里奥罗·奥拉马斯（Rafael Rivero Oramas）](../../../04-knowledge/units/persons/rafael-rivero-oramas.md) · Rafael Rivero Oramas — 马格林 · 2 关系
+- [拉斐尔·雷耶斯·佩雷托（Rafael Reyes Prieto）](../../../04-knowledge/units/persons/rafael-reyes-prieto.md) · Rafael Reyes Prieto — 马格林 · 0 关系
+- [拉玛七世（Prajadhipok / Rama VII）](../../../04-knowledge/units/persons/prajadhipok.md) · Prajadhipok — 马格林 · 0 关系
+- [拉玛六世（Vajiravudh / Rama VI）](../../../04-knowledge/units/persons/vajiravudh.md) · Vajiravudh — 马格林 · 2 关系
+- [拉玛南达·查特吉（Ramananda Chatterjee, 1865–1943）](../../../04-knowledge/units/persons/ramananda-chatterjee.md) · Ramananda Chatterjee — 马格林 · 1 关系
+- [拉迪斯拉夫·苏特纳尔（Ladislav Sutnar）](../../../04-knowledge/units/persons/ladislav-sutnar.md) · Ladislav Sutnar — 马格林 · 2 关系
+- [拉霍斯·卡萨克（Lajos Kassák）](../../../04-knowledge/units/persons/lajos-kassak.md) · Lajos Kassák — 马格林 · 2 关系
+- [拜·朗姆·孙（Bhai Ram Singh）](../../../04-knowledge/units/persons/bhai-ram-singh.md) · Bhai Ram Singh — 马格林 · 2 关系
+- [拜占庭的菲隆（Philon of Byzantium）](../../../04-knowledge/units/persons/philon-of-byzantium.md) · Philon of Byzantium — 马格林 · 2 关系
+- [拜占斯（Byzas）](../../../04-knowledge/units/persons/byzas.md) · Byzas — 马格林 · 0 关系
+- [拜德·维斯瓦纳坦（Bide Viswanathan）](../../../04-knowledge/units/persons/bide-viswanathan.md) · Bide Viswanathan — 马格林 · 2 关系
+- [拿破仑三世（Napoleon III）](../../../04-knowledge/units/persons/napoleon-iii.md) · Napoleon III — 马格林 · 1 关系
+- [提修斯（Timotheus）](../../../04-knowledge/units/persons/timotheus.md) · Timotheus — 王受之 · 1 关系
+- [摩根斯·库奇（Mogens Koch）](../../../04-knowledge/units/persons/mogens-koch.md) · Mogens Koch — 马格林 · 2 关系
+- [摩西·沃罗贝奇（Moshe Vorobeichic）](../../../04-knowledge/units/persons/moshe-vorobeichic.md) · Moshe Vorobeichic — 马格林 · 1 关系
+- [教皇贵格利一世（Gregory the Great）](../../../04-knowledge/units/persons/gregory-the-great.md) · Gregory the Great — 王受之 · 1 关系
+- [文森·洛克奈（Vincenzo Rockner）](../../../04-knowledge/units/persons/vincenz-rockner.md) · Vincenzo Rockner — 王受之 · 1 关系
+- [文森特·格里森（Vincent Gleason）](../../../04-knowledge/units/persons/vincent-gleason.md) · Vincent Gleason — 王受之 · 0 关系
+- [文森特·梵高（Vincent van Gogh）](../../../04-knowledge/units/persons/vincent-van-gogh.md) · Vincent van Gogh — 王受之 · 1 关系
+- [文森特·费金斯（Vincent Figgins）](../../../04-knowledge/units/persons/vincent-figgins.md) · Vincent Figgins — 马格林 · 1 关系
+- [斐迪南·冯·齐柏林（Count Ferdinand von Zeppelin）](../../../04-knowledge/units/persons/ferdinand-von-zeppelin.md) · Count Ferdinand von Zeppelin — 马格林 · 0 关系
+- [斐迪南大公（Archduke Franz Ferdinand）](../../../04-knowledge/units/persons/archduke-franz-ferdinand.md) · Archduke Franz Ferdinand — 马格林 · 1 关系
+- [斯图亚特·戴维斯（Stuart Davis）](../../../04-knowledge/units/persons/stuart-davis.md) · Stuart Davis — 王受之 · 1 关系
+- [斯图尔特·蔡斯（Stuart Chase）](../../../04-knowledge/units/persons/stuart-chase.md) · Stuart Chase — 马格林 · 0 关系
+- [斯坦利·埃奇（Stanley Edge）](../../../04-knowledge/units/persons/stanley-edge.md) · Stanley Edge — 马格林 · 0 关系
+- [斯坦利·戴维斯（Stanley Davis）](../../../04-knowledge/units/persons/stanley-davis.md) · Stanley Davis — 马格林 · 1 关系
+- [斯坦利·莫里森（Stanley Morison）](../../../04-knowledge/units/persons/stanley-morison.md) · Stanley Morison — 马格林 · 1 关系
+- [斯坦尼斯劳·布鲁兹（Stanislaw Brucz）](../../../04-knowledge/units/persons/stanislaw-brucz.md) · Stanislaw Brucz — 王受之 · 1 关系
+- [斯坦尼斯拉夫·沃斯皮安斯基（Stanisław Wyspiański）](../../../04-knowledge/units/persons/stanislaw-wyspianski.md) · Stanisław Wyspiański — 马格林 · 0 关系
+- [斯坦尼斯拉夫·维特凯维奇（Stanisław Witkiewicz）](../../../04-knowledge/units/persons/stanislaw-witkiewicz.md) · Stanisław Witkiewicz — 马格林 · 1 关系
+- [斯奇蒙·西库斯（Szymon Syrkus）](../../../04-knowledge/units/persons/szymon-syrkus.md) · Szymon Syrkus — 马格林 · 1 关系
+- [斯文·马克利乌斯（Sven Markelius）](../../../04-knowledge/units/persons/sven-markelius.md) · Sven Markelius — 马格林 · 1 关系
+- [斯蒂凡·洛伦特（Stefan Lorant）](../../../04-knowledge/units/persons/stefan-lorant.md) · Stefan Lorant — 马格林 · 1 关系
+- [斯蒂芬·马卡罗夫（Stepan Makarov）](../../../04-knowledge/units/persons/stepan-makarov.md) · Stepan Makarov — 马格林 · 0 关系
+- [早川德次（Hayakawa Tokuji）](../../../04-knowledge/units/persons/hayakawa-tokuji.md) · Hayakawa Tokuji — 马格林 · 1 关系
+- [昌西·H.格里菲思（Chauncey H. Griffith）](../../../04-knowledge/units/persons/chauncey-h-griffith.md) · Chauncey H. Griffith — 马格林 · 0 关系
+- [易卜拉欣·恩乔亚国王（Ibrahim Njoya）](../../../04-knowledge/units/persons/ibrahim-njoya.md) · Ibrahim Njoya — 马格林 · 0 关系
+- [易卜拉欣·穆特菲卡（Ibrahim Muteferrika）](../../../04-knowledge/units/persons/ibrahim-muteferrika.md) · Ibrahim Muteferrika — 马格林 · 1 关系
+- [普利尼奥·科多纳托（Plinio Codognato）](../../../04-knowledge/units/persons/plinio-codognato.md) · Plinio Codognato — 王受之 · 1 关系
+- [普洛斯珀·里卡德（Prosper Ricard）](../../../04-knowledge/units/persons/prosper-ricard.md) · Prosper Ricard — 马格林 · 1 关系
+- [普罗科匹厄斯·瓦尔德福格尔（Procopius Waldfoghel）](../../../04-knowledge/units/persons/procopius-waldfoghel.md) · Procopius Waldfoghel — 马格林 · 0 关系
+- [普里瓦·利弗曼特（Privat Livemont）](../../../04-knowledge/units/persons/privat-livemont.md) · Privat Livemont — 马格林 · 0 关系
+- [普鲁塔克（Plutarch）](../../../04-knowledge/units/persons/plutarch.md) · Plutarch — 马格林 · 2 关系
+- [曼·雷（Man Ray）](../../../04-knowledge/units/persons/man-ray.md) · Man Ray — 王受之 · 3 关系
+- [曼努埃尔·梅普尔斯·阿瑟斯（Manuel Maples Arce）](../../../04-knowledge/units/persons/manuel-maples-arce.md) · Manuel Maples Arce — 马格林 · 0 关系
+- [曼努埃尔·马尼拉（Manuel Manilla）](../../../04-knowledge/units/persons/manuel-manilla.md) · Manuel Manilla — 马格林 · 1 关系
+- [曼努埃尔·马格瑞特（Manuel Malagrida）](../../../04-knowledge/units/persons/manuel-malagrida.md) · Manuel Malagrida — 马格林 · 1 关系
+- [曾国藩（Zeng Guofan）](../../../04-knowledge/units/persons/zeng-guofan.md) · Zeng Guofan — 马格林 · 1 关系
+- [有坂成章（Arisaka Nariakira）](../../../04-knowledge/units/persons/arisaka-nariakira.md) · Arisaka Nariakira — 马格林 · 0 关系
+- [朝次郎（Chojiro）](../../../04-knowledge/units/persons/chojiro.md) · Chojiro — 马格林 · 0 关系
+- [木村伊兵卫（Kimura Ihei）](../../../04-knowledge/units/persons/kimura-ihei.md) · Kimura Ihei — 马格林 · 2 关系
+- [本·库宁汉姆（Ben Cunningham）](../../../04-knowledge/units/persons/ben-cunningham.md) · Ben Cunningham — 王受之 · 0 关系
+- [本·沙恩（Ben Shahn）](../../../04-knowledge/units/persons/ben-shahn.md) · Ben Shahn — 王受之 · 0 关系
+- [本杰明·佩雷特（Benjamin Péret）](../../../04-knowledge/units/persons/benjamin-peret.md) · Benjamin Péret — 王受之 · 1 关系
+- [本杰明·富兰克林（Benjamin Franklin）](../../../04-knowledge/units/persons/benjamin-franklin.md) · Benjamin Franklin — 马格林 · 1 关系
+- [本杰明·拉比耶（Benjamin Rabier）](../../../04-knowledge/units/persons/benjamin-rabier.md) · Benjamin Rabier — 马格林 · 0 关系
+- [本杰明·查普尼（Benjamin Champney）](../../../04-knowledge/units/persons/benjamin-champney.md) · Benjamin Champney — 王受之 · 0 关系
+- [本杰明·迪斯雷利（Benjamin Disraeli）](../../../04-knowledge/units/persons/benjamin-disraeli.md) · Benjamin Disraeli — 王受之 · 1 关系
+- [本特·艾巴瑞（Bint al-Ibari）](../../../04-knowledge/units/persons/bint-al-ibari.md) · Bint al-Ibari — 马格林 · 2 关系
+- [本阿弥光悦（Hon'ami Koetsu）](../../../04-knowledge/units/persons/honami-koetsu.md) · Hon'ami Koetsu — 马格林 · 1 关系
+- [本韦努托·塞里尼（Benvenuto Cellini）](../../../04-knowledge/units/persons/benvenuto-cellini.md) · Benvenuto Cellini — 马格林 · 1 关系
+- [朱丽亚·玛格丽特·卡梅隆（Julia Margaret Cameron）](../../../04-knowledge/units/persons/julia-margaret-cameron.md) · Julia Margaret Cameron — 王受之 · 0 关系
+- [朱利叶斯·克林格尔（Julius Klinger）](../../../04-knowledge/units/persons/julius-klinger.md) · Julius Klinger — 马格林 · 1 关系
+- [朱利斯·迪铎（Jules Didot）](../../../04-knowledge/units/persons/jules-didot.md) · Jules Didot — 王受之 · 1 关系
+- [朱勒斯-路易斯·布莱顿（Jules-Louis Breton）](../../../04-knowledge/units/persons/jules-louis-breton.md) · Jules-Louis Breton — 马格林 · 1 关系
+- [朱塞佩·沃尔皮（Giuseppe Volpi）](../../../04-knowledge/units/persons/giuseppe-volpi.md) · Giuseppe Volpi — 马格林 · 1 关系
+- [朱尔斯·德斯特列（Jules Destrée）](../../../04-knowledge/units/persons/jules-destree.md) · Jules Destrée — 王受之 · 1 关系
+- [朱尔斯·让·路易·福兰（Jules Jean-Louis Forain）](../../../04-knowledge/units/persons/jules-jean-louis-forain.md) · Jules Jean-Louis Forain — 马格林 · 0 关系
+- [朱尔斯·谢雷特（Jules Chéret）](../../../04-knowledge/units/persons/jules-cheret.md) · Jules Chéret — 马格林 · 3 关系
+- [朱拉隆功国王（Chulalongkorn）](../../../04-knowledge/units/persons/chulalongkorn.md) · Chulalongkorn — 马格林 · 1 关系
+- [朱斯特·施密特（Joost Schmidt）](../../../04-knowledge/units/persons/joost-schmidt.md) · Joost Schmidt — 王受之 · 1 关系
+- [朱莉娅·米奇·佩卡里克（Julia Meech-Pekarik）](../../../04-knowledge/units/persons/julia-meech-pekarik.md) · Julia Meech-Pekarik — 马格林 · 1 关系
+- [杉浦非水（Sugiura Hisui）](../../../04-knowledge/units/persons/sugiura-hisui.md) · Sugiura Hisui — 马格林 · 4 关系
+- [李-艾略特（Theyre Lee-Elliott）](../../../04-knowledge/units/persons/theyre-lee-elliott.md) · Theyre Lee-Elliott — 马格林 · 1 关系
+- [李·西门森（Lee Simonson）](../../../04-knowledge/units/persons/lee-simonson.md) · Lee Simonson — 马格林 · 0 关系
+- [李叔同（Li Shutong）](../../../04-knowledge/units/persons/li-shutong.md) · Li Shutong — 马格林 · 2 关系
+- [李奥纳多·达·芬奇（Leonardo da Vinci）](../../../04-knowledge/units/persons/leonardo-da-vinci.md) · Leonardo da Vinci — 马格林 · 1 关系
+- [李奥纳多·韦伯德（Leonard Wyburd）](../../../04-knowledge/units/persons/leonard-wyburd.md) · Leonard Wyburd — 马格林 · 1 关系
+- [李桦（Li Hua）](../../../04-knowledge/units/persons/li-hua.md) · Li Hua — 马格林 · 1 关系
+- [李欧·李奥尼（Leo Lionni）](../../../04-knowledge/units/persons/leo-lionni.md) · Leo Lionni — 王受之 · 0 关系
+- [李渔（Li Yu）](../../../04-knowledge/units/persons/li-yu.md) · Li Yu — 马格林 · 0 关系
+- [李约瑟（Joseph Needham）](../../../04-knowledge/units/persons/joseph-needham.md) · Joseph Needham — 马格林 · 1 关系
+- [李鸿章（Li Hongzhang）](../../../04-knowledge/units/persons/li-hongzhang.md) · Li Hongzhang — 马格林 · 1 关系
+- [村山知义（Murayama Tomoyoshi）](../../../04-knowledge/units/persons/murayama-tomoyoshi.md) · Murayama Tomoyoshi — 马格林 · 3 关系
+- [杜里埃兄弟（Charles and Frank Duryea）](../../../04-knowledge/units/persons/duryea-brothers.md) · Duryea Brothers — 马格林 · 0 关系
+- [杨·瓦涅克（Jan Vaněk）](../../../04-knowledge/units/persons/jan-vanek.md) · Jan Vaněk — 马格林 · 1 关系
+- [杭穉英（Hang Zhiying）](../../../04-knowledge/units/persons/hang-zhiying.md) · Hang Zhiying — 马格林 · 3 关系
+- [杰克·普里查德（Jack Pritchard）](../../../04-knowledge/units/persons/jack-pritchard.md) · Jack Pritchard — 马格林 · 1 关系
+- [杰克·贝丁顿（Jack Beddington）](../../../04-knowledge/units/persons/jack-beddington.md) · Jack Beddington — 马格林 · 2 关系
+- [杰克逊·波洛克（Jackson Pollock）](../../../04-knowledge/units/persons/jackson-pollock.md) · Jackson Pollock — 王受之 · 1 关系
+- [杰奎琳·凯茜（Jacqueline Casey）](../../../04-knowledge/units/persons/jacqueline-casey.md) · Jacqueline Casey — 王受之 · 2 关系
+- [杰姆斯·W.R. 林顿（James W.R. Linton）](../../../04-knowledge/units/persons/james-wr-linton.md) · James W.R. Linton — 马格林 · 0 关系
+- [杰姆斯·克罗森（James Crossen）](../../../04-knowledge/units/persons/james-crossen.md) · James Crossen — 马格林 · 0 关系
+- [杰弗里·德·哈维兰（Geoffrey De Havilland）](../../../04-knowledge/units/persons/geoffrey-de-havilland.md) · Geoffrey De Havilland — 马格林 · 0 关系
+- [杰弗里·托里（Geoffroy Tory）](../../../04-knowledge/units/persons/geoffroy-tory.md) · Geoffroy Tory — 马格林 · 0 关系
+- [杰弗里·派克（Geoffrey Pyke）](../../../04-knowledge/units/persons/geoffrey-pyke.md) · Geoffrey Pyke — 马格林 · 0 关系
+- [杰弗雷·乔叟（Geoffrey Chaucer）](../../../04-knowledge/units/persons/geoffrey-chaucer.md) · Geoffrey Chaucer — 王受之 · 1 关系
+- [杰拉尔德·萨莫斯（Gerald Summers）](../../../04-knowledge/units/persons/gerald-summers.md) · Gerald Summers — 马格林 · 0 关系
+- [杰斯·埃尔格拉（Jesús de la Helguera）](../../../04-knowledge/units/persons/jesus-de-la-helguera.md) · Jesús de la Helguera — 马格林 · 1 关系
+- [杰洛米·巴穆特（Jerome Perlmutter）](../../../04-knowledge/units/persons/jerome-perlmutter.md) · Jerome Perlmutter — 王受之 · 1 关系
+- [杰米·瓦尔斯（Jaime Valls）](../../../04-knowledge/units/persons/jaime-valls.md) · Jaime Valls — 马格林 · 2 关系
+- [杰茜·金（Jessie Marion King）](../../../04-knowledge/units/persons/jessie-king.md) · Jessie Marion King — 王受之 · 2 关系
+- [杰西·格洛弗（Jesse Glover）](../../../04-knowledge/units/persons/jesse-glover.md) · Jesse Glover — 王受之 · 1 关系
+- [松田权六（Matsuda Gonroku）](../../../04-knowledge/units/persons/matsuda-gonroku.md) · Matsuda Gonroku — 马格林 · 3 关系
+- [板谷波山（Itaya Hazan）](../../../04-knowledge/units/persons/itaya-hazan.md) · Itaya Hazan — 马格林 · 1 关系
+- [林·本顿（Linn Boyd Benton）](../../../04-knowledge/units/persons/linn-boyd-benton.md) · Linn Boyd Benton — 王受之 · 3 关系
+- [林堡兄弟（Limbourg Brothers）](../../../04-knowledge/units/persons/limbourg-brothers.md) · Limbourg Brothers — 马格林 · 1 关系
+- [林风眠（Lin Fengmian）](../../../04-knowledge/units/persons/lin-fengmian.md) · Lin Fengmian — 马格林 · 2 关系
+- [柏拉图（Plato）](../../../04-knowledge/units/persons/plato.md) · Plato — 马格林 · 0 关系
+- [查尔斯-塞勒斯汀·杰拉德（Charles-Célestin Jonnart）](../../../04-knowledge/units/persons/charles-celestin-jonnart.md) · Charles-Célestin Jonnart — 马格林 · 2 关系
+- [查尔斯·F.G. 马斯特曼（Charles F.G. Masterman）](../../../04-knowledge/units/persons/charles-f-g-masterman.md) · Charles F.G. Masterman — 马格林 · 1 关系
+- [查尔斯·R.理查兹（Charles R. Richards）](../../../04-knowledge/units/persons/charles-r-richards.md) · Charles R. Richards — 马格林 · 0 关系
+- [查尔斯·T.科恩（Charles T. Coiner）](../../../04-knowledge/units/persons/charles-t-coiner.md) · Charles T. Coiner — 马格林 · 1 关系
+- [查尔斯·伊姆斯（Charles Eames）](../../../04-knowledge/units/persons/charles-eames.md) · Charles Eames — 马格林 · 2 关系
+- [查尔斯·伊斯特列克（Charles Eastlake）](../../../04-knowledge/units/persons/charles-eastlake.md) · Charles Eastlake — 马格林 · 1 关系
+- [查尔斯·佩尼奥（Charles Peignot）](../../../04-knowledge/units/persons/charles-peignot.md) · Charles Peignot — 马格林 · 2 关系
+- [查尔斯·勒·布朗（Charles Le Brun）](../../../04-knowledge/units/persons/charles-le-brun.md) · Charles Le Brun — 马格林 · 1 关系
+- [查尔斯·卢波（Charles Loupot）](../../../04-knowledge/units/persons/charles-loupot.md) · Charles Loupot — 马格林 · 0 关系
+- [查尔斯·吉洛特（Charles Gillot）](../../../04-knowledge/units/persons/charles-gillot.md) · Charles Gillot — 王受之 · 1 关系
+- [查尔斯·安尼斯莱·沃塞（C. F. A. Voysey）](../../../04-knowledge/units/persons/charles-annesley-voysey.md) · C. F. A. Voysey — 马格林 · 3 关系
+- [查尔斯·巴里爵士（Sir Charles Barry）](../../../04-knowledge/units/persons/charles-barry.md) · Charles Barry — 马格林 · 0 关系
+- [查尔斯·帕森斯（Charles Parsons）](../../../04-knowledge/units/persons/charles-parsons.md) · Charles Parsons — 王受之 · 2 关系
+- [查尔斯·惠廷汉姆（Charles Whittingham）](../../../04-knowledge/units/persons/charles-whittingham.md) · Charles Whittingham — 王受之 · 1 关系
+- [查尔斯·斯坦霍普勋爵（Lord Charles Stanhope）](../../../04-knowledge/units/persons/charles-stanhope.md) · Charles Stanhope — 马格林 · 2 关系
+- [查尔斯·狄更斯（Charles Dickens）](../../../04-knowledge/units/persons/charles-dickens.md) · Charles Dickens — 王受之 · 0 关系
+- [查尔斯·盖斯玛（Charles Gesmar）](../../../04-knowledge/units/persons/charles-gesmar.md) · Charles Gesmar — 王受之 · 1 关系
+- [查尔斯·科纳（Charles Coiner）](../../../04-knowledge/units/persons/charles-coiner.md) · Charles Coiner — 马格林 · 0 关系
+- [查尔斯·绰德尔（Charles Troedel）](../../../04-knowledge/units/persons/charles-troedel.md) · Charles Troedel — 马格林 · 2 关系
+- [查尔斯·罗伯特·阿什比（Charles Robert Ashbee）](../../../04-knowledge/units/persons/charles-robert-ashbee.md) · Charles Robert Ashbee — 马格林 · 3 关系
+- [查尔斯·萨姆纳·格林（Charles Sumner Greene）](../../../04-knowledge/units/persons/charles-sumner-greene.md) · Charles Sumner Greene — 王受之 · 1 关系
+- [查尔斯·达纳·吉布森（Charles Dana Gibson）](../../../04-knowledge/units/persons/charles-dana-gibson.md) · Charles Dana Gibson — 马格林 · 2 关系
+- [查尔斯·迪尔克（Sir Charles Wentworth Dilke）](../../../04-knowledge/units/persons/charles-dilke.md) · Sir Charles Wentworth Dilke — 王受之 · 1 关系
+- [查尔斯·里基茨（Charles Ricketts）](../../../04-knowledge/units/persons/charles-ricketts.md) · Charles Ricketts — 王受之 · 1 关系
+- [查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh）](../../../04-knowledge/units/persons/charles-rennie-mackintosh.md) · Charles Rennie Mackintosh — 马格林 · 5 关系
+- [查尔斯·霍顿（Charles Holden）](../../../04-knowledge/units/persons/charles-holden.md) · Charles Holden — 马格林 · 1 关系
+- [查理二世（Charles II）](../../../04-knowledge/units/persons/charles-ii.md) · Charles II — 王受之 · 1 关系
+- [查理五世（Charles V）](../../../04-knowledge/units/persons/charles-v-of-france.md) · Charles V — 王受之 · 2 关系
+- [查理八世（Charles VIII）](../../../04-knowledge/units/persons/charles-viii.md) · Charles VIII — 王受之 · 1 关系
+- [查理斯·威尔肯（Charles Wilkins）](../../../04-knowledge/units/persons/charles-wilkins.md) · Charles Wilkins — 马格林 · 2 关系
+- [查理曼大帝（Charlemagne）](../../../04-knowledge/units/persons/charlemagne.md) · Charlemagne — 马格林 · 0 关系
+- [柯曾爵士（Lord Curzon）](../../../04-knowledge/units/persons/lord-curzon.md) · Lord Curzon — 马格林 · 1 关系
+- [柯罗（Jean-Baptiste Camille Corot）](../../../04-knowledge/units/persons/jean-baptiste-camille-corot.md) · Jean-Baptiste Camille Corot — 王受之 · 0 关系
+- [柳博米尔·密西奇（Ljubomir Micić）](../../../04-knowledge/units/persons/ljubomir-micic.md) · Ljubomir Micić — 马格林 · 1 关系
+- [柳博芙·波波娃（Liubov Popova）](../../../04-knowledge/units/persons/liubov-popova.md) · Liubov Popova — 马格林 · 2 关系
+- [柳宗悦（Yanagi Soetsu）](../../../04-knowledge/units/persons/yanagi-soetsu.md) · Yanagi Soetsu — 马格林 · 3 关系
+- [柳德米拉·马雅科夫斯基亚（Lyudmila Mayakovskaya）](../../../04-knowledge/units/persons/lyudmila-mayakovskaya.md) · Lyudmila Mayakovskaya — 马格林 · 0 关系
+- [柳濑正梦（Yanase Masamu）](../../../04-knowledge/units/persons/yanase-masamu.md) · Yanase Masamu — 马格林 · 3 关系
+- [柴姆·苏丁（Chaim Soutine）](../../../04-knowledge/units/persons/chaim-soutine.md) · Chaim Soutine — 王受之 · 1 关系
+- [根塔·斯托尔兹（Gunta Stolzl）](../../../04-knowledge/units/persons/gunta-stolzl.md) · Gunta Stolzl — 马格林 · 2 关系
+- [根特·格哈德·朗格（Günter Gerhard Lange）](../../../04-knowledge/units/persons/gunter-gerhard-lange.md) · Günter Gerhard Lange — 王受之 · 1 关系
+- [格伦·洪格尔（Göran Hongell）](../../../04-knowledge/units/persons/goran-hongell.md) · Göran Hongell — 马格林 · 1 关系
+- [格哈德·马克斯（Gerhard Marcks）](../../../04-knowledge/units/persons/gerhard-marcks.md) · Gerhard Marcks — 马格林 · 3 关系
+- [格拉多·马查多（Gerardo Machado）](../../../04-knowledge/units/persons/gerardo-machado.md) · Gerardo Machado — 马格林 · 1 关系
+- [格林伍德神父（F. W. P. Greenwood）](../../../04-knowledge/units/persons/f-w-p-greenwood.md) · F. W. P. Greenwood — 王受之 · 1 关系
+- [格特·赛尔海姆（Gert Sellheim）](../../../04-knowledge/units/persons/gert-sellheim.md) · Gert Sellheim — 马格林 · 2 关系
+- [格罗弗·克利夫兰（Grover Cleveland）](../../../04-knowledge/units/persons/grover-cleveland.md) · Grover Cleveland — 王受之 · 0 关系
+- [格蕾娜与奥尔佳姐妹（Galena and Olga Sisters）](../../../04-knowledge/units/persons/galena-olga-sisters.md) · Galena and Olga Sisters — 马格林 · 0 关系
+- [格雷戈尔·波尔森（Gregor Paulsson）](../../../04-knowledge/units/persons/gregor-paulsson.md) · Gregor Paulsson — 马格林 · 3 关系
+- [格雷戈里·沃彻维奇克（Gregori Warchavchik）](../../../04-knowledge/units/persons/gregori-warchavchik.md) · Gregori Warchavchik — 马格林 · 2 关系
+- [格雷戈里奥·德·格里高利（Gregorio de Gregori）](../../../04-knowledge/units/persons/gregorio-de-gregori.md) · Gregorio de Gregori — 马格林 · 0 关系
+- [桑德·波特尼克（Sándor Bortnyik）](../../../04-knowledge/units/persons/sandor-bortnyik.md) · Sándor Bortnyik — 马格林 · 1 关系
+- [桑托斯·阿尔帕萨尼（João dos Santos Albasani）](../../../04-knowledge/units/persons/joao-dos-santos-albasani.md) · João dos Santos Albasani — 马格林 · 1 关系
+- [桑泽洋子（Kuwasawa Yoko）](../../../04-knowledge/units/persons/kuwasawa-yoko.md) · Kuwasawa Yoko — 马格林 · 1 关系
+- [桥口五叶（Hashiguchi Goyo）](../../../04-knowledge/units/persons/hashiguchi-goyo.md) · Hashiguchi Goyo — 马格林 · 3 关系
+- [桥本增治郎（Hashimoto Masujiro）](../../../04-knowledge/units/persons/hashimoto-masujiro.md) · Hashimoto Masujiro — 马格林 · 1 关系
+- [梁庄爱伦（Ellen Laing）](../../../04-knowledge/units/persons/ellen-laing.md) · Ellen Johnston Laing — 马格林 · 1 关系
+- [梅·莫里斯（May Morris）](../../../04-knowledge/units/persons/may-morris.md) · May Morris — 马格林 · 1 关系
+- [梅索尼埃（Ernest Meissonier）](../../../04-knowledge/units/persons/ernest-meissonier.md) · Ernest Meissonier — 王受之 · 0 关系
+- [梭罗·麦克唐纳（Thoreau MacDonald）](../../../04-knowledge/units/persons/thoreau-macdonald.md) · Thoreau MacDonald — 马格林 · 2 关系
+- [森谷延雄（Moriya Nobuo）](../../../04-knowledge/units/persons/moriya-nobuo.md) · Moriya Nobuo — 马格林 · 2 关系
+- [欧内斯特·戈德沃德（Ernest Godward）](../../../04-knowledge/units/persons/ernest-godward.md) · Ernest Godward — 马格林 · 1 关系
+- [欧弗洛尼奥斯（Euphronios）](../../../04-knowledge/units/persons/euphronios.md) · Euphronios — 马格林 · 0 关系
+- [欧文·佩恩（Irving Penn）](../../../04-knowledge/units/persons/irving-penn.md) · Irving Penn — 王受之 · 1 关系
+- [欧文·琼斯（Owen Jones）](../../../04-knowledge/units/persons/owen-jones.md) · Owen Jones — 马格林 · 0 关系
+- [欧斯塔基奥·佩利塞尔（Eustaquio Pellicer）](../../../04-knowledge/units/persons/eustaquio-pellicer.md) · Eustaquio Pellicer — 马格林 · 1 关系
+- [歌川丰国（Utagawa Toyokuni）](../../../04-knowledge/units/persons/utagawa-toyokuni.md) · Utagawa Toyokuni — 王受之 · 2 关系
+- [歌川国芳（Utagawa Kuniyoshi）](../../../04-knowledge/units/persons/utagawa-kuniyoshi.md) · Utagawa Kuniyoshi — 王受之 · 0 关系
+- [歌川广重（Utagawa Hiroshige）](../../../04-knowledge/units/persons/utagawa-hiroshige.md) · Utagawa Hiroshige — 王受之 · 1 关系
+- [歌川芳虎（Utagawa Yoshikazu）](../../../04-knowledge/units/persons/utagawa-yoshikazu.md) · Utagawa Yoshikazu — 马格林 · 1 关系
+- [比尔·伯恩巴克（Bill Bernbach）](../../../04-knowledge/units/persons/bill-bernbach.md) · Bill Bernbach — 王受之 · 0 关系
+- [比弗布鲁克勋爵（Lord Beaverbrook）](../../../04-knowledge/units/persons/lord-beaverbrook.md) · Lord Beaverbrook — 马格林 · 1 关系
+- [比阿特莉斯·沃德（Beatrice Warde）](../../../04-knowledge/units/persons/beatrice-warde.md) · Beatrice Warde — 马格林 · 1 关系
+- [毕昇（Bi Sheng）](../../../04-knowledge/units/persons/bi-sheng.md) · Bi Sheng — 马格林 · 2 关系
+- [毛里西奥·阿姆斯特（Mauricio Amster）](../../../04-knowledge/units/persons/mauricio-amster.md) · Mauricio Amster — 马格林 · 2 关系
+- [汉娜·霍克（Hannah Hoch）](../../../04-knowledge/units/persons/hannah-hoch.md) · Hannah Hoch — 马格林 · 3 关系
+- [汉斯·克里斯蒂安森（Hans Christiansen）](../../../04-knowledge/units/persons/hans-christiansen.md) · Hans Christiansen — 王受之 · 1 关系
+- [汉斯·卢贝（Hans Loubier）](../../../04-knowledge/units/persons/hans-loubier.md) · Hans Loubier — 王受之 · 1 关系
+- [汉斯·布克迈尔（Hans Burgkmair）](../../../04-knowledge/units/persons/hans-burgkmair.md) · Hans Burgkmair — 王受之 · 1 关系
+- [汉斯·施莱格（Hans Schleger）](../../../04-knowledge/units/persons/hans-schleger.md) · Hans Schleger — 马格林 · 1 关系
+- [汉斯·波尔兹格（Hans Poelzig）](../../../04-knowledge/units/persons/hans-polzig.md) · Hans Poelzig — 马格林 · 0 关系
+- [汉斯·爱坡（Hans Arp）](../../../04-knowledge/units/persons/hans-arp.md) · Hans Arp — 马格林 · 1 关系
+- [汉斯·萨克斯（Hans Sachs）](../../../04-knowledge/units/persons/hans-sachs.md) · Hans Sachs — 王受之 · 1 关系
+- [汉斯·路德维卡（Hans Ledwinka）](../../../04-knowledge/units/persons/hans-ledwinka.md) · Hans Ledwinka — 马格林 · 1 关系
+- [汉斯·迈耶（Hannes Meyer）](../../../04-knowledge/units/persons/hannes-meyer.md) · Hannes Meyer — 马格林 · 2 关系
+- [汉斯·鲁迪·尔特（Hans Rudi Erdt）](../../../04-knowledge/units/persons/hans-rudi-erdt.md) · Hans Rudi Erdt — 马格林 · 1 关系
+- [汉谟拉比（Hammurabi）](../../../04-knowledge/units/persons/hammurabi.md) · Hammurabi — 王受之 · 1 关系
+- [汤姆·沃尔夫（Tom Wolfe）](../../../04-knowledge/units/persons/tom-wolfe.md) · Tom Wolfe — 王受之 · 1 关系
+- [汤姆·珀维斯（Tom Purvis）](../../../04-knowledge/units/persons/tom-purvis.md) · Tom Purvis — 马格林 · 3 关系
+- [汤姆·盖斯玛（Tom Geismar）](../../../04-knowledge/units/persons/tom-geismar.md) · Tom Geismar — 王受之 · 1 关系
+- [沃利·拜厄姆（Wally Byam）](../../../04-knowledge/units/persons/wally-byam.md) · Wally Byam — 马格林 · 0 关系
+- [沃尔夫冈·霍夫曼（Wolfgang Hoffmann）](../../../04-knowledge/units/persons/wolfgang-hoffmann.md) · Wolfgang Hoffmann — 马格林 · 1 关系
+- [沃尔尼·帕尔默（Volney Palmer）](../../../04-knowledge/units/persons/volney-palmer.md) · Volney Palmer — 王受之 · 3 关系
+- [沃尔特·克莱斯勒（Walter Chrysler）](../../../04-knowledge/units/persons/walter-chrysler.md) · Walter Chrysler — 马格林 · 0 关系
+- [沃尔特·史密斯（Walter Smith）](../../../04-knowledge/units/persons/walter-smith.md) · Walter Smith — 马格林 · 1 关系
+- [沃尔特·格罗皮乌斯（Walter Gropius）](../../../04-knowledge/units/persons/walter-gropius.md) · Walter Gropius — 马格林 · 0 关系
+- [沃尔特·皮普克（Walter P. Paepke）](../../../04-knowledge/units/persons/walter-paepke.md) · Walter P. Paepke — 王受之 · 2 关系
+- [沃尔特·赫德格（Walter Herdeg）](../../../04-knowledge/units/persons/walter-herdeg.md) · Walter Herdeg — 王受之 · 1 关系
+- [沃尔特·迪尔·斯科特（Walter Dill Scott）](../../../04-knowledge/units/persons/walter-dill-scott.md) · Walter Dill Scott — 马格林 · 1 关系
+- [沃尔特·道文·提革（Walter Dorwin Teague）](../../../04-knowledge/units/persons/walter-dorwin-teague.md) · Walter Dorwin Teague — 马格林 · 1 关系
+- [沃杰克·派西（Vojtěch Preissig）](../../../04-knowledge/units/persons/voitech-preissig.md) · Vojtěch Preissig — 马格林 · 1 关系
+- [沃特玛·马金撒勒（Ottmar Mergenthaler）](../../../04-knowledge/units/persons/ottmar-mergenthaler.md) · Ottmar Mergenthaler — 马格林 · 0 关系
+- [沃纳·韦斯特（Werner West）](../../../04-knowledge/units/persons/werner-west.md) · Werner West — 马格林 · 1 关系
+- [沈括（Shen Kuo）](../../../04-knowledge/units/persons/shen-kuo.md) · Shen Kuo — 马格林 · 1 关系
+- [沙兹（Shazi）](../../../04-knowledge/units/persons/shazi.md) · Shazi — 马格林 · 1 关系
+- [沙哇依·玛德侯·辛格二世（Sawai Madho Singh II）](../../../04-knowledge/units/persons/sawai-madho-singh-ii.md) · Sawai Madho Singh II — 马格林 · 1 关系
+- [沙贾汗（Shah Jahan）](../../../04-knowledge/units/persons/shah-jahan.md) · Shah Jahan — 马格林 · 1 关系
+- [沙阿·库鲁（Sah Kulu）](../../../04-knowledge/units/persons/sah-kulu.md) · Sah Kulu — 马格林 · 1 关系
+- [河井宽次郎（Kawai Kanjiro）](../../../04-knowledge/units/persons/kawai-kanjiro.md) · Kawai Kanjiro — 马格林 · 1 关系
+- [河野鹰思（Kono Takashi）](../../../04-knowledge/units/persons/kono-takashi.md) · Kono Takashi — 马格林 · 1 关系
+- [波利斯·叶菲莫夫（Boris Efimov）](../../../04-knowledge/units/persons/boris-efimov.md) · Boris Efimov — 王受之 · 0 关系
+- [波尔·亨明森（Poul Henningsen）](../../../04-knowledge/units/persons/poul-henningsen.md) · Poul Henningsen — 马格林 · 1 关系
+- [波尔菲·克雷洛夫（Porfirii Krylov）](../../../04-knowledge/units/persons/porfirii-krylov.md) · Porfirii Krylov — 王受之 · 1 关系
+- [波留克列特斯（Polykleitos）](../../../04-knowledge/units/persons/polykleitos.md) · Polykleitos — 马格林 · 0 关系
+- [波费里奥·迪亚斯（Porfirio Díaz）](../../../04-knowledge/units/persons/porfirio-diaz.md) · Porfirio Díaz — 马格林 · 1 关系
+- [泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinlen）](../../../04-knowledge/units/persons/theophile-alexandre-steinlen.md) · Théophile-Alexandre Steinlen — 马格林 · 1 关系
+- [泽埃夫·罗宾（Ze'ev Raban）](../../../04-knowledge/units/persons/ze-ev-raban.md) · Ze'ev Raban — 马格林 · 2 关系
+- [泽维尔·格雷罗（Xavier Guerrero）](../../../04-knowledge/units/persons/xavier-guerrero.md) · Xavier Guerrero — 马格林 · 1 关系
+- [洛伦佐·德·梅蒂奇（Lorenzo de Medici）](../../../04-knowledge/units/persons/lorenzo-de-medici.md) · Lorenzo de Medici — 马格林 · 0 关系
+- [津田信夫（Tsuda Shinobu）](../../../04-knowledge/units/persons/tsuda-shinobu.md) · Tsuda Shinobu — 马格林 · 2 关系
+- [海勒姆·马克沁（Hiram Maxim）](../../../04-knowledge/units/persons/hiram-maxim.md) · Hiram Maxim — 马格林 · 0 关系
+- [海因茨·舒尔茨-纽达姆（Heinz Schulz-Neudamm）](../../../04-knowledge/units/persons/heinz-schulz-neudamm.md) · Heinz Schulz-Neudamm — 王受之 · 0 关系
+- [海尔·塞拉西（Haile Selassie）](../../../04-knowledge/units/persons/haile-selassie.md) · Haile Selassie — 马格林 · 1 关系
+- [海德利·史派勒·泰勒（Headlie Shipard Taylor）](../../../04-knowledge/units/persons/headlie-shipard-taylor.md) · Headlie Shipard Taylor — 马格林 · 2 关系
+- [清少纳言（Sei Shonagon）](../../../04-knowledge/units/persons/sei-shonagon.md) · Sei Shonagon — 马格林 · 1 关系
+- [温弗里德·特特-恩萨（Winifried Tete-Ansa）](../../../04-knowledge/units/persons/winifried-tete-ansa.md) · Winifried Tete-Ansa — 马格林 · 1 关系
+- [温德林·斯皮耶（Wendelin Speyer）](../../../04-knowledge/units/persons/wendelin-speyer.md) · Wendelin Speyer — 王受之 · 1 关系
+- [温斯洛·霍默（Winslow Homer）](../../../04-knowledge/units/persons/winslow-homer.md) · Winslow Homer — 王受之 · 2 关系
+- [温斯顿·丘吉尔（Winston Churchill）](../../../04-knowledge/units/persons/winston-churchill.md) · Winston Churchill — 马格林 · 3 关系
+- [源赖朝（Minamoto Yoritomo）](../../../04-knowledge/units/persons/minamoto-yoritomo.md) · Minamoto Yoritomo — 马格林 · 1 关系
+- [溪斋英泉（Keisai Eisen）](../../../04-knowledge/units/persons/keisai-eisen.md) · Keisai Eisen — 王受之 · 0 关系
+- [滨田增治（Hamada Masuji）](../../../04-knowledge/units/persons/hamada-masuji.md) · Hamada Masuji — 马格林 · 0 关系
+- [滨田庄司（Hamada Shoji）](../../../04-knowledge/units/persons/hamada-shoji.md) · Hamada Shoji — 马格林 · 1 关系
+- [潘产南·卡玛卡（Panchanan Karmakar）](../../../04-knowledge/units/persons/panchanan-karmakar.md) · Panchanan Karmakar — 马格林 · 1 关系
+- [潘沙耶·埃沙（Pesach Irshay）](../../../04-knowledge/units/persons/pesach-irshay.md) · Pesach Irshay — 马格林 · 1 关系
+- [热图利奥·瓦加斯（Getúlio Vargas）](../../../04-knowledge/units/persons/getulio-vargas.md) · Getúlio Vargas — 马格林 · 1 关系
+- [爱德华·伯恩-琼斯（Edward Burne-Jones）](../../../04-knowledge/units/persons/edward-burne-jones.md) · Edward Burne-Jones — 马格林 · 2 关系
+- [爱德华·哈尔德（Edward Hald）](../../../04-knowledge/units/persons/edward-hald.md) · Edward Hald — 马格林 · 2 关系
+- [爱德华·埃斯特林·卡明斯（Edward Estlin Cummings）](../../../04-knowledge/units/persons/e-e-cummings.md) · Edward Estlin Cummings — 王受之 · 0 关系
+- [爱德华·威廉·戈德温（E. W. Godwin）](../../../04-knowledge/units/persons/edward-william-godwin.md) · E. W. Godwin — 马格林 · 2 关系
+- [爱德华·斯坦奇（Edward Steichen）](../../../04-knowledge/units/persons/edward-steichen.md) · Edward Steichen — 马格林 · 0 关系
+- [爱德华·沃姆利（Edward Wormley）](../../../04-knowledge/units/persons/edward-wormley.md) · Edward Wormley — 马格林 · 0 关系
+- [爱德华·沃顿（Edward Walton）](../../../04-knowledge/units/persons/edward-walton.md) · Edward Arthur Walton — 王受之 · 1 关系
+- [爱德华·潘菲尔德（Edward Penfield）](../../../04-knowledge/units/persons/edward-penfield.md) · Edward Penfield — 马格林 · 1 关系
+- [爱德华·盆卡拉（Eduard Penkala）](../../../04-knowledge/units/persons/edward-penkala.md) · Eduard Penkala — 马格林 · 1 关系
+- [爱德华·约翰斯顿（Edward Johnston）](../../../04-knowledge/units/persons/edward-johnston.md) · Edward Johnston — 马格林 · 2 关系
+- [爱德华·蒙克（Edvard Munch）](../../../04-knowledge/units/persons/edvard-munch.md) · Edvard Munch — 王受之 · 1 关系
+- [爱德华·霍夫曼（Edouard Hoffman）](../../../04-knowledge/units/persons/edouard-hoffman.md) · Edouard Hoffman — 王受之 · 0 关系
+- [爱德华·霍奈（Edward Hornel）](../../../04-knowledge/units/persons/edward-hornel.md) · Edward Atkinson Hornel — 王受之 · 1 关系
+- [爱德华·马奈（Édouard Manet）](../../../04-knowledge/units/persons/edouard-manet.md) · Édouard Manet — 王受之 · 1 关系
+- [爱德蒙·仑普勒（Edmund Rumpler）](../../../04-knowledge/units/persons/edmund-rumpler.md) · Edmund Rumpler — 马格林 · 1 关系
+- [牧野伸显（Makino Nobuaki）](../../../04-knowledge/units/persons/makino-nobuaki.md) · Makino Nobuaki — 马格林 · 1 关系
+- [特奥·凡·杜斯伯格（Theo van Doesburg）](../../../04-knowledge/units/persons/theo-van-doesburg.md) · Theo van Doesburg — 马格林 · 2 关系
+- [特舍妮娃公主（Princess Tenisheva）](../../../04-knowledge/units/persons/tenisheva.md) · Princess Tenisheva — 马格林 · 0 关系
+- [特蕾莎·阿诺尔（Teresa Żarnower）](../../../04-knowledge/units/persons/teresa-zarnower.md) · Teresa Żarnower — 马格林 · 1 关系
+- [特里斯坦·扎拉（Tristan Tzara）](../../../04-knowledge/units/persons/tristan-tzara.md) · Tristan Tzara — 马格林 · 1 关系
+- [特雷弗·劳埃德（Trevor Lloyd）](../../../04-knowledge/units/persons/trevor-lloyd.md) · Trevor Lloyd — 马格林 · 1 关系
+- [王敦庆（Wang Dunqing）](../../../04-knowledge/units/persons/wang-dunqing.md) · Wang Dunqing — 马格林 · 0 关系
+- [王祯（Wang Zhen）](../../../04-knowledge/units/persons/wang-zhen.md) · Wang Zhen — 马格林 · 1 关系
+- [玛丽·Q.苏利文（Mary Q. Sullivan）](../../../04-knowledge/units/persons/mary-quinn-sullivan.md) · Mary Q. Sullivan — 王受之 · 0 关系
+- [玛丽·古德梅·莱斯（Marie Gudme Leth）](../../../04-knowledge/units/persons/marie-gudme-leth.md) · Marie Gudme Leth — 马格林 · 1 关系
+- [玛丽二世（Mary II）](../../../04-knowledge/units/persons/mary-ii.md) · Mary II — 马格林 · 0 关系
+- [玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols）](../../../04-knowledge/units/persons/maria-longworth-nichols.md) · Maria Longworth Nichols — 马格林 · 2 关系
+- [玛丽亚·蒙台梭利（Maria Montessori）](../../../04-knowledge/units/persons/maria-montessori.md) · Maria Montessori — 马格林 · 1 关系
+- [玛丽安·冯·韦雷夫金（Marianne von Werefkin）](../../../04-knowledge/units/persons/marianne-von-werefkin.md) · Marianne von Werefkin — 王受之 · 2 关系
+- [玛丽安·斯特劳布（Marianne Straub）](../../../04-knowledge/units/persons/marianne-straub.md) · Marianne Straub — 马格林 · 1 关系
+- [玛格丽特·伯克-怀特（Margaret Bourke-White）](../../../04-knowledge/units/persons/margaret-bourke-white.md) · Margaret Bourke-White — 马格林 · 0 关系
+- [玛格丽特·弗里德兰德-维尔登海恩（Marguerite Friedlander-Wildenhain）](../../../04-knowledge/units/persons/marguerite-friedlander-wildenhain.md) · Marguerite Friedlander-Wildenhain — 马格林 · 2 关系
+- [玛格丽特·普雷斯顿（Margaret Preston）](../../../04-knowledge/units/persons/margaret-preston.md) · Margaret Preston — 马格林 · 2 关系
+- [玛格丽特·特罗韦尔（Margaret Trowell）](../../../04-knowledge/units/persons/margaret-trowell.md) · Margaret Trowell — 马格林 · 2 关系
+- [玛格丽特·许特·利霍茨基（Grete Schutte-Lihotzky）](../../../04-knowledge/units/persons/grete-schutte-lihotzky.md) · Grete Schutte-Lihotzky — 马格林 · 1 关系
+- [玛格丽特·麦克唐纳（Margaret Macdonald）](../../../04-knowledge/units/persons/margaret-macdonald.md) · Margaret Macdonald — 马格林 · 3 关系
+- [玛瑞安·布兰德（Marianne Brandt）](../../../04-knowledge/units/persons/marianne-brandt.md) · Marianne Brandt — 马格林 · 0 关系
+- [珀西·温德姆·刘易斯（Percy Wyndham Lewis）](../../../04-knowledge/units/persons/percy-wyndham-lewis.md) · Percy Wyndham Lewis — 马格林 · 1 关系
+- [珀西·特洛姆普（Percy Trompf）](../../../04-knowledge/units/persons/percy-trompf.md) · Percy Trompf — 马格林 · 1 关系
+- [理查德·丹尼（Richard Danne）](../../../04-knowledge/units/persons/richard-danne.md) · Richard Danne — 王受之 · 0 关系
+- [理查德·乔丹·加特林（Richard Jordan Gatling）](../../../04-knowledge/units/persons/richard-jordan-gatling.md) · Richard Jordan Gatling — 马格林 · 0 关系
+- [理查德·巴赫（Richard Bach）](../../../04-knowledge/units/persons/richard-bach.md) · Richard Bach — 马格林 · 0 关系
+- [理查德·林德纳（Richard Lindner）](../../../04-knowledge/units/persons/richard-lindner.md) · Richard Lindner — 王受之 · 0 关系
+- [理查德·特里维西克（Richard Trevithick）](../../../04-knowledge/units/persons/richard-trewithick.md) · Richard Trevithick — 马格林 · 0 关系
+- [理查德·瑞德格瑞福（Richard Redgrave）](../../../04-knowledge/units/persons/richard-redgrave.md) · Richard Redgrave — 马格林 · 2 关系
+- [理查德·瑞莫施密特（Richard Riemerschmid）](../../../04-knowledge/units/persons/richard-riemerschmid.md) · Richard Riemerschmid — 马格林 · 1 关系
+- [理查德·皮尔斯（Richard Pearse）](../../../04-knowledge/units/persons/richard-pearse.md) · Richard Pearse — 马格林 · 1 关系
+- [理查德·约翰·塞登（Richard John Seddon）](../../../04-knowledge/units/persons/richard-john-seddon.md) · Richard John Seddon — 马格林 · 1 关系
+- [理查德·罗斯（Richard Paul Lohse）](../../../04-knowledge/units/persons/richard-paul-lohse.md) · Richard Paul Lohse — 王受之 · 0 关系
+- [理查德·胡尔森贝克（Richard Huelsenbeck）](../../../04-knowledge/units/persons/richard-huelsenbeck.md) · Richard Huelsenbeck — 马格林 · 0 关系
+- [理查德·阿克莱特（Richard Arkwright）](../../../04-knowledge/units/persons/richard-arkwright.md) · Richard Arkwright — 马格林 · 1 关系
+- [理查德·阿维顿（Richard Avedon）](../../../04-knowledge/units/persons/richard-avedon.md) · Richard Avedon — 王受之 · 1 关系
+- [理查德·马赫·霍伊（Richard March Hoe）](../../../04-knowledge/units/persons/richard-march-hoe.md) · Richard March Hoe — 王受之 · 1 关系
+- [琼·克劳馥（Joan Crawford）](../../../04-knowledge/units/persons/joan-crawford.md) · Joan Crawford — 王受之 · 0 关系
+- [瑙姆·嘉博（Naum Gabo）](../../../04-knowledge/units/persons/naum-gabo.md) · Naum Gabo — 王受之 · 1 关系
+- [瓦伦汀·谢罗夫（Valentin Serov）](../../../04-knowledge/units/persons/valentin-serov.md) · Valentin Serov — 马格林 · 0 关系
+- [瓦尔特·伯利·格里芬（Walter Burley Griffin）](../../../04-knowledge/units/persons/walter-burley-griffin.md) · Walter Burley Griffin — 马格林 · 1 关系
+- [瓦尔特·克兰（Walter Crane）](../../../04-knowledge/units/persons/walter-crane.md) · Walter Crane — 马格林 · 2 关系
+- [瓦尔特·冯·内森（Walter Von Nessen）](../../../04-knowledge/units/persons/walter-von-nessen.md) · Walter Von Nessen — 马格林 · 0 关系
+- [瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova）](../../../04-knowledge/units/persons/vardvara-stepanova.md) · Varvara Stepanova — 马格林 · 2 关系
+- [瓦德斯拉夫·歇米斯基（Władysław Strzemiński）](../../../04-knowledge/units/persons/wladyslaw-strzeminski.md) · Władysław Strzemiński — 马格林 · 3 关系
+- [瓦拉迪米若·阿科斯塔（Wladimiro Acosta）](../../../04-knowledge/units/persons/wladimiro-acosta.md) · Wladimiro Acosta — 马格林 · 1 关系
+- [瓦西里·卡门斯基（Vasily Kamensky）](../../../04-knowledge/units/persons/vasily-kamensky.md) · Vasily Kamensky — 马格林 · 1 关系
+- [瓦西里·康定斯基（Wassily Kandinsky）](../../../04-knowledge/units/persons/wassily-kandinsky.md) · Wassily Kandinsky — 马格林 · 1 关系
+- [甘西亚德斯·柏拉（Ghanshyamdas Birla, 1894–1983）](../../../04-knowledge/units/persons/ghanshyamdas-birla.md) · Ghanshyamdas Birla — 马格林 · 1 关系
+- [皮埃尔·帕图（Pierre Patout）](../../../04-knowledge/units/persons/pierre-patout.md) · Pierre Patout — 马格林 · 0 关系
+- [皮埃尔·弗朗索瓦·迪铎（Pierre François Didot）](../../../04-knowledge/units/persons/pierre-francois-didot.md) · Pierre François Didot — 王受之 · 1 关系
+- [皮埃尔·西蒙·富尼尔·勒·热纳（Pierre Simon Fournier le Jeune）](../../../04-knowledge/units/persons/pierre-simon-fournier.md) · Pierre Simon Fournier — 马格林 · 0 关系
+- [皮埃尔·阿尔伯特-比罗特（Pierre Albert-Birot）](../../../04-knowledge/units/persons/pierre-albert-birot.md) · Pierre Albert-Birot — 马格林 · 2 关系
+- [皮特·伯恩斯（Peter Behrens）](../../../04-knowledge/units/persons/peter-behrens.md) · Peter Behrens — 马格林 · 2 关系
+- [皮特·克雷莫（Piet Kramer）](../../../04-knowledge/units/persons/piet-kramer.md) · Piet Kramer — 马格林 · 1 关系
+- [皮特·兹瓦特（Piet Zwart）](../../../04-knowledge/units/persons/piet-zwart.md) · Piet Zwart — 马格林 · 1 关系
+- [皮特·舍弗（Peter Schöffer）](../../../04-knowledge/units/persons/peter-schoffer.md) · Peter Schöffer — 马格林 · 1 关系
+- [皮特·蒙德里安（Piet Mondrian）](../../../04-knowledge/units/persons/piet-mondrian.md) · Piet Mondrian — 马格林 · 1 关系
+- [皮特·阿伦（Peet Aren）](../../../04-knowledge/units/persons/peet-aren.md) · Peet Aren — 马格林 · 0 关系
+- [皮耶罗·德·梅蒂奇（Piero de Medici）](../../../04-knowledge/units/persons/piero-de-medici.md) · Piero de Medici — 马格林 · 0 关系
+- [盖乌斯·尤利乌斯·凯撒（Gaius Julius Caesar）](../../../04-knowledge/units/persons/julius-caesar.md) · Gaius Julius Caesar — 王受之 · 1 关系
+- [礼萨·沙·巴列维（Reza Shah Pahlavi）](../../../04-knowledge/units/persons/reza-shah.md) · Reza Shah Pahlavi — 马格林 · 3 关系
+- [福克·曼纳斯特（Folke Mannerstedt）](../../../04-knowledge/units/persons/folke-mannerstedt.md) · Folke Mannerstedt — 马格林 · 0 关系
+- [福原信三（Fukuhara Shinzo）](../../../04-knowledge/units/persons/fukuhara-shinzo.md) · Fukuhara Shinzo — 马格林 · 2 关系
+- [福图纳托·德佩罗（Fortunato Depero）](../../../04-knowledge/units/persons/fortunato-depero.md) · Fortunato Depero — 王受之 · 2 关系
+- [福泽谕吉（Fukuzawa Yukichi）](../../../04-knowledge/units/persons/fukuzawa-yukichi.md) · Fukuzawa Yukichi — 马格林 · 1 关系
+- [福特·马多克斯·布朗（Ford Madox Brown）](../../../04-knowledge/units/persons/ford-madox-brown.md) · Ford Madox Brown — 王受之 · 2 关系
+- [科布登-桑德森（T. J. Cobden-Sanderson）](../../../04-knowledge/units/persons/cobden-sanderson.md) · T. J. Cobden-Sanderson — 马格林 · 0 关系
+- [科涅利斯·凡·伊斯特伦（Cornelis van Eesteren）](../../../04-knowledge/units/persons/cornelis-van-eesteren.md) · Cornelis van Eesteren — 王受之 · 1 关系
+- [秦始皇（Qin Shi Huang）](../../../04-knowledge/units/persons/qin-shi-huang.md) · Qin Shi Huang — 马格林 · 1 关系
+- [穆斯塔法·凯末尔·阿塔图尔克（Mustafa Kemal Atatürk）](../../../04-knowledge/units/persons/mustafa-kemal-ataturk.md) · Mustafa Kemal Atatürk — 马格林 · 3 关系
+- [穆罕默德·哈法瑞（Mohammad Ghaffari）](../../../04-knowledge/units/persons/mohammad-ghaffari.md) · Mohammad Ghaffari — 马格林 · 1 关系
+- [穆罕默德·阿里帕夏（Muhammad Ali Pasha）](../../../04-knowledge/units/persons/muhammad-ali-pasha.md) · Muhammad Ali Pasha — 马格林 · 1 关系
+- [穆罕默德二世（Mehmed II）](../../../04-knowledge/units/persons/mehmed-ii.md) · Mehmed II — 马格林 · 1 关系
+- [穆罕默德（Muhammad）](../../../04-knowledge/units/persons/muhammad.md) · Muhammad — 马格林 · 0 关系
+- [竹久梦二（Takehisa Yumeji）](../../../04-knowledge/units/persons/takehisa-yumeji.md) · Takehisa Yumeji — 马格林 · 2 关系
+- [简·亚当斯（Jane Addams）](../../../04-knowledge/units/persons/jane-addams.md) · Jane Addams — 马格林 · 1 关系
+- [简·威尔斯（Jan Wils）](../../../04-knowledge/units/persons/jan-wils.md) · Jan Wils — 王受之 · 1 关系
+- [简·莫雷特斯（Jan Moretus）](../../../04-knowledge/units/persons/jan-moretus.md) · Jan Moretus — 马格林 · 1 关系
+- [米克黑尔·切列姆内赫（Mikhail Cheremnykh）](../../../04-knowledge/units/persons/mikhail-cheremnykh.md) · Mikhail Cheremnykh — 马格林 · 0 关系
+- [米克黑尔·塔拉布金（Mikhail Tarabukin）](../../../04-knowledge/units/persons/mikhail-tarabukin.md) · Mikhail Tarabukin — 马格林 · 0 关系
+- [米哈伊尔·拉里奥诺夫（Mikhail Larionov）](../../../04-knowledge/units/persons/mikhail-larionov.md) · Mikhail Larionov — 马格林 · 1 关系
+- [米哈伊尔·柯什金（Mikhail Koshkin）](../../../04-knowledge/units/persons/mikhail-koshkin.md) · Mikhail Koshkin — 马格林 · 0 关系
+- [米哈利·比罗（Mihaly Biró）](../../../04-knowledge/units/persons/mihaly-biro.md) · Mihaly Biró — 马格林 · 0 关系
+- [米尔福德·沃尔波夫（Milford Wolpoff）](../../../04-knowledge/units/persons/milford-wolpoff.md) · Milford Wolpoff — 马格林 · 0 关系
+- [米尔纳·格雷（Milner Gray）](../../../04-knowledge/units/persons/milner-gray.md) · Milner Gray — 马格林 · 2 关系
+- [米斯·凡·德·罗（Mies van der Rohe）](../../../04-knowledge/units/persons/mies-van-der-rohe.md) · Mies van der Rohe — 马格林 · 3 关系
+- [米格尔·塞万提斯（Miguel de Cervantes）](../../../04-knowledge/units/persons/miguel-de-cervantes.md) · Miguel de Cervantes — 王受之 · 1 关系
+- [米格尔·科瓦鲁比亚斯（Miguel Covarrubias）](../../../04-knowledge/units/persons/miguel-covarrubias.md) · Miguel Covarrubias — 马格林 · 1 关系
+- [米歇尔·德·克勒克（Michel de Klerk）](../../../04-knowledge/units/persons/michel-de-klerk.md) · Michel de Klerk — 马格林 · 1 关系
+- [米歇尔·施瓦茨（Mitchell Schwarzer）](../../../04-knowledge/units/persons/mitchell-schwarzer.md) · Mitchell Schwarzer — 马格林 · 0 关系
+- [米歇尔·欧仁·谢弗勒尔（Michel Eugène Chevreul）](../../../04-knowledge/units/persons/michel-eugene-chevreul.md) · Michel Eugène Chevreul — 王受之 · 0 关系
+- [米沙·布莱克（Misha Black）](../../../04-knowledge/units/persons/misha-black.md) · Misha Black — 马格林 · 1 关系
+- [米谢斯拉夫·斯杜卡（Mieczysław Szczuka）](../../../04-knowledge/units/persons/mieczyslaw-szczuka.md) · Mieczysław Szczuka — 马格林 · 1 关系
+- [索尔·巴斯（Saul Bass）](../../../04-knowledge/units/persons/saul-bass.md) · Saul Bass — 王受之 · 1 关系
+- [索尔·赫斯（Sol Hess）](../../../04-knowledge/units/persons/sol-hess.md) · Sol Hess — 王受之 · 0 关系
+- [索尼娅·德拉奈-特克（Sonia Delaunay-Terk）](../../../04-knowledge/units/persons/sonia-delaunay.md) · Sonia Delaunay-Terk — 马格林 · 1 关系
+- [索菲·陶伯-阿尔普（Sophie Taeuber-Arp）](../../../04-knowledge/units/persons/sophie-taeuber-arp.md) · Sophie Taeuber-Arp — 马格林 · 0 关系
+- [紫式部（Murasaki Shikibu）](../../../04-knowledge/units/persons/murasaki-shikibu.md) · Murasaki Shikibu — 马格林 · 1 关系
+- [约书亚·威治伍德（Josiah Wedgwood）](../../../04-knowledge/units/persons/josiah-wedgwood.md) · Josiah Wedgwood — 马格林 · 2 关系
+- [约塞夫·巴郎·爱奥特沃斯（József Eötvös）](../../../04-knowledge/units/persons/jozsef-eotvos.md) · József Eötvös — 马格林 · 1 关系
+- [约斯特·阿曼（Jost Amman）](../../../04-knowledge/units/persons/jost-amman.md) · Jost Amman — 王受之 · 1 关系
+- [约瑟夫-阿曼德·庞巴迪（Joseph-Armand Bombardier）](../../../04-knowledge/units/persons/joseph-armand-bombardier.md) · Joseph-Armand Bombardier — 马格林 · 1 关系
+- [约瑟夫·C. 里因德克（Joseph C. Leyendecker）](../../../04-knowledge/units/persons/joseph-c-leyendecker.md) · Joseph C. Leyendecker — 马格林 · 1 关系
+- [约瑟夫·丹豪瑟（Joseph Danhauser）](../../../04-knowledge/units/persons/joseph-danhauser.md) · Joseph Danhauser — 马格林 · 2 关系
+- [约瑟夫·亚伯斯（Josef Albers）](../../../04-knowledge/units/persons/josef-albers.md) · Josef Albers — 马格林 · 1 关系
+- [约瑟夫·亚当斯（Joseph A. Adams）](../../../04-knowledge/units/persons/joseph-adams.md) · Joseph A. Adams — 王受之 · 1 关系
+- [约瑟夫·古卡尔（Josef Gočár）](../../../04-knowledge/units/persons/josef-gocar.md) · Josef Gočár — 马格林 · 2 关系
+- [约瑟夫·哈特维希（Josef Hartwig）](../../../04-knowledge/units/persons/josef-hartwig.md) · Josef Hartwig — 王受之 · 0 关系
+- [约瑟夫·奥古斯丁·克拉克（Joseph Augustine Clarke）](../../../04-knowledge/units/persons/joseph-augustine-clarke.md) · Joseph Augustine Clarke — 马格林 · 0 关系
+- [约瑟夫·宾德尔（Josef Binder）](../../../04-knowledge/units/persons/josef-binder.md) · Josef Binder — 马格林 · 2 关系
+- [约瑟夫·尼埃普斯（Joseph Niepce）](../../../04-knowledge/units/persons/joseph-niepce.md) · Joseph Niepce — 王受之 · 3 关系
+- [约瑟夫·布德科（Joseph Budko）](../../../04-knowledge/units/persons/joseph-budko.md) · Joseph Budko — 马格林 · 1 关系
+- [约瑟夫·帕克斯顿（Joseph Paxton）](../../../04-knowledge/units/persons/joseph-paxton.md) · Joseph Paxton — 马格林 · 0 关系
+- [约瑟夫·弗兰克（Josef Frank）](../../../04-knowledge/units/persons/josef-frank.md) · Josef Frank — 马格林 · 2 关系
+- [约瑟夫·恰佩克（Josef Čapek）](../../../04-knowledge/units/persons/josef-capek.md) · Josef Čapek — 马格林 · 0 关系
+- [约瑟夫·惠特沃斯（Joseph Whitworth）](../../../04-knowledge/units/persons/joseph-whitworth.md) · Joseph Whitworth — 马格林 · 0 关系
+- [约瑟夫·戈培尔（Joseph Goebbels）](../../../04-knowledge/units/persons/joseph-goebbels.md) · Joseph Goebbels — 马格林 · 1 关系
+- [约瑟夫·普利斯特里（Joseph Priestley）](../../../04-knowledge/units/persons/joseph-priestley.md) · Joseph Priestley — 马格林 · 1 关系
+- [约瑟夫·杰克逊（Joseph Jackson）](../../../04-knowledge/units/persons/joseph-jackson.md) · Joseph Jackson — 王受之 · 0 关系
+- [约瑟夫·沃伦·菲尼（Joseph Warren Phinney）](../../../04-knowledge/units/persons/joseph-warren-phinney.md) · Joseph Warren Phinney — 王受之 · 1 关系
+- [约瑟夫·波特利克（József Bottlik）](../../../04-knowledge/units/persons/jozsef-bottlik.md) · József Bottlik — 马格林 · 1 关系
+- [约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich）](../../../04-knowledge/units/persons/joseph-maria-olbrich.md) · Joseph Maria Olbrich — 马格林 · 4 关系
+- [约瑟夫·穆勒·布洛克曼（Josef Müller-Brockmann）](../../../04-knowledge/units/persons/josef-muller-brockmann.md) · Josef Müller-Brockmann — 王受之 · 2 关系
+- [约瑟夫·米查姆（Joseph Meacham）](../../../04-knowledge/units/persons/joseph-meacham.md) · Joseph Meacham — 马格林 · 1 关系
+- [约瑟夫·菲戈尼（Joseph Figoni）](../../../04-knowledge/units/persons/joseph-figoni.md) · Joseph Figoni — 马格林 · 0 关系
+- [约瑟夫·西奈尔（Joseph Sinel）](../../../04-knowledge/units/persons/joseph-sinel.md) · Joseph Sinel — 马格林 · 1 关系
+- [约瑟夫·西玛（Josef Sima）](../../../04-knowledge/units/persons/josef-sima.md) · Josef Sima — 王受之 · 1 关系
+- [约瑟夫·雷诺（Josep Renau）](../../../04-knowledge/units/persons/josep-renau.md) · Josep Renau — 马格林 · 2 关系
+- [约瑟夫·霍夫曼（Josef Hoffmann）](../../../04-knowledge/units/persons/josef-hoffmann.md) · Josef Hoffmann — 马格林 · 5 关系
+- [约瑟夫·麦克奈特（Joseph McKnight）](../../../04-knowledge/units/persons/joseph-mcknight.md) · Joseph McKnight — 王受之 · 0 关系
+- [约翰·A. 麦克唐纳（John A. MacDonald）](../../../04-knowledge/units/persons/john-a-macdonald.md) · John A. MacDonald — 马格林 · 0 关系
+- [约翰·亚瑟顿（John Atherton）](../../../04-knowledge/units/persons/john-atherton.md) · John Atherton — 王受之 · 1 关系
+- [约翰·亨利·贝尔特（John Henry Belter）](../../../04-knowledge/units/persons/john-henry-belter.md) · John Henry Belter — 马格林 · 1 关系
+- [约翰·冈布尔（John Gamble）](../../../04-knowledge/units/persons/john-gamble.md) · John Gamble — 王受之 · 0 关系
+- [约翰·加尔文（John Calvin）](../../../04-knowledge/units/persons/john-calvin.md) · John Calvin — 王受之 · 1 关系
+- [约翰·卡明（John F. Cumming）](../../../04-knowledge/units/persons/john-f-cumming.md) · John F. Cumming — 王受之 · 2 关系
+- [约翰·古腾堡（Johann Gutenberg）](../../../04-knowledge/units/persons/johann-gutenberg.md) · Johann Gutenberg — 马格林 · 1 关系
+- [约翰·哈奇森（John Hutchison）](../../../04-knowledge/units/persons/john-hutchison.md) · John Hutchison — 王受之 · 1 关系
+- [约翰·哈特菲尔德（John Heartfield）](../../../04-knowledge/units/persons/john-heartfield.md) · John Heartfield — 马格林 · 6 关系
+- [约翰·哈珀（John Harper）](../../../04-knowledge/units/persons/john-harper.md) · John Harper — 王受之 · 1 关系
+- [约翰·坎贝尔（John Campbell）](../../../04-knowledge/units/persons/john-campbell.md) · John Campbell — 马格林 · 1 关系
+- [约翰·坦恩格·伽巴乌（John Tengo Jabavu）](../../../04-knowledge/units/persons/john-tengo-jabavu.md) · John Tengo Jabavu — 马格林 · 0 关系
+- [约翰·埃弗雷特·米莱斯爵士（Sir John Everett Millais）](../../../04-knowledge/units/persons/john-everett-millais.md) · John Everett Millais — 马格林 · 0 关系
+- [约翰·奥尔德姆（John Oldham）](../../../04-knowledge/units/persons/john-oldham.md) · John Oldham — 马格林 · 1 关系
+- [约翰·巴斯克维尔（John Baskerville）](../../../04-knowledge/units/persons/john-baskerville.md) · John Baskerville — 马格林 · 1 关系
+- [约翰·布朗（John Brown）](../../../04-knowledge/units/persons/john-brown.md) · John Brown — 王受之 · 1 关系
+- [约翰·布福德（John Bufford）](../../../04-knowledge/units/persons/john-bufford.md) · John Bufford — 王受之 · 2 关系
+- [约翰·弗拉克斯曼（John Flaxman）](../../../04-knowledge/units/persons/john-flaxman.md) · John Flaxman — 马格林 · 3 关系
+- [约翰·弗罗本（Johann Froben）](../../../04-knowledge/units/persons/johann-froben.md) · Johann Froben — 马格林 · 2 关系
+- [约翰·当列普（John Dunlap）](../../../04-knowledge/units/persons/john-dunlap.md) · John Dunlap — 马格林 · 0 关系
+- [约翰·拉弗雷（John Lavery）](../../../04-knowledge/units/persons/john-lavery.md) · John Lavery — 王受之 · 1 关系
+- [约翰·拉斯金（John Ruskin）](../../../04-knowledge/units/persons/john-ruskin.md) · John Ruskin — 马格林 · 0 关系
+- [约翰·斯皮耶（Johann Speyer）](../../../04-knowledge/units/persons/johann-speyer.md) · Johann Speyer — 王受之 · 1 关系
+- [约翰·本戈（John Bengough）](../../../04-knowledge/units/persons/john-bengough.md) · John Bengough — 马格林 · 1 关系
+- [约翰·杜比（John Langalibalele Dube）](../../../04-knowledge/units/persons/john-langalibalele-dube.md) · John Langalibalele Dube — 马格林 · 1 关系
+- [约翰·格拉茨（John Graz）](../../../04-knowledge/units/persons/john-graz.md) · John Graz — 马格林 · 2 关系
+- [约翰·格里尔逊（John Grierson）](../../../04-knowledge/units/persons/john-grierson.md) · John Grierson — 马格林 · 1 关系
+- [约翰·梅西（John Massey）](../../../04-knowledge/units/persons/john-massey.md) · John Massey — 王受之 · 2 关系
+- [约翰·欧普瑞纳斯（Johann Oporinus）](../../../04-knowledge/units/persons/johann-oporinus.md) · Johann Oporinus — 马格林 · 1 关系
+- [约翰·沃伦·诺顿（John Warren Norton）](../../../04-knowledge/units/persons/john-warren-norton.md) · John Warren Norton — 马格林 · 0 关系
+- [约翰·沃尔夫冈·冯·歌德（Johann Wolfgang von Goethe）](../../../04-knowledge/units/persons/johann-wolfgang-von-goethe.md) · Johann Wolfgang von Goethe — 王受之 · 1 关系
+- [约翰·沃尔特二世（John Walter II）](../../../04-knowledge/units/persons/john-walter-ii.md) · John Walter II — 王受之 · 1 关系
+- [约翰·波佩（Johann Poppe）](../../../04-knowledge/units/persons/johann-poppe.md) · Johann Poppe — 马格林 · 1 关系
+- [约翰·洛克伍德·吉卜林（John Lockwood Kipling）](../../../04-knowledge/units/persons/john-lockwood-kipling.md) · John Lockwood Kipling — 马格林 · 3 关系
+- [约翰·福布斯·罗耶尔（John Forbes Royle）](../../../04-knowledge/units/persons/john-forbes-royle.md) · John Forbes Royle — 马格林 · 1 关系
+- [约翰·福斯特（Johann Fust）](../../../04-knowledge/units/persons/johann-fust.md) · Johann Fust — 马格林 · 1 关系
+- [约翰·科顿·达纳（John Cotton Dana）](../../../04-knowledge/units/persons/john-cotton-dana.md) · John Cotton Dana — 马格林 · 1 关系
+- [约翰·约翰逊（John Johnson）](../../../04-knowledge/units/persons/john-johnson.md) · John Johnson — 王受之 · 1 关系
+- [约翰·罗伊（John Gilroy）](../../../04-knowledge/units/persons/john-gilroy.md) · John Gilroy — 马格林 · 0 关系
+- [约翰·肯普·斯塔里（John Kemp Starley）](../../../04-knowledge/units/persons/john-kemp-starley.md) · John Kemp Starley — 马格林 · 1 关系
+- [约翰·莫斯（John Calvin Moss）](../../../04-knowledge/units/persons/john-calvin-moss.md) · John Calvin Moss — 王受之 · 1 关系
+- [约翰·菲尔（John Fell）](../../../04-knowledge/units/persons/john-fell.md) · John Fell — 马格林 · 1 关系
+- [约翰·赫歇尔（John Herschel）](../../../04-knowledge/units/persons/john-herschel.md) · John Herschel — 王受之 · 1 关系
+- [约翰·霍恩比（C. H. St. John Hornby）](../../../04-knowledge/units/persons/john-hornby.md) · C. H. St. John Hornby — 王受之 · 1 关系
+- [约翰·麦克唐纳（John Macdonald）](../../../04-knowledge/units/persons/john-macdonald.md) · John Macdonald — 王受之 · 1 关系
+- [约翰·默里·吉本（John Murray Gibbon）](../../../04-knowledge/units/persons/john-murray-gibbon.md) · John Murray Gibbon — 马格林 · 1 关系
+- [约翰内斯·伊顿（Johannes Itten）](../../../04-knowledge/units/persons/johannes-itten.md) · Johannes Itten — 马格林 · 1 关系
+- [约翰内斯·维米尔（Johannes Vermeer）](../../../04-knowledge/units/persons/johannes-vermeer.md) · Johannes Vermeer — 马格林 · 0 关系
+- [纪尧姆·阿波利奈尔（Guillaume Apollinaire）](../../../04-knowledge/units/persons/guillaume-apollinaire.md) · Guillaume Apollinaire — 马格林 · 0 关系
+- [纳塔莉亚·贡查诺娃（Natalia Goncharova）](../../../04-knowledge/units/persons/natalia-goncharova.md) · Natalia Goncharova — 马格林 · 2 关系
+- [纳富介次郎（Notomi Kaijiro）](../../../04-knowledge/units/persons/notomi-kaijiro.md) · Notomi Kaijiro — 马格林 · 1 关系
+- [纳尔逊·格拉伯恩（Nelson Graburn）](../../../04-knowledge/units/persons/nelson-graburn.md) · Nelson Graburn — 马格林 · 0 关系
+- [纳尔逊·洛克菲勒（Nelson Rockefeller）](../../../04-knowledge/units/persons/nelson-rockefeller.md) · Nelson Rockefeller — 马格林 · 0 关系
+- [纳德日达·拉玛诺娃（Nadezhda Lamanova）](../../../04-knowledge/units/persons/nadezhda-lamanova.md) · Nadezhda Lamanova — 马格林 · 0 关系
+- [纳歇尔-丁国王（Naser al-Din Shah）](../../../04-knowledge/units/persons/naser-al-din-shah.md) · Naser al-Din Shah — 马格林 · 1 关系
+- [纳达（Nadar）](../../../04-knowledge/units/persons/nadar.md) · Nadar — 王受之 · 4 关系
+- [织田信长（Oda Nobunaga）](../../../04-knowledge/units/persons/oda-nobunaga.md) · Oda Nobunaga — 马格林 · 0 关系
+- [维克·林德斯特兰（Vicke Lindstrand）](../../../04-knowledge/units/persons/vicke-lindstrand.md) · Vicke Lindstrand — 马格林 · 1 关系
+- [维克多·丹尼索夫（Viktor N. Denisov）](../../../04-knowledge/units/persons/viktor-denisov.md) · Viktor Denisov — 王受之 · 0 关系
+- [维克多·伊万诺夫（Victor Ivanov）](../../../04-knowledge/units/persons/victor-ivanov.md) · Victor Ivanov — 王受之 · 0 关系
+- [维克多·布劳纳（Victor Brauner）](../../../04-knowledge/units/persons/victor-brauner.md) · Victor Brauner — 马格林 · 1 关系
+- [维克多·戈沃科夫（Victor Govorkov）](../../../04-knowledge/units/persons/victor-govorkov.md) · Victor Govorkov — 王受之 · 0 关系
+- [维克多·斯奇瑞肯古斯特（Viktor Schreckengost）](../../../04-knowledge/units/persons/viktor-schreckengost.md) · Viktor Schreckengost — 马格林 · 0 关系
+- [维克多·科列茨基（Victor Koretsky）](../../../04-knowledge/units/persons/victor-koretsky.md) · Victor Koretsky — 王受之 · 0 关系
+- [维克多·维斯宁（Viktor Vesnin）](../../../04-knowledge/units/persons/viktor-vesnin.md) · Viktor Vesnin — 马格林 · 0 关系
+- [维克多·霍塔（Victor Horta）](../../../04-knowledge/units/persons/victor-horta.md) · Victor Horta — 马格林 · 2 关系
+- [维兰特·赫兹菲尔德（Wieland Herzfelde）](../../../04-knowledge/units/persons/wieland-herzfelde.md) · Wieland Herzfelde — 马格林 · 1 关系
+- [维利米尔·赫列勃尼科夫（Velimir Khlebnikov）](../../../04-knowledge/units/persons/velimir-khlebnikov.md) · Velimir Khlebnikov — 马格林 · 0 关系
+- [维吉尔（Virgil）](../../../04-knowledge/units/persons/virgil.md) · Virgil — 王受之 · 3 关系
+- [维多利亚女王（Queen Victoria）](../../../04-knowledge/units/persons/queen-victoria.md) · Queen Victoria — 王受之 · 2 关系
+- [维多利亚长公主（Victoria, Princess Royal）](../../../04-knowledge/units/persons/victoria-princess-royal.md) · Victoria, Princess Royal — 王受之 · 1 关系
+- [维尔莫斯·胡扎（Vilmos Huszar）](../../../04-knowledge/units/persons/vilmos-huszar.md) · Vilmos Huszar — 王受之 · 1 关系
+- [维托里奥·亚诺（Vittorio Jano）](../../../04-knowledge/units/persons/vittorio-jano.md) · Vittorio Jano — 马格林 · 1 关系
+- [维托里奥·荣卡（Vittorio Zonca）](../../../04-knowledge/units/persons/vittorio-zonca.md) · Vittorio Zonca — 马格林 · 0 关系
+- [维拉·伊莫拉耶娃（Vera Ermolaeva）](../../../04-knowledge/units/persons/vera-ermolaeva.md) · Vera Ermolaeva — 王受之 · 0 关系
+- [维拉·安斯蒂（Vera Anstey）](../../../04-knowledge/units/persons/vera-anstey.md) · Vera Anstey — 马格林 · 0 关系
+- [维拉尔·德·奥内库尔（Villard de Honnecourt）](../../../04-knowledge/units/persons/villard-de-honnecourt.md) · Villard de Honnecourt — 马格林 · 1 关系
+- [维纳·西门子（Werner Siemens）](../../../04-knowledge/units/persons/werner-siemens.md) · Werner Siemens — 马格林 · 1 关系
+- [罗丝玛丽·蒂斯（Rosmarie Tissi）](../../../04-knowledge/units/persons/rosmarie-tissi.md) · Rosmarie Tissi — 王受之 · 1 关系
+- [罗伯托·蒙特内格罗（Roberto Montenegro）](../../../04-knowledge/units/persons/roberto-montenegro.md) · Roberto Montenegro — 马格林 · 2 关系
+- [罗伯特·J. 迪奇（Robert J. Dickie）](../../../04-knowledge/units/persons/robert-j-dickie.md) · Robert J. Dickie — 马格林 · 1 关系
+- [罗伯特·万特霍夫（Robert van 't Hoff）](../../../04-knowledge/units/persons/robert-vant-hoff.md) · Robert van 't Hoff — 王受之 · 1 关系
+- [罗伯特·亚当森（Robert Adamson）](../../../04-knowledge/units/persons/robert-adamson.md) · Robert Adamson — 王受之 · 0 关系
+- [罗伯特·亚当（Robert Adam）](../../../04-knowledge/units/persons/robert-adam.md) · Robert Adam — 马格林 · 2 关系
+- [罗伯特·博世（Robert Bosch）](../../../04-knowledge/units/persons/robert-bosch.md) · Robert Bosch — 马格林 · 0 关系
+- [罗伯特·哈钦斯（Robert Maynard Hutchins）](../../../04-knowledge/units/persons/robert-hutchins.md) · Robert Maynard Hutchins — 王受之 · 0 关系
+- [罗伯特·富尔顿（Robert Fulton）](../../../04-knowledge/units/persons/robert-fulton.md) · Robert Fulton — 马格林 · 1 关系
+- [罗伯特·布朗约翰（Robert Brownjohn）](../../../04-knowledge/units/persons/robert-brownjohn.md) · Robert Brownjohn — 王受之 · 1 关系
+- [罗伯特·库普兰·哈丁（Robert Coupland Harding）](../../../04-knowledge/units/persons/robert-coupland-harding.md) · Robert Coupland Harding — 马格林 · 2 关系
+- [罗伯特·德劳内（Robert Delaunay）](../../../04-knowledge/units/persons/robert-delaunay.md) · Robert Delaunay — 马格林 · 1 关系
+- [罗伯特·法尔库西（Robert Falcucci）](../../../04-knowledge/units/persons/robert-falcucci.md) · Robert Falcucci — 王受之 · 3 关系
+- [罗伯特·盖斯科因-塞西尔（Robert Gascoyne-Cecil）](../../../04-knowledge/units/persons/robert-arthur-talbot-gascoyne-cecil.md) · Robert Arthur Talbot Gascoyne-Cecil — 王受之 · 1 关系
+- [罗伯特·索恩（Robert Thorne）](../../../04-knowledge/units/persons/robert-thorne.md) · Robert Thorne — 马格林 · 0 关系
+- [罗伯特·罗瑞（Robert Lowry）](../../../04-knowledge/units/persons/robert-lowry.md) · Robert Lowry — 马格林 · 1 关系
+- [罗伯特·艾斯提艾尼（Robert Estienne）](../../../04-knowledge/units/persons/robert-estienne.md) · Robert Estienne — 马格林 · 0 关系
+- [罗伯特·贾德森·克拉克（Robert Judson Clark）](../../../04-knowledge/units/persons/robert-judson-clark.md) · Robert Judson Clark — 王受之 · 1 关系
+- [罗伯特·路易斯·史蒂文森（Robert Louis Stevenson）](../../../04-knowledge/units/persons/robert-louis-stevenson.md) · Robert Louis Stevenson — 王受之 · 1 关系
+- [罗伯特·马莱特-史提文斯（Robert Mallet-Stevens）](../../../04-knowledge/units/persons/robert-mallet-stevens.md) · Robert Mallet-Stevens — 马格林 · 1 关系
+- [罗伯特·鲁尼恩（Robert Runyan）](../../../04-knowledge/units/persons/robert-runyan.md) · Robert Runyan — 王受之 · 0 关系
+- [罗吉尔·培根（Roger Bacon）](../../../04-knowledge/units/persons/roger-bacon.md) · Roger Bacon — 马格林 · 0 关系
+- [罗慕路斯·奥古斯都（Romulus Augustus）](../../../04-knowledge/units/persons/romulus-augustus.md) · Romulus Augustus — 马格林 · 0 关系
+- [罗杰-亨利·艾斯珀特（Roger-Henri Expert）](../../../04-knowledge/units/persons/roger-henri-expert.md) · Roger-Henri Expert — 马格林 · 1 关系
+- [罗杰·布罗代尔（Roger Broders）](../../../04-knowledge/units/persons/roger-broders.md) · Roger Broders — 马格林 · 4 关系
+- [罗杰·库克（Roger Cook）](../../../04-knowledge/units/persons/roger-cook.md) · Roger Cook — 王受之 · 0 关系
+- [罗杰·弗莱（Roger Fry）](../../../04-knowledge/units/persons/roger-fry.md) · Roger Fry — 马格林 · 1 关系
+- [罗杰·本杰明（Roger Benjamin）](../../../04-knowledge/units/persons/roger-benjamin.md) · Roger Benjamin — 马格林 · 1 关系
+- [罗杰·维特拉克（Roger Vitrac）](../../../04-knowledge/units/persons/roger-vitrac.md) · Roger Vitrac — 王受之 · 1 关系
+- [罗贝托·瓦图里奥（Roberto Valturio）](../../../04-knowledge/units/persons/roberto-valturio.md) · Roberto Valturio — 王受之 · 1 关系
+- [羽仁元子（Hani Motoko）](../../../04-knowledge/units/persons/hani-motoko.md) · Hani Motoko — 马格林 · 1 关系
+- [翁贝托·薄邱尼（Umberto Boccioni）](../../../04-knowledge/units/persons/umberto-boccioni.md) · Umberto Boccioni — 马格林 · 1 关系
+- [老卢卡斯·克拉纳赫（Lucas Cranach the Elder）](../../../04-knowledge/units/persons/lucas-cranach-the-elder.md) · Lucas Cranach the Elder — 马格林 · 1 关系
+- [耶拉赫米尔·舍希特尔（Yerachmiel Schechter）](../../../04-knowledge/units/persons/yerachmiel-schechter.md) · Yerachmiel Schechter — 马格林 · 1 关系
+- [耶胡达·沃尔珀特（Yehuda Wolpert）](../../../04-knowledge/units/persons/yehuda-wolpert.md) · Yehuda Wolpert — 马格林 · 1 关系
+- [肯特公爵（Duke of Kent）](../../../04-knowledge/units/persons/duke-of-kent.md) · Duke of Kent — 王受之 · 0 关系
+- [胜川春章（Katsukawa Shunshō）](../../../04-knowledge/units/persons/katsukawa-shunsho.md) · Katsukawa Shunshō — 王受之 · 1 关系
+- [胡埃·埃切加莱（Juan Etchegaray）](../../../04-knowledge/units/persons/juan-etchegaray.md) · Juan Etchegaray — 马格林 · 0 关系
+- [胡夫（Khufu / Cheops）](../../../04-knowledge/units/persons/khufu.md) · Khufu — 马格林 · 1 关系
+- [胡安·B. 胡斯托（Juan B. Justo）](../../../04-knowledge/units/persons/juan-b-justo.md) · Juan B. Justo — 马格林 · 1 关系
+- [胡安·克伦伯格（Juan Cromberger）](../../../04-knowledge/units/persons/juan-cromberger.md) · Juan Cromberger — 马格林 · 1 关系
+- [胡安·巴尔西拉（Juan Balcera）](../../../04-knowledge/units/persons/juan-balcera.md) · Juan Balcera — 王受之 · 0 关系
+- [胡安·帕布洛（Juan Pablos）](../../../04-knowledge/units/persons/juan-pablos.md) · Juan Pablos — 马格林 · 1 关系
+- [胡安·德·古鲁萨加（Juan de Guruceaga）](../../../04-knowledge/units/persons/juan-de-guruceaga.md) · Juan de Guruceaga — 马格林 · 1 关系
+- [胡安·格里斯（Juan Gris）](../../../04-knowledge/units/persons/juan-gris.md) · Juan Gris — 马格林 · 1 关系
+- [胡安·森特斯（Juan Sintes）](../../../04-knowledge/units/persons/juan-sintes.md) · Juan Sintes — 马格林 · 1 关系
+- [胡安·米罗（Joan Miró）](../../../04-knowledge/units/persons/joan-miro.md) · Joan Miró — 王受之 · 2 关系
+- [胡安·维森特·戈麦斯（Juan Vicente Gómez）](../../../04-knowledge/units/persons/juan-vicente-gomez.md) · Juan Vicente Gómez — 马格林 · 1 关系
+- [胡文虎（Aw Boon Haw, 1882–1954）](../../../04-knowledge/units/persons/aw-boon-haw.md) · Aw Boon Haw — 马格林 · 0 关系
+- [胡里奥·鲁拉斯（Julio Ruelas）](../../../04-knowledge/units/persons/julio-ruelas.md) · Julio Ruelas — 马格林 · 1 关系
+- [舍曼·科克伦（Sherman Cochran）](../../../04-knowledge/units/persons/sherman-cochran.md) · Sherman Cochran — 马格林 · 1 关系
+- [舒尔德·亨德里克·德·鲁斯（Sjoerd de Roos）](../../../04-knowledge/units/persons/sjoerd-de-roos.md) · Sjoerd de Roos — 马格林 · 0 关系
+- [航海家亨利（Henry the Navigator）](../../../04-knowledge/units/persons/henry-the-navigator.md) · Henry the Navigator — 马格林 · 0 关系
+- [艾丽妮·莫特（Eirene Mort）](../../../04-knowledge/units/persons/eirene-mort.md) · Eirene Mort — 马格林 · 1 关系
+- [艾伦·凯（Ellen Key）](../../../04-knowledge/units/persons/ellen-key.md) · Ellen Key — 马格林 · 1 关系
+- [艾伦·图灵（Alan Turing）](../../../04-knowledge/units/persons/alan-turing.md) · Alan Turing — 马格林 · 0 关系
+- [艾伯特·彼特·哈恩（Albert Pieter Hahn）](../../../04-knowledge/units/persons/albert-pieter-hahn.md) · Albert Pieter Hahn — 马格林 · 0 关系
+- [艾哈德·拉特多特（Erhard Ratdolt）](../../../04-knowledge/units/persons/erhard-ratdolt.md) · Erhard Ratdolt — 马格林 · 1 关系
+- [艾多德·查顿（Édouard Charton）](../../../04-knowledge/units/persons/edouard-charton.md) · Édouard Charton — 马格林 · 0 关系
+- [艾尔·加扎利（Al-Jazari）](../../../04-knowledge/units/persons/al-jazari.md) · Al-Jazari — 马格林 · 1 关系
+- [艾尔弗雷德·利特（Alfred Leete）](../../../04-knowledge/units/persons/alfred-leete.md) · Alfred Leete — 马格林 · 0 关系
+- [艾布拉姆·盖姆斯（Abram Games）](../../../04-knowledge/units/persons/abram-games.md) · Abram Games — 马格林 · 0 关系
+- [艾希莉·哈文登（Ashley Havinden）](../../../04-knowledge/units/persons/ashley-havinden.md) · Ashley Havinden — 马格林 · 1 关系
+- [艾德琳·厄派纳（Adeline Apena）](../../../04-knowledge/units/persons/adeline-apena.md) · Adeline Apena — 马格林 · 0 关系
+- [艾德蒙·伊文斯（Edmund Evans）](../../../04-knowledge/units/persons/edmund-evans.md) · Edmund Evans — 马格林 · 0 关系
+- [艾斯特里德·埃里克森（Estrid Ericson）](../../../04-knowledge/units/persons/estrid-ericson.md) · Estrid Ericson — 马格林 · 2 关系
+- [艾琳·格雷（Eileen Gray）](../../../04-knowledge/units/persons/eileen-gray.md) · Eileen Gray — 马格林 · 2 关系
+- [艾琳娜·泼勒诺娃（Elena Polenova）](../../../04-knowledge/units/persons/elena-polenova.md) · Elena Polenova — 马格林 · 1 关系
+- [艾略特·诺伊斯（Eliot Noyes）](../../../04-knowledge/units/persons/eliot-noyes.md) · Eliot Noyes — 马格林 · 1 关系
+- [艾米·瑞特·凡·斯柯达（Emil Ritter von Škoda）](../../../04-knowledge/units/persons/emil-skoda.md) · Emil Ritter von Škoda — 马格林 · 1 关系
+- [艾米利·特乌斯（Emilio Treves）](../../../04-knowledge/units/persons/emilio-treves.md) · Emilio Treves — 马格林 · 1 关系
+- [艾米勒·葛莱（Emile Gallé）](../../../04-knowledge/units/persons/emile-galle.md) · Emile Gallé — 马格林 · 2 关系
+- [艾米尔·鲁德（Emil Ruder）](../../../04-knowledge/units/persons/emil-ruder.md) · Emil Ruder — 王受之 · 1 关系
+- [艾美·亨宁（Emmy Hennings）](../../../04-knowledge/units/persons/emmy-hennings.md) · Emmy Hennings — 马格林 · 0 关系
+- [艾莫瑞·沃克（Emery Walker）](../../../04-knowledge/units/persons/emery-walker.md) · Emery Walker — 马格林 · 1 关系
+- [艾蒂（Erté）](../../../04-knowledge/units/persons/erte.md) · Erté — 王受之 · 2 关系
+- [艾诺·阿尔托（Aino Aalto）](../../../04-knowledge/units/persons/aino-aalto.md) · Aino Aalto — 马格林 · 0 关系
+- [艾里特·门德尔松（Erich Mendelsohn）](../../../04-knowledge/units/persons/erich-mendelsohn.md) · Erich Mendelsohn — 马格林 · 2 关系
+- [苏莱曼大帝（Suleiman the Magnificent）](../../../04-knowledge/units/persons/suleiman-the-magnificent.md) · Suleiman the Magnificent — 马格林 · 1 关系
+- [苏西·库珀（Susie Cooper）](../../../04-knowledge/units/persons/susie-cooper.md) · Susie Cooper — 马格林 · 1 关系
+- [若昂六世（João VI）](../../../04-knowledge/units/persons/joao-vi.md) · João VI — 马格林 · 1 关系
+- [范尼·麦克兰（Fanny McIan）](../../../04-knowledge/units/persons/fanny-mcian.md) · Fanny McIan — 马格林 · 1 关系
+- [茜普·皮涅丽丝（Cipe Pineles）](../../../04-knowledge/units/persons/cipe-pineles.md) · Cipe Pineles — 王受之 · 3 关系
+- [茜西·纽伯利（Jessie Newbury）](../../../04-knowledge/units/persons/jessie-newbury.md) · Jessie Newbury — 王受之 · 2 关系
+- [荷南·科尔蒂斯（Hernán Cortés）](../../../04-knowledge/units/persons/hernan-cortes.md) · Hernán Cortés — 马格林 · 0 关系
+- [荷马（Homer）](../../../04-knowledge/units/persons/homer.md) · Homer — 王受之 · 2 关系
+- [莉莉·P.布利斯（Lillie P. Bliss）](../../../04-knowledge/units/persons/lillie-bliss.md) · Lillie P. Bliss — 王受之 · 0 关系
+- [莉莉·布里克（Lili Brik）](../../../04-knowledge/units/persons/lili-brik.md) · Lili Brik — 马格林 · 0 关系
+- [莎拉·伯恩哈特（Sarah Bernhardt）](../../../04-knowledge/units/persons/sarah-bernhardt.md) · Sarah Bernhardt — 王受之 · 0 关系
+- [莎拉·艾兰（Sarah Allan）](../../../04-knowledge/units/persons/sarah-allan.md) · Sarah Allan — 马格林 · 2 关系
+- [莫伊西·金兹伯格（Moisei Ginzburg）](../../../04-knowledge/units/persons/moisei-ginzburg.md) · Moisei Ginzburg — 马格林 · 1 关系
+- [莫纳利克二世（Menelik II）](../../../04-knowledge/units/persons/menelik-ii.md) · Menelik II — 马格林 · 1 关系
+- [莫罕达斯·甘地（Mohandas Gandhi, 1869–1948）](../../../04-knowledge/units/persons/mohandas-gandhi.md) · Mohandas Gandhi — 马格林 · 5 关系
+- [莫蒂默·阿德勒（Mortimer Jerome Adler）](../../../04-knowledge/units/persons/mortimer-adler.md) · Mortimer Jerome Adler — 王受之 · 0 关系
+- [莫迪凯·阿登（Mordechai Ardon）](../../../04-knowledge/units/persons/mordechai-ardon.md) · Mordechai Ardon — 马格林 · 1 关系
+- [莫里斯·富勒·本顿（Morris Fuller Benton）](../../../04-knowledge/units/persons/morris-fuller-benton.md) · Morris Fuller Benton — 马格林 · 1 关系
+- [莫里斯·杜弗莱纳（Maurice Dufrène）](../../../04-knowledge/units/persons/maurice-dufrene.md) · Maurice Dufrène — 马格林 · 1 关系
+- [莫里斯·罗姆伯格（Maurice Romberg）](../../../04-knowledge/units/persons/maurice-romberg.md) · Maurice Romberg — 马格林 · 1 关系
+- [莫里斯·阿斯卡隆（Maurice Ascalon）](../../../04-knowledge/units/persons/maurice-ascalon.md) · Maurice Ascalon — 马格林 · 1 关系
+- [莱奥内托·卡皮耶罗（Leonetto Cappiello）](../../../04-knowledge/units/persons/leonetto-cappiello.md) · Leonetto Cappiello — 马格林 · 0 关系
+- [莱奥波多·门迪兹（Leopoldo Méndez）](../../../04-knowledge/units/persons/leopoldo-mendez.md) · Leopoldo Méndez — 马格林 · 1 关系
+- [莱拉·维格纳利（Lella Vignelli）](../../../04-knowledge/units/persons/lella-vignelli.md) · Lella Vignelli — 王受之 · 1 关系
+- [莱斯特·比尔（Lester Beall）](../../../04-knowledge/units/persons/lester-beall.md) · Lester Beall — 马格林 · 2 关系
+- [莱昂·德·拉贝德（Léon de Laborde）](../../../04-knowledge/units/persons/leon-de-laborde.md) · Léon de Laborde — 马格林 · 1 关系
+- [莱昂内尔·尼特（Lionel Neate）](../../../04-knowledge/units/persons/lionel-neate.md) · Lionel Neate — 马格林 · 1 关系
+- [莱昂西奥·马丁内斯（Leoncio Martínez）](../../../04-knowledge/units/persons/leoncio-martinez.md) · Leoncio Martínez — 马格林 · 2 关系
+- [莱特兄弟（Wilbur and Orville Wright）](../../../04-knowledge/units/persons/wright-brothers.md) · Wright Brothers — 马格林 · 0 关系
+- [菅原精造（Sugawara Seizō）](../../../04-knowledge/units/persons/sugawara-seizo.md) · Sugawara Seizō — 马格林 · 2 关系
+- [菱川师宣（Hishikawa Moronobu）](../../../04-knowledge/units/persons/hishikawa-moronobu.md) · Hishikawa Moronobu — 王受之 · 0 关系
+- [菲利佩·古阿曼·波马·德·阿亚拉（Felipe Guaman Poma de Ayala）](../../../04-knowledge/units/persons/felipe-guaman-poma-de-ayala.md) · Felipe Guaman Poma de Ayala — 马格林 · 0 关系
+- [菲利克斯·布拉克蒙（Félix Bracquemond）](../../../04-knowledge/units/persons/felix-bracquemond.md) · Félix Bracquemond — 王受之 · 1 关系
+- [菲利普·格朗让（Philippe Grandjean）](../../../04-knowledge/units/persons/philippe-grandjean.md) · Philippe Grandjean — 马格林 · 0 关系
+- [菲利普·约翰逊（Philip Johnson）](../../../04-knowledge/units/persons/philip-johnson.md) · Philip Johnson — 马格林 · 1 关系
+- [菲利普·苏帕特（Philippe Soupault）](../../../04-knowledge/units/persons/philippe-soupault.md) · Philippe Soupault — 王受之 · 1 关系
+- [菲利普·莫顿·尚德（Philip Morton Shand）](../../../04-knowledge/units/persons/philip-morton-shand.md) · Philip Morton Shand — 马格林 · 1 关系
+- [菲利普·贝当（Philippe Pétain）](../../../04-knowledge/units/persons/philippe-petain.md) · Philippe Pétain — 马格林 · 0 关系
+- [菲利普·韦伯（Philip Webb）](../../../04-knowledge/units/persons/philip-webb.md) · Philip Webb — 马格林 · 1 关系
+- [菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）](../../../04-knowledge/units/persons/filippo-marinetti.md) · Filippo Tommaso Marinetti — 马格林 · 1 关系
+- [菲狄亚斯（Phidias）](../../../04-knowledge/units/persons/phidias.md) · Phidias — 马格林 · 0 关系
+- [萨奇·马弗恩迪克瓦（Saki Mafundikwa）](../../../04-knowledge/units/persons/saki-mafundikwa.md) · Saki Mafundikwa — 马格林 · 1 关系
+- [萨尔瓦多·达利（Salvador Dalí）](../../../04-knowledge/units/persons/salvador-dali.md) · Salvador Dalí — 王受之 · 1 关系
+- [萨尼奥尔-莫尔克（Sani al-Molk）](../../../04-knowledge/units/persons/sani-al-molk.md) · Sani al-Molk — 马格林 · 1 关系
+- [萨尼赫·克莱克鲁安（Saneh Khlaikhlu'an）](../../../04-knowledge/units/persons/saneh-khlaikhlu-an.md) · Saneh Khlaikhlu'an — 马格林 · 1 关系
+- [萨沙·马蒙托夫（Sasha Mamontov）](../../../04-knowledge/units/persons/sasha-mamontov.md) · Sasha Mamontov — 马格林 · 0 关系
+- [萨米尔·阿明（Samir Amin）](../../../04-knowledge/units/persons/samir-amin.md) · Samir Amin — 马格林 · 0 关系
+- [萨维尔·卢姆利（Savile Lumley）](../../../04-knowledge/units/persons/savile-lumley.md) · Savile Lumley — 马格林 · 0 关系
+- [萨缪尔·F.B. 摩尔斯（Samuel F. B. Morse）](../../../04-knowledge/units/persons/samuel-morse.md) · Samuel F. B. Morse — 马格林 · 0 关系
+- [萨缪尔·柯尔特（Samuel Colt）](../../../04-knowledge/units/persons/samuel-colt.md) · Samuel Colt — 马格林 · 1 关系
+- [萨蒂什·钱德拉·穆克吉（Satish Chandra Mukherjee, 1865–1945）](../../../04-knowledge/units/persons/satish-chandra-mukherjee.md) · Satish Chandra Mukherjee — 马格林 · 1 关系
+- [葛饰北斋（Hokusai）](../../../04-knowledge/units/persons/hokusai.md) · Hokusai — 马格林 · 0 关系
+- [蒂莫西·奥苏利文（Timothy H. O'Sullivan）](../../../04-knowledge/units/persons/timothy-osullivan.md) · Timothy H. O'Sullivan — 王受之 · 0 关系
+- [蒋介石（Chiang Kai-shek）](../../../04-knowledge/units/persons/chiang-kai-shek.md) · Chiang Kai-shek — 马格林 · 1 关系
+- [蒙固王（King Mongkut）](../../../04-knowledge/units/persons/king-mongkut.md) · King Mongkut — 马格林 · 1 关系
+- [蔡伦（Cai Lun）](../../../04-knowledge/units/persons/cai-lun.md) · Cai Lun — 马格林 · 1 关系
+- [蔡元培（Cai Yuanpei）](../../../04-knowledge/units/persons/cai-yuanpei.md) · Cai Yuanpei — 马格林 · 1 关系
+- [藏田周忠（Kurata Chitata）](../../../04-knowledge/units/persons/kurata-chitata.md) · Kurata Chitata — 马格林 · 2 关系
+- [藤岛武二（Fujishima Takeji）](../../../04-knowledge/units/persons/fujishima-takeji.md) · Fujishima Takeji — 马格林 · 2 关系
+- [袁世凯（Yuan Shikai）](../../../04-knowledge/units/persons/yuan-shikai.md) · Yuan Shikai — 马格林 · 0 关系
+- [西利·弗德利奈（Sealy Fourdrinier）](../../../04-knowledge/units/persons/sealy-fourdrinier.md) · Sealy Fourdrinier — 王受之 · 0 关系
+- [西奥·巴尔莫（Théo Ballmer）](../../../04-knowledge/units/persons/theo-ballmer.md) · Théo Ballmer — 王受之 · 3 关系
+- [西奥多·卢·德文（Theodore Low DeVinne）](../../../04-knowledge/units/persons/theodore-devinne.md) · Theodore Low DeVinne — 王受之 · 5 关系
+- [西奥多·娄·德·文尼（Theodore Low De Vinne）](../../../04-knowledge/units/persons/theodore-low-de-vinne.md) · Theodore Low De Vinne — 马格林 · 1 关系
+- [西奥多·罗斯福（Theodore Roosevelt）](../../../04-knowledge/units/persons/theodore-roosevelt.md) · Theodore Roosevelt — 王受之 · 1 关系
+- [西格菲尔德·奥德玛特（Siegfried Odermatt）](../../../04-knowledge/units/persons/siegfried-odermatt.md) · Siegfried Odermatt — 王受之 · 1 关系
+- [西格蒙德·弗洛伊德（Sigmund Freud）](../../../04-knowledge/units/persons/sigmund-freud.md) · Sigmund Freud — 王受之 · 1 关系
+- [西蒙·德·科林（Simon de Colines）](../../../04-knowledge/units/persons/simon-de-colines.md) · Simon de Colines — 王受之 · 1 关系
+- [西蒙·戈特（Simon Gate）](../../../04-knowledge/units/persons/simon-gate.md) · Simon Gate — 马格林 · 1 关系
+- [詹姆斯·劳夫林（James Laughlin）](../../../04-knowledge/units/persons/james-laughlin.md) · James Laughlin — 王受之 · 1 关系
+- [詹姆斯·哈格里夫斯（James Hargreaves）](../../../04-knowledge/units/persons/james-hargreaves.md) · James Hargreaves — 马格林 · 0 关系
+- [詹姆斯·哈珀（James Harper）](../../../04-knowledge/units/persons/james-harper.md) · James Harper — 王受之 · 1 关系
+- [詹姆斯·哈里森（James Harrison）](../../../04-knowledge/units/persons/james-harrison.md) · James Harrison — 马格林 · 1 关系
+- [詹姆斯·埃文斯（James Evans）](../../../04-knowledge/units/persons/james-evans.md) · James Evans — 马格林 · 0 关系
+- [詹姆斯·库克（James Cook）](../../../04-knowledge/units/persons/james-cook.md) · James Cook — 马格林 · 1 关系
+- [詹姆斯·恩索尔（James Ensor）](../../../04-knowledge/units/persons/james-ensor.md) · James Ensor — 王受之 · 1 关系
+- [詹姆斯·普莱德（James Pryde）](../../../04-knowledge/units/persons/james-pryde.md) · James Pryde — 马格林 · 0 关系
+- [詹姆斯·格斯里（James Guthrie）](../../../04-knowledge/units/persons/james-guthrie.md) · James Guthrie — 王受之 · 1 关系
+- [詹姆斯·沃尔特·查普曼-泰勒（James Walter Chapman-Taylor）](../../../04-knowledge/units/persons/james-walter-chapman-taylor.md) · James Walter Chapman-Taylor — 马格林 · 1 关系
+- [詹姆斯·瓦特（James Watt）](../../../04-knowledge/units/persons/james-watt.md) · James Watt — 马格林 · 1 关系
+- [詹姆斯·蒙哥马利·弗拉格（James Montgomery Flagg）](../../../04-knowledge/units/persons/james-montgomery-flagg.md) · James Montgomery Flagg — 马格林 · 1 关系
+- [詹姆斯·诺斯菲尔德（James Northfield）](../../../04-knowledge/units/persons/james-northfield.md) · James Northfield — 马格林 · 2 关系
+- [詹姆斯·麦克尼尔·惠斯勒（James McNeill Whistler）](../../../04-knowledge/units/persons/james-mcneill-whistler.md) · James McNeill Whistler — 马格林 · 3 关系
+- [让-奥诺雷·弗拉戈纳尔（Jean-Honoré Fragonard）](../../../04-knowledge/units/persons/jean-honore-fragonard.md) · Jean-Honoré Fragonard — 王受之 · 1 关系
+- [让-安东尼·华托（Jean-Antoine Watteau）](../../../04-knowledge/units/persons/jean-antoine-watteau.md) · Jean-Antoine Watteau — 王受之 · 1 关系
+- [让-巴蒂斯特·科博特（Jean-Baptiste Colbert）](../../../04-knowledge/units/persons/jean-baptiste-colbert.md) · Jean-Baptiste Colbert — 马格林 · 1 关系
+- [让-米歇尔·弗兰克（Jean-Michel Frank）](../../../04-knowledge/units/persons/jean-michel-frank.md) · Jean-Michel Frank — 马格林 · 1 关系
+- [让·亚历克西斯·罗尚（Jean Alexis Rouchon）](../../../04-knowledge/units/persons/jean-alexis-rouchon.md) · Jean Alexis Rouchon — 王受之 · 2 关系
+- [让·卡吕（Jean Carlu）](../../../04-knowledge/units/persons/jean-carlu.md) · Jean Carlu — 马格林 · 1 关系
+- [让·德·图涅斯（Jean de Tournes）](../../../04-knowledge/units/persons/jean-de-tournes.md) · Jean de Tournes — 王受之 · 2 关系
+- [让·杜南（Jean Dunand）](../../../04-knowledge/units/persons/jean-dunand.md) · Jean Dunand — 马格林 · 1 关系
+- [让·梅金杰（Jean Metzinger）](../../../04-knowledge/units/persons/jean-metzinger.md) · Jean Metzinger — 王受之 · 1 关系
+- [让·泰龙（Jean Talon）](../../../04-knowledge/units/persons/jean-talon.md) · Jean Talon — 马格林 · 1 关系
+- [让·海博格（Jean Heiberg）](../../../04-knowledge/units/persons/jean-heiberg.md) · Jean Heiberg — 马格林 · 0 关系
+- [让·皮福尔卡（Jean Puiforcat）](../../../04-knowledge/units/persons/jean-puiforcat.md) · Jean Puiforcat — 马格林 · 0 关系
+- [让·马利·高夫雷（Jean-Marie Gauvreau）](../../../04-knowledge/units/persons/jean-marie-gauvreau.md) · Jean-Marie Gauvreau — 马格林 · 2 关系
+- [许慎（Xu Shen）](../../../04-knowledge/units/persons/xu-shen.md) · Xu Shen — 王受之 · 1 关系
+- [诺尔·马丁（Noel Martin）](../../../04-knowledge/units/persons/noel-martin.md) · Noel Martin — 王受之 · 1 关系
+- [诺拉·A·史密斯（Nora A. Smith）](../../../04-knowledge/units/persons/nora-a-smith.md) · Nora A. Smith — 王受之 · 1 关系
+- [诺拉·古尔布兰森（Nora Gulbrandsen）](../../../04-knowledge/units/persons/nora-gulbrandsen.md) · Nora Gulbrandsen — 马格林 · 2 关系
+- [诺斯克利夫勋爵（Lord Northcliffe）](../../../04-knowledge/units/persons/lord-northcliffe.md) · Lord Northcliffe — 马格林 · 1 关系
+- [诺曼·罗克威尔（Norman Rockwell）](../../../04-knowledge/units/persons/norman-rockwell.md) · Norman Rockwell — 王受之 · 1 关系
+- [诺曼·贝尔·盖迪斯（Norman Bel Geddes）](../../../04-knowledge/units/persons/norman-bel-geddes.md) · Norman Bel Geddes — 马格林 · 1 关系
+- [谢之光（Xie Zhiguang）](../../../04-knowledge/units/persons/xie-zhiguang.md) · Xie Zhiguang — 马格林 · 3 关系
+- [谢尔盖·佳吉列夫（Sergei Diaghilev）](../../../04-knowledge/units/persons/sergei-diaghilev.md) · Sergei Diaghilev — 马格林 · 0 关系
+- [谢尔盖·维特（Sergei Witte）](../../../04-knowledge/units/persons/sergei-witte.md) · Sergei Witte — 马格林 · 1 关系
+- [谢尔盖·马留汀（Sergei Maliutin）](../../../04-knowledge/units/persons/sergei-maliutin.md) · Sergei Maliutin — 马格林 · 1 关系
+- [豪尔赫·冈萨雷斯·冯·马雷斯（Jorge González von Marées）](../../../04-knowledge/units/persons/jorge-gonzalez-von-marees.md) · Jorge González von Marées — 马格林 · 1 关系
+- [贝亚图斯（Beatus of Liébana）](../../../04-knowledge/units/persons/beatus-of-liebana.md) · Beatus of Liébana — 王受之 · 1 关系
+- [贝尔·科根（Belle Kogan）](../../../04-knowledge/units/persons/belle-kogan.md) · Belle Kogan — 马格林 · 1 关系
+- [贝尔纳迪奥·德·萨哈贡（Bernardino de Sahagún）](../../../04-knowledge/units/persons/bernardino-de-sahagun.md) · Bernardino de Sahagún — 马格林 · 0 关系
+- [贝拉·乌兹（Béla Uitz）](../../../04-knowledge/units/persons/bela-uitz.md) · Béla Uitz — 马格林 · 1 关系
+- [贝特洛·莱伯金（Berthold Lubetkin）](../../../04-knowledge/units/persons/berthold-lubetkin.md) · Berthold Lubetkin — 王受之 · 1 关系
+- [贝里公爵（Duc de Berry）](../../../04-knowledge/units/persons/duc-de-berry.md) · Duc de Berry — 马格林 · 0 关系
+- [费尔南德·莱热（Fernand Léger）](../../../04-knowledge/units/persons/fernand-leger.md) · Fernand Léger — 马格林 · 1 关系
+- [费尔曼·吉洛特（Firmin Gillot）](../../../04-knowledge/units/persons/firmin-gillot.md) · Firmin Gillot — 王受之 · 0 关系
+- [费明·迪铎（Firmin Didot）](../../../04-knowledge/units/persons/firmin-didot.md) · Firmin Didot — 王受之 · 1 关系
+- [费迪南·麦哲伦（Ferdinand Magellan）](../../../04-knowledge/units/persons/ferdinand-magellan.md) · Ferdinand Magellan — 王受之 · 1 关系
+- [费迪南德二世（Ferdinand II of Aragon）](../../../04-knowledge/units/persons/ferdinand-ii-of-aragon.md) · Ferdinand II of Aragon — 马格林 · 0 关系
+- [贾姆谢特吉·塔塔（Jamsetji Tata, 1839–1904）](../../../04-knowledge/units/persons/jamsetji-tata.md) · Jamsetji Tata — 马格林 · 1 关系
+- [贾巴蒂斯塔·博多尼（Giambattista Bodoni）](../../../04-knowledge/units/persons/giambattista-bodoni.md) · Giambattista Bodoni — 马格林 · 2 关系
+- [贾斯特斯·埃里希·瓦尔鲍姆（Justus Erich Walbaum）](../../../04-knowledge/units/persons/justus-erich-walbaum.md) · Justus Erich Walbaum — 马格林 · 0 关系
+- [贾瓦拉哈尔·尼赫鲁（Jawaharlal Nehru）](../../../04-knowledge/units/persons/jawaharlal-nehru.md) · Jawaharlal Nehru — 马格林 · 1 关系
+- [贾科莫·巴拉（Giacomo Balla）](../../../04-knowledge/units/persons/giacomo-balla.md) · Giacomo Balla — 马格林 · 1 关系
+- [贾舍吉·吉吉拜（Jamsetji Jijibhai）](../../../04-knowledge/units/persons/jamsetji-jijibhai.md) · Jamsetji Jijibhai — 马格林 · 2 关系
+- [贾马尔·巴德朗（Jamal Badran）](../../../04-knowledge/units/persons/jamal-badran.md) · Jamal Badran — 马格林 · 1 关系
+- [赖纳·马利亚·里尔克（Rainer Maria Rilke）](../../../04-knowledge/units/persons/rainer-maria-rilke.md) · Rainer Maria Rilke — 王受之 · 1 关系
+- [赛勒斯·麦克尔米克（Cyrus McCormick）](../../../04-knowledge/units/persons/cyrus-mccormick.md) · Cyrus McCormick — 马格林 · 0 关系
+- [赛斯·沃尔昌德·海拉昌德（Seth Walchand Hirachand, 1882–1953）](../../../04-knowledge/units/persons/walchand-hirachand.md) · Seth Walchand Hirachand — 马格林 · 1 关系
+- [赫伯特·M.史杜普斯（Herbert Morton Stoops）](../../../04-knowledge/units/persons/herbert-morton-stoops.md) · Herbert Morton Stoops — 王受之 · 0 关系
+- [赫伯特·奥斯丁（Herbert Austin）](../../../04-knowledge/units/persons/herbert-austin.md) · Herbert Austin — 马格林 · 0 关系
+- [赫伯特·拜耳（Herbert Bayer）](../../../04-knowledge/units/persons/herbert-bayer.md) · Herbert Bayer — 马格林 · 3 关系
+- [赫伯特·玛特（Herbert Matter）](../../../04-knowledge/units/persons/herbert-matter.md) · Herbert Matter — 王受之 · 1 关系
+- [赫伯特·胡佛（Herbert Hoover）](../../../04-knowledge/units/persons/herbert-hoover.md) · Herbert Hoover — 马格林 · 0 关系
+- [赫伯特·里德（Herbert Read）](../../../04-knowledge/units/persons/herbert-read.md) · Herbert Read — 马格林 · 0 关系
+- [赫伯特·霍恩（Herbert P. Horne）](../../../04-knowledge/units/persons/herbert-horne.md) · Herbert P. Horne — 王受之 · 2 关系
+- [赫伯特·马耶（Herbert Maye）](../../../04-knowledge/units/persons/herbert-maye.md) · Herbert Maye — 王受之 · 1 关系
+- [赫伯特·麦克奈尔（J. Herbert McNair）](../../../04-knowledge/units/persons/j-herbert-mcnair.md) · J. Herbert McNair — 王受之 · 1 关系
+- [赫克托·吉玛德（Hector Guimard）](../../../04-knowledge/units/persons/hector-guimard.md) · Hector Guimard — 马格林 · 2 关系
+- [赫尔曼·伊廉伯格（Hermann Ihlenburg）](../../../04-knowledge/units/persons/hermann-ihlenburg.md) · Hermann Ihlenburg — 王受之 · 3 关系
+- [赫尔曼·霍尔瑞斯（Herman Hollerith）](../../../04-knowledge/units/persons/herman-hollerith.md) · Herman Hollerith — 马格林 · 1 关系
+- [赫曼·奥布里斯特（Hermann Obrist）](../../../04-knowledge/units/persons/hermann-obrist.md) · Hermann Obrist — 马格林 · 1 关系
+- [赫曼·穆特修斯（Hermann Muthesius）](../../../04-knowledge/units/persons/hermann-muthesius.md) · Hermann Muthesius — 马格林 · 1 关系
+- [赫曼·蒙西-卡斯（Herman Munthe-Kaas）](../../../04-knowledge/units/persons/herman-munthe-kaas.md) · Herman Munthe-Kaas — 马格林 · 1 关系
+- [赫特弗瑞丝王后（Queen Hetepheres）](../../../04-knowledge/units/persons/hetepheres.md) · Hetepheres — 马格林 · 1 关系
+- [赫里特·里特维德（Gerrit Rietveld）](../../../04-knowledge/units/persons/gerrit-rietveld.md) · Gerrit Rietveld — 马格林 · 2 关系
+- [路德维希·霍尔维恩（Ludwig Hohlwein）](../../../04-knowledge/units/persons/ludwig-hohlwein.md) · Ludwig Hohlwein — 马格林 · 0 关系
+- [路易·布莱里奥（Louis Blériot）](../../../04-knowledge/units/persons/louis-bleriot.md) · Louis Blériot — 马格林 · 1 关系
+- [路易·苏（Louis Süe）](../../../04-knowledge/units/persons/louis-sue.md) · Louis Süe — 马格林 · 1 关系
+- [路易丝·杰斐逊（Louise E. Jefferson）](../../../04-knowledge/units/persons/louise-jefferson.md) · Louise E. Jefferson — 马格林 · 0 关系
+- [路易十三（Louis XIII）](../../../04-knowledge/units/persons/louis-xiii.md) · Louis XIII — 王受之 · 1 关系
+- [路易十五（Louis XV）](../../../04-knowledge/units/persons/louis-xv.md) · Louis XV — 王受之 · 2 关系
+- [路易十四（Louis XIV）](../../../04-knowledge/units/persons/louis-xiv.md) · Louis XIV — 马格林 · 0 关系
+- [路易吉·鲁索罗（Luigi Russolo）](../../../04-knowledge/units/persons/luigi-russolo.md) · Luigi Russolo — 王受之 · 1 关系
+- [路易斯-夏尔·布雷盖（Louis-Charles Breguet）](../../../04-knowledge/units/persons/louis-charles-breguet.md) · Louis-Charles Breguet — 马格林 · 0 关系
+- [路易斯-赫伯特·利奥泰（Louis-Hubert Lyautey）](../../../04-knowledge/units/persons/louis-hubert-lyautey.md) · Louis-Hubert Lyautey — 马格林 · 0 关系
+- [路易斯·丹齐格（Louis Danziger）](../../../04-knowledge/units/persons/louis-danziger.md) · Louis Danziger — 王受之 · 1 关系
+- [路易斯·利基（Louis Leakey）](../../../04-knowledge/units/persons/louis-leakey.md) · Louis Leakey — 马格林 · 0 关系
+- [路易斯·勒内·吕斯（Louis René Luce）](../../../04-knowledge/units/persons/louis-rene-luce.md) · Louis René Luce — 马格林 · 1 关系
+- [路易斯·埃米利奥·雷卡瓦伦（Luis Emilio Recabarren）](../../../04-knowledge/units/persons/luis-emilio-recabarren.md) · Luis Emilio Recabarren — 马格林 · 1 关系
+- [路易斯·塞拉伦斯（Luis P. Senarens）](../../../04-knowledge/units/persons/luis-senarens.md) · Luis P. Senarens — 王受之 · 1 关系
+- [路易斯·布莱叶（Louis Braille）](../../../04-knowledge/units/persons/louis-braille.md) · Louis Braille — 马格林 · 1 关系
+- [路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）](../../../04-knowledge/units/persons/louis-comfort-tiffany.md) · Louis Comfort Tiffany — 马格林 · 2 关系
+- [路易斯·戴依（Lewis F. Day）](../../../04-knowledge/units/persons/lewis-f-day.md) · Lewis F. Day — 马格林 · 1 关系
+- [路易斯·普朗（Louis Prang）](../../../04-knowledge/units/persons/louis-prang.md) · Louis Prang — 王受之 · 4 关系
+- [路易斯·沃克塞尔（Louis Vauxcelles）](../../../04-knowledge/units/persons/louis-vauxcelles.md) · Louis Vauxcelles — 王受之 · 1 关系
+- [路易斯·艾尔塞维尔（Louis Elzevir）](../../../04-knowledge/units/persons/louis-elzevir.md) · Louis Elzevir — 马格林 · 2 关系
+- [路易斯·苏利文（Louis Henry Sullivan）](../../../04-knowledge/units/persons/louis-sullivan.md) · Louis Henry Sullivan — 王受之 · 2 关系
+- [路易斯·莱维（Louis Levy）](../../../04-knowledge/units/persons/lewis-levy.md) · Louis Levy — 王受之 · 1 关系
+- [路易斯·西莫诺（Louis Simonneau）](../../../04-knowledge/units/persons/louis-simonneau.md) · Louis Simonneau — 王受之 · 1 关系
+- [路易斯·赫什曼（Louis Hirshman）](../../../04-knowledge/units/persons/louis-hirshman.md) · Louis Hirshman — 王受之 · 0 关系
+- [路易斯·达盖尔（Louis Daguerre）](../../../04-knowledge/units/persons/louis-daguerre.md) · Louis Daguerre — 王受之 · 2 关系
+- [路易斯·里德（Louis Rhead）](../../../04-knowledge/units/persons/louis-rhead.md) · Louis Rhead — 王受之 · 2 关系
+- [路易斯·阿拉贡（Louis Aragon）](../../../04-knowledge/units/persons/louis-aragon.md) · Louis Aragon — 王受之 · 1 关系
+- [路易斯·雷马克斯（Louis Raemakers）](../../../04-knowledge/units/persons/louis-raemakers.md) · Louis Raemakers — 马格林 · 1 关系
+- [路易斯·马若雷勒（Louis Majorelle）](../../../04-knowledge/units/persons/louis-majorelle.md) · Louis Majorelle — 马格林 · 2 关系
+- [辛涅克·舍佩尔（Hinnerk Scheper）](../../../04-knowledge/units/persons/hinnerk-scheper.md) · Hinnerk Scheper — 王受之 · 1 关系
+- [达利斯·威尔斯（Darius Wells）](../../../04-knowledge/units/persons/darius-wells.md) · Darius Wells — 马格林 · 1 关系
+- [达尔·柯林斯（Dahl Collings）](../../../04-knowledge/units/persons/dahl-collings.md) · Dahl Collings — 马格林 · 1 关系
+- [达尔豪西勋爵（Lord Dalhousie）](../../../04-knowledge/units/persons/dalhousie.md) · Lord Dalhousie — 马格林 · 1 关系
+- [达得·亨特（Dard Hunter）](../../../04-knowledge/units/persons/dard-hunter.md) · Dard Hunter — 马格林 · 1 关系
+- [达德利·哈迪（Dudley Hardy）](../../../04-knowledge/units/persons/dudley-hardy.md) · Dudley Hardy — 马格林 · 0 关系
+- [达戈贝特·贝奇（Dagobert Peche）](../../../04-knowledge/units/persons/dagobert-peche.md) · Dagobert Peche — 马格林 · 2 关系
+- [达戈贝特（Dagobert I）](../../../04-knowledge/units/persons/dagobert.md) · Dagobert I — 马格林 · 0 关系
+- [达沃（Dabo / Geoffroy d'Aboville）](../../../04-knowledge/units/persons/dabo.md) · Dabo (Geoffroy d'Aboville) — 马格林 · 1 关系
+- [达达拜·瑙罗吉（Dadabhai Naoroji）](../../../04-knowledge/units/persons/dadabhai-naoroji.md) · Dadabhai Naoroji — 马格林 · 1 关系
+- [迈克尔·卡迪尤（Michael Cardew）](../../../04-knowledge/units/persons/michael-cardew.md) · Michael Cardew — 马格林 · 1 关系
+- [迈克尔·索耐特（Michael Thonet）](../../../04-knowledge/units/persons/michael-thonet.md) · Michael Thonet — 马格林 · 1 关系
+- [迈尔·古利齐森（Maire Gullichsen）](../../../04-knowledge/units/persons/maire-gullichsen.md) · Maire Gullichsen — 马格林 · 1 关系
+- [迈黑姆·费米·阿加（Mehemed Fehmy Agha）](../../../04-knowledge/units/persons/mehemed-fehy-agha.md) · Mehemed Fehmy Agha — 马格林 · 1 关系
+- [近卫文麿（Konoe Fumimaro）](../../../04-knowledge/units/persons/konoe-fumimaro.md) · Konoe Fumimaro — 马格林 · 0 关系
+- [迭戈·里弗拉（Diego Rivera）](../../../04-knowledge/units/persons/diego-rivera.md) · Diego Rivera — 马格林 · 2 关系
+- [透纳（J. M. W. Turner）](../../../04-knowledge/units/persons/j-m-w-turner.md) · J. M. W. Turner — 王受之 · 1 关系
+- [道格拉斯·安南德（Douglas Annand）](../../../04-knowledge/units/persons/douglas-annand.md) · Douglas Annand — 马格林 · 1 关系
+- [那卡斯·奥斯曼（Nakkas Osman）](../../../04-knowledge/units/persons/nakkas-osman.md) · Nakkas Osman — 马格林 · 1 关系
+- [郎静山（Lang Jingshan）](../../../04-knowledge/units/persons/lang-jingshan.md) · Lang Jingshan — 马格林 · 0 关系
+- [郑曼陀（Zheng Mantuo）](../../../04-knowledge/units/persons/zheng-mantuo.md) · Zheng Mantuo — 马格林 · 2 关系
+- [里卡多·伦多（Ricardo Rendón）](../../../04-knowledge/units/persons/ricardo-rendon.md) · Ricardo Rendón — 马格林 · 1 关系
+- [里奥三世（Pope Leo III）](../../../04-knowledge/units/persons/pope-leo-iii.md) · Pope Leo III — 王受之 · 1 关系
+- [里奥奈尔·法宁格（Lyonel Feininger）](../../../04-knowledge/units/persons/lyonel-feininger.md) · Lyonel Feininger — 马格林 · 0 关系
+- [里昂·巴蒂斯塔·阿尔贝蒂（Leon Battista Alberti）](../../../04-knowledge/units/persons/leon-battista-alberti.md) · Leon Battista Alberti — 马格林 · 0 关系
+- [里法阿·塔赫塔维（Rifa'a al-Tahtawi）](../../../04-knowledge/units/persons/rifaa-al-tahtawi.md) · Rifa'a al-Tahtawi — 马格林 · 1 关系
+- [钱君匋（Qian Juntao）](../../../04-knowledge/units/persons/qian-juntao.md) · Qian Juntao — 马格林 · 2 关系
+- [铃木春信（Suzuki Harunobu）](../../../04-knowledge/units/persons/suzuki-harunobu.md) · Suzuki Harunobu — 王受之 · 0 关系
+- [阿伯特·皮菲斯特（Albert Pfister）](../../../04-knowledge/units/persons/albert-pfister.md) · Albert Pfister — 马格林 · 0 关系
+- [阿克·库姆连（Akke Kumlien）](../../../04-knowledge/units/persons/akke-kumlien.md) · Akke Kumlien — 马格林 · 1 关系
+- [阿克塞尔·温纳·格伦（Axel Wenner-Gren）](../../../04-knowledge/units/persons/axel-wenner-gren.md) · Axel Wenner-Gren — 马格林 · 0 关系
+- [阿克巴（Akbar）](../../../04-knowledge/units/persons/akbar.md) · Akbar — 马格林 · 1 关系
+- [阿列克谢·克鲁乔内赫（Alexei Kruchenykh）](../../../04-knowledge/units/persons/alexei-kruchenykh.md) · Alexei Kruchenykh — 马格林 · 1 关系
+- [阿列克谢·冯·雅夫伦斯基（Alexej von Jawlensky）](../../../04-knowledge/units/persons/alexej-von-jawlensky.md) · Alexej von Jawlensky — 王受之 · 1 关系
+- [阿列克谢·布罗多维奇（Alexei Brodovitch）](../../../04-knowledge/units/persons/alexei-brodovitch.md) · Alexei Brodovitch — 马格林 · 0 关系
+- [阿列克谢·布罗多维奇（Alexey Brodovitch）](../../../04-knowledge/units/persons/alexey-brodovitch.md) · Alexey Brodovitch — 马格林 · 1 关系
+- [阿列克谢·甘（Alexei Gan）](../../../04-knowledge/units/persons/alexei-gan.md) · Alexei Gan — 马格林 · 1 关系
+- [阿列克谢·菲利波夫（Alexei Filippov）](../../../04-knowledge/units/persons/alexei-filippov.md) · Alexei Filippov — 马格林 · 0 关系
+- [阿南达·库马拉斯瓦米（Ananda Coomaraswamy）](../../../04-knowledge/units/persons/ananda-coomaraswamy.md) · Ananda Coomaraswamy — 马格林 · 3 关系
+- [阿卜杜勒·麦利克（Abd al-Malik）](../../../04-knowledge/units/persons/abd-al-malik.md) · Abd al-Malik — 马格林 · 0 关系
+- [阿喀琉斯·马泽西（Achille Mauzan）](../../../04-knowledge/units/persons/achille-mauzan-argentina.md) · Achille Mauzan — 马格林 · 1 关系
+- [阿图罗·亚历山德里（Arturo Alessandri）](../../../04-knowledge/units/persons/arturo-alessandri.md) · Arturo Alessandri — 马格林 · 1 关系
+- [阿基米德（Archimedes）](../../../04-knowledge/units/persons/archimedes.md) · Archimedes — 马格林 · 1 关系
+- [阿奇·贝尔特拉姆（Achille Beltrame）](../../../04-knowledge/units/persons/achille-beltrame.md) · Achille Beltrame — 马格林 · 1 关系
+- [阿奇博·克诺斯（Archibald Knox）](../../../04-knowledge/units/persons/archibald-knox.md) · Archibald Knox — 马格林 · 1 关系
+- [阿奇博尔德·麦克莱伦（Archibald McLellan）](../../../04-knowledge/units/persons/archibald-mcclellan.md) · Archibald McLellan — 王受之 · 1 关系
+- [阿姆布罗伊斯·费曼·迪多特（Ambroise Firmin Didot）](../../../04-knowledge/units/persons/ambroise-firmin-didot.md) · Ambroise Firmin Didot — 马格林 · 1 关系
+- [阿尔伯特·哈伯德（Elbert Hubbard）](../../../04-knowledge/units/persons/elbert-hubbard.md) · Elbert Hubbard — 马格林 · 2 关系
+- [阿尔伯特·斯佩尔（Albert Speer）](../../../04-knowledge/units/persons/albert-speer.md) · Albert Speer — 马格林 · 0 关系
+- [阿尔伯特·格列兹（Albert Gleizes）](../../../04-knowledge/units/persons/albert-gleizes.md) · Albert Gleizes — 王受之 · 1 关系
+- [阿尔伯特·费惟恺（Albert Feuerwerker）](../../../04-knowledge/units/persons/albert-feuerwerker.md) · Albert Feuerwerker — 马格林 · 1 关系
+- [阿尔伯特亲王（Prince Albert）](../../../04-knowledge/units/persons/prince-albert.md) · Prince Albert — 马格林 · 1 关系
+- [阿尔图·布鲁默（Arttu Brummer）](../../../04-knowledge/units/persons/arttu-brummer.md) · Arttu Brummer — 马格林 · 2 关系
+- [阿尔布雷特·丢勒（Albrecht Dürer）](../../../04-knowledge/units/persons/albrecht-durer.md) · Albrecht Dürer — 马格林 · 0 关系
+- [阿尔弗雷多·马里奥·费雷罗（Alfredo Mario Ferreiro）](../../../04-knowledge/units/persons/alfredo-mario-ferreiro.md) · Alfredo Mario Ferreiro — 马格林 · 1 关系
+- [阿尔弗雷德·丁尼生（Alfred Tennyson）](../../../04-knowledge/units/persons/alfred-tennyson.md) · Alfred Tennyson — 王受之 · 1 关系
+- [阿尔弗雷德·克虏伯（Alfred Krupp）](../../../04-knowledge/units/persons/alfred-krupp.md) · Alfred Krupp — 马格林 · 1 关系
+- [阿尔弗雷德·克诺夫（Alfred A. Knopf）](../../../04-knowledge/units/persons/alfred-knopf.md) · Alfred A. Knopf — 王受之 · 1 关系
+- [阿尔弗雷德·德·缪塞（Alfred de Musset）](../../../04-knowledge/units/persons/alfred-de-musset.md) · Alfred de Musset — 王受之 · 0 关系
+- [阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz）](../../../04-knowledge/units/persons/alfred-stieglitz.md) · Alfred Stieglitz — 马格林 · 0 关系
+- [阿尔弗雷德·斯隆（Alfred Sloan）](../../../04-knowledge/units/persons/alfred-sloan.md) · Alfred Sloan — 马格林 · 1 关系
+- [阿尔弗雷德·查特顿（Alfred Chatterton, 1866–1958）](../../../04-knowledge/units/persons/alfred-chatterton.md) · Alfred Chatterton — 马格林 · 4 关系
+- [阿尔弗雷德·罗勒（Alfred Roller）](../../../04-knowledge/units/persons/alfred-roller.md) · Alfred Roller — 王受之 · 1 关系
+- [阿尔文·兰登·科伯恩（Alvin Langdon Coburn）](../../../04-knowledge/units/persons/alvin-langdon-coburn.md) · Alvin Langdon Coburn — 王受之 · 1 关系
+- [阿尔文·勒斯蒂格（Alvin Lustig）](../../../04-knowledge/units/persons/alvin-lustig.md) · Alvin Lustig — 王受之 · 2 关系
+- [阿尔方斯·查帕尼斯（Alphonse Chapanis）](../../../04-knowledge/units/persons/alphonse-chapanis.md) · Alphonse Chapanis — 马格林 · 0 关系
+- [阿尔昆（Alcuin）](../../../04-knowledge/units/persons/alcuin.md) · Alcuin — 王受之 · 2 关系
+- [阿尔明·霍夫曼（Armin Hofmann）](../../../04-knowledge/units/persons/armin-hofmann.md) · Armin Hofmann — 王受之 · 2 关系
+- [阿尔瓦·阿尔托（Alvar Aalto）](../../../04-knowledge/units/persons/alvar-aalto.md) · Alvar Aalto — 马格林 · 1 关系
+- [阿尔登格·索菲奇（Ardengo Soffici）](../../../04-knowledge/units/persons/ardengo-soffici.md) · Ardengo Soffici — 马格林 · 1 关系
+- [阿尔维斯兄弟（Alvise Brothers）](../../../04-knowledge/units/persons/alvise-brothers.md) · Alvise Brothers — 王受之 · 0 关系
+- [阿尔芒·标致（Armand Peugeot）](../../../04-knowledge/units/persons/armand-peugeot.md) · Armand Peugeot — 马格林 · 0 关系
+- [阿尔贝·施泰纳（Albe Steiner）](../../../04-knowledge/units/persons/albe-steiner.md) · Albe Steiner — 马格林 · 1 关系
+- [阿尔贝托·桑托斯－杜蒙特（Alberto Santos-Dumont）](../../../04-knowledge/units/persons/alberto-santos-dumont.md) · Alberto Santos-Dumont — 马格林 · 1 关系
+- [阿尔都斯·马努蒂乌斯（Aldus Manutius）](../../../04-knowledge/units/persons/aldo-manutius.md) · Aldus Manutius — 马格林 · 2 关系
+- [阿德里亚诺·奥利维蒂（Adriano Olivetti）](../../../04-knowledge/units/persons/adriano-olivetti.md) · Adriano Olivetti — 马格林 · 4 关系
+- [阿德里安·弗鲁提格（Adrian Frutiger）](../../../04-knowledge/units/persons/adrian-frutiger.md) · Adrian Frutiger — 王受之 · 1 关系
+- [阿戈斯蒂诺·拉梅利（Agostino Ramelli）](../../../04-knowledge/units/persons/agostino-ramelli.md) · Agostino Ramelli — 马格林 · 0 关系
+- [阿拉达·克洛索夫-克里奇（Aladár Körösfői-Kriesch）](../../../04-knowledge/units/persons/aladar-korosfoi-kriesch.md) · Aladár Körösfői-Kriesch — 马格林 · 1 关系
+- [阿方斯·穆查（Alphonse Mucha）](../../../04-knowledge/units/persons/alphonse-mucha.md) · Alphonse Mucha — 马格林 · 1 关系
+- [阿方索·比亚乐堤（Alfonso Bialetti）](../../../04-knowledge/units/persons/alfonso-bialetti.md) · Alfonso Bialetti — 马格林 · 1 关系
+- [阿梅德·奥占芳（Amédée Ozenfant）](../../../04-knowledge/units/persons/amedee-ozenfant.md) · Amédée Ozenfant — 王受之 · 1 关系
+- [阿比·洛克菲勒（Abby Aldrich Rockefeller）](../../../04-knowledge/units/persons/abby-rockefeller.md) · Abby Aldrich Rockefeller — 王受之 · 0 关系
+- [阿特·凯恩（Art Kane）](../../../04-knowledge/units/persons/art-kane.md) · Art Kane — 王受之 · 1 关系
+- [阿玛斯·林格伦（Armas Lindgren）](../../../04-knowledge/units/persons/armas-lindgren.md) · Armas Lindgren — 马格林 · 0 关系
+- [阿玛西斯（Amasis）](../../../04-knowledge/units/persons/amasis.md) · Amasis — 马格林 · 0 关系
+- [阿瑟·柯南道尔（Arthur Conan Doyle）](../../../04-knowledge/units/persons/arthur-conan-doyle.md) · Arthur Conan Doyle — 马格林 · 1 关系
+- [阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）](../../../04-knowledge/units/persons/arthur-heygate-mackmurdo.md) · Arthur Heygate Mackmurdo — 马格林 · 2 关系
+- [阿米尔·卡比尔（Amir Kabir）](../../../04-knowledge/units/persons/amir-kabir.md) · Amir Kabir — 马格林 · 1 关系
+- [阿纳托利·卢那察尔斯基（Anatoly Lunacharsky）](../../../04-knowledge/units/persons/anatoly-lunacharsky.md) · Anatoly Lunacharsky — 王受之 · 0 关系
+- [阿纳托利·贝尔斯基（Anatoly Belsky）](../../../04-knowledge/units/persons/anatoly-belsky.md) · Anatoly Belsky — 马格林 · 0 关系
+- [阿罗斯·塞尼菲尔德（Alois Senefelder）](../../../04-knowledge/units/persons/alois-senefelder.md) · Alois Senefelder — 马格林 · 0 关系
+- [阿育王（Ashoka）](../../../04-knowledge/units/persons/ashoka.md) · Ashoka — 马格林 · 1 关系
+- [阿诺尔德·汤因比（Arnold Toynbee）](../../../04-knowledge/units/persons/arnold-toynbee.md) · Arnold Toynbee — 马格林 · 0 关系
+- [阿诺德·帕纳茨（Arnold Pannartz）](../../../04-knowledge/units/persons/arnold-pannartz.md) · Arnold Pannartz — 马格林 · 0 关系
+- [阿达姆·耶瑟·博达夫斯基（Adam Jerzy Półtawski）](../../../04-knowledge/units/persons/adam-poltawski.md) · Adam Jerzy Półtawski — 马格林 · 1 关系
+- [阿道夫·卢斯（Adolf Loos）](../../../04-knowledge/units/persons/adolf-loos.md) · Adolf Loos — 马格林 · 1 关系
+- [阿道夫·波姆（Adolf Boehm）](../../../04-knowledge/units/persons/adolf-boehm.md) · Adolf Michael Boehm — 王受之 · 1 关系
+- [阿道夫·海恩斯坦（Adolfo Hohenstein）](../../../04-knowledge/units/persons/adolfo-hohenstein.md) · Adolfo Hohenstein — 马格林 · 1 关系
+- [阿里斯提德·布莱恩特（Aristide Bruant）](../../../04-knowledge/units/persons/aristide-bruant.md) · Aristide Bruant — 王受之 · 0 关系
+- [阿里耶·埃尔-哈纳尼（Arieh El-Hanani）](../../../04-knowledge/units/persons/arieh-el-hanani.md) · Arieh El-Hanani — 马格林 · 1 关系
+- [阿里迪纳·卫斯兰（Allidina Visram）](../../../04-knowledge/units/persons/allidina-visram.md) · Allidina Visram — 马格林 · 0 关系
+- [阿雷·法贡德斯（Ary Fagundes）](../../../04-knowledge/units/persons/ary-fagundes.md) · Ary Fagundes — 马格林 · 1 关系
+- [陈之佛（Chen Zhifo）](../../../04-knowledge/units/persons/chen-zhifo.md) · Chen Zhifo — 马格林 · 2 关系
+- [陶元庆（Tao Yuanqing）](../../../04-knowledge/units/persons/tao-yuanqing.md) · Tao Yuanqing — 马格林 · 2 关系
+- [雅克-埃米尔·鲁尔曼（Jacques-Émile Ruhlmann）](../../../04-knowledge/units/persons/jacques-emile-ruhlmann.md) · Jacques-Émile Ruhlmann — 马格林 · 1 关系
+- [雅克·克维（Jacques Kervor）](../../../04-knowledge/units/persons/jacques-kervor.md) · Jacques Kervor — 王受之 · 1 关系
+- [雅克·利普希茨（Jacques Lipchitz）](../../../04-knowledge/units/persons/jacques-lipchitz.md) · Jacques Lipchitz — 王受之 · 1 关系
+- [雅克·奥芬巴赫（Jacques Offenbach）](../../../04-knowledge/units/persons/jacques-offenbach.md) · Jacques Offenbach — 王受之 · 1 关系
+- [雅克·杜塞（Jacques Doucet）](../../../04-knowledge/units/persons/jacques-doucet.md) · Jacques Doucet — 马格林 · 1 关系
+- [雅克·瓦伦丁·方丹（Jacques Valentin Fontaine）](../../../04-knowledge/units/persons/jacques-valentin-fontaine.md) · Jacques Valentin Fontaine — 马格林 · 0 关系
+- [雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi）](../../../04-knowledge/units/persons/yaqut-al-mustasimi.md) · Yaqut al-Mustasimi — 马格林 · 1 关系
+- [雅各布·塞邦（Jacob Sabon）](../../../04-knowledge/units/persons/jacob-sabon.md) · Jacob Sabon — 马格林 · 1 关系
+- [雅各布·德·沃拉金（Jacobus de Varagine）](../../../04-knowledge/units/persons/jacobus-de-varagine.md) · Jacobus de Varagine — 王受之 · 0 关系
+- [雅各布·斯塔科（Ya'akov Stark）](../../../04-knowledge/units/persons/yaakov-stark.md) · Ya'akov Stark — 马格林 · 1 关系
+- [雅各布·雅各布森（Jacob Jacobsen）](../../../04-knowledge/units/persons/jacob-jacobsen.md) · Jacob Jacobsen — 马格林 · 0 关系
+- [雅屈埃·马若雷勒（Jacques Majorelle）](../../../04-knowledge/units/persons/jacques-majorelle.md) · Jacques Majorelle — 马格林 · 2 关系
+- [雅库布·萨努（Yaqub Sanu）](../../../04-knowledge/units/persons/yaqub-sanu.md) · Yaqub Sanu — 马格林 · 0 关系
+- [雅科夫·茹科勒斯基（Yakov Ruklevsky）](../../../04-knowledge/units/persons/yakov-ruklevsky.md) · Yakov Ruklevsky — 马格林 · 1 关系
+- [雨果·容克斯（Hugo Junkers）](../../../04-knowledge/units/persons/hugo-junkers.md) · Hugo Junkers — 马格林 · 1 关系
+- [雨果·根斯巴克（Hugo Gernsback）](../../../04-knowledge/units/persons/hugo-gernsback.md) · Hugo Gernsback — 王受之 · 1 关系
+- [雨果·阿莱西（Hugo d'Alesi）](../../../04-knowledge/units/persons/hugo-dalesi.md) · Hugo d'Alesi — 马格林 · 2 关系
+- [雨果·鲍尔（Hugo Ball）](../../../04-knowledge/units/persons/hugo-ball.md) · Hugo Ball — 马格林 · 0 关系
+- [雷·伊姆斯（Ray Eames）](../../../04-knowledge/units/persons/ray-eames.md) · Ray Eames — 马格林 · 0 关系
+- [雷奥·巴克斯特（Léon Bakst）](../../../04-knowledge/units/persons/leon-bakst.md) · Léon Bakst — 马格林 · 1 关系
+- [雷蒙·阿隆尼（Ramon Allones）](../../../04-knowledge/units/persons/ramon-allones.md) · Ramon Allones — 马格林 · 1 关系
+- [雷蒙德·索尼耶（Raymond Saulnier）](../../../04-knowledge/units/persons/raymond-saulnier.md) · Raymond Saulnier — 马格林 · 0 关系
+- [雷蒙德·罗维（Raymond Loewy）](../../../04-knowledge/units/persons/raymond-loewy.md) · Raymond Loewy — 马格林 · 1 关系
+- [雷蒙德·达让可（Raimondo D'Aronco）](../../../04-knowledge/units/persons/raimondo-daronco.md) · Raimondo D'Aronco — 马格林 · 1 关系
+- [霍华德·卡特（Howard Carter）](../../../04-knowledge/units/persons/howard-carter.md) · Howard Carter — 王受之 · 1 关系
+- [霍华德·派尔（Howard Pyle）](../../../04-knowledge/units/persons/howard-pyle.md) · Howard Pyle — 王受之 · 3 关系
+- [霍华德·钱德勒·克里斯蒂（Howard Chandler Christy）](../../../04-knowledge/units/persons/howard-chandler-christy.md) · Howard Chandler Christy — 马格林 · 1 关系
+- [霍拉肖·格里诺（Horatio Greenough）](../../../04-knowledge/units/persons/horatio-greenough.md) · Horatio Greenough — 马格林 · 0 关系
+- [霍格·卡希尔（Holger Cahill）](../../../04-knowledge/units/persons/holger-cahill.md) · Holger Cahill — 王受之 · 1 关系
+- [露丝·李维斯（Ruth Reeves）](../../../04-knowledge/units/persons/ruth-reeves.md) · Ruth Reeves — 马格林 · 3 关系
+- [韦斯利·哈珀（Wesley Harper）](../../../04-knowledge/units/persons/wesley-harper.md) · Wesley Harper — 王受之 · 2 关系
+- [颜水龙（Yen Shui-long）](../../../04-knowledge/units/persons/yen-shui-long.md) · Yen Shui-long — 马格林 · 1 关系
+- [马丁·厄若普（Martin Nyrop）](../../../04-knowledge/units/persons/martin-nyrop.md) · Martin Nyrop — 马格林 · 1 关系
+- [马丁·蒙卡西（Martin Munkácsi）](../../../04-knowledge/units/persons/martin-munkacsi.md) · Martin Munkácsi — 王受之 · 3 关系
+- [马丁·路德（Martin Luther）](../../../04-knowledge/units/persons/martin-luther.md) · Martin Luther — 马格林 · 1 关系
+- [马休·佩里（Matthew Perry）](../../../04-knowledge/units/persons/matthew-perry.md) · Matthew Perry — 马格林 · 0 关系
+- [马修·博尔顿（Matthew Boulton）](../../../04-knowledge/units/persons/matthew-boulton.md) · Matthew Boulton — 马格林 · 2 关系
+- [马修·布莱迪（Mathew Brady）](../../../04-knowledge/units/persons/mathew-brady.md) · Mathew Brady — 王受之 · 4 关系
+- [马修·弥敦（Matthew Nathan）](../../../04-knowledge/units/persons/matthew-nathan.md) · Matthew Nathan — 马格林 · 0 关系
+- [马修·迪格比·怀亚特（Matthew Digby Wyatt）](../../../04-knowledge/units/persons/matthew-digby-wyatt.md) · Matthew Digby Wyatt — 马格林 · 1 关系
+- [马修·逊马克（M. H. J. Schoenmakers）](../../../04-knowledge/units/persons/m-h-j-schoenmakers.md) · M. H. J. Schoenmakers — 王受之 · 1 关系
+- [马克·夏加尔（Marc Chagall）](../../../04-knowledge/units/persons/marc-chagall.md) · Marc Chagall — 马格林 · 1 关系
+- [马克斯·佩克斯坦（Max Pechstein）](../../../04-knowledge/units/persons/max-pechstein.md) · Max Pechstein — 王受之 · 1 关系
+- [马克斯·布肖茨（Max Burchartz）](../../../04-knowledge/units/persons/max-burchartz.md) · Max Burchartz — 马格林 · 0 关系
+- [马克斯·恩斯特（Max Ernst）](../../../04-knowledge/units/persons/max-ernst.md) · Max Ernst — 王受之 · 1 关系
+- [马克斯·比尔（Max Bill）](../../../04-knowledge/units/persons/max-bill.md) · Max Bill — 王受之 · 4 关系
+- [马克斯·米耶丁格（Max Miedinger）](../../../04-knowledge/units/persons/max-miedinger.md) · Max Miedinger — 王受之 · 0 关系
+- [马克斯·贝克曼（Max Beckmann）](../../../04-knowledge/units/persons/max-beckmann.md) · Max Beckmann — 王受之 · 1 关系
+- [马克斯·韦伯（Max Weber）](../../../04-knowledge/units/persons/max-weber.md) · Max Weber — 王受之 · 1 关系
+- [马克斯菲尔德·帕里什（Maxfield Parrish）](../../../04-knowledge/units/persons/maxfield-parrish.md) · Maxfield Parrish — 王受之 · 1 关系
+- [马哈德夫·戈温德·拉内德（Mahadev Govind Ranade）](../../../04-knowledge/units/persons/mahadev-govind-ranade.md) · Mahadev Govind Ranade — 马格林 · 1 关系
+- [马哈茂德二世（Mahmud II）](../../../04-knowledge/units/persons/mahmud-ii.md) · Mahmud II — 马格林 · 1 关系
+- [马塞尔·布劳耶（Marcel Breuer）](../../../04-knowledge/units/persons/marcel-breuer.md) · Marcel Breuer — 马格林 · 3 关系
+- [马塞尔·布洛克（Marcel Bloch）](../../../04-knowledge/units/persons/marcel-bloch.md) · Marcel Bloch — 马格林 · 0 关系
+- [马塞尔·帕利苏（Marcel Parizeau）](../../../04-knowledge/units/persons/marcel-parizeau.md) · Marcel Parizeau — 马格林 · 1 关系
+- [马塞尔·普尔图（Marcel Pourtout）](../../../04-knowledge/units/persons/marcel-pourtout.md) · Marcel Pourtout — 马格林 · 0 关系
+- [马塞尔·杜尚（Marcel Duchamp）](../../../04-knowledge/units/persons/marcel-duchamp.md) · Marcel Duchamp — 马格林 · 1 关系
+- [马塞尔·简科（Marcel Janco）](../../../04-knowledge/units/persons/marcel-janco.md) · Marcel Janco — 马格林 · 1 关系
+- [马尔克·奥莱尔·斯坦因（Marc Aurel Stein）](../../../04-knowledge/units/persons/marc-aurel-stein.md) · Marc Aurel Stein — 王受之 · 1 关系
+- [马尔切洛·达多维奇（Marcello Dudovich）](../../../04-knowledge/units/persons/marcello-dudovich.md) · Marcello Dudovich — 马格林 · 0 关系
+- [马库斯·加维（Marcus Garvey）](../../../04-knowledge/units/persons/marcus-garvey.md) · Marcus Garvey — 马格林 · 2 关系
+- [马库斯·金（Marcus King）](../../../04-knowledge/units/persons/marcus-king.md) · Marcus King — 马格林 · 1 关系
+- [马林·汉森（H. J. R. Malling-Hansen）](../../../04-knowledge/units/persons/malling-hansen.md) · H. J. R. Malling-Hansen — 马格林 · 1 关系
+- [马特·斯坦（Mart Stam）](../../../04-knowledge/units/persons/mart-stam.md) · Mart Stam — 马格林 · 0 关系
+- [马蒂厄·劳威里克斯（Mathieu Lauweriks）](../../../04-knowledge/units/persons/mathieu-lauweriks.md) · J. L. Mathieu Lauweriks — 王受之 · 1 关系
+- [马西莫·维格纳利（Massimo Vignelli）](../../../04-knowledge/units/persons/massimo-vignelli.md) · Massimo Vignelli — 王受之 · 1 关系
+- [马赛罗·尼佐里（Marcello Nizzoli）](../../../04-knowledge/units/persons/marcello-nizzoli.md) · Marcello Nizzoli — 马格林 · 1 关系
+- [马里·瑞德麦斯特（Marie Reidemeister）](../../../04-knowledge/units/persons/marie-reidemeister.md) · Marie Reidemeister — 马格林 · 1 关系
+- [马里亚诺·桑斯（Mariano Sanz de Santamaría）](../../../04-knowledge/units/persons/mariano-sanz-de-santamaria.md) · Mariano Sanz de Santamaría — 马格林 · 0 关系
+- [马里奥·德·安德拉德（Mário de Andrade）](../../../04-knowledge/units/persons/mario-de-andrade.md) · Mário de Andrade — 马格林 · 1 关系
+- [马里恩·多恩（Marion Dorn）](../../../04-knowledge/units/persons/marion-dorn.md) · Marion Dorn — 马格林 · 1 关系
+- [马雷克·科恩（Marek Kohn）](../../../04-knowledge/units/persons/marek-kohn.md) · Marek Kohn — 马格林 · 0 关系
+- [高剑父（Gao Jianfu）](../../../04-knowledge/units/persons/gao-jianfu.md) · Gao Jianfu — 马格林 · 0 关系
+- [高奇峰（Gao Qifeng）](../../../04-knowledge/units/persons/gao-qifeng.md) · Gao Qifeng — 马格林 · 0 关系
+- [高村丰周（Takamura Toyochika）](../../../04-knowledge/units/persons/takamura-toyochika.md) · Takamura Toyochika — 马格林 · 2 关系
+- [鲁少飞（Lu Shaofei）](../../../04-knowledge/units/persons/lu-shaofei.md) · Lu Shaofei — 马格林 · 1 关系
+- [鲁迅（Lu Xun）](../../../04-knowledge/units/persons/lu-xun.md) · Lu Xun — 马格林 · 5 关系
+- [鲁迪·多伊奇（Rudy Deutsch）](../../../04-knowledge/units/persons/rudy-deutsch.md) · Rudy Deutsch — 马格林 · 1 关系
+- [鲁道夫·埃特尔伯格（Rudolf Eitelberger）](../../../04-knowledge/units/persons/rudolf-eitelberger.md) · Rudolf Eitelberger — 马格林 · 2 关系
+- [鲁道夫·德·哈拉克（Rudolph de Harak）](../../../04-knowledge/units/persons/rudolph-de-harak.md) · Rudolph de Harak — 王受之 · 1 关系
+- [鲁道夫·柯赫（Rudolf Koch）](../../../04-knowledge/units/persons/rudolf-koch.md) · Rudolf Koch — 马格林 · 0 关系
+- [鲁道夫·莫德利（Rudolph Modley）](../../../04-knowledge/units/persons/rudolf-modley.md) · Rudolf Modley — 王受之 · 1 关系
+- [鲁道夫·萨里斯（Rodolphe Salis）](../../../04-knowledge/units/persons/rodolphe-salis.md) · Rodolphe Salis — 王受之 · 0 关系
+- [鲍勃·努尔达（Bob Noorda）](../../../04-knowledge/units/persons/bob-noorda.md) · Bob Noorda — 王受之 · 1 关系
+- [鲍里斯·库什纳（Boris Kushner）](../../../04-knowledge/units/persons/boris-kushner.md) · Boris Kushner — 马格林 · 0 关系
+- [鲍里斯·斯科特兹（Boris Schatz）](../../../04-knowledge/units/persons/boris-schatz.md) · Boris Schatz — 马格林 · 2 关系
+- [鲍里斯·艾芬（Boris Iofan）](../../../04-knowledge/units/persons/boris-iofan.md) · Boris Iofan — 马格林 · 0 关系
+- [鲍里斯·阿尔瓦托夫（Boris Arvatov）](../../../04-knowledge/units/persons/boris-arvatov.md) · Boris Arvatov — 马格林 · 0 关系
+- [鸟居清信（Torii Kiyonobu）](../../../04-knowledge/units/persons/torii-kiyonobu.md) · Torii Kiyonobu — 王受之 · 0 关系
+- [麦克·乌戈穆特（Michael Wolgemut）](../../../04-knowledge/units/persons/michael-wolgemut.md) · Michael Wolgemut — 马格林 · 1 关系
+- [麦克兰德·巴克莱（McClelland Barclay）](../../../04-knowledge/units/persons/mcclelland-barclay.md) · McClelland Barclay — 王受之 · 0 关系
+- [麦克斯·莱维（Max Levy）](../../../04-knowledge/units/persons/max-levy.md) · Max Levy — 王受之 · 1 关系
+- [黄庭坚（Huang Tingjian）](../../../04-knowledge/units/persons/huang-tingjian.md) · Huang Tingjian — 马格林 · 2 关系
+- [黄楚九（Huang Chiuju）](../../../04-knowledge/units/persons/huang-chiuju.md) · Huang Chiuju — 马格林 · 5 关系
+- [黎塞留（Cardinal Richelieu）](../../../04-knowledge/units/persons/cardinal-richelieu.md) · Cardinal Richelieu — 王受之 · 1 关系
+- [龟仓雄策（Kamekura Yusaku）](../../../04-knowledge/units/persons/kamekura-yusaku.md) · Kamekura Yusaku — 马格林 · 1 关系

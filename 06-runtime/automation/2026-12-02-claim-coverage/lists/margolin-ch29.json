@@ -1,0 +1,338 @@
+[
+ {
+  "slug": "porfiriato",
+  "type": "event",
+  "title": "波费里奥时代（Porfiriato, 1876–1910）",
+  "name_en": "Porfiriato",
+  "lines": "L157–L157",
+  "desc": "迪亚斯统治墨西哥的时期，以外国投资、铁路合并、港口与电信建设为标志，贫富差距悬殊，最终引发 1910 年革命。"
+ },
+ {
+  "slug": "treaty-of-paris-1898",
+  "type": "event",
+  "title": "1898 年《巴黎条约》（Treaty of Paris, 1898）",
+  "name_en": "Treaty of Paris",
+  "lines": "L44–L44",
+  "desc": "西班牙与美国 1898 年 12 月签署的和约，承认古巴自主地位，但古巴随后被美国占领直至 1902 年。"
+ },
+ {
+  "slug": "companhia-grassi",
+  "type": "institution",
+  "title": "格拉西公司（Companhia Grassi）",
+  "name_en": "Companhia Grassi",
+  "lines": "L448–L448",
+  "desc": "圣保罗本地客车制造公司，在进口底盘上设计生产城际巴士，1933 年为通用运输公司设计流线型“金刚”巴士，采用美式汽车造型。"
+ },
+ {
+  "slug": "companhia-mogiana-de-estradas-de-ferro",
+  "type": "institution",
+  "title": "莫吉亚铁路公司（Companhia Mogiana de Estradas de Ferro）",
+  "name_en": "Companhia Mogiana de Estradas de Ferro",
+  "lines": "L453–L453",
+  "desc": "1872 年成立、服务圣保罗与米纳斯吉拉斯的铁路公司，1921 年生产米卡多蒸汽机车，1937 年推出巴西第一辆有轨电车。"
+ },
+ {
+  "slug": "companhia-nacional-de-navegacao-aerea",
+  "type": "institution",
+  "title": "国家航空航天公司（CNNA）",
+  "name_en": "Companhia Nacional de Navegação Aérea",
+  "lines": "L459–L459",
+  "desc": "1936 年在瓦加斯支持下制造最早两架盖德斯·穆尼斯 M-7 的巴西航空公司，随后生产 M-9、M-10 与全木单翼机 M-11。"
+ },
+ {
+  "slug": "departamento-autonomo-de-prensa-y-publicidad",
+  "type": "institution",
+  "title": "新闻与宣传自治部（DAPP）",
+  "name_en": "Departamento Autónomo de Prensa y Publicidad",
+  "lines": "L374–L374",
+  "desc": "卡德纳斯 1936 年末组织的政府宣传机构，面向国内外巩固政府宣传，发行《墨西哥艺术与生活》并分发社会运动海报。"
+ },
+ {
+  "slug": "editorial-cultura",
+  "type": "institution",
+  "title": "编辑文化出版社（Editorial Cultura）",
+  "name_en": "Editorial Cultura",
+  "lines": "L318–L318",
+  "desc": "1916 年由托里、洛拉和查韦斯兄弟与图森合办的出版社，传播经典文学与墨西哥文化书籍，出版阿托博士及 Estridentista 著作。"
+ },
+ {
+  "slug": "escuela-mexicana-de-las-artes-del-libro",
+  "type": "institution",
+  "title": "墨西哥书籍艺术学院（Escuela Mexicana de las Artes del Libro）",
+  "name_en": "Escuela Mexicana de las Artes del Libro",
+  "lines": "L367–L367",
+  "desc": "1937 年经公共教育部批准、由迪亚斯·德·莱昂推动成立的书籍艺术学院，培训版画、绘画、摄影、装订与排版，1956 年前由其主持。"
+ },
+ {
+  "slug": "escuela-preparatoria-artes-y-oficios",
+  "type": "institution",
+  "title": "艺术及贸易预科学校（Escuela Preparatoria de Artes y Oficios）",
+  "name_en": "Escuela Preparatoria de Artes y Oficios",
+  "lines": "L64–L64",
+  "desc": "1882 年由阿瓜多创办的哈瓦那职业学校，教授木工、机械与工业化学，是拉丁美洲第一所职业学校，后更名哈瓦那高等艺术和贸易学校。"
+ },
+ {
+  "slug": "grupo-minorista",
+  "type": "institution",
+  "title": "少数民族集团（Grupo Minorista）",
+  "name_en": "Grupo Minorista",
+  "lines": "L60–L60",
+  "desc": "由作家与艺术家组成的松散团体，推动新文学艺术并抵制政治腐败，成员创办《前进杂志》并参与反马查多宣言。"
+ },
+ {
+  "slug": "liceu-de-artes-e-oficios-de-sao-paulo",
+  "type": "institution",
+  "title": "圣保罗艺术与贸易学院（Liceu de Artes e Ofícios de São Paulo）",
+  "name_en": "Liceu de Artes e Ofícios de São Paulo",
+  "lines": "L410–L410",
+  "desc": "前身为 1873 年大众教学传播协会、1882 年改名的巴西第一所熟练工人培训学校，追随莫里斯与英国工艺美术运动，训练家具、木工、金工与平面艺术。"
+ },
+ {
+  "slug": "livraria-do-globo",
+  "type": "institution",
+  "title": "环球书店（Livraria do Globo）",
+  "name_en": "Livraria do Globo",
+  "lines": "L520–L520",
+  "desc": "阿雷格里港的出版社，1883 年成立，1920 年代末活跃于出版，以译作与高品质平面设计著称，设内部设计部由泽恩主持。"
+ },
+ {
+  "slug": "talleres-de-impresion-de-estampillas-y-valores",
+  "type": "institution",
+  "title": "墨西哥邮票及证券印刷厂（TIEV）",
+  "name_en": "Talleres de Impresión de Estampillas y Valores",
+  "lines": "L376–L376",
+  "desc": "墨西哥政府邮票与证券印刷厂，1935–1953 年间彭斯在此以装饰艺术绘画和字体设计数百枚主题邮票。"
+ },
+ {
+  "slug": "talleres-nacionales-de-construcciones-aeronauticas",
+  "type": "institution",
+  "title": "国家航空制造工厂（TNCA）",
+  "name_en": "Talleres Nacionales de Construcciones Aeronáuticas",
+  "lines": "L207–L207",
+  "desc": "1915 年卡兰萨授权成立的墨西哥军用航空工厂，先维修后自制 A、B、C、E、H 系列飞机，1940 年关闭。"
+ },
+ {
+  "slug": "vargas-publicidad",
+  "type": "institution",
+  "title": "瓦加斯广告（Vargas Publicidad）",
+  "name_en": "Vargas Publicidad",
+  "lines": "L303–L303",
+  "desc": "1931 年起由胡安·安东尼奥·瓦加斯·奥坎波领导、20 世纪 30 年代墨西哥最大的电影宣传机构，聚集门多萨等年轻艺术家。"
+ },
+ {
+  "slug": "antonio-guedes-muniz",
+  "type": "person",
+  "title": "安东尼奥·盖德斯·穆尼斯（Antônio Guedes Muniz）",
+  "name_en": "Antônio Guedes Muniz",
+  "lines": "L459–L459",
+  "desc": "巴西飞机工业先驱，在法国航空学院学习期间设计首架飞机，1935 年回国监造 M-7，主张用巴西本土木材制作机身框架。"
+ },
+ {
+  "slug": "clara-porset",
+  "type": "person",
+  "title": "克拉拉·波塞特（Clara Porset）",
+  "name_en": "Clara Porset",
+  "lines": "L78–L80",
+  "desc": "古巴女性家具与室内设计师，在纽约、巴黎受教育，反对历史折衷风格，1931 年在哈瓦那演讲区分室内装饰与室内设计，1936 年移居墨西哥。"
+ },
+ {
+  "slug": "david-alfaro-siqueiros",
+  "type": "person",
+  "title": "戴维·阿尔法罗·锡奎罗斯（David Alfaro Siqueiros）",
+  "name_en": "David Alfaro Siqueiros",
+  "lines": "L179–L179",
+  "desc": "墨西哥壁画运动画家与政治活动家，SOTPE 与《开山刀》的核心成员，以强烈政治性的壁画与版画著称。"
+ },
+ {
+  "slug": "diego-rivera",
+  "type": "person",
+  "title": "迭戈·里弗拉（Diego Rivera）",
+  "name_en": "Diego Rivera",
+  "lines": "L179–L179",
+  "desc": "墨西哥壁画运动核心画家，为公共教育部等公共建筑创作壁画，参与《熔炉》等出版物，作品以本土题材塑造民族身份。"
+ },
+ {
+  "slug": "emiliano-di-cavalcanti",
+  "type": "person",
+  "title": "埃米利亚诺·迪·卡瓦尔坎蒂（Emiliano Di Cavalcanti）",
+  "name_en": "Emiliano Di Cavalcanti",
+  "lines": "L485–L485",
+  "desc": "巴西画家、漫画家与插画家，现代艺术周组织者之一并设计其封面目录，受比亚兹莱黑白对比影响，为书籍与杂志作插图。"
+ },
+ {
+  "slug": "emiliano-zapata",
+  "type": "person",
+  "title": "埃米利亚诺·萨帕塔（Emiliano Zapata）",
+  "name_en": "Emiliano Zapata",
+  "lines": "L169–L169",
+  "desc": "墨西哥革命中的农民军领袖，以土地与村庄权利为诉求，1919 年被卡兰萨军队谋杀。"
+ },
+ {
+  "slug": "enrique-garcia-cabrera",
+  "type": "person",
+  "title": "恩里克·加西亚·卡布雷拉（Enrique García Cabrera）",
+  "name_en": "Enrique García Cabrera",
+  "lines": "L66–L74",
+  "desc": "古巴商业与装饰艺术家，1921 年起任装饰画教授，为《波希米亚》《海报》等刊物作漫画，并为洛佩兹塞拉诺大厦设计金属装饰板。"
+ },
+ {
+  "slug": "ernesto-garcia-cabral",
+  "type": "person",
+  "title": "埃内斯托·加西亚·卡布拉尔（Ernesto García Cabral）",
+  "name_en": "Ernesto García Cabral",
+  "lines": "L249–L249",
+  "desc": "墨西哥代表性插画家与漫画家，为《精品杂志》等设计封面，以扭曲卡通人物与中上层日常生活场景著称，后转向电影海报。"
+ },
+ {
+  "slug": "ernst-zeuner",
+  "type": "person",
+  "title": "恩斯特·泽恩（Ernst Zeuner）",
+  "name_en": "Ernst Zeuner",
+  "lines": "L524–L524",
+  "desc": "德国移民书籍设计师，1922 年到巴西，曾在莱比锡图形艺术与书籍设计学院学习，主持环球书店设计部，指导年轻艺术家。"
+ },
+ {
+  "slug": "francisco-de-paula-ramos-de-azevedo",
+  "type": "person",
+  "title": "弗朗西斯科·德·宝拉·拉莫斯·德·阿泽维多（Francisco de Paula Ramos de Azevedo）",
+  "name_en": "Francisco de Paula Ramos de Azevedo",
+  "lines": "L410–L410",
+  "desc": "巴西建筑师兼工程师，1895 年主持圣保罗艺术与贸易学院的广泛改革，引入制图、模型、绘画与职业训练，并设计校舍。"
+ },
+ {
+  "slug": "francisco-eppens",
+  "type": "person",
+  "title": "弗朗西斯科·彭斯（Francisco Eppens）",
+  "name_en": "Francisco Eppens",
+  "lines": "L376–L376",
+  "desc": "墨西哥艺术家，1935–1953 年在 TIEV 以装饰艺术风格绘画与字体设计数百枚邮票，以凹版印刷与喷枪绘画描绘农村、工厂工人与政府运动。"
+ },
+ {
+  "slug": "francisco-madero",
+  "type": "person",
+  "title": "弗朗西斯科·马德罗（Francisco Madero）",
+  "name_en": "Francisco Madero",
+  "lines": "L169–L169",
+  "desc": "反再选举运动领袖，1910 年革命的政治发起者，击败迪亚斯后执政，其主张与遇害引发更剧烈的革命冲突。"
+ },
+ {
+  "slug": "fulgencio-batista",
+  "type": "person",
+  "title": "富尔亨西奥·巴蒂斯塔（Fulgencio Batista）",
+  "name_en": "Fulgencio Batista",
+  "lines": "L60–L60",
+  "desc": "古巴军士出身的政治强人，1933 年后操控历任傀儡总统，实际掌权至 1944 年，1952 年再度掌权，1959 年被卡斯特罗推翻。"
+ },
+ {
+  "slug": "gerardo-machado",
+  "type": "person",
+  "title": "格拉多·马查多（Gerardo Machado）",
+  "name_en": "Gerardo Machado",
+  "lines": "L60–L60",
+  "desc": "古巴总统，1925 年当选后拒绝下台并非法连任，以独裁统治引发学生与艺术家反抗，1933 年被军队逼宫。"
+ },
+ {
+  "slug": "j-carlos",
+  "type": "person",
+  "title": "J. 卡洛斯（J. Carlos）",
+  "name_en": "J. Carlos",
+  "lines": "L536–L536",
+  "desc": "巴西漫画家与插画家，以夸张主体特征、流畅线条与平涂色彩著称，为《槌子》《鬼脸》《至所有》等画报设计封面与连环画。"
+ },
+ {
+  "slug": "jose-bento-monteiro-lobato",
+  "type": "person",
+  "title": "何塞·本尼迪克特·蒙泰罗·洛巴托（José Bento Monteiro Lobato）",
+  "name_en": "José Bento Monteiro Lobato",
+  "lines": "L508–L508",
+  "desc": "巴西作家、记者与出版人，1918 年出版《白色真菌》并买下《巴西杂志》，革新封面与版式，后创办国家出版公司。"
+ },
+ {
+  "slug": "jose-clemente-orozco",
+  "type": "person",
+  "title": "乔斯·克莱芒特·奥罗兹科（José Clemente Orozco）",
+  "name_en": "José Clemente Orozco",
+  "lines": "L179–L179",
+  "desc": "墨西哥壁画运动画家与版画家，参与 SOTPE 与《开山刀》，以犀利木刻与公共壁画表现革命与社会批判。"
+ },
+ {
+  "slug": "josep-renau",
+  "type": "person",
+  "title": "约瑟夫·雷诺（Josep Renau）",
+  "name_en": "Josep Renau",
+  "lines": "L310–L310",
+  "desc": "西班牙共和派海报设计师，1939 年流亡墨西哥，受哈特菲尔德照片蒙太奇与先锋棱角风格影响，塑造墨西哥戏剧与历史电影海报风格。"
+ },
+ {
+  "slug": "miguel-covarrubias",
+  "type": "person",
+  "title": "米格尔·科瓦鲁比亚斯（Miguel Covarrubias）",
+  "name_en": "Miguel Covarrubias",
+  "lines": "L261–L261",
+  "desc": "墨西哥插画家与漫画家，1924 年移居纽约，为《名利场》《纽约客》供稿，后回墨西哥教授人类学并主持舞蹈系。"
+ },
+ {
+  "slug": "porfirio-diaz",
+  "type": "person",
+  "title": "波费里奥·迪亚斯（Porfirio Díaz）",
+  "name_en": "Porfirio Díaz",
+  "lines": "L155–L155",
+  "desc": "墨西哥将军与总统，1876 年夺权，统治至 1910 年，以外国投资、铁路与港口现代化推动经济增长，同时维持寡头独裁。"
+ },
+ {
+  "slug": "thomas-santa-rosa",
+  "type": "person",
+  "title": "托马斯·圣·罗沙（Tomás Santa Rosa）",
+  "name_en": "Tomás Santa Rosa",
+  "lines": "L514–L514",
+  "desc": "巴西书籍设计师，为阿马多《可可》《贫瘠的生活》等设计封面与排版，为奥林匹亚出版社建立统一视觉识别，工作至 1954 年。"
+ },
+ {
+  "slug": "xavier-guerrero",
+  "type": "person",
+  "title": "泽维尔·格雷罗（Xavier Guerrero）",
+  "name_en": "Xavier Guerrero",
+  "lines": "L383–L383",
+  "desc": "墨西哥壁画与版画家，SOTPE 领袖之一，为《开山刀》绘制握砍刀的报头，参与大众图形工作室早期宣传。"
+ },
+ {
+  "slug": "a-maca-magazine",
+  "type": "publication",
+  "title": "《苹果》（A Maçã）",
+  "name_en": "A Maçã",
+  "lines": "L545–L545",
+  "desc": "1922 年出现、持续约七年的里约热内卢讽刺周刊，封面常出现有伤风化的现代女性形象，页面排版活泼，报头多次更换。"
+ },
+ {
+  "slug": "el-mundo-ilustrado",
+  "type": "publication",
+  "title": "《世界画报》（El Mundo Ilustrado）",
+  "name_en": "El Mundo Ilustrado",
+  "lines": "L217–L217",
+  "desc": "1894 年创刊、1900 年改名的波费里奥时代画报，涵盖经济、科学、文学与艺术，以进口印刷设备与三部门制插图表现现代性。"
+ },
+ {
+  "slug": "rotofoto",
+  "type": "publication",
+  "title": "《罗托图像》（Rotofoto）",
+  "name_en": "Rotofoto",
+  "lines": "L267–L267",
+  "desc": "1937 年由何塞·佩吉·李厄勾创办的摄影画报，把摄影置于编辑策略中心，以强烈黑白图像与照片蒙太奇著称，仅发行 11 期。"
+ },
+ {
+  "slug": "platt-amendment",
+  "type": "term",
+  "title": "普拉特修正案（Platt Amendment）",
+  "name_en": "Platt Amendment",
+  "lines": "L44–L44",
+  "desc": "美国要求古巴附加于宪法的条款，允许美国在美国公民财产受威胁时军事干预古巴，1934 年前一直有效。"
+ },
+ {
+  "slug": "edificio-bacardi",
+  "type": "work",
+  "title": "百加得大厦（Edificio Bacardí）",
+  "name_en": "Edificio Bacardí",
+  "lines": "L72–L72",
+  "desc": "1930 年代哈瓦那由百加得朗姆酒厂出资建造的企业办公楼，集中装饰石雕、铁艺、门廊雕刻、瓷砖与金属板等装饰艺术部件。"
+ }
+]

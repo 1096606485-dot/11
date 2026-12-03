@@ -1,0 +1,402 @@
+[
+ {
+  "slug": "art-workers-guild-founded-1884",
+  "type": "event",
+  "title": "艺术工作者协会成立（Art Workers' Guild Founded, 1884）",
+  "name_en": "Art Workers' Guild Founded",
+  "lines": "L181–L181",
+  "desc": "1884 年，工作于诺曼·肖事务所的一群年轻设计师与设计助理成立艺术工作者协会，促进艺术家、建筑师与手工艺人合作，作为专业协会之外的替代组织。"
+ },
+ {
+  "slug": "arts-and-crafts-exhibition-society-founded-1886",
+  "type": "event",
+  "title": "艺术与手工艺展览协会成立（Arts and Crafts Exhibition Society Founded, 1886）",
+  "name_en": "Arts and Crafts Exhibition Society Founded",
+  "lines": "L183–L183",
+  "desc": "1886 年从艺术工作者协会分裂出来的人组织艺术与手工艺展览协会，举办系列公共展览与讲座，首任主席瓦尔特·克兰，成为传播手工艺复兴理想的主要机构。"
+ },
+ {
+  "slug": "brussels-exhibition-1891",
+  "type": "event",
+  "title": "1891 年布鲁塞尔艺术与手工艺展（Brussels Exhibition, 1891）",
+  "name_en": "Brussels Arts and Crafts Exhibition",
+  "lines": "L329–L329",
+  "desc": "艺术与手工艺展览协会的首次海外展览（1891，布鲁塞尔），激发类似组织“艺术协会”（L'Association pour l'Art），并强烈影响“自由美学”团体。"
+ },
+ {
+  "slug": "guild-and-school-founded-1888",
+  "type": "event",
+  "title": "手工艺行会与学校成立（Guild and School of Handicraft Founded, 1888）",
+  "name_en": "Guild and School of Handicraft Founded",
+  "lines": "L193–L193",
+  "desc": "1888 年阿什比在伦敦东区创办手工艺行会与学校，以汤恩比大厦的拉斯金学习小组为核心，训练年轻人设计并制作家具、金属器与银饰。"
+ },
+ {
+  "slug": "london-international-exhibition-1862",
+  "type": "event",
+  "title": "1862 年伦敦国际博览会（London International Exhibition of 1862）",
+  "name_en": "London International Exhibition of 1862",
+  "lines": "L136–L136",
+  "desc": "1862 年由亨利·科尔策划、作为 1851 年水晶宫展览后续的国际博览会；设日本庭院，展示英国首任驻日公使阿礼国收藏的手工艺品，是日本美学进入英国设计视野的节点。"
+ },
+ {
+  "slug": "art-workers-guild",
+  "type": "institution",
+  "title": "艺术工作者协会（Art Workers' Guild）",
+  "name_en": "Art Workers' Guild",
+  "lines": "L181–L181",
+  "desc": "1884 年由诺曼·肖事务所的年轻设计师与助理成立，促进艺术家、建筑师与手工艺人合作；最初为男性研讨群体，后成为手工艺复兴的组织基础。"
+ },
+ {
+  "slug": "arts-and-crafts-exhibition-society",
+  "type": "institution",
+  "title": "艺术与手工艺展览协会（Arts and Crafts Exhibition Society）",
+  "name_en": "Arts and Crafts Exhibition Society",
+  "lines": "L183–L183",
+  "desc": "1886 年从艺术工作者协会分裂而成立，举办系列公共展览与讲座传播手工艺复兴；首任主席瓦尔特·克兰，1891 年首次海外展在布鲁塞尔。"
+ },
+ {
+  "slug": "ashendene-press",
+  "type": "institution",
+  "title": "艾什德尼印刷厂（Ashendene Press）",
+  "name_en": "Ashendene Press",
+  "lines": "L280–L292",
+  "desc": "霍恩斯比创办的私人印刷厂，1895 年印出第一本小书；偏好古典与英国经典作家，以沃克与科克瑞尔设计的苏比亚科字体闻名。"
+ },
+ {
+  "slug": "century-guild",
+  "type": "institution",
+  "title": "世纪行会（Century Guild）",
+  "name_en": "Century Guild",
+  "lines": "L114–L116",
+  "desc": "1882 年马克穆多与伊米奇创办的设计行会，旨在把普通物品生产提升至艺术领域；1884 年发行《木马》杂志，1888 年因成员兴趣分化而解散。"
+ },
+ {
+  "slug": "essex-house-press",
+  "type": "institution",
+  "title": "艾塞克斯府印刷厂（Essex House Press）",
+  "name_en": "Essex House Press",
+  "lines": "L303–L311",
+  "desc": "阿什比在创办手工艺行会与学校两年后于伦敦设立，购得莫里斯用过的两台阿尔宾印刷机；1902 年印《圣诗集》，并出版阿什比的设计著作。"
+ },
+ {
+  "slug": "guild-and-school-of-handicraft",
+  "type": "institution",
+  "title": "手工艺行会与学校（Guild and School of Handicraft）",
+  "name_en": "Guild and School of Handicraft",
+  "lines": "L193–L193",
+  "desc": "阿什比 1888 年在伦敦东区创办，生产家具、壁纸、钟表、金属器与银饰；1902 年前后迁至奇平·坎普登，因经济不可行约六年后结束。"
+ },
+ {
+  "slug": "morris-marshall-faulkner",
+  "type": "institution",
+  "title": "莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",
+  "name_en": "Morris, Marshall, Faulkner & Co.",
+  "lines": "L45–L47",
+  "desc": "1861 年成立的装饰艺术商行，俗称“商行”；由莫里斯、马歇尔、福克纳及罗塞蒂、伯恩-琼斯、韦伯等合作，经营彩绘玻璃、家具、瓷砖与室内装饰。"
+ },
+ {
+  "slug": "silver-studio",
+  "type": "institution",
+  "title": "西沃工作室（Silver Studio）",
+  "name_en": "Silver Studio",
+  "lines": "L236–L236",
+  "desc": "亚瑟·西沃 1880 年创办的设计工作室，后由其子莱克斯经营；为利伯提公司的主要纺织品供应商，最著名设计为重复孔雀羽毛图案的乡村风格棉布。"
+ },
+ {
+  "slug": "ambrose-heal",
+  "type": "person",
+  "title": "安布罗斯·希尔（Ambrose Heal）",
+  "name_en": "Ambrose Heal",
+  "lines": "L216–L218",
+  "desc": "英国家具设计师，1896 年进入家族企业希尔及其后代公司；以机器生产的平价家具面向中产阶级，并在《工艺》小册子中为机器辩护。"
+ },
+ {
+  "slug": "archibald-knox",
+  "type": "person",
+  "title": "阿奇博·克诺斯（Archibald Knox）",
+  "name_en": "Archibald Knox",
+  "lines": "L240–L240",
+  "desc": "来自马恩岛的设计师，熟悉凯尔特装饰；为利伯提设计 Cymric 银器与 Tudric 白镴系列，推动凯尔特复兴风格的商业化。"
+ },
+ {
+  "slug": "arthur-heygate-mackmurdo",
+  "type": "person",
+  "title": "阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）",
+  "name_en": "Arthur Heygate Mackmurdo",
+  "lines": "L114–L116",
+  "desc": "英国建筑师与设计师，1882 年创办世纪行会；追求简洁风格与日本空间感，1883 年《雷恩市教堂》扉页的弯曲线条被佩夫斯纳视为新艺术早期例子。"
+ },
+ {
+  "slug": "charles-annesley-voysey",
+  "type": "person",
+  "title": "查尔斯·安尼斯莱·沃塞（C. F. A. Voysey）",
+  "name_en": "C. F. A. Voysey",
+  "lines": "L138–L138",
+  "desc": "英国建筑师与设计师，受马克穆多指导从事纺织品与壁纸设计；以极简洁的乡村别墅（如佩里克罗夫特屋）闻名，并强烈影响麦金托什。"
+ },
+ {
+  "slug": "charles-eastlake",
+  "type": "person",
+  "title": "查尔斯·伊斯特列克（Charles Eastlake）",
+  "name_en": "Charles Eastlake",
+  "lines": "L156–L156",
+  "desc": "英国设计作家，1867 年《家居品位指导》是 1870—1880 年代布置中产阶级家庭最有影响力的手册，强调材料诚实与设计简洁。"
+ },
+ {
+  "slug": "charles-robert-ashbee",
+  "type": "person",
+  "title": "查尔斯·罗伯特·阿什比（Charles Robert Ashbee）",
+  "name_en": "Charles Robert Ashbee",
+  "lines": "L193–L193",
+  "desc": "英国建筑师与设计师，1888 年创办手工艺行会与学校，后迁至奇平·坎普登；生产家具、金属器与银饰，并创办艾塞克斯府印刷厂，写作《竞争性行业中的工艺》。"
+ },
+ {
+  "slug": "cobden-sanderson",
+  "type": "person",
+  "title": "科布登-桑德森（T. J. Cobden-Sanderson）",
+  "name_en": "T. J. Cobden-Sanderson",
+  "lines": "L33–L33",
+  "desc": "英国书籍装订商，1887 年提议把“艺术与手工艺”用于展览协会名称；1900 年与沃克创办丹弗印刷厂，并以华美装帧为《丹弗圣经》增色。"
+ },
+ {
+  "slug": "dante-gabriel-rossetti",
+  "type": "person",
+  "title": "但丁·迦百利·罗塞蒂（Dante Gabriel Rossetti）",
+  "name_en": "Dante Gabriel Rossetti",
+  "lines": "L21–L23",
+  "desc": "拉斐尔前派核心画家，与莫里斯商行合作；据传构思了商行木制藤编扶手椅的原型，并参与彩绘玻璃与装饰设计。"
+ },
+ {
+  "slug": "edmund-evans",
+  "type": "person",
+  "title": "艾德蒙·伊文斯（Edmund Evans）",
+  "name_en": "Edmund Evans",
+  "lines": "L162–L162",
+  "desc": "英国彩色印刷商，以木版彩印技术生产克兰、格林纳威与凯迪克等插画家的玩具书，是维多利亚儿童书籍彩色印刷的关键人物。"
+ },
+ {
+  "slug": "edward-william-godwin",
+  "type": "person",
+  "title": "爱德华·威廉·戈德温（E. W. Godwin）",
+  "name_en": "E. W. Godwin",
+  "lines": "L142–L142",
+  "desc": "英国建筑师与设计师，最欣赏日本美学；1867 年餐柜以实虚平衡与直线框架体现盎格鲁-日本风格，1884 年指导利伯提服装部门。"
+ },
+ {
+  "slug": "ernest-gimson",
+  "type": "person",
+  "title": "恩斯特·吉姆森（Ernest Gimson）",
+  "name_en": "Ernest Gimson",
+  "lines": "L208–L210",
+  "desc": "英国家具设计师，手工艺行会与学校结束后留在科茨沃尔德，以镶嵌橱柜与朴素的约曼风格餐柜、梯背椅确立“适宜性”美学。"
+ },
+ {
+  "slug": "kate-greenaway",
+  "type": "person",
+  "title": "凯特·格林纳威（Kate Greenaway）",
+  "name_en": "Kate Greenaway",
+  "lines": "L164–L164",
+  "desc": "英国儿童书籍插画家，作品中的日本影响较克兰微妙；《凯特·格林纳威的生日书》以人物组织、长礼服与樱花背景见称。"
+ },
+ {
+  "slug": "leonard-wyburd",
+  "type": "person",
+  "title": "李奥纳多·韦伯德（Leonard Wyburd）",
+  "name_en": "Leonard Wyburd",
+  "lines": "L230–L230",
+  "desc": "英国家具设计师，1884 年前后领导利伯提家具与装饰工作室，多年负责利伯提大部分家具设计。"
+ },
+ {
+  "slug": "lewis-f-day",
+  "type": "person",
+  "title": "路易斯·戴依（Lewis F. Day）",
+  "name_en": "Lewis F. Day",
+  "lines": "L152–L154",
+  "desc": "英国设计师与设计作家，为壁纸、彩绘玻璃、刺绣、地毯、瓷砖与书籍封面设计；出版《图案解析》《装饰策划》《装饰中的自然》等教材。"
+ },
+ {
+  "slug": "m-h-baillie-scott",
+  "type": "person",
+  "title": "巴里·司各特（M. H. Baillie Scott）",
+  "name_en": "M. H. Baillie Scott",
+  "lines": "L199–L199",
+  "desc": "英国建筑师，受达姆施塔特黑塞大公爵委托重新装饰公爵府休息室与餐厅，并建议邀请手工艺协会设计家具、灯具与金工。"
+ },
+ {
+  "slug": "may-morris",
+  "type": "person",
+  "title": "梅·莫里斯（May Morris）",
+  "name_en": "May Morris",
+  "lines": "L86–L86",
+  "desc": "莫里斯之女，负责莫里斯公司刺绣工作室，指导刺绣设计并成为该领域首席专家，是商行精英群体中的活跃女性。"
+ },
+ {
+  "slug": "oscar-wilde",
+  "type": "person",
+  "title": "奥斯卡·王尔德（Oscar Wilde）",
+  "name_en": "Oscar Wilde",
+  "lines": "L158–L158",
+  "desc": "爱尔兰诗人、剧作家与散文家，在牛津受拉斯金指导，后成为惠斯勒“为艺术而艺术”哲学的代言人；1882 年美国演讲《家庭装饰》推广泛美学。"
+ },
+ {
+  "slug": "selwyn-image",
+  "type": "person",
+  "title": "希文·伊米奇（Selwyn Image）",
+  "name_en": "Selwyn Image",
+  "lines": "L114–L116",
+  "desc": "英国设计师与作家，1882 年与马克穆多共同创办世纪行会；为《木马》杂志设计木版插图与骑手书脊。"
+ },
+ {
+  "slug": "w-a-s-benson",
+  "type": "person",
+  "title": "W. A. S. 本森（W. A. S. Benson）",
+  "name_en": "W. A. S. Benson",
+  "lines": "L220–L220",
+  "desc": "英国金属工艺师，1880 年开设工作室，生产数百种无装饰灯具与剥离金属照明配件；不同于多数运动成员，他把电视为现代动力来源。"
+ },
+ {
+  "slug": "william-de-morgan",
+  "type": "person",
+  "title": "威廉·德·摩根（William de Morgan）",
+  "name_en": "William de Morgan",
+  "lines": "L53–L53",
+  "desc": "英国陶艺家与瓷砖供应商，早期为莫里斯商行制作彩绘玻璃；对传统技术兴趣浓厚，复制的波斯图案瓷砖几可乱真。"
+ },
+ {
+  "slug": "bexleyheath",
+  "type": "place",
+  "title": "贝克斯利希斯（Bexleyheath）",
+  "name_en": "Bexleyheath",
+  "lines": "L43–L43",
+  "desc": "伦敦南部的城镇，莫里斯与妻子珍妮的第一处私人住所红屋（1859）所在地。"
+ },
+ {
+  "slug": "chipping-campden",
+  "type": "place",
+  "title": "奇平·坎普登（Chipping Campden）",
+  "name_en": "Chipping Campden",
+  "lines": "L201–L201",
+  "desc": "英格兰西部科茨沃尔德的市镇，阿什比把 50 名手工艺行会成员与家庭迁至此建立工作室；行会结束后，吉姆森与巴恩斯利兄弟继续在此设计家具。"
+ },
+ {
+  "slug": "darmstadt",
+  "type": "place",
+  "title": "达姆施塔特（Darmstadt）",
+  "name_en": "Darmstadt",
+  "lines": "L199–L199",
+  "desc": "德国黑森州城市，黑塞大公爵 1897 年派特使参观阿什比行会，并委托巴里·司各特重新装饰公爵府休息室与餐厅。"
+ },
+ {
+  "slug": "glasgow",
+  "type": "place",
+  "title": "格拉斯哥（Glasgow）",
+  "name_en": "Glasgow",
+  "lines": "L242–L242",
+  "desc": "苏格兰城市，建筑师查尔斯·雷尼·麦金托什在此活动并受沃塞简洁乡村别墅风格强烈影响；利伯提设计师乔治·瓦尔顿亦来自格拉斯哥。"
+ },
+ {
+  "slug": "merton-abbey",
+  "type": "place",
+  "title": "默顿修道院（Merton Abbey）",
+  "name_en": "Merton Abbey",
+  "lines": "L82–L82",
+  "desc": "萨里郡旺德尔河畔的老纺织品印刷厂，莫里斯 1881 年将商行迁至此，印制印花棉布并设立挂毯、地毯与编织工作室。"
+ },
+ {
+  "slug": "oxford",
+  "type": "place",
+  "title": "牛津（Oxford）",
+  "name_en": "Oxford",
+  "lines": "L41–L41",
+  "desc": "英国大学城，莫里斯与伯恩-琼斯 1853 年在此结识；拉斯金任牛津大学斯莱德艺术客座教授，马克穆多在此听其讲座。"
+ },
+ {
+  "slug": "anglo-japanese-style",
+  "type": "term",
+  "title": "盎格鲁-日本风格（Anglo-Japanese Style）",
+  "name_en": "Anglo-Japanese Style",
+  "lines": "L142–L142",
+  "desc": "19 世纪后期英国受日本艺术影响的装饰风格，以空间与比例的抽象运用、直线框架、实虚平衡与浅色木料为特征；戈德温为瓦特设计的客厅系列是其典型。"
+ },
+ {
+  "slug": "art-for-arts-sake",
+  "type": "term",
+  "title": "为艺术而艺术（Art for Art's Sake）",
+  "name_en": "Art for Art's Sake",
+  "lines": "L148–L148",
+  "desc": "惠斯勒倡导的美学信条，认为艺术应传达氛围与视觉快感，而非具体意义或道德宣言；经王尔德演讲成为艺术运动的核心话语。"
+ },
+ {
+  "slug": "lesser-arts",
+  "type": "term",
+  "title": "次要艺术（The Lesser Arts）",
+  "name_en": "The Lesser Arts",
+  "lines": "L100–L100",
+  "desc": "莫里斯 1877 年演讲的标题与核心概念，主张打破美术与装饰艺术的等级，批评科尔设计学校教给学生的机械方法，强调观察与经验不可替代。"
+ },
+ {
+  "slug": "private-press-movement",
+  "type": "term",
+  "title": "私人出版运动（Private Press Movement）",
+  "name_en": "Private Press Movement",
+  "lines": "L297–L297",
+  "desc": "19 世纪后期由凯尔姆斯哥特、丹弗、艾什德尼、艾塞克斯府等小印刷厂推动的书籍质量复兴运动，强调手工纸、手刻木版、自设计字体与整体版面。"
+ },
+ {
+  "slug": "public-design-school-network",
+  "type": "term",
+  "title": "公立设计院校网络（Public Design School Network）",
+  "name_en": "Public Design School Network",
+  "lines": "L5–L7",
+  "desc": "亨利·科尔在 1851 年博览会后推动建立的英国公立设计院校联盟，课程以复制过去的典例为基础；拉斯金批评其机械方法，工人学院提供另一种以文化结构培养设计师的思路。"
+ },
+ {
+  "slug": "green-dining-room",
+  "type": "work",
+  "title": "绿色餐厅（Green Dining Room）",
+  "name_en": "Green Dining Room",
+  "lines": "L59–L72",
+  "desc": "莫里斯商行 1867 年为南肯辛顿博物馆装饰的餐厅，后称“威廉·莫里斯之屋”；蓝绿木作、猎犬追逐野兔饰带、果树嵌板与黄道十二宫彩绘玻璃集中展示商行早期天赋。"
+ },
+ {
+  "slug": "holy-grail-tapestry",
+  "type": "work",
+  "title": "圣杯挂毯（Holy Grail Tapestry）",
+  "name_en": "Holy Grail Tapestry",
+  "lines": "L84–L84",
+  "desc": "莫里斯公司为富商威廉·达西的餐厅设计的一套六件挂毯，描绘亚瑟王与寻找圣杯的传说；伯恩-琼斯负责纹章与人物，戴勒负责前景花卉与背景，历时约五年完成。"
+ },
+ {
+  "slug": "kelmscott-golden-type",
+  "type": "work",
+  "title": "凯尔姆斯哥特“金色”字体（Kelmscott Golden Type）",
+  "name_en": "Kelmscott Golden Type",
+  "lines": "L266–L266",
+  "desc": "莫里斯为印制《金色传说》设计的第一种字体，以鲁伯斯 1476 年威尼斯印本的照相放大字母为基础，减少粗体与细体的反差以提升易辨性。"
+ },
+ {
+  "slug": "the-fairy-ship",
+  "type": "work",
+  "title": "《仙船》（The Fairy Ship）",
+  "name_en": "The Fairy Ship",
+  "lines": "L162–L162",
+  "desc": "克兰 1869 年为伊文斯设计并绘制的玩具书，以强烈的不对称构图与大胆用色显示与日本版画的密切关系，尤其是国芳风俗画中的鸟兽服装图案。"
+ },
+ {
+  "slug": "the-studio",
+  "type": "work",
+  "title": "《工作室》杂志（The Studio）",
+  "name_en": "The Studio",
+  "lines": "L327–L327",
+  "desc": "英国第一份艺术期刊，由查尔斯·霍尔姆与格里森·怀特推动创办，怀特任首任编辑；介绍艺术与手工艺设计师及新插图师，比亚兹莱设计第一期封面，在欧洲大陆被广泛阅读。"
+ },
+ {
+  "slug": "wrens-city-churches",
+  "type": "work",
+  "title": "《雷恩市教堂》（Wren's City Churches）",
+  "name_en": "Wren's City Churches",
+  "lines": "L122–L130",
+  "desc": "马克穆多 1883 年设计的书籍，以支持保护雷恩教堂的演讲为基础；扉页的弯曲线条被佩夫斯纳视为新艺术早期例子，但更可能联系日本印刷品的飘逸线条。"
+ }
+]

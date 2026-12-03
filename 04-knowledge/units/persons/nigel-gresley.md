@@ -26,7 +26,7 @@ sources:
 hierarchy_scope_note: 章节标签 vol2-ch23；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
 relations:
 - relation_type: associated_institution
-  target: ../institutions/lner.md
+  target: ../institutions/london-and-north-eastern-railway.md
   target_type: institution
   note: 格雷斯利任 LNER 首席机械工程师。
   evidence_ref:
@@ -70,7 +70,7 @@ LNER 首席机械工程师，设计“太平洋号”A1/A2/A3 与流线型 A4 �
 
 ## 相关知识元
 
-- [伦敦与东北地区铁路公司（LNER）](../institutions/lner.md)（关联机构：格雷斯利任 LNER 首席机械工程师。）
+- [伦敦与东北地区铁路公司（LNER）](../institutions/london-and-north-eastern-railway.md)（关联机构：格雷斯利任 LNER 首席机械工程师。）
 
 ## 验证状态
 

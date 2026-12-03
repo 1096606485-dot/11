@@ -37,6 +37,17 @@ relations:
   confidence: medium
   relation_source: explicit
   review_status: evidence_backed_relation
+- relation_type: merged_into
+  target: ../publications/avis-relation-oder-zeitung.md
+  target_type: publication
+  note: 与 avis-relation-oder-zeitung 为同一实体的重复卡片；内容保留，引用统一到 avis-relation-oder-zeitung。
+  evidence_ref:
+    doc_id: wang-shouzhi-world-graphic-design-ch01
+    source_file: 02-sources/wang-shouzhi-world-graphic-design-ch01/original.md
+    source_span: —
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
 created: '2026-11-30'
 updated: '2026-11-30'
 confidence: medium
@@ -46,7 +57,10 @@ source_count: 1
 last_verified: '2026-11-30'
 review_due: '2027-05-28'
 version: 1
+status: superseded
 ---
+
+
 
 ## 描述
 

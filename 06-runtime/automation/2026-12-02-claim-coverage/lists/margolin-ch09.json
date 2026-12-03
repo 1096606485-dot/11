@@ -1,0 +1,282 @@
+[
+ {
+  "slug": "design-school-founding-1837",
+  "type": "event",
+  "title": "首所设计学校开办（Founding of the First Design School, 1837）",
+  "name_en": "Founding of the First Design School",
+  "lines": "L19–L19",
+  "desc": "1837 年伦敦第一所设计学校开班，主要教授绘画课程。"
+ },
+ {
+  "slug": "dresser-japan-visit-1876",
+  "type": "event",
+  "title": "德雷瑟出访日本（Dresser's Japan Visit, 1876）",
+  "name_en": "Dresser's Japan Visit",
+  "lines": "L125–L125",
+  "desc": "德雷瑟作为英国政府代表出访日本，深入研究日本艺术与手工艺。"
+ },
+ {
+  "slug": "rover-safety-launch-1885",
+  "type": "event",
+  "title": "“安全漫游者”问世（Rover Safety Launch, 1885）",
+  "name_en": "Rover Safety Launch",
+  "lines": "L131–L131",
+  "desc": "斯塔里与萨顿公司推出“安全漫游者”，取代便士法辛车。"
+ },
+ {
+  "slug": "select-committee-1835-1836",
+  "type": "event",
+  "title": "1835—1836 年特选委员会调查（Select Committee Inquiry）",
+  "name_en": "Select Committee Inquiry",
+  "lines": "L15–L15",
+  "desc": "英国政府调查设计问题并建议设立设计学校的议会调查。"
+ },
+ {
+  "slug": "female-school-of-design",
+  "type": "institution",
+  "title": "女子设计学校（Female School of Design）",
+  "name_en": "Female School of Design",
+  "lines": "L21–L21",
+  "desc": "1843 年伦敦成立的政府女子设计学校，麦克兰任校长，1857 年转制。"
+ },
+ {
+  "slug": "hukin-heath",
+  "type": "institution",
+  "title": "休金和希思公司（Hukin & Heath）",
+  "name_en": "Hukin & Heath",
+  "lines": "L123–L123",
+  "desc": "伯明翰玻璃与金属制品生产商，德雷瑟为其设计葡萄酒壶。"
+ },
+ {
+  "slug": "james-dixon-sons",
+  "type": "institution",
+  "title": "詹姆斯·迪克森公司（James Dixon & Sons）",
+  "name_en": "James Dixon & Sons",
+  "lines": "L123–L123",
+  "desc": "谢菲尔德金属制品公司，设实验室试验镀银与合金，生产德雷瑟电镀茶具。"
+ },
+ {
+  "slug": "minton",
+  "type": "institution",
+  "title": "明顿（Minton）",
+  "name_en": "Minton",
+  "lines": "L35–L35",
+  "desc": "著名瓷器制造商，为科尔生产萨默利茶具。"
+ },
+ {
+  "slug": "select-committee-arts-manufactures",
+  "type": "institution",
+  "title": "艺术与制造特选委员会（Select Committee on Arts and Manufactures）",
+  "name_en": "Select Committee on Arts and Manufactures",
+  "lines": "L15–L15",
+  "desc": "1835 年英国政府设立的特选委员会，调查设计问题并建议设立设计学校。"
+ },
+ {
+  "slug": "south-kensington-museum",
+  "type": "institution",
+  "title": "南肯辛顿博物馆（South Kensington Museum）",
+  "name_en": "South Kensington Museum",
+  "lines": "L83–L83",
+  "desc": "1857 年由产品博物馆改称，展示历代优秀产品以改良英国装饰艺术制造。"
+ },
+ {
+  "slug": "victoria-and-albert-museum",
+  "type": "institution",
+  "title": "维多利亚和阿尔伯特博物馆（Victoria and Albert Museum）",
+  "name_en": "Victoria and Albert Museum",
+  "lines": "L83–L83",
+  "desc": "南肯辛顿博物馆的后身，译者注称其后改此名。"
+ },
+ {
+  "slug": "zurich-polytechnic",
+  "type": "institution",
+  "title": "苏黎世联邦理工学院（Zurich Polytechnic）",
+  "name_en": "Zurich Polytechnic",
+  "lines": "L95–L95",
+  "desc": "森佩尔 1855 年离开英国后任建筑学系主任的学校。"
+ },
+ {
+  "slug": "charles-barry",
+  "type": "person",
+  "title": "查尔斯·巴里爵士（Sir Charles Barry）",
+  "name_en": "Charles Barry",
+  "lines": "L57–L69",
+  "desc": "建筑师，与普金合作设计哥特复兴风格的议会大厦。"
+ },
+ {
+  "slug": "fanny-mcian",
+  "type": "person",
+  "title": "范尼·麦克兰（Fanny McIan）",
+  "name_en": "Fanny McIan",
+  "lines": "L21–L21",
+  "desc": "艺术家，1843 年伦敦女子设计学校首任校长，1857 年离任。"
+ },
+ {
+  "slug": "frederick-walker",
+  "type": "person",
+  "title": "弗雷德里克·沃克（Frederick Walker）",
+  "name_en": "Frederick Walker",
+  "lines": "L228–L241",
+  "desc": "皇家学院画家，为《白衣女郎》改编剧绘制海报，是首位创作海报的皇家学院艺术家。"
+ },
+ {
+  "slug": "j-b-dunlop",
+  "type": "person",
+  "title": "J. B. 邓禄普（J.B. Dunlop）",
+  "name_en": "J.B. Dunlop",
+  "lines": "L131–L131",
+  "desc": "贝尔法斯特兽医，1888 年发明充气轮胎，改进自行车骑行。"
+ },
+ {
+  "slug": "john-ruskin",
+  "type": "person",
+  "title": "约翰·拉斯金（John Ruskin）",
+  "name_en": "John Ruskin",
+  "lines": "L53–L117",
+  "desc": "艺术与设计评论家，支持普金的结构原则，为英国设计评论传统奠基。"
+ },
+ {
+  "slug": "richard-redgrave",
+  "type": "person",
+  "title": "理查德·瑞德格瑞福（Richard Redgrave）",
+  "name_en": "Richard Redgrave",
+  "lines": "L37–L61",
+  "desc": "画家，《设计与制造学报》主编，并参与萨默利艺术产品公司的产品设计。"
+ },
+ {
+  "slug": "william-morris",
+  "type": "person",
+  "title": "威廉·莫里斯（William Morris）",
+  "name_en": "William Morris",
+  "lines": "L53–L171",
+  "desc": "设计师与作家，其字体设计被视为英国铸造字型同质化之前的转折点。"
+ },
+ {
+  "slug": "william-pickering",
+  "type": "person",
+  "title": "威廉·皮克林（William Pickering）",
+  "name_en": "William Pickering",
+  "lines": "L171–L171",
+  "desc": "出版商，19 世纪 40 年代推动卡斯隆古体字复兴并用于宗教书籍。"
+ },
+ {
+  "slug": "coventry",
+  "type": "place",
+  "title": "考文垂（Coventry）",
+  "name_en": "Coventry",
+  "lines": "L23–L131",
+  "desc": "英国工业城市，斯塔里与萨顿公司所在地，自行车产业中心。"
+ },
+ {
+  "slug": "south-kensington",
+  "type": "place",
+  "title": "南肯辛顿（South Kensington）",
+  "name_en": "South Kensington",
+  "lines": "L83–L83",
+  "desc": "伦敦街区，科尔与阿尔伯特购地建产品博物馆与应用艺术学院的所在地。"
+ },
+ {
+  "slug": "zurich",
+  "type": "place",
+  "title": "苏黎世（Zurich）",
+  "name_en": "Zurich",
+  "lines": "L95–L95",
+  "desc": "森佩尔 1855 年赴任苏黎世联邦理工学院建筑学系主任的城市。"
+ },
+ {
+  "slug": "electroplating",
+  "type": "procedure",
+  "title": "电镀（Electroplating）",
+  "name_en": "Electroplating",
+  "lines": "L123–L123",
+  "desc": "以电化学沉积金属的工艺，降低银器成本，德雷瑟茶具即用电镀金属。"
+ },
+ {
+  "slug": "steam-press",
+  "type": "procedure",
+  "title": "蒸汽印刷机（Steam Press）",
+  "name_en": "Steam Press",
+  "lines": "L165–L165",
+  "desc": "斯坦霍普及柯尼希团队发明的蒸汽平版印刷机，使短时间大量印刷成为可能。"
+ },
+ {
+  "slug": "wood-engraving",
+  "type": "procedure",
+  "title": "木刻雕版（Wood Engraving）",
+  "name_en": "Wood Engraving",
+  "lines": "L173–L175",
+  "desc": "以木刻版印制多幅图片与文字的技术，推动插图新闻与雕版组装线。"
+ },
+ {
+  "slug": "art-of-decoration-1862",
+  "type": "publication",
+  "title": "《装饰艺术》（The Art of Decoration, 1862）",
+  "name_en": "The Art of Decoration",
+  "lines": "L117–L117",
+  "desc": "德雷瑟第一本装饰理论书，主张各文化装饰各有其价值。"
+ },
+ {
+  "slug": "modern-ornamentation-1886",
+  "type": "publication",
+  "title": "《现代装饰品》（Modern Ornamentation, 1886）",
+  "name_en": "Modern Ornamentation",
+  "lines": "L125–L125",
+  "desc": "德雷瑟 1886 年出版，记录其对日本等民族装饰的研究与借鉴。"
+ },
+ {
+  "slug": "breech-loading",
+  "type": "term",
+  "title": "后膛装填（Breech-loading）",
+  "name_en": "Breech-loading",
+  "lines": "L161–L161",
+  "desc": "从炮膛后部装填弹药的火炮技术，阿姆斯特朗 1859 年野战炮采用。"
+ },
+ {
+  "slug": "gothic-revival",
+  "type": "term",
+  "title": "哥特复兴（Gothic Revival）",
+  "name_en": "Gothic Revival",
+  "lines": "L45–L57",
+  "desc": "以中世纪哥特建筑为源泉的建筑与装饰复兴运动，普金为其理论代表。"
+ },
+ {
+  "slug": "penny-farthing",
+  "type": "term",
+  "title": "便士法辛车（Penny Farthing）",
+  "name_en": "Penny Farthing",
+  "lines": "L131–L131",
+  "desc": "前轮大后轮小的早期自行车，因形似英国便士与法辛硬币而得名。"
+ },
+ {
+  "slug": "armstrong-breech-loading-cannon-1859",
+  "type": "work",
+  "title": "阿姆斯特朗后膛装填加农炮（Armstrong Breech-loading Cannon, 1859）",
+  "name_en": "Armstrong Breech-loading Cannon",
+  "lines": "L161–L161",
+  "desc": "阿姆斯特朗公司 1859 年生产的钢制后膛野战炮，可发射榴霰弹、霰弹或开花弹。"
+ },
+ {
+  "slug": "bubbles-millais",
+  "type": "work",
+  "title": "《泡泡》（Bubbles）",
+  "name_en": "Bubbles",
+  "lines": "L241–L241",
+  "desc": "米莱斯描绘男孩吹肥皂泡的绘画，被皮尔斯肥皂购作广告。"
+ },
+ {
+  "slug": "shanghai-persian-plates-1884",
+  "type": "work",
+  "title": "“上海”与“波斯”品牌盘子（Shanghai and Persian Plates, 1884）",
+  "name_en": "Shanghai and Persian Plates",
+  "lines": "L125–L125",
+  "desc": "德雷瑟 1884 年为历史陶器公司设计，体现其对不同文化装饰趣味的吸收。"
+ },
+ {
+  "slug": "woman-in-white-poster-1871",
+  "type": "work",
+  "title": "《白衣女郎》海报（The Woman in White Poster, 1871）",
+  "name_en": "The Woman in White Poster",
+  "lines": "L228–L241",
+  "desc": "沃克为柯林斯小说改编剧绘制，是首份由皇家学院艺术家创作的海报。"
+ }
+]

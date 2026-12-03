@@ -1,0 +1,458 @@
+[
+ {
+  "slug": "v-for-victory-campaign",
+  "type": "event",
+  "title": "“争取胜利”V 运动（V for Victory Campaign）",
+  "name_en": "V for Victory Campaign",
+  "lines": "L597–L597",
+  "desc": "1941 年伦敦 BBC 鼓励被占领国听众涂写 V 字作为反抗标志；德国反向利用 V，并在埃菲尔铁塔安装巨型 V。"
+ },
+ {
+  "slug": "design-research-unit",
+  "type": "institution",
+  "title": "设计研究院（Design Research Unit, DRU）",
+  "name_en": "Design Research Unit",
+  "lines": "L667–L667",
+  "desc": "1943 年由米沙·布莱克、米尔纳·格雷、赫伯特·里德等创立，战后成为英国设计的主要力量。"
+ },
+ {
+  "slug": "dmwd",
+  "type": "institution",
+  "title": "海军部杂项武器发展董事局（DMWD）",
+  "name_en": "Department of Miscellaneous Weapons Development",
+  "lines": "L115–L117",
+  "desc": "1940 年成立，绰号 Wheezers and Dodgers，开发反潜迫击炮、火焰喷射器、滑翔机与声学探测等非常规武器。"
+ },
+ {
+  "slug": "jacqmar",
+  "type": "institution",
+  "title": "雅克玛公司（Jacqmar）",
+  "name_en": "Jacqmar",
+  "lines": "L260–L260",
+  "desc": "伦敦丝绸公司，原为法国时装店供丝，后以边角料制围巾；首席设计师李维尔的战时宣传印花丝织品广受欢迎。"
+ },
+ {
+  "slug": "liga-pro-cultura-alemana",
+  "type": "institution",
+  "title": "阿勒玛那文化组织（Liga Pro-Cultura Alemana）",
+  "name_en": "Liga Pro-Cultura Alemana",
+  "lines": "L851–L851",
+  "desc": "墨西哥的德语流亡文化组织，与热门图形工作室合作，1938 年制作 18 张大型平版反法西斯海报。"
+ },
+ {
+  "slug": "ministry-of-supply",
+  "type": "institution",
+  "title": "英国供应部（Ministry of Supply, MOS）",
+  "name_en": "Ministry of Supply",
+  "lines": "L107–L107",
+  "desc": "1939 年成立，统筹陆海空三军装备供应，管理皇家军械工厂生产炸药、弹药、坦克与装甲车。"
+ },
+ {
+  "slug": "mit-radiation-laboratory",
+  "type": "institution",
+  "title": "麻省理工学院辐射实验室（MIT Radiation Laboratory）",
+  "name_en": "MIT Radiation Laboratory",
+  "lines": "L480–L482",
+  "desc": "OSRD 主要实验室，研制 SCR-720 机载雷达、SCR-584 自动微波跟踪器与近炸引信，并实践系统集成方法。"
+ },
+ {
+  "slug": "office-of-strategic-services",
+  "type": "institution",
+  "title": "战略服务办公室（Office of Strategic Services, OSS）",
+  "name_en": "Office of Strategic Services",
+  "lines": "L472–L474",
+  "desc": "美国战时情报机构，多诺万领导，下设视觉呈现部门；战后演变为中央情报局。"
+ },
+ {
+  "slug": "oss-visual-presentation-branch",
+  "type": "institution",
+  "title": "战略服务办公室视觉呈现部门（OSS Visual Presentation Branch）",
+  "name_en": "OSS Visual Presentation Branch",
+  "lines": "L474–L474",
+  "desc": "麦克劳林领导的艺术家、编辑、插画师、工业设计师与社会科学家团队，以报告、图表与地图简化复杂信息；萨里宁与梅尔齐纳参与三维与设计部门。"
+ },
+ {
+  "slug": "special-operations-executive",
+  "type": "institution",
+  "title": "特别行动处（Special Operations Executive, SOE）",
+  "name_en": "Special Operations Executive",
+  "lines": "L134–L134",
+  "desc": "1940 年由军事情报研究处（MIR）与第四处合并而成，支持游击战、破坏、侦察与欧洲抵抗运动。"
+ },
+ {
+  "slug": "station-ix",
+  "type": "institution",
+  "title": "第九站（Station IX）",
+  "name_en": "Station IX",
+  "lines": "L138–L149",
+  "desc": "特别行动处的绝密装备实验室，1940 年 7 月成立，由多尔芬负责；项目以 Wel 为前缀，开发威尔士自行车、威尔曼与威尔士飞船。"
+ },
+ {
+  "slug": "takashimaya",
+  "type": "institution",
+  "title": "高岛屋百货（Takashimaya）",
+  "name_en": "Takashimaya",
+  "lines": "L360–L360",
+  "desc": "日本百货公司，1941 年在东京与大阪举办佩里安“传统—选择—创造”展，并承办工艺美术研究所的国内家居用品展。"
+ },
+ {
+  "slug": "tupolev-design-bureau",
+  "type": "institution",
+  "title": "图波列夫实验设计局（Tupolev Design Bureau）",
+  "name_en": "Tupolev Design Bureau",
+  "lines": "L278–L278",
+  "desc": "图波列夫领导的中央航空流体动力研究所设计局，生产轰炸机与客机，包括 TB-1、TB-3 与 Pe-8。"
+ },
+ {
+  "slug": "volkswagen",
+  "type": "institution",
+  "title": "大众汽车（Volkswagen）",
+  "name_en": "Volkswagen",
+  "lines": "L71–L73",
+  "desc": "德国大众汽车厂，原计划生产民用 KdF 车，战争爆发后按军方委托转产军用车辆与底盘。"
+ },
+ {
+  "slug": "alan-turing",
+  "type": "person",
+  "title": "艾伦·图灵（Alan Turing）",
+  "name_en": "Alan Turing",
+  "lines": "L199–L199",
+  "desc": "数学家、图灵机发明者；在布莱切利公园领导破解德国海军密码的单位，并发明炸弹机。"
+ },
+ {
+  "slug": "albe-steiner",
+  "type": "person",
+  "title": "阿尔贝·施泰纳（Albe Steiner）",
+  "name_en": "Albe Steiner",
+  "lines": "L653–L655",
+  "desc": "意大利抵抗运动平面设计师，与妻子莉卡 1940 年在米兰成立“图形字体”工作室，作品结合俄罗斯构成主义与包豪斯。"
+ },
+ {
+  "slug": "andrew-higgins",
+  "type": "person",
+  "title": "安德烈·杰克逊·希金斯（Andrew Jackson Higgins）",
+  "name_en": "Andrew Jackson Higgins",
+  "lines": "L412–L414",
+  "desc": "美国造船商，设计平底斜面登陆艇 LCVP，源自墨西哥湾浅水沼泽工作艇；希金斯工业公司大量生产。"
+ },
+ {
+  "slug": "arisaka-nariakira",
+  "type": "person",
+  "title": "有坂成章（Arisaka Nariakira）",
+  "name_en": "Arisaka Nariakira",
+  "lines": "L306–L306",
+  "desc": "日本陆军技术局局长、步枪设计师，主持 38 式步枪改进；该枪沿用至二战结束。"
+ },
+ {
+  "slug": "charles-coiner",
+  "type": "person",
+  "title": "查尔斯·科纳（Charles Coiner）",
+  "name_en": "Charles Coiner",
+  "lines": "L830–L834",
+  "desc": "美国 N.W. 艾尔父子公司艺术总监，1940 年任应急管理办公室艺术顾问，设计 CD 民防标识与国家战争基金标识。"
+ },
+ {
+  "slug": "geoffrey-pyke",
+  "type": "person",
+  "title": "杰弗里·派克（Geoffrey Pyke）",
+  "name_en": "Geoffrey Pyke",
+  "lines": "L136–L136",
+  "desc": "英国发明家，提出哈巴库克冰航母与“河流动力”等非常规军事方案，得到丘吉尔支持。"
+ },
+ {
+  "slug": "henry-kaiser",
+  "type": "person",
+  "title": "亨利·凯泽（Henry Kaiser）",
+  "name_en": "Henry Kaiser",
+  "lines": "L390–L392",
+  "desc": "美国工业家，引入焊接与分段预制批量造船，把自由舰平均建造时间从 230 天降至 42 天。"
+ },
+ {
+  "slug": "horikoshi-jiro",
+  "type": "person",
+  "title": "堀越二郎（Horikoshi Jiro）",
+  "name_en": "Horikoshi Jiro",
+  "lines": "L324–L324",
+  "desc": "三菱首席飞机设计师，领导零式战斗机设计，也参与多款三菱战机。"
+ },
+ {
+  "slug": "kawai-kanjiro",
+  "type": "person",
+  "title": "河井宽次郎（Kawai Kanjiro）",
+  "name_en": "Kawai Kanjiro",
+  "lines": "L348–L348",
+  "desc": "日本陶艺家、民艺运动活动家，关注竹材，在京都创办“日本竹床制造有限公司”，家中家具几乎全用竹制。"
+ },
+ {
+  "slug": "konoe-fumimaro",
+  "type": "person",
+  "title": "近卫文麿（Konoe Fumimaro）",
+  "name_en": "Konoe Fumimaro",
+  "lines": "L298–L300",
+  "desc": "日本首相，1938 年提出“新秩序”，1940 年成立大政翼赞会，推动战时日常生活文化动员。"
+ },
+ {
+  "slug": "konrad-zuse",
+  "type": "person",
+  "title": "康拉德·楚泽（Konrad Zuse）",
+  "name_en": "Konrad Zuse",
+  "lines": "L57–L59",
+  "desc": "德国工程师，1941 年完成可自动编程的 Z1，随后研制 Z3/Z4；被公认为自动序列计算机先驱。"
+ },
+ {
+  "slug": "nelson-rockefeller",
+  "type": "person",
+  "title": "纳尔逊·洛克菲勒（Nelson Rockefeller）",
+  "name_en": "Nelson Rockefeller",
+  "lines": "L786–L786",
+  "desc": "纽约商人、现代艺术博物馆主席，1941 年任美洲事务协调办公室主任，倾向聘用现代设计师制作反轴心国海报。"
+ },
+ {
+  "slug": "philippe-petain",
+  "type": "person",
+  "title": "菲利普·贝当（Philippe Pétain）",
+  "name_en": "Philippe Pétain",
+  "lines": "L607–L613",
+  "desc": "法国维希政权元首、一战英雄；维希宣传以其年迈形象替代希特勒式领袖肖像，强调工作、家庭与国家。"
+ },
+ {
+  "slug": "rj-mitchell",
+  "type": "person",
+  "title": "R. J. 米切尔（R. J. Mitchell）",
+  "name_en": "R. J. Mitchell",
+  "lines": "L165–L165",
+  "desc": "超级马林首席工程师，1920–1936 年提出 24 种飞机构想，1933 年开始设计“喷火”。"
+ },
+ {
+  "slug": "vannevar-bush",
+  "type": "person",
+  "title": "万尼瓦尔·布什（Vannevar Bush）",
+  "name_en": "Vannevar Bush",
+  "lines": "L478–L478",
+  "desc": "麻省理工学院工程师、卡内基公司总裁，向罗斯福提议成立 NDRC/OSRD，领导美国战时科研体系。"
+ },
+ {
+  "slug": "wang-dunqing",
+  "type": "person",
+  "title": "王敦庆（Wang Dunqing）",
+  "name_en": "Wang Dunqing",
+  "lines": "L774–L774",
+  "desc": "中国早期漫画运动关键人物，提出“漫画战”，1937 年参与成立救亡漫画协会与漫画宣传队。"
+ },
+ {
+  "slug": "willem-sandberg",
+  "type": "person",
+  "title": "威廉·桑德伯格（Willem Sandberg）",
+  "name_en": "Willem Sandberg",
+  "lines": "L637–L637",
+  "desc": "荷兰设计师，战时参与秘密出版，设计 19 本《实验作品》小册子（仅 5 本出版），并制作假证件与配给卡。"
+ },
+ {
+  "slug": "william-donovan",
+  "type": "person",
+  "title": "威廉·“比尔”·多诺万（William \"Bill\" Donovan）",
+  "name_en": "William Donovan",
+  "lines": "L472–L472",
+  "desc": "美国战略服务办公室主任，设想以先进演示技术建立情报室，并推动视觉呈现部门与海外宣传。"
+ },
+ {
+  "slug": "winston-churchill",
+  "type": "person",
+  "title": "温斯顿·丘吉尔（Winston Churchill）",
+  "name_en": "Winston Churchill",
+  "lines": "L109–L109",
+  "desc": "英国首相（1940 年起）兼国防部长，积极推动新武器发展与产量；一战任海军大臣时主持陆地委员会与壕沟挖掘装甲车。"
+ },
+ {
+  "slug": "peenemunde",
+  "type": "place",
+  "title": "佩纳明德（Peenemünde）",
+  "name_en": "Peenemünde",
+  "lines": "L80–L80",
+  "desc": "波罗的海附近的偏远岛屿试验场，V1 与 V2 火箭的研发基地。"
+ },
+ {
+  "slug": "greater-east-asia-co-prosperity-sphere",
+  "type": "term",
+  "title": "大东亚共荣圈（Greater East Asia Co-Prosperity Sphere）",
+  "name_en": "Greater East Asia Co-Prosperity Sphere",
+  "lines": "L300–L300",
+  "desc": "日本为太平洋地区政治经济霸权提出的说辞，以解放亚洲殖民地为幌子，把伪满洲国、朝鲜、冲绳与占领地纳入统治设想。"
+ },
+ {
+  "slug": "sharashka",
+  "type": "term",
+  "title": "沙拉什卡（Sharashka）",
+  "name_en": "Sharashka",
+  "lines": "L290–L290",
+  "desc": "苏联劳动营与监狱内设立的秘密科研设计实验室，科学家与工程师被派去解决国家技术问题；图波列夫、佩特拉科夫与波利卡尔波夫曾被关押其中。"
+ },
+ {
+  "slug": "autoblinda-41",
+  "type": "work",
+  "title": "自转速 41 型装甲车（Autoblinda 41）",
+  "name_en": "Autoblinda 41",
+  "lines": "L88–L88",
+  "desc": "配备布雷达防空炮与机枪的意大利轮式装甲车，用于北非战场的侦察巡逻。"
+ },
+ {
+  "slug": "black-book-nazi-terror",
+  "type": "work",
+  "title": "《欧洲纳粹恐怖主义黑皮书》（The Black Book of Nazi Terror in Europe）",
+  "name_en": "The Black Book of Nazi Terror in Europe",
+  "lines": "L853–L853",
+  "desc": "汉斯·迈耶通过流亡组织“自由德国”的小型出版社“自由书”出版，收录文章、照片与绘图，呈现纳粹在欧洲的暴行。"
+ },
+ {
+  "slug": "boeing-b-29",
+  "type": "work",
+  "title": "B-29“超级空中堡垒”（Boeing B-29 Superfortress）",
+  "name_en": "Boeing B-29 Superfortress",
+  "lines": "L432–L438",
+  "desc": "美国最大重型轰炸机，加压舱、电子再控制系统、遥控炮塔与五种雷达系统；生产涉及四座装配厂与数千分包商，并投下原子弹。"
+ },
+ {
+  "slug": "breda-ba-88",
+  "type": "work",
+  "title": "布雷达 Ba.88（Breda Ba.88 Lince）",
+  "name_en": "Breda Ba.88 Lince",
+  "lines": "L94–L94",
+  "desc": "帕拉诺与潘泽里 1936 年设计的意大利重型战斗轰炸机，钢管框架与金属翼；附加军事装备的重量导致性能下降。"
+ },
+ {
+  "slug": "colossus-computer",
+  "type": "work",
+  "title": "“巨人”计算机（Colossus）",
+  "name_en": "Colossus",
+  "lines": "L201–L201",
+  "desc": "弗劳斯设计的世界上首台可编程电子计算机，1943 年制成，1944 年运行，用于破解洛伦兹密码机信息。"
+ },
+ {
+  "slug": "dowding-system",
+  "type": "work",
+  "title": "道丁防空系统（Dowding System）",
+  "name_en": "Dowding System",
+  "lines": "L185–L187",
+  "desc": "世界上首个集成防空系统，整合雷达、观察哨、指挥中心与战斗机调度；以地图、标记块、彩色光盘与协调时钟显示战况。"
+ },
+ {
+  "slug": "dukw",
+  "type": "work",
+  "title": "杜克两栖卡车（DUKW）",
+  "name_en": "DUKW",
+  "lines": "L503–L503",
+  "desc": "六轮驱动水陆两用车，通用汽车基于军用卡车“杜斯”改装，加螺旋桨与轮胎压力调节，俗称“鸭子”。"
+ },
+ {
+  "slug": "eniac",
+  "type": "work",
+  "title": "电子数字积分计算机（ENIAC）",
+  "name_en": "ENIAC",
+  "lines": "L523–L525",
+  "desc": "宾夕法尼亚大学穆尔工程学院 1943–1945 年建造，速度比马克一号快千倍，用于弹道计算；程序员全为女性。"
+ },
+ {
+  "slug": "habbakuk",
+  "type": "work",
+  "title": "哈巴库克计划（Project Habakkuk）",
+  "name_en": "Project Habakkuk",
+  "lines": "L136–L136",
+  "desc": "派克提出的冰与木浆复合航母计划，材料 pykrete 融化更慢并可承受弹道冲击；样机在加拿大制造，1943 年叫停。"
+ },
+ {
+  "slug": "hawker-hurricane",
+  "type": "work",
+  "title": "“飓风”战斗机（Hawker Hurricane）",
+  "name_en": "Hawker Hurricane",
+  "lines": "L171–L171",
+  "desc": "卡姆设计的木质结构单翼战斗机，1938 年服役；便于维修，在不列颠之战中约占英国空军飞机的 60%。"
+ },
+ {
+  "slug": "junkers-ju-88",
+  "type": "work",
+  "title": "容克 88 轰炸机（Junkers Ju 88）",
+  "name_en": "Junkers Ju 88",
+  "lines": "L47–L47",
+  "desc": "德国空军最成功的多用途飞机，兼具俯冲轰炸、夜战、鱼雷与侦察功能，重量较大但速度较快。"
+ },
+ {
+  "slug": "krupp-fat-gustav",
+  "type": "work",
+  "title": "“胖子古斯塔夫”列车炮（Fat Gustav）",
+  "name_en": "Fat Gustav",
+  "lines": "L61–L63",
+  "desc": "克虏伯 1935 年起制造的有史以来最大火炮，炮管约 130 英尺，沿轨道移动，可击穿厚装甲与混凝土；用于塞瓦斯托波尔后撤回。"
+ },
+ {
+  "slug": "kubelwagen-type-82",
+  "type": "work",
+  "title": "酷贝尔瓦根 82 型（Kübelwagen Type 82）",
+  "name_en": "Kübelwagen Type 82",
+  "lines": "L73–L73",
+  "desc": "保时捷基于大众底盘设计的轻型军用车，方形车身、帆布车顶，可适应沙漠等不同地形，类似美国吉普。"
+ },
+ {
+  "slug": "lavochkin-la-5",
+  "type": "work",
+  "title": "拉沃契金 La-5 战斗机（Lavochkin La-5）",
+  "name_en": "Lavochkin La-5",
+  "lines": "L282–L282",
+  "desc": "拉沃契金等设计的苏联主力战斗机，采用全木质结构以应对铝缺乏；低空性能优于德国战机，后升级为 La-7。"
+ },
+ {
+  "slug": "lcvp",
+  "type": "work",
+  "title": "LCVP 希金斯登陆艇（LCVP）",
+  "name_en": "LCVP",
+  "lines": "L412–L414",
+  "desc": "平底、前端斜面跳板的车辆人员登陆艇，用于诺曼底与太平洋岛屿两栖攻击；希金斯工业公司生产并授权他厂制造。"
+ },
+ {
+  "slug": "liberty-ship",
+  "type": "work",
+  "title": "自由舰（Liberty Ship）",
+  "name_en": "Liberty Ship",
+  "lines": "L390–L392",
+  "desc": "美国二战批量货船，以焊接分段预制建造，由此前没有焊接或造船经验的男女工人速成组装。"
+ },
+ {
+  "slug": "m4-sherman",
+  "type": "work",
+  "title": "M4“谢尔曼”中型坦克（M4 Sherman）",
+  "name_en": "M4 Sherman",
+  "lines": "L400–L410",
+  "desc": "美国产量最大的中型坦克，焊接/铸造两种车体，经七处改进而非频繁换型，产量逾四万辆。"
+ },
+ {
+  "slug": "messerschmitt-me-262",
+  "type": "work",
+  "title": "梅塞施密特 Me-262（Messerschmitt Me-262）",
+  "name_en": "Messerschmitt Me-262",
+  "lines": "L51–L53",
+  "desc": "世界首架喷气式战斗机，1938 年空军部下令研制，机身设计早成，但发动机问题使样机迟至 1944 年才出现。"
+ },
+ {
+  "slug": "supermarine-spitfire",
+  "type": "work",
+  "title": "“喷火”战斗机（Supermarine Spitfire）",
+  "name_en": "Supermarine Spitfire",
+  "lines": "L165–L165",
+  "desc": "米切尔设计的全金属椭圆翼单翼战斗机，1938 年服役，是不列颠之战与多场重要战役的主力。"
+ },
+ {
+  "slug": "willys-jeep",
+  "type": "work",
+  "title": "威利斯吉普车（Willys Jeep）",
+  "name_en": "Willys Jeep",
+  "lines": "L396–L398",
+  "desc": "四轮驱动轻型侦察车，班塔姆原型、威利斯与福特量产；马歇尔称其为美国对战争的重大贡献。"
+ },
+ {
+  "slug": "yokosuka-mxy7-ohka",
+  "type": "work",
+  "title": "横须贺 MXY-7“樱花”特攻机（Yokosuka MXY-7 Ohka）",
+  "name_en": "Yokosuka MXY-7 Ohka",
+  "lines": "L332–L332",
+  "desc": "火箭动力自杀式攻击滑翔机，1945 年服役，由母机携带投放；美军给其起了贬义绰号。"
+ }
+]

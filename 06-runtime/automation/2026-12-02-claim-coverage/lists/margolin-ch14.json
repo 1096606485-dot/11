@@ -1,0 +1,426 @@
+[
+ {
+  "slug": "canadian-confederation-1867",
+  "type": "event",
+  "title": "1867 年加拿大联邦（Canadian Confederation, 1867）",
+  "name_en": "Canadian Confederation",
+  "lines": "L19–L19",
+  "desc": "1867 年安大略、魁北克与数块原殖民地联合为加拿大自治领。"
+ },
+ {
+  "slug": "new-zealand-and-south-seas-exhibition",
+  "type": "event",
+  "title": "新西兰和南部海域博览会（New Zealand and South Seas Exhibition）",
+  "name_en": "New Zealand and South Seas Exhibition",
+  "lines": "L301–L301",
+  "desc": "1889—1890 年达尼丁举办的第三届博览会，加拿大与英国均有重大贡献。"
+ },
+ {
+  "slug": "toronto-industrial-exhibition",
+  "type": "event",
+  "title": "多伦多工业展览会（Toronto Industrial Exhibition）",
+  "name_en": "Toronto Industrial Exhibition",
+  "lines": "L61–L62",
+  "desc": "1878 年多伦多主办、吸引十万余名参观者的地区性博览会，1879 年起固定举办，后成为加拿大国家博览会。"
+ },
+ {
+  "slug": "treaty-of-waitangi",
+  "type": "event",
+  "title": "《怀唐伊条约》（Treaty of Waitangi）",
+  "name_en": "Treaty of Waitangi",
+  "lines": "L277–L277",
+  "desc": "1840 年英国王室与毛利酋长签署的建国文献，英毛利两版本解读分歧延续至今。"
+ },
+ {
+  "slug": "canadian-national-railways",
+  "type": "institution",
+  "title": "加拿大国家铁路公司（Canadian National Railways, CNR）",
+  "name_en": "Canadian National Railways",
+  "lines": "L25–L25",
+  "desc": "1918 年由数家小铁路公司并入而成的政府铁路，构成第二条横贯大陆线路，与 CPR 竞争。"
+ },
+ {
+  "slug": "cobourg-car-works",
+  "type": "institution",
+  "title": "科堡车辆厂（Cobourg Car Works）",
+  "name_en": "Cobourg Car Works",
+  "lines": "L29–L29",
+  "desc": "克罗森 1873 年建立的车辆厂，1878 年起制造头等客运车厢，1879 年关税保护后兴旺。"
+ },
+ {
+  "slug": "forges-st-maurice",
+  "type": "institution",
+  "title": "福尔日·圣-莫里斯（Forges St.-Maurice）",
+  "name_en": "Forges St.-Maurice",
+  "lines": "L9–L9",
+  "desc": "新法兰西的第一家钢铁厂，至 18 世纪 40 年代为法国定居者与军队生产铸铁炉、炊具与枪弹。"
+ },
+ {
+  "slug": "great-western-railway-canada",
+  "type": "institution",
+  "title": "大西部铁路公司（Great Western Railway, Canada）",
+  "name_en": "Great Western Railway",
+  "lines": "L27–L27",
+  "desc": "在安大略汉密尔顿设机车与客车工厂，1854 年生产出第一台机车，并制造卧铺与餐车。"
+ },
+ {
+  "slug": "linton-art-school",
+  "type": "institution",
+  "title": "林顿艺术学院（Linton Art School）",
+  "name_en": "Linton Art School",
+  "lines": "L211–L211",
+  "desc": "林顿 1901 年在珀斯创建，弥补实用美术教育匮乏，尤重家具设计。"
+ },
+ {
+  "slug": "marshman-brothers",
+  "type": "institution",
+  "title": "马什曼兄弟公司（Marshman Brothers）",
+  "name_en": "Marshman Brothers",
+  "lines": "L181–L181",
+  "desc": "澳大利亚陶瓷业领袖，厂主曾在英国皇家道尔顿学徒，借悉尼北岸建筑热潮生产管道与烟囱顶管。"
+ },
+ {
+  "slug": "milton-pottery",
+  "type": "institution",
+  "title": "密尔顿陶瓷厂（Milton Pottery）",
+  "name_en": "Milton Pottery",
+  "lines": "L295–L295",
+  "desc": "1874 年以托克马力罗蒸汽陶器工厂之名建立的新西兰最大陶瓷厂，1915 年关闭前易主逾 12 次。"
+ },
+ {
+  "slug": "scoullar-and-chisholm",
+  "type": "institution",
+  "title": "斯库拉和奇瑟姆公司（Scoullar and Chisholm）",
+  "name_en": "Scoullar and Chisholm",
+  "lines": "L299–L299",
+  "desc": "1863 年建于达尼丁的老牌批量家具公司，产品与汤森·加利克相近，借历史家具原型吸引大众消费者。"
+ },
+ {
+  "slug": "tonson-garlick",
+  "type": "institution",
+  "title": "汤森·加利克公司（Tonson Garlick Company）",
+  "name_en": "Tonson Garlick Company",
+  "lines": "L299–L299",
+  "desc": "1876 年建立的奥克兰家具公司，出版细致产品目录，以机械手段批量生产各房间家具。"
+ },
+ {
+  "slug": "toronto-art-students-league",
+  "type": "institution",
+  "title": "多伦多艺术学生联盟（Toronto Art Students' League）",
+  "name_en": "Toronto Art Students' League",
+  "lines": "L96–L96",
+  "desc": "1893—1904 年出版年历的艺术团体，把工艺美术运动与新艺术带入加拿大，1898 年更名多伦多美术联盟。"
+ },
+ {
+  "slug": "toronto-lithographing-company",
+  "type": "institution",
+  "title": "多伦多平版印刷公司（Toronto Lithographing Company）",
+  "name_en": "Toronto Lithographing Company",
+  "lines": "L84–L84",
+  "desc": "19 世纪 90 年代北美最先进的平版印刷企业之一，出版自己的版画并生产广告海报。"
+ },
+ {
+  "slug": "wallach-brothers",
+  "type": "institution",
+  "title": "瓦拉赫兄弟公司（Wallach Brothers）",
+  "name_en": "Wallach Brothers",
+  "lines": "L171–L171",
+  "desc": "悉尼古典家具商行，部分家具自设车间制造；为 1888 年墨尔本百年展仿建法式城堡陈列文艺复兴式家具。"
+ },
+ {
+  "slug": "whitcombe-and-tombs",
+  "type": "institution",
+  "title": "惠特科姆和图穆兹公司（Whitcombe and Tombs）",
+  "name_en": "Whitcombe and Tombs",
+  "lines": "L338–L338",
+  "desc": "1882 年由书商与印刷商合伙建立，是新西兰运营时间最长的出版商，以教育出版著称。"
+ },
+ {
+  "slug": "anson-mckim",
+  "type": "person",
+  "title": "安森·麦基姆（Anson McKim）",
+  "name_en": "Anson McKim",
+  "lines": "L82–L82",
+  "desc": "1889 年在蒙特利尔创建加拿大第一个广告代理公司 A. 麦基姆公司。"
+ },
+ {
+  "slug": "blamire-young",
+  "type": "person",
+  "title": "布拉迈尔·杨（Blamire Young）",
+  "name_en": "Blamire Young",
+  "lines": "L253–L253",
+  "desc": "英国出身的海报艺术家，以粗重黑色轮廓的木刻版画风格创作自行车与茶叶广告，1899 年成立墨尔本海报工作室。"
+ },
+ {
+  "slug": "charles-troedel",
+  "type": "person",
+  "title": "查尔斯·绰德尔（Charles Troedel）",
+  "name_en": "Charles Troedel",
+  "lines": "L247–L247",
+  "desc": "德国出身的平版印刷商，1860 年到墨尔本，1863 年创立绰德尔有限公司，生产海报、标签与书籍插图。"
+ },
+ {
+  "slug": "frederick-brigden",
+  "type": "person",
+  "title": "弗雷德里克·布里格登（Frederick Brigden Sr.）",
+  "name_en": "Frederick Brigden Sr.",
+  "lines": "L74–L74",
+  "desc": "英国木刻家，白线雕技术的实践者，1872 年迁居加拿大，1877 年建立多伦多刻版公司，后采用摄影与照相凸版。"
+ },
+ {
+  "slug": "george-boyd",
+  "type": "person",
+  "title": "乔治·博伊德（George Boyd）",
+  "name_en": "George Boyd",
+  "lines": "L293–L293",
+  "desc": "爱尔兰裔陶艺师，1861 年在奥克兰建立纽顿陶瓷厂与砖厂，生产花盆、瓶饰与家用陶瓷。"
+ },
+ {
+  "slug": "harry-gill",
+  "type": "person",
+  "title": "哈里·吉尔（Harry Gill）",
+  "name_en": "Harry Gill",
+  "lines": "L209–L209",
+  "desc": "英国出身的艺术教育者，1882 年任南澳艺术学校设计学院院长，引入陶瓷设计与装饰课程。"
+ },
+ {
+  "slug": "henry-ruttan",
+  "type": "person",
+  "title": "亨利·拉坦（Henry Ruttan）",
+  "name_en": "Henry Ruttan",
+  "lines": "L31–L31",
+  "desc": "加拿大发明家，为火车车厢设计早期空气冷却系统，以水箱与散热器冷却空气。"
+ },
+ {
+  "slug": "hugh-victor-mckay",
+  "type": "person",
+  "title": "休·维克多·麦凯（Hugh Victor McKay）",
+  "name_en": "Hugh Victor McKay",
+  "lines": "L161–L161",
+  "desc": "澳大利亚发明家与制造商，1884 年制成阳光收割机雏形并成功推向市场。"
+ },
+ {
+  "slug": "james-cook",
+  "type": "person",
+  "title": "詹姆斯·库克（James Cook）",
+  "name_en": "James Cook",
+  "lines": "L277–L277",
+  "desc": "英国海军军官与探险家，1769—1770 年航行后欧洲人以英国人为主开始登陆新西兰。"
+ },
+ {
+  "slug": "james-crossen",
+  "type": "person",
+  "title": "杰姆斯·克罗森（James Crossen）",
+  "name_en": "James Crossen",
+  "lines": "L29–L29",
+  "desc": "加拿大车辆制造商，1860 年代建造货运车厢，1873 年建立科堡车辆厂。"
+ },
+ {
+  "slug": "james-evans",
+  "type": "person",
+  "title": "詹姆斯·埃文斯（James Evans）",
+  "name_en": "James Evans",
+  "lines": "L70–L70",
+  "desc": "卫理公会派牧师，1841 年印刷克里语音节赞美诗，因无现成字样而以茶叶盒铅衬制作字块。"
+ },
+ {
+  "slug": "james-wr-linton",
+  "type": "person",
+  "title": "杰姆斯·W.R. 林顿（James W.R. Linton）",
+  "name_en": "James W.R. Linton",
+  "lines": "L211–L211",
+  "desc": "英国出身的艺术教育者，1901 年在珀斯创建林顿艺术学院，尤重家具设计，对澳大利亚实用美术影响甚大。"
+ },
+ {
+  "slug": "jean-talon",
+  "type": "person",
+  "title": "让·泰龙（Jean Talon）",
+  "name_en": "Jean Talon",
+  "lines": "L9–L9",
+  "desc": "法国军官与行政官，1665 年到新法兰西发展制造业经济，兴建工厂、鼓励家庭手工业与造船；1672 年返法后企业衰落。"
+ },
+ {
+  "slug": "john-a-macdonald",
+  "type": "person",
+  "title": "约翰·A. 麦克唐纳（John A. MacDonald）",
+  "name_en": "John A. MacDonald",
+  "lines": "L35–L35",
+  "desc": "加拿大保守党总理，以民族主义“发展方案”和保护关税推动本国工业。"
+ },
+ {
+  "slug": "john-bengough",
+  "type": "person",
+  "title": "约翰·本戈（John Bengough）",
+  "name_en": "John Bengough",
+  "lines": "L94–L94",
+  "desc": "加拿大漫画家，创办《格里普》并绘制针对首相麦克唐纳的辛辣讽刺画。"
+ },
+ {
+  "slug": "joseph-augustine-clarke",
+  "type": "person",
+  "title": "约瑟夫·奥古斯丁·克拉克（Joseph Augustine Clarke）",
+  "name_en": "Joseph Augustine Clarke",
+  "lines": "L213–L213",
+  "desc": "南肯辛顿毕业生，曾任孟买设计学院教师，1881 年成为布里斯班技术学院院长。"
+ },
+ {
+  "slug": "lucien-henry",
+  "type": "person",
+  "title": "吕西安·亨利（Lucien Henry）",
+  "name_en": "Lucien Henry",
+  "lines": "L207–L207",
+  "desc": "法国流亡者、维欧勒·勒·杜克的学生，在悉尼技术学院任教，以澳大利亚原生植物取代希腊罗马范式。"
+ },
+ {
+  "slug": "robert-coupland-harding",
+  "type": "person",
+  "title": "罗伯特·库普兰·哈丁（Robert Coupland Harding）",
+  "name_en": "Robert Coupland Harding",
+  "lines": "L322–L322",
+  "desc": "新西兰印刷商与获得国际承认的字体批评家，出版《哈丁新西兰年鉴》与《排字工》，推动印刷商协会建立。"
+ },
+ {
+  "slug": "samuel-thomas-gill",
+  "type": "person",
+  "title": "塞缪尔·托马斯·吉尔（Samuel Thomas Gill）",
+  "name_en": "Samuel Thomas Gill",
+  "lines": "L257–L257",
+  "desc": "澳大利亚早期商业艺术家，为殖民银行设计纸币，并在石板上直接作画，为书籍、地图与乐谱供稿。"
+ },
+ {
+  "slug": "wilfrid-laurier",
+  "type": "person",
+  "title": "威尔弗里德·劳雷尔（Wilfrid Laurier）",
+  "name_en": "Wilfrid Laurier",
+  "lines": "L37–L64",
+  "desc": "法裔加拿大总理，1896—1911 年执政，见证西部小麦繁荣，并在帝国会议上抵制加拿大自主权受限。"
+ },
+ {
+  "slug": "new-zealand",
+  "type": "place",
+  "title": "新西兰（New Zealand）",
+  "name_en": "New Zealand",
+  "lines": "L267–L312",
+  "desc": "南太平洋的英国开拓型殖民地，1840 年《怀唐伊条约》后成为英国殖民地，本章讨论毛利设计与 19 世纪制造、印刷业。"
+ },
+ {
+  "slug": "grip",
+  "type": "publication",
+  "title": "《格里普》（Grip）",
+  "name_en": "Grip",
+  "lines": "L94–L94",
+  "desc": "本戈 1873 年创办的政治讽刺周报，以线刻插图刊载针对麦克唐纳的讽刺画，后衍生格里普有限公司。"
+ },
+ {
+  "slug": "new-zealand-graphic",
+  "type": "publication",
+  "title": "《新西兰图景和妇女杂志》（The New Zealand Graphic and Ladies' Journal）",
+  "name_en": "The New Zealand Graphic and Ladies' Journal",
+  "lines": "L320–L320",
+  "desc": "1890 年面世的新西兰最早带插图刊物，雇用画家与摄影师，刊头含手写字体、调色盘与米诺娃侧像。"
+ },
+ {
+  "slug": "new-zealand-herald",
+  "type": "publication",
+  "title": "《新西兰先驱报》（The New Zealand Herald）",
+  "name_en": "The New Zealand Herald",
+  "lines": "L316–L316",
+  "desc": "1841 年首次出版的奥克兰报纸，1876 年与《南十字星日报》合并。"
+ },
+ {
+  "slug": "typo",
+  "type": "publication",
+  "title": "《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review）",
+  "name_en": "Typo: A Monthly Newspaper and Literary Review",
+  "lines": "L324–L324",
+  "desc": "哈丁 1887 年创办的印刷与排版月刊，大部分文字由其自撰，推动新西兰各主要城市成立印刷商协会。"
+ },
+ {
+  "slug": "maori",
+  "type": "term",
+  "title": "毛利人（Māori）",
+  "name_en": "Māori",
+  "lines": "L269–L269",
+  "desc": "来自南太平洋的波利尼西亚族群，约 1300 年起定居新西兰，以雕刻、亚麻织网、石骨鱼钩与杭吉土灶著称。"
+ },
+ {
+  "slug": "national-policy-canada",
+  "type": "term",
+  "title": "国家政策（National Policy）",
+  "name_en": "National Policy",
+  "lines": "L35–L35",
+  "desc": "麦克唐纳政府以保护关税发展本国工业、替代进口的经济政策，造就蒙特利尔－汉密尔顿制造业走廊。"
+ },
+ {
+  "slug": "billy-tea",
+  "type": "work",
+  "title": "比利茶（Billy Tea）",
+  "name_en": "Billy Tea",
+  "lines": "L259–L259",
+  "desc": "杰姆斯英格利斯公司 1888 年推出的茶叶品牌，以流浪袋鼠与比利壶商标及幽默广告著称。"
+ },
+ {
+  "slug": "coolgardie-safe",
+  "type": "work",
+  "title": "库尔加迪保冷食柜（Coolgardie Safe）",
+  "name_en": "Coolgardie Safe",
+  "lines": "L143–L143",
+  "desc": "1892 年在卡尔古利展示的蒸发冷却食柜，据称改装自原住民袋鼠皮肉食柜，后以钢架形式进入内陆家庭。"
+ },
+ {
+  "slug": "cree-syllabic-hymn-book",
+  "type": "work",
+  "title": "《克里语音节赞美诗》（Cree Syllabic Hymn Book）",
+  "name_en": "Cree Syllabic Hymn Book",
+  "lines": "L70–L70",
+  "desc": "埃文斯 1841 年印刷的克里语赞美诗，以旧茶叶盒铅衬制成单体字块排印。"
+ },
+ {
+  "slug": "furphy-water-cart",
+  "type": "work",
+  "title": "弗菲水车（Furphy Water Cart）",
+  "name_en": "Furphy Water Cart",
+  "lines": "L163–L163",
+  "desc": "车匠约翰·弗菲 1880 年代发明的钢制水箱马车，农用家用皆可，一战期间广泛用于为部队送水。"
+ },
+ {
+  "slug": "harris-open-binder",
+  "type": "work",
+  "title": "开放式捆扎机（Open Binder）",
+  "name_en": "Open Binder",
+  "lines": "L43–L43",
+  "desc": "哈里斯公司为捆扎麦秆设计的开放式捆扎机，优于后部闭合式，不受麦秆长度限制。"
+ },
+ {
+  "slug": "rotary-snowplow",
+  "type": "work",
+  "title": "扶轮雪犁（Rotary Snowplow）",
+  "name_en": "Rotary Snowplow",
+  "lines": "L33–L33",
+  "desc": "1869 年取得基本专利的机车扶轮雪犁，经莱斯利兄弟公司制成工作模型，用于加拿大东部与落基山除雪。"
+ },
+ {
+  "slug": "waka-hourua",
+  "type": "work",
+  "title": "瓦卡奥拉（Waka Hourua）",
+  "name_en": "Waka Hourua",
+  "lines": "L269–L269",
+  "desc": "毛利人乘坐来到新西兰的空心独木舟，靠许多桨手划行。"
+ },
+ {
+  "slug": "wanzer-sewing-machine",
+  "type": "work",
+  "title": "小万纳缝纫机（Little Wanzer）",
+  "name_en": "Little Wanzer",
+  "lines": "L51–L51",
+  "desc": "万纳公司 1862 年投产的自主型号缝纫机，至 1889 年前产量超过一百万台。"
+ },
+ {
+  "slug": "wheat-stripper",
+  "type": "work",
+  "title": "小麦剥离机（Wheat Stripper）",
+  "name_en": "Wheat Stripper",
+  "lines": "L139–L141",
+  "desc": "马拉机器，不切断麦秆而把麦穗剥下，1843 年展示，大幅缩短收割时间并改变小麦生产经济。"
+ }
+]

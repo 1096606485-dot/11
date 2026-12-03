@@ -1,0 +1,242 @@
+[
+ {
+  "slug": "march-first-movement-1919",
+  "type": "event",
+  "title": "三一运动（March First Movement, 1919）",
+  "name_en": "March First Movement",
+  "lines": "L475–L475",
+  "desc": "1919 年朝鲜大规模独立示威，二百余万人参与，多人被杀或被捕；殖民当局随后以宪兵改民兵并给予有限出版自由。OCR 误作“五一运动”。"
+ },
+ {
+  "slug": "kao-soap",
+  "type": "institution",
+  "title": "花王肥皂（Kao Soap）",
+  "name_en": "Kao Soap",
+  "lines": "L360–L366",
+  "desc": "1890 年由长濑创立，1910 年成为全国性肥皂品牌，以新月为标志并周期性更新；1931 年由伊藤主导广告改革，聘金丸与木村伊兵卫。"
+ },
+ {
+  "slug": "nippon-yusen-kaisha",
+  "type": "institution",
+  "title": "日本邮船（Nippon Yusen Kaisha）",
+  "name_en": "Nippon Yusen Kaisha",
+  "lines": "L143–L147",
+  "desc": "1885 年成立，1896 年合并两家船公司后成为远洋班轮垄断企业；1920 年代末建浅间丸、龙田丸，1930 年代转用国内设计师。"
+ },
+ {
+  "slug": "shichinin-no-kai",
+  "type": "institution",
+  "title": "七人会（Seven Men Society）",
+  "name_en": "Seven Men Society",
+  "lines": "L274–L274",
+  "desc": "1926 年由杉浦非水创办的设计师协会，目的在研究与记录美术设计，1927–1930 年发行《海报》并每年办国内外海报展。OCR 作“七人帮”。"
+ },
+ {
+  "slug": "fujishima-takeji",
+  "type": "person",
+  "title": "藤岛武二（Fujishima Takeji）",
+  "name_en": "Fujishima Takeji",
+  "lines": "L207–L213",
+  "desc": "洋画家与书籍封面设计师，为《明星》设计封面并借鉴穆夏；1901 年为与谢野晶子诗集绘箭穿心与女子面孔。"
+ },
+ {
+  "slug": "hamada-masuji",
+  "type": "person",
+  "title": "滨田增治（Hamada Masuji）",
+  "name_en": "Hamada Masuji",
+  "lines": "L270–L280",
+  "desc": "商业美术理论家，1926 年创办商业美术家协会，1930 年办《商业艺术》，主编 24 册《彻底的商业艺术家》图集。"
+ },
+ {
+  "slug": "hayakawa-tokuji",
+  "type": "person",
+  "title": "早川德次（Hayakawa Tokuji）",
+  "name_en": "Hayakawa Tokuji",
+  "lines": "L109–L111",
+  "desc": "夏普创始人，1925 年日本开办广播后生产矿石收音机“夏普-达因”，1928 年推出真空管机型，1932 年推出具艺术外观的夏普-达因 33。"
+ },
+ {
+  "slug": "itaya-hazan",
+  "type": "person",
+  "title": "板谷波山（Itaya Hazan）",
+  "name_en": "Itaya Hazan",
+  "lines": "L31–L31",
+  "desc": "陶艺家，从英国《工作室》杂志图片取用新艺术风格元素，是日本工艺界接受新艺术的最早案例之一。"
+ },
+ {
+  "slug": "kamekura-yusaku",
+  "type": "person",
+  "title": "龟仓雄策（Kamekura Yusaku）",
+  "name_en": "Kamekura Yusaku",
+  "lines": "L75–L75",
+  "desc": "平面设计师，曾在新建筑工艺学校学习并在花王广告部门工作，1938 年为芝浦汽车设计照片蒙太奇海报。OCR 姓名有讹。"
+ },
+ {
+  "slug": "kenmochi-isamu",
+  "type": "person",
+  "title": "剑持勇（Kenmochi Isamu）",
+  "name_en": "Kenmochi Isamu",
+  "lines": "L53–L53",
+  "desc": "东京高等工艺学校培养的设计师之一，后成为日本战后室内与家具设计代表人物。"
+ },
+ {
+  "slug": "kitazawa-rakuten",
+  "type": "person",
+  "title": "北泽乐天（Kitazawa Rakuten）",
+  "name_en": "Kitazawa Rakuten",
+  "lines": "L193–L193",
+  "desc": "日本最早的专业漫画家之一，1905 年创办《东京小精灵》，1902 年受美国连环画启发创作日本首部连环漫画。"
+ },
+ {
+  "slug": "kono-takashi",
+  "type": "person",
+  "title": "河野鹰思（Kono Takashi）",
+  "name_en": "Kono Takashi",
+  "lines": "L306–L310",
+  "desc": "松竹创意部长（1929 年起），以插画与紧凑字体革新电影海报；1931 年《女人和胡子》用毕加索式双重视角与粗体字构成平衡。"
+ },
+ {
+  "slug": "kuwasawa-yoko",
+  "type": "person",
+  "title": "桑泽洋子（Kuwasawa Yoko）",
+  "name_en": "Kuwasawa Yoko",
+  "lines": "L75–L75",
+  "desc": "山胁道子的学生，毕业后从事设计，1954 年以包豪斯为模型创办桑泽设计研究所。OCR 误作“川本优子”。"
+ },
+ {
+  "slug": "okuyama-gihachiro",
+  "type": "person",
+  "title": "奥山仪八郎（Okuyama Gihachiro）",
+  "name_en": "Okuyama Gihachiro",
+  "lines": "L297–L297",
+  "desc": "版画家与商业美术家，1931 年办东京广告艺术协会（后改东京广告创造者俱乐部），1930 年代为日本毛织设计融合浮世绘与哥特体的海报。"
+ },
+ {
+  "slug": "onchi-koshiro",
+  "type": "person",
+  "title": "恩地孝四郎（Onchi Koshiro）",
+  "name_en": "Onchi Koshiro",
+  "lines": "L228–L232",
+  "desc": "创作版画（sosaku hanga）之父与书籍设计师，设计逾千本书，重视文本与插画、字体与纸张的关系，1935 年创办《书籍之窗》。"
+ },
+ {
+  "slug": "sakakura-junzo",
+  "type": "person",
+  "title": "坂仓准三（Sakakura Junzo）",
+  "name_en": "Sakakura Junzo",
+  "lines": "L83–L83",
+  "desc": "建筑师，1931–1936 年在勒·柯布西耶工作室任助手，1937 年设计巴黎艺术与科技展日本馆，融合柯布手法与日本传统网格。"
+ },
+ {
+  "slug": "takehisa-yumeji",
+  "type": "person",
+  "title": "竹久梦二（Takehisa Yumeji）",
+  "name_en": "Takehisa Yumeji",
+  "lines": "L213–L213",
+  "desc": "自学成才的插画家，为报纸、杂志、明信片与乐谱作商业插图，并以包装布与花纹纸著称，被称作“现代的喜多川歌麿”。"
+ },
+ {
+  "slug": "manchuria",
+  "type": "place",
+  "title": "满洲（Manchuria）",
+  "name_en": "Manchuria",
+  "lines": "L397–L401",
+  "desc": "中国东北地区；1906 年南满洲铁道接管长春至大连铁路，1931 年被日军侵占后成为殖民工业与资源基地。"
+ },
+ {
+  "slug": "tokyo",
+  "type": "place",
+  "title": "东京（Tokyo）",
+  "name_en": "Tokyo",
+  "lines": "L89–L89",
+  "desc": "日本设计行政、百货、出版、广告与设计教育的中心；三越、资生堂、日本工房、工业艺术研究所（1930 年后）均设于此。"
+ },
+ {
+  "slug": "myojo",
+  "type": "publication",
+  "title": "《明星》（Myojo）",
+  "name_en": "Myojo",
+  "lines": "L207–L207",
+  "desc": "1900–1908 年刊行的文艺杂志，封面多由藤岛武二等画家设计，借新艺术与穆夏风格；1904 年曾刊穆夏专文。"
+ },
+ {
+  "slug": "shirakaba",
+  "type": "publication",
+  "title": "《白桦》（Shirakaba）",
+  "name_en": "Shirakaba",
+  "lines": "L207–L207",
+  "desc": "1910 年创刊的文艺杂志，封面设计者含英国陶艺家伯纳德·里奇，呈工艺美术而非新艺术趣味。"
+ },
+ {
+  "slug": "tokyo-puck",
+  "type": "publication",
+  "title": "《东京小精灵》（Tokyo Puck）",
+  "name_en": "Tokyo Puck",
+  "lines": "L191–L193",
+  "desc": "1905 年创刊的插画幽默杂志，以政治卡通与连环画为特色，借日本彩色印刷技术广泛发行，另有英文与中文版。"
+ },
+ {
+  "slug": "gothic-typeface",
+  "type": "term",
+  "title": "哥特体（Gothic Typeface）",
+  "name_en": "Gothic Typeface",
+  "lines": "L197–L197",
+  "desc": "1916 年出现的明朝体替代字体，源自英语“Gothic”对无衬线体的旧称；笔画无衬线、较明朝体更连续。"
+ },
+ {
+  "slug": "mincho-typeface",
+  "type": "term",
+  "title": "明朝体（Mincho Typeface）",
+  "name_en": "Mincho Typeface",
+  "lines": "L197–L197",
+  "desc": "日本印刷字体主系，源于 14 世纪明朝书法，涵盖汉字、平假名与片假名，并有粗体、斜体、延长、压缩与加轮廓等变体。"
+ },
+ {
+  "slug": "zaibatsu",
+  "type": "term",
+  "title": "财阀（Zaibatsu）",
+  "name_en": "Zaibatsu",
+  "lines": "L11–L11",
+  "desc": "以家族控股公司垂直整合银行、造船、炼铁、采矿与化工等行业的日本企业集团；四大为三井、三菱、住友与安田。"
+ },
+ {
+  "slug": "asama-maru",
+  "type": "work",
+  "title": "浅间丸（Asama Maru）",
+  "name_en": "Asama Maru",
+  "lines": "L143–L145",
+  "desc": "1929 年投入航线的日本邮船远洋班轮，由三菱造船建造，船内以英国贵族风格装修，餐厅与书室由伦敦华林与吉洛承制。"
+ },
+ {
+  "slug": "asia-express",
+  "type": "work",
+  "title": "亚细亚号特快列车（Asia Express）",
+  "name_en": "Asia Express",
+  "lines": "L401–L410",
+  "desc": "1934 年南满洲铁道运营的流线型特快，机车喷天蓝色与红色连杆对比，内饰采装饰艺术风格，是殖民现代化宣传的载体。"
+ },
+ {
+  "slug": "c51-pacific-locomotive",
+  "type": "work",
+  "title": "C51 型太平洋机车（C51 Pacific Locomotive）",
+  "name_en": "C51 Pacific Locomotive",
+  "lines": "L151–L153",
+  "desc": "1919–1928 年生产 300 余台的特快客运蒸汽机车，长锅炉与钟形烟囱置于大嵌板之间；1935 年试加金属外壳以减少阻力。"
+ },
+ {
+  "slug": "mitsubishi-a5m",
+  "type": "work",
+  "title": "三菱 A5M 战斗机（Mitsubishi A5M）",
+  "name_en": "Mitsubishi A5M",
+  "lines": "L179–L179",
+  "desc": "1935 年三菱设计的舰载战斗机，1936 年投产；与 G3M 一同被日本航空界视为追上世界标准。"
+ },
+ {
+  "slug": "sapporo-mannequin-poster-1935",
+  "type": "work",
+  "title": "札幌人体模型展海报（Sapporo Mannequin Exhibition Poster）",
+  "name_en": "Sapporo Mannequin Exhibition Poster",
+  "lines": "L376–L376",
+  "desc": "1935 年原弘为札幌人体模型展设计的海报，白底夹杂日文与英文，用木村伊兵卫拍摄的模特照片，并在颈部加绘彩色围巾添诗意。"
+ }
+]

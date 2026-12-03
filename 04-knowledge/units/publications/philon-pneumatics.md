@@ -1,6 +1,6 @@
 ---
-title: 《气体力学》（Pneumatics, Philon）
-name_en: Pneumatics
+title: 《气体力学》（Philon’s Pneumatics）
+name_en: Philon's Pneumatics
 name_original: Πνευματικά
 language_original: el
 type: publication

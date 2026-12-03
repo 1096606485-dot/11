@@ -1,0 +1,298 @@
+[
+ {
+  "slug": "istanbul-exhibition-1863",
+  "type": "event",
+  "title": "伊斯坦布尔奥斯曼博览会（Istanbul Ottoman Exposition, 1863）",
+  "name_en": "Istanbul Ottoman Exposition",
+  "lines": "L442–L442",
+  "desc": "1863 年伊斯坦布尔举办的奥斯曼博览会，主展馆分手工、染织、工业产品、家具、皮革与织毯等部，外国机器置于附馆。"
+ },
+ {
+  "slug": "paris-cigarette-poster-competition-1900",
+  "type": "event",
+  "title": "“巴黎”牌香烟海报设计大赛（Paris Cigarette Poster Competition, 1900）",
+  "name_en": "Paris Cigarette Poster Competition",
+  "lines": "L240–L242",
+  "desc": "马格瑞特 1900 年在布宜诺斯艾利斯组织的全国及国际海报竞赛，产生 500 种设计；欧洲设计师获前三名，科利瓦迪诺获第四。"
+ },
+ {
+  "slug": "treaty-of-nanjing-1842",
+  "type": "event",
+  "title": "《南京条约》（Treaty of Nanjing, 1842）",
+  "name_en": "Treaty of Nanjing",
+  "lines": "L352–L352",
+  "desc": "1842 年鸦片战争后签订，主要条款为香港割让英国与中国开放上海、宁波、福州、厦门、广州五处通商口岸。"
+ },
+ {
+  "slug": "treaty-of-shimonoseki-1895",
+  "type": "event",
+  "title": "《马关条约》（Treaty of Shimonoseki, 1895）",
+  "name_en": "Treaty of Shimonoseki",
+  "lines": "L370–L370",
+  "desc": "1895 年中日甲午战争后签订，使外国在通商口岸设厂合法化，推动消费品工厂（化妆品、肥皂、食品、家具）增多。"
+ },
+ {
+  "slug": "imprensa-regia",
+  "type": "institution",
+  "title": "皇家印刷所（Imprensa Régia）",
+  "name_en": "Imprensa Régia",
+  "lines": "L214–L214",
+  "desc": "若昂六世 1808 年在里约建立的皇家印刷所，出版巴西第一份报纸《里约热内卢公报》。"
+ },
+ {
+  "slug": "kanazawa-industrial-school",
+  "type": "institution",
+  "title": "金泽工业学校（Kanazawa Industrial School）",
+  "name_en": "Kanazawa Industrial School",
+  "lines": "L294–L296",
+  "desc": "纳富介次郎 1887 年建立的技术学校，设绘画、美术工艺与普通工艺三部，分别训练产品表面绘画、雕刻/刺绣与日常用品设计。"
+ },
+ {
+  "slug": "qajar-dynasty",
+  "type": "institution",
+  "title": "恺加王朝（Qajar Dynasty）",
+  "name_en": "Qajar Dynasty",
+  "lines": "L495–L495",
+  "desc": "1794—1924 年统治波斯的王朝；纳歇尔-丁国王时期开始以西方科技与教育推动现代化。"
+ },
+ {
+  "slug": "amir-kabir",
+  "type": "person",
+  "title": "阿米尔·卡比尔（Amir Kabir）",
+  "name_en": "Amir Kabir",
+  "lines": "L495–L495",
+  "desc": "纳歇尔-丁国王的首相，建立波斯第一所现代化大学 Dar-al-Fonun 与工艺技术学校，推动外贸与德黑兰商贸市场。"
+ },
+ {
+  "slug": "angelo-agostini",
+  "type": "person",
+  "title": "安吉洛·阿格斯蒂尼（Ângelo Agostini）",
+  "name_en": "Ângelo Agostini",
+  "lines": "L232–L232",
+  "desc": "意大利出生的巴西漫画家、记者与编辑（1843—1910），1876 年创办《图画评论》并任编辑二十年，创作早期连环画《尼奥·金历险记》。"
+ },
+ {
+  "slug": "francisco-de-paula-brito",
+  "type": "person",
+  "title": "弗朗西斯科·德·保拉·布里托（Francisco de Paula Brito）",
+  "name_en": "Francisco de Paula Brito",
+  "lines": "L228–L228",
+  "desc": "巴西早期出版商与设计师（1809—1861），原为国家印刷局学徒，1831—1861 年在里约经营印刷工坊，成为知识分子与音乐家聚集地。"
+ },
+ {
+  "slug": "friedrich-heinrich-carls",
+  "type": "person",
+  "title": "弗里德里希·海因里希·卡尔（Friedrich Heinrich Carls）",
+  "name_en": "Friedrich Heinrich Carls",
+  "lines": "L234–L234",
+  "desc": "德国出生的累西腓平版印刷商（1808—1894），公司承印公文、地图、乐谱、肖像与画报，并以雪茄商标设计著称。"
+ },
+ {
+  "slug": "henrique-fleuiss",
+  "type": "person",
+  "title": "恩里克·弗洛伊士（Henrique Fleuiss）",
+  "name_en": "Henrique Fleuiss",
+  "lines": "L230–L230",
+  "desc": "德国出生、1858 年抵巴西的艺术家与出版人（1824—1882），与兄弟及卡洛斯·林德建立平版印刷所，创办《图画周刊》。"
+ },
+ {
+  "slug": "joao-vi",
+  "type": "person",
+  "title": "若昂六世（João VI）",
+  "name_en": "João VI",
+  "lines": "L214–L214",
+  "desc": "葡萄牙国王，1807 年为避拿破仑迁居里约热内卢，携印刷机并下令建立皇家印刷所，推动巴西印刷业正式发展。"
+ },
+ {
+  "slug": "julio-ruelas",
+  "type": "person",
+  "title": "胡里奥·鲁拉斯（Julio Ruelas）",
+  "name_en": "Julio Ruelas",
+  "lines": "L46–L210",
+  "desc": "墨西哥画家与插图家（1870—1907），1898—1911 年《现代评论》首席插图家；在卡尔斯鲁厄受克林格尔、施图克与伯克林影响。"
+ },
+ {
+  "slug": "kang-youwei",
+  "type": "person",
+  "title": "康有为（Kang Youwei）",
+  "name_en": "Kang Youwei",
+  "lines": "L368–L368",
+  "desc": "晚清改革者（1858—1927），甲午战争后呼吁效法明治日本，组织商品交易会、创办商务学校并鼓励民办企业。"
+ },
+ {
+  "slug": "li-hongzhang",
+  "type": "person",
+  "title": "李鸿章（Li Hongzhang）",
+  "name_en": "Li Hongzhang",
+  "lines": "L360–L362",
+  "desc": "晚清重臣（1823—1901），协助曾国藩建立江南制造局，并提携招商局轮船公司等民用工业。"
+ },
+ {
+  "slug": "manuel-malagrida",
+  "type": "person",
+  "title": "曼努埃尔·马格瑞特（Manuel Malagrida）",
+  "name_en": "Manuel Malagrida",
+  "lines": "L240–L242",
+  "desc": "西班牙移民企业家（1864—1946），1900 年为“巴黎”牌阿根廷香烟组织全国及国际海报设计大赛，共产生 500 种招贴。"
+ },
+ {
+  "slug": "manuel-manilla",
+  "type": "person",
+  "title": "曼努埃尔·马尼拉（Manuel Manilla）",
+  "name_en": "Manuel Manilla",
+  "lines": "L44–L44",
+  "desc": "墨西哥刻工（约 1830—1895），阿罗约印刷所的著名刻工，波萨达从其学习锌版雕刻，并为出版商创作通俗插图。"
+ },
+ {
+  "slug": "notomi-kaijiro",
+  "type": "person",
+  "title": "纳富介次郎（Notomi Kaijiro）",
+  "name_en": "Notomi Kaijiro",
+  "lines": "L294–L296",
+  "desc": "日本第一代设计教育家（1844—1918），1887 年建立金泽工业学校，1898 年创办香川县工艺学校，推动工艺与设计的区分。"
+ },
+ {
+  "slug": "pio-collivadino",
+  "type": "person",
+  "title": "佩奥·科利瓦迪诺（Pío Collivadino）",
+  "name_en": "Pío Collivadino",
+  "lines": "L242–L242",
+  "desc": "阿根廷现代主义画家（1869—1945），拒绝学院写实，在 1900 年香烟海报大赛获第四名；招贴以新艺术字体叠加叙事图像。"
+ },
+ {
+  "slug": "wu-youru",
+  "type": "person",
+  "title": "吴友如（Wu Youru）",
+  "name_en": "Wu Youru",
+  "lines": "L385–L389",
+  "desc": "晚清画家（生年不详—1893），《点石斋画报》首席画家，兼作商业插图；1890 年另创《飞影阁画报》，其现代生活与美女图像影响月份牌。"
+ },
+ {
+  "slug": "yaqub-sanu",
+  "type": "person",
+  "title": "雅库布·萨努（Yaqub Sanu）",
+  "name_en": "Yaqub Sanu",
+  "lines": "L455–L455",
+  "desc": "埃及出生的剧作家与民族主义记者（1839—1912），别名阿布·纳达拉/詹姆斯·萨努阿，1877 年创办带漫画的《阿布·纳达拉》。"
+ },
+ {
+  "slug": "zeng-guofan",
+  "type": "person",
+  "title": "曾国藩（Zeng Guofan）",
+  "name_en": "Zeng Guofan",
+  "lines": "L360–L360",
+  "desc": "晚清重臣（1811—1872），试图调和儒家价值与中国现代化需求，1864—1865 年间与李鸿章在上海建立江南制造局。"
+ },
+ {
+  "slug": "buenos-aires",
+  "type": "place",
+  "title": "布宜诺斯艾利斯（Buenos Aires）",
+  "name_en": "Buenos Aires",
+  "lines": "L240–L240",
+  "desc": "阿根廷首都与拉美最强经济体中心；1900 年香烟海报竞赛与《面孔和面具》等刊物所在地，新艺术影响显著。"
+ },
+ {
+  "slug": "recife",
+  "type": "place",
+  "title": "累西腓（Recife）",
+  "name_en": "Recife",
+  "lines": "L234–L234",
+  "desc": "巴西东北部港口城市与印刷/商业美术中心；1834 年建立第一所平版印刷所，后成为雪茄商标设计重镇。"
+ },
+ {
+  "slug": "tehran",
+  "type": "place",
+  "title": "德黑兰（Tehran）",
+  "name_en": "Tehran",
+  "lines": "L495–L495",
+  "desc": "恺加王朝首都与波斯现代化中心；Dar-al-Fonun、政府印刷局与商贸市场所在地。"
+ },
+ {
+  "slug": "abou-naddara",
+  "type": "publication",
+  "title": "《阿布·纳达拉》（Abou Naddara）",
+  "name_en": "Abou Naddara",
+  "lines": "L455–L455",
+  "desc": "1877 年在埃及出版的第一本带漫画的阿拉伯语杂志，编辑为雅库布·萨努，因讽刺奥斯曼统治者与英国人而遭打压。"
+ },
+ {
+  "slug": "al-waqai-al-misriyyah",
+  "type": "publication",
+  "title": "《政府公报》（al-Waqa'i al-Misriyyah）",
+  "name_en": "al-Waqa'i al-Misriyyah",
+  "lines": "L455–L455",
+  "desc": "1828 年在埃及发行的第一份阿拉伯语报纸，与翻译学校共同构成埃及了解西方思想的印刷渠道。"
+ },
+ {
+  "slug": "hanimlara-mahsus-gazette",
+  "type": "publication",
+  "title": "《女子公报》（Hanimlara Mahsus Gazette）",
+  "name_en": "Hanimlara Mahsus Gazette",
+  "lines": "L489–L489",
+  "desc": "奥斯曼帝国廉价妇女画报，促销土耳其工厂产品与本地零售商，广告以华美书法与插图呈现；弗赖尔森视其为对欧洲制造商的抵触。"
+ },
+ {
+  "slug": "revista-ilustrada",
+  "type": "publication",
+  "title": "《图画评论》（Revista Ilustrada）",
+  "name_en": "Revista Ilustrada",
+  "lines": "L232–L232",
+  "desc": "阿格斯蒂尼 1876 年创办的里约画报，发行二十年，刊载讽刺画与系列绘画《泽·凯波拉历险记》。"
+ },
+ {
+  "slug": "revista-moderna",
+  "type": "publication",
+  "title": "《现代评论》（Revista Moderna）",
+  "name_en": "Revista Moderna",
+  "lines": "L46–L46",
+  "desc": "1898—1911 年在墨西哥城发行的文学与诗歌杂志，呈现当时最先进的现代思想，鲁拉斯任首席插图家。"
+ },
+ {
+  "slug": "semana-ilustrada",
+  "type": "publication",
+  "title": "《图画周刊》（Semana Ilustrada）",
+  "name_en": "Semana Ilustrada",
+  "lines": "L230–L230",
+  "desc": "弗洛伊士 1860 年创办的巴西首批重要画报之一，效法《伦敦新闻画报》，记录里约城市生活与风俗。"
+ },
+ {
+  "slug": "banzuke",
+  "type": "term",
+  "title": "番付（Banzuke）",
+  "name_en": "Banzuke",
+  "lines": "L330–L330",
+  "desc": "用于公告歌舞伎表演或相扑比赛的早期招贴，因信息量大而区别于一般商业广告；图15.06 为 1815 年剧院番付。"
+ },
+ {
+  "slug": "bijutsu",
+  "type": "term",
+  "title": "美术（Bijutsu）",
+  "name_en": "Bijutsu",
+  "lines": "L292–L292",
+  "desc": "明治时代创制的术语，用以指称西方“视觉艺术”概念，与固有工艺（kogei）相对立。"
+ },
+ {
+  "slug": "kawaraban",
+  "type": "term",
+  "title": "瓦版画（Kawaraban）",
+  "name_en": "Kawaraban",
+  "lines": "L306–L306",
+  "desc": "佩里来航后出现的宽幅木版印刷品，以喜剧化方式描绘有新闻价值的事件，被视为明治报刊与读卖瓦版的前身。"
+ },
+ {
+  "slug": "kogei",
+  "type": "term",
+  "title": "工艺（Kōgei）",
+  "name_en": "Kogei",
+  "lines": "L292–L292",
+  "desc": "日本固有术语，意为技能学习，明治时期意思接近“实用艺术”，与引入的美术（bijutsu）相对。"
+ },
+ {
+  "slug": "levha",
+  "type": "term",
+  "title": "莱夫哈（Levha，书法匾）",
+  "name_en": "Levha",
+  "lines": "L491–L491",
+  "desc": "书写于纸张、悬挂于清真寺、住宅与商业场所的书法铭文；石刻铭文则装饰学校、僧舍、图书馆、浴室、喷泉与墓碑。"
+ }
+]

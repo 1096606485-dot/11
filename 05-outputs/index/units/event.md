@@ -1,0 +1,185 @@
+# 事件（181）
+
+> 类型 `event`；按标题排序。
+
+- [1377 年《直指》金属活字印刷（Jikji Printed with Metal Type, 1377）](../../../04-knowledge/units/events/1377-jikji-printing.md) · Jikji Printed with Metal Type, 1377 — 马格林 · 1 关系
+- [1388 年英国反污染法案（1388 English Anti-Pollution Act）](../../../04-knowledge/units/events/1388-anti-pollution-act.md) · 1388 English Anti-Pollution Act — 马格林 · 0 关系
+- [1446 年训民正音颁布（Promulgation of Hangul, 1446）](../../../04-knowledge/units/events/1446-hangul-promulgation.md) · Promulgation of Hangul, 1446 — 马格林 · 2 关系
+- [1453 年君士坦丁堡陷落（Conquest of Constantinople, 1453）](../../../04-knowledge/units/events/1453-conquest-of-constantinople.md) · Conquest of Constantinople — 马格林 · 4 关系
+- [1455 年古腾堡《圣经》出版（Gutenberg Bible, 1455）](../../../04-knowledge/units/events/1455-gutenberg-bible.md) · Gutenberg Bible, 1455 — 马格林 · 4 关系
+- [1472 年葡萄牙人抵达刚果（Portuguese Arrive in Kongo, 1472）](../../../04-knowledge/units/events/1472-portuguese-arrive-congo.md) · Portuguese Arrive in Kongo, 1472 — 马格林 · 0 关系
+- [1514 年第一本活字阿拉伯语书（First Arabic Printed Book, 1514）](../../../04-knowledge/units/events/1514-first-arabic-printed-book.md) · First Arabic Printed Book — 马格林 · 2 关系
+- [1516–1517 年马木路克征服（Mamluk Conquest, 1516–1517）](../../../04-knowledge/units/events/1516-1517-mamluk-conquest.md) · Mamluk Conquest — 马格林 · 2 关系
+- [1517 年《九十五条论纲》（Ninety-five Theses, 1517）](../../../04-knowledge/units/events/1517-ninety-five-theses.md) · Ninety-five Theses, 1517 — 马格林 · 3 关系
+- [1519 年科尔蒂斯抵达墨西哥（Cortés Arrives in Mexico, 1519）](../../../04-knowledge/units/events/1519-cortes-arrives-mexico.md) · Cortés Arrives in Mexico, 1519 — 马格林 · 2 关系
+- [1521 年特诺奇提特兰陷落（Fall of Tenochtitlan, 1521）](../../../04-knowledge/units/events/1521-fall-of-tenochtitlan.md) · Fall of Tenochtitlan, 1521 — 马格林 · 3 关系
+- [1533 年印加被征服（Conquest of the Inca, 1533）](../../../04-knowledge/units/events/1533-conquest-of-inca.md) · Conquest of the Inca, 1533 — 马格林 · 2 关系
+- [1538 年墨西哥第一家印刷所建立（First Printing Press in Mexico, 1538）](../../../04-knowledge/units/events/1538-first-printing-press-mexico.md) · First Printing Press in Mexico, 1538 — 马格林 · 3 关系
+- [1556 年印度第一本印刷图书（First Printed Book in Goa, 1556）](../../../04-knowledge/units/events/1556-first-book-goa.md) · First Printed Book in Goa, 1556 — 马格林 · 2 关系
+- [1592 年日本侵朝（Japanese Invasion of Korea, 1592）](../../../04-knowledge/units/events/1592-japanese-invasion-korea.md) · Japanese Invasion of Korea, 1592 — 马格林 · 1 关系
+- [1607 年詹姆斯敦建立（Jamestown Founded, 1607）](../../../04-knowledge/units/events/1607-jamestown-founded.md) · Jamestown Founded, 1607 — 马格林 · 1 关系
+- [1633–1639 年锁国令（Sakoku Edicts, 1633–1639）](../../../04-knowledge/units/events/1633-1639-sakoku-edicts.md) · Sakoku Edicts, 1633–1639 — 马格林 · 2 关系
+- [1729 年穆特菲卡印刷所设立（Muteferrika Press, 1729）](../../../04-knowledge/units/events/1729-muteferrika-press.md) · Muteferrika Press — 马格林 · 2 关系
+- [1743 年穆特菲卡出版 17 种书（Muteferrika's 17 Books, 1743）](../../../04-knowledge/units/events/1743-muteferrika-17-books.md) · Muteferrika's 17 Books — 马格林 · 2 关系
+- [1754 年《加入或灭亡》刊布（Join or Die Published, 1754）](../../../04-knowledge/units/events/1754-join-or-die.md) · Join or Die Published, 1754 — 马格林 · 2 关系
+- [1776 年《独立宣言》通过（Declaration of Independence, 1776）](../../../04-knowledge/units/events/1776-declaration-of-independence.md) · Declaration of Independence, 1776 — 马格林 · 3 关系
+- [1835—1836 年特选委员会调查（Select Committee Inquiry）](../../../04-knowledge/units/events/select-committee-1835-1836.md) · Select Committee Inquiry — 马格林 · 0 关系
+- [1851 年万国工业博览会（The Great Exhibition of 1851）](../../../04-knowledge/units/events/great-exhibition-1851.md) · The Great Exhibition of the Works of Industry of All Nations — 马格林 · 10 关系
+- [1851 年威尔逊史前专著（Wilson's 1851 Prehistory Book）](../../../04-knowledge/units/events/wilson-1851-prehistory-publication.md) · Wilson's 1851 Prehistory Book — 马格林 · 1 关系
+- [1851 年水晶宫希腊馆（Greek Pavilion, 1851）](../../../04-knowledge/units/events/greek-pavilion-1851.md) · Greek Pavilion at the Crystal Palace — 马格林 · 3 关系
+- [1853 年佩里来航（Perry Expedition, 1853）](../../../04-knowledge/units/events/1853-perry-expedition.md) · Perry Expedition, 1853 — 马格林 · 1 关系
+- [1855 年巴黎世界博览会（Exposition Universelle, 1855）](../../../04-knowledge/units/events/paris-exposition-1855.md) · Exposition Universelle de 1855 — 马格林 · 2 关系
+- [1862 年伦敦国际博览会（London International Exhibition of 1862）](../../../04-knowledge/units/events/london-international-exhibition-1862.md) · London International Exhibition of 1862 — 马格林 · 2 关系
+- [1867 年加拿大联邦（Canadian Confederation, 1867）](../../../04-knowledge/units/events/canadian-confederation-1867.md) · Canadian Confederation — 马格林 · 1 关系
+- [1867 年巴黎世界博览会（Exposition Universelle, 1867）](../../../04-knowledge/units/events/paris-exposition-1867.md) · Exposition Universelle de 1867 — 马格林 · 2 关系
+- [1873 年维也纳世界博览会（Vienna World's Fair, 1873）](../../../04-knowledge/units/events/vienna-world-exhibition-1873.md) · Vienna World's Fair — 马格林 · 1 关系
+- [1876 年德国艺术与工业博览会（German Art and Industry Exhibition, 1876）](../../../04-knowledge/units/events/german-art-industry-exhibition-1876.md) · German Art and Industry Exhibition — 马格林 · 1 关系
+- [1876 年费城百年博览会（Centennial Exhibition）](../../../04-knowledge/units/events/1876-centennial-exhibition.md) · Centennial Exhibition of 1876 — 马格林 · 2 关系
+- [1878 年巴黎世界博览会（Exposition Universelle, 1878）](../../../04-knowledge/units/events/paris-exposition-1878.md) · Exposition Universelle de 1878 — 马格林 · 1 关系
+- [1883 年斋浦尔展览（Jaipur Exhibition of 1883）](../../../04-knowledge/units/events/jaipur-exhibition-1883.md) · Jaipur Exhibition of 1883 — 马格林 · 2 关系
+- [1888 年北欧工业、农业和艺术博览会（Nordic Industrial, Agricultural and Art Exhibition, 1888）](../../../04-knowledge/units/events/nordic-industrial-exhibition-1888.md) · Nordic Industrial, Agricultural and Art Exhibition — 马格林 · 1 关系
+- [1888 年墨尔本百年国际展（Melbourne Centennial International Exhibition, 1888）](../../../04-knowledge/units/events/melbourne-centennial-exhibition-1888.md) · Melbourne Centennial International Exhibition — 马格林 · 2 关系
+- [1889 年巴黎世界博览会（Exposition Universelle, 1889）](../../../04-knowledge/units/events/paris-exposition-1889.md) · Exposition Universelle de 1889 — 马格林 · 1 关系
+- [1891 年布鲁塞尔艺术与手工艺展（Brussels Exhibition, 1891）](../../../04-knowledge/units/events/brussels-exhibition-1891.md) · Brussels Arts and Crafts Exhibition — 马格林 · 1 关系
+- [1893 年世界哥伦比亚博览会（World's Columbian Exposition）](../../../04-knowledge/units/events/1893-worlds-columbian-exposition.md) · World's Columbian Exposition — 马格林 · 1 关系
+- [1897 年布鲁塞尔国际博览会刚果展（Congo Exhibition）](../../../04-knowledge/units/events/congo-exhibition-1897.md) · Congo Exhibition at the 1897 Brussels International Exposition — 马格林 · 3 关系
+- [1898 年《巴黎条约》（Treaty of Paris, 1898）](../../../04-knowledge/units/events/treaty-of-paris-1898.md) · Treaty of Paris — 马格林 · 1 关系
+- [1902 年河内博览会（Hanoi Exposition, 1902）](../../../04-knowledge/units/events/hanoi-exposition-1902.md) · Hanoi Exposition — 马格林 · 3 关系
+- [1902 年都灵博览会（Turin Exhibition）](../../../04-knowledge/units/events/turin-exhibition-1902.md) · Turin Exhibition of 1902 — 马格林 · 1 关系
+- [1905 年俄国革命（Russian Revolution of 1905）](../../../04-knowledge/units/events/1905-revolution.md) · Russian Revolution of 1905 — 马格林 · 2 关系
+- [1905 年孟加拉分治（Partition of Bengal, 1905）](../../../04-knowledge/units/events/bengal-partition-1905.md) · Partition of Bengal — 马格林 · 1 关系
+- [1914 年三宝垄殖民地博览会（Semarang Colonial Exposition, 1914）](../../../04-knowledge/units/events/semarang-colonial-exposition-1914.md) · Semarang Colonial Exposition — 马格林 · 2 关系
+- [1917 年十月革命（October Revolution, 1917）](../../../04-knowledge/units/events/october-revolution-1917.md) · October Revolution — 马格林 · 2 关系
+- [1918 年停战（Armistice of 1918）](../../../04-knowledge/units/events/armistice-1918.md) · Armistice of 1918 — 马格林 · 1 关系
+- [1918 年苏俄宪法（RSFSR Constitution, 1918）](../../../04-knowledge/units/events/1918-rsfsr-constitution.md) · RSFSR Constitution — 马格林 · 1 关系
+- [1920 年泛美建筑师大会（Pan American Congress of Architects, 1920）](../../../04-knowledge/units/events/pan-american-congress-of-architects-1920.md) · Pan American Congress of Architects, 1920 — 马格林 · 1 关系
+- [1923 年全联盟农业展览会（All-Union Agricultural Exhibition, 1923）](../../../04-knowledge/units/events/1923-agricultural-exhibition.md) · All-Union Agricultural Exhibition — 马格林 · 2 关系
+- [1923 年包豪斯展览（Bauhaus Exhibition 1923）](../../../04-knowledge/units/events/1923-bauhaus-exhibition.md) · Bauhaus Exhibition 1923 — 马格林 · 3 关系
+- [1923 年恶性通货膨胀（Hyperinflation 1923）](../../../04-knowledge/units/events/1923-hyperinflation.md) · Hyperinflation 1923 — 马格林 · 0 关系
+- [1924 年儿童文学法令（Children's Literature Decree, 1924）](../../../04-knowledge/units/events/1924-children-literature-decree.md) · Children's Literature Decree — 马格林 · 1 关系
+- [1925 年巴黎国际装饰艺术与现代工业博览会（Exposition Internationale des Arts Décoratifs, 1925）](../../../04-knowledge/units/events/exposition-internationale-1925.md) · Exposition Internationale des Arts Décoratifs et Industriels Modernes — 马格林 · 4 关系
+- [1925 年巴黎装饰艺术博览会（Paris Exposition, 1925）](../../../04-knowledge/units/events/1925-paris-expo.md) · Paris Exposition of Decorative Arts, 1925 — 马格林 · 2 关系
+- [1925 年暹罗王国展览会（Siamese Kingdom Exhibition, 1925）](../../../04-knowledge/units/events/1925-siamese-kingdom-exhibition.md) · Siamese Kingdom Exhibition — 马格林 · 2 关系
+- [1927 年全联盟印刷展览（All-Union Polygraphic Exhibition, 1927）](../../../04-knowledge/units/events/1927-polygraphic-exhibition.md) · All-Union Polygraphic Exhibition — 马格林 · 2 关系
+- [1928 年国货展（National Goods Exhibition, 1928）](../../../04-knowledge/units/events/1928-national-goods-exhibition.md) · National Goods Exhibition — 马格林 · 2 关系
+- [1929 年巴塞罗那博览会德国馆（Barcelona Pavilion 1929）](../../../04-knowledge/units/events/1929-barcelona-pavilion.md) · Barcelona Pavilion 1929 — 马格林 · 1 关系
+- [1929 年殖民地发展法案（Colonial Development Act 1929）](../../../04-knowledge/units/events/colonial-development-act-1929.md) · Colonial Development Act 1929 — 马格林 · 2 关系
+- [1930 年 Vkhutemas 关闭（Vkhutemas Closed, 1930）](../../../04-knowledge/units/events/1930-vkhutemas-closed.md) · Vkhutemas Closed — 马格林 · 1 关系
+- [1930 年斯德哥尔摩博览会（Stockholm Exhibition 1930）](../../../04-knowledge/units/events/stockholm-exhibition-1930.md) · Stockholm Exhibition 1930 — 马格林 · 2 关系
+- [1930年慕尼黑前卫海报展（Plakate der Avantgarde）](../../../04-knowledge/units/events/1930-munich-avant-garde-poster-exhibition.md) · Plakate der Avantgarde — 王受之 · 0 关系
+- [1931 年巴黎国际殖民地展（Exposition Coloniale Internationale, 1931）](../../../04-knowledge/units/events/exposition-coloniale-1931.md) · Exposition Coloniale Internationale — 马格林 · 2 关系
+- [1932 年暹罗政变（Siamese Coup of 1932）](../../../04-knowledge/units/events/1932-siamese-coup.md) · Siamese Coup of 1932 — 马格林 · 2 关系
+- [1933 年包豪斯关闭（Bauhaus Closure 1933）](../../../04-knowledge/units/events/1933-bauhaus-closed.md) · Bauhaus Closure 1933 — 马格林 · 1 关系
+- [1933 年多兰大厅英国工业艺术展（Dorland Hall Exhibition）](../../../04-knowledge/units/events/1933-dorland-hall-exhibition.md) · Dorland Hall Exhibition — 马格林 · 4 关系
+- [1935 年“工业中的英国艺术”展（British Art in Industry）](../../../04-knowledge/units/events/1935-british-art-in-industry-exhibition.md) · British Art in Industry — 马格林 · 1 关系
+- [1935 年台湾博览会（Taiwan Exhibition, 1935）](../../../04-knowledge/units/events/taiwan-exhibition-1935.md) · Taiwan Exhibition — 马格林 · 1 关系
+- [1936 年约翰内斯堡帝国展览（Johannesburg Empire Exhibition, 1936）](../../../04-knowledge/units/events/johannesburg-empire-exhibition-1936.md) · Johannesburg Empire Exhibition — 马格林 · 1 关系
+- [1937 年巴黎国际博览会（Exposition Internationale, 1937）](../../../04-knowledge/units/events/exposition-internationale-1937.md) · Exposition Internationale des Arts et Techniques dans la Vie Moderne — 马格林 · 3 关系
+- [1939—1940 纽约世界博览会（New York World's Fair）](../../../04-knowledge/units/events/new-york-worlds-fair-1939.md) · New York World's Fair — 马格林 · 6 关系
+- [1958年布鲁塞尔世界博览会（Brussels World Fair 1958）](../../../04-knowledge/units/events/brussels-world-fair-1958.md) · Brussels World Fair 1958 — 王受之 · 1 关系
+- [1968年墨西哥城夏季奥运会（1968 Mexico City Summer Olympics）](../../../04-knowledge/units/events/1968-mexico-city-olympiad.md) · 1968 Mexico City Summer Olympics — 王受之 · 2 关系
+- [1972年慕尼黑夏季奥运会（1972 Munich Summer Olympics）](../../../04-knowledge/units/events/1972-munich-olympiad.md) · 1972 Munich Summer Olympics — 王受之 · 2 关系
+- [1974年联邦设计改进计划启动（FDIP Launch, 1974）](../../../04-knowledge/units/events/fdip-1974.md) · FDIP Launch 1974 — 王受之 · 0 关系
+- [1984年洛杉矶夏季奥运会（1984 Los Angeles Summer Olympics）](../../../04-knowledge/units/events/1984-los-angeles-olympiad.md) · 1984 Los Angeles Summer Olympics — 王受之 · 2 关系
+- [“争取胜利”V 运动（V for Victory Campaign）](../../../04-knowledge/units/events/v-for-victory-campaign.md) · V for Victory Campaign — 马格林 · 1 关系
+- [“安全漫游者”问世（Rover Safety Launch, 1885）](../../../04-knowledge/units/events/rover-safety-launch-1885.md) · Rover Safety Launch — 马格林 · 1 关系
+- [“巴黎”牌香烟海报设计大赛（Paris Cigarette Poster Competition, 1900）](../../../04-knowledge/units/events/paris-cigarette-poster-competition-1900.md) · Paris Cigarette Poster Competition — 马格林 · 2 关系
+- [“带刺的心灵之夜”（Soirée du Cœur à Barbe, 1923）](../../../04-knowledge/units/events/soiree-coeur-a-barbe-1923.md) · Soirée du Cœur à Barbe — 马格林 · 3 关系
+- [“战争中的法国”展览（France at War）](../../../04-knowledge/units/events/france-at-war-exhibition-1940.md) · France at War — 王受之 · 1 关系
+- [“战争之窗”展览（Windows on The War）](../../../04-knowledge/units/events/windows-on-the-war-2011.md) · Windows on The War — 王受之 · 1 关系
+- [“无装饰的形式”展（Form ohne Ornament, 1924）](../../../04-knowledge/units/events/1924-form-ohne-ornament.md) · Form ohne Ornament — 马格林 · 0 关系
+- [“纸板参战”广告活动（Paperboard Goes to War）](../../../04-knowledge/units/events/paperboard-goes-to-war.md) · Paperboard Goes to War — 王受之 · 3 关系
+- [“艺术与手工艺”术语确立（Coining of “Arts and Crafts”, 1887）](../../../04-knowledge/units/events/arts-and-crafts-term-1887.md) · Coining of Arts and Crafts — 马格林 · 1 关系
+- [“西方人的伟大理念”广告活动（Great Ideas of Western Man）](../../../04-knowledge/units/events/great-ideas-of-western-man.md) · Great Ideas of Western Man — 王受之 · 2 关系
+- [《南京条约》（Treaty of Nanjing, 1842）](../../../04-knowledge/units/events/treaty-of-nanjing-1842.md) · Treaty of Nanjing — 马格林 · 1 关系
+- [《怀唐伊条约》（Treaty of Waitangi）](../../../04-knowledge/units/events/treaty-of-waitangi.md) · Treaty of Waitangi — 马格林 · 1 关系
+- [《马关条约》（Treaty of Shimonoseki, 1895）](../../../04-knowledge/units/events/treaty-of-shimonoseki-1895.md) · Treaty of Shimonoseki — 马格林 · 1 关系
+- [三一运动（March First Movement, 1919）](../../../04-knowledge/units/events/march-first-movement-1919.md) · March First Movement — 马格林 · 1 关系
+- [三时代体系形成（Three-Age System Formulated）](../../../04-knowledge/units/events/three-age-system-formulation.md) · Three-Age System Formulated — 马格林 · 3 关系
+- [世纪进程展（Century of Progress, 1933–1934）](../../../04-knowledge/units/events/century-of-progress-1933.md) · Century of Progress — 马格林 · 4 关系
+- [丹麦橱柜制造商协会年展（Dansk Snedkerlaug Exhibitions）](../../../04-knowledge/units/events/dansk-snedkerlaug-exhibition-1927.md) · Dansk Snedkerlaug Exhibitions — 马格林 · 1 关系
+- [伊兹密尔国际博览会（İzmir International Fair）](../../../04-knowledge/units/events/izmir-international-fair.md) · İzmir International Fair — 马格林 · 1 关系
+- [伊斯坦布尔奥斯曼博览会（Istanbul Ottoman Exposition, 1863）](../../../04-knowledge/units/events/istanbul-exhibition-1863.md) · Istanbul Ottoman Exposition — 马格林 · 1 关系
+- [俄国内战（Russian Civil War, 1918–1921）](../../../04-knowledge/units/events/russian-civil-war.md) · Russian Civil War — 马格林 · 2 关系
+- [关东大地震（Great Kanto Earthquake, 1923）](../../../04-knowledge/units/events/great-kanto-earthquake-1923.md) · Great Kanto Earthquake — 马格林 · 1 关系
+- [军火库展览（The Armory Show）](../../../04-knowledge/units/events/armory-show-1913.md) · The Armory Show — 王受之 · 1 关系
+- [凤凰住宅（Phoenix Settlement, 1904）](../../../04-knowledge/units/events/phoenix-settlement-1904.md) · Phoenix Settlement — 马格林 · 1 关系
+- [凯尔姆斯科特出版社成立（Kelmscott Press Founded, 1890）](../../../04-knowledge/units/events/kelmscott-press-founded-1890.md) · Kelmscott Press Founded — 王受之 · 2 关系
+- [利物浦－曼彻斯特铁路竞赛（Liverpool and Manchester Railway Trial, 1829）](../../../04-knowledge/units/events/liverpool-manchester-railway-1829.md) · Liverpool and Manchester Railway Trial — 马格林 · 0 关系
+- [加拿大工业艺术展（Canadian Industrial Arts, 1938）](../../../04-knowledge/units/events/canadian-industrial-arts-1938.md) · Canadian Industrial Arts — 马格林 · 1 关系
+- [包豪斯：1919—1928 回顾展（Bauhaus: 1919–1928）](../../../04-knowledge/units/events/bauhaus-1919-1928-exhibition.md) · Bauhaus: 1919-1928 — 王受之 · 1 关系
+- [十字军东征（Crusades）](../../../04-knowledge/units/events/crusades.md) · Crusades — 马格林 · 0 关系
+- [南京南洋劝业会（Nanyang Industrial Exposition, 1910）](../../../04-knowledge/units/events/nanyang-industrial-exposition-1910.md) · Nanyang Industrial Exposition — 马格林 · 1 关系
+- [卡萨布兰卡法国-摩洛哥展览会（Casablanca Franco-Moroccan Fair, 1915）](../../../04-knowledge/units/events/casablanca-franco-moroccan-fair-1915.md) · Casablanca Franco-Moroccan Fair — 马格林 · 1 关系
+- [君士坦丁堡定都（Constantinople, 330/337）](../../../04-knowledge/units/events/constantinople-capital-330.md) · Constantinople Capital — 马格林 · 2 关系
+- [哥伦比亚独立百年博览会（Exposición del Centenario, 1910）](../../../04-knowledge/units/events/1910-colombia-centennial-exhibition.md) · Colombia Centennial Exhibition, 1910 — 马格林 · 3 关系
+- [国际构成主义和达达主义研讨会（International Constructivist Congress）](../../../04-knowledge/units/events/international-constructivist-congress-1922.md) · International Constructivist Congress — 王受之 · 2 关系
+- [国际设计研讨年会（International Design Conference in Aspen）](../../../04-knowledge/units/events/aspen-design-conference.md) · International Design Conference in Aspen — 王受之 · 1 关系
+- [土耳其字母改革（Turkish Alphabet Reform, 1928）](../../../04-knowledge/units/events/turkish-alphabet-reform-1928.md) · Turkish Alphabet Reform — 马格林 · 1 关系
+- [墨西哥革命（Mexican Revolution, 1910）](../../../04-knowledge/units/events/mexican-revolution-1910.md) · Mexican Revolution — 马格林 · 3 关系
+- [多伦多工业展览会（Toronto Industrial Exhibition）](../../../04-knowledge/units/events/toronto-industrial-exhibition.md) · Toronto Industrial Exhibition — 马格林 · 1 关系
+- [大都会艺术博物馆工业艺术年展（Industrial Arts Exhibition）](../../../04-knowledge/units/events/industrial-arts-exhibition-1925.md) · Industrial Arts Exhibition — 王受之 · 0 关系
+- [奥林匹亚国家展览（Olympia Exhibitions, 1859–1888）](../../../04-knowledge/units/events/olympia-exhibitions.md) · Olympia Exhibitions — 马格林 · 3 关系
+- [孟买梦想家居展览会（Bombay Ideal Home Exhibition, 1937）](../../../04-knowledge/units/events/bombay-ideal-home-exhibition-1937.md) · Bombay Ideal Home Exhibition — 马格林 · 2 关系
+- [孟加拉抵制英国货运动（Swadeshi Movement in Bengal）](../../../04-knowledge/units/events/swadeshi-movement-bengal.md) · Swadeshi Movement in Bengal — 马格林 · 4 关系
+- [巴黎独立沙龙（Salon des Indépendants）](../../../04-knowledge/units/events/salon-des-independants.md) · Salon des Indépendants — 王受之 · 1 关系
+- [希腊独立战争（Greek War of Independence, 1821–1832）](../../../04-knowledge/units/events/greek-war-of-independence.md) · Greek War of Independence — 马格林 · 2 关系
+- [平安时代（Heian Period）](../../../04-knowledge/units/events/heian-period.md) · Heian Period — 马格林 · 1 关系
+- [德意志制造联盟成立（Deutscher Werkbund, 1907）](../../../04-knowledge/units/events/deutscher-werkbund-founded-1907.md) · Deutscher Werkbund Founded — 马格林 · 1 关系
+- [德雷瑟出访日本（Dresser's Japan Visit, 1876）](../../../04-knowledge/units/events/dresser-japan-visit-1876.md) · Dresser's Japan Visit — 马格林 · 1 关系
+- [恩图曼战役（Battle of Omdurman, 1898）](../../../04-knowledge/units/events/battle-of-omdurman-1898.md) · Battle of Omdurman — 马格林 · 1 关系
+- [手工艺行会与学校成立（Guild and School of Handicraft Founded, 1888）](../../../04-knowledge/units/events/guild-and-school-founded-1888.md) · Guild and School of Handicraft Founded — 马格林 · 1 关系
+- [托尔斯泰农场（Tolstoy Farm, 1910）](../../../04-knowledge/units/events/tolstoy-farm-1910.md) · Tolstoy Farm — 马格林 · 1 关系
+- [拜占庭建城（Founding of Byzantium, 667 BCE）](../../../04-knowledge/units/events/founding-of-byzantium-667-bce.md) · Founding of Byzantium — 马格林 · 2 关系
+- [拿破仑埃及远征（Napoleon’s Egyptian Expedition, 1798）](../../../04-knowledge/units/events/napoleon-egyptian-expedition-1798.md) · Napoleon's Egyptian Expedition — 马格林 · 1 关系
+- [斯托克顿－达灵顿铁路通车（Stockton and Darlington Railway, 1825）](../../../04-knowledge/units/events/stockton-darlington-railway-1825.md) · Stockton and Darlington Railway — 马格林 · 1 关系
+- [新国家体制（Estado Novo, 1937–1945）](../../../04-knowledge/units/events/estado-novo.md) · Estado Novo — 马格林 · 1 关系
+- [新国家展览（Exposição do Estado Novo, 1938）](../../../04-knowledge/units/events/expo-estado-novo-1938.md) · Exposição do Estado Novo — 马格林 · 2 关系
+- [新政（New Deal）](../../../04-knowledge/units/events/new-deal.md) · New Deal — 王受之 · 0 关系
+- [新石器转型（Neolithic Transition）](../../../04-knowledge/units/events/neolithic-transition.md) · Neolithic Transition — 马格林 · 2 关系
+- [新西兰和南部海域博览会（New Zealand and South Seas Exhibition）](../../../04-knowledge/units/events/new-zealand-and-south-seas-exhibition.md) · New Zealand and South Seas Exhibition — 马格林 · 1 关系
+- [新西兰百年纪念展览会（New Zealand Centenary Exhibition, 1939–1940）](../../../04-knowledge/units/events/new-zealand-centenary-exhibition-1940.md) · New Zealand Centenary Exhibition — 马格林 · 2 关系
+- [旧石器晚期洞穴艺术（Upper Paleolithic Cave Art）](../../../04-knowledge/units/events/upper-paleolithic-cave-art.md) · Upper Paleolithic Cave Art — 马格林 · 3 关系
+- [明治维新（Meiji Restoration）](../../../04-knowledge/units/events/meiji-restoration.md) · Meiji Restoration — 马格林 · 1 关系
+- [机械艺术展（Machine Art Exhibition）](../../../04-knowledge/units/events/machine-art-exhibition.md) · Machine Art Exhibition — 王受之 · 1 关系
+- [柏林会议（Berlin Conference）](../../../04-knowledge/units/events/berlin-conference-1884.md) · Berlin Conference — 马格林 · 1 关系
+- [殖民文化与印度文明展会（Colonial and Indian Exhibition, 1886）](../../../04-knowledge/units/events/colonial-and-indian-exhibition-1886.md) · Colonial and Indian Exhibition — 马格林 · 3 关系
+- [民族大迁徙时期（Migration Period）](../../../04-knowledge/units/events/migration-period.md) · Migration Period — 马格林 · 2 关系
+- [法国第一届官方工业博览会（French Industrial Exposition, 1798）](../../../04-knowledge/units/events/french-industrial-exposition-1798.md) · French Industrial Exposition of 1798 — 马格林 · 1 关系
+- [波费里奥时代（Porfiriato, 1876–1910）](../../../04-knowledge/units/events/porfiriato.md) · Porfiriato — 马格林 · 1 关系
+- [洋务运动（Self-Strengthening Movement, 1861–1895）](../../../04-knowledge/units/events/self-strengthening-movement.md) · Self-Strengthening Movement — 马格林 · 1 关系
+- [渥太华协定（Ottawa Agreement, 1932）](../../../04-knowledge/units/events/ottawa-agreement-1932.md) · Ottawa Agreement — 马格林 · 1 关系
+- [湖南早期陶器出现（Early Pottery in Hunan）](../../../04-knowledge/units/events/first-pottery-hunan.md) · Early Pottery in Hunan — 马格林 · 2 关系
+- [澳大利亚妇女作品展览会（Australian Exhibition of Women's Work, 1907）](../../../04-knowledge/units/events/australian-exhibition-of-womens-work-1907.md) · Australian Exhibition of Women's Work — 马格林 · 2 关系
+- [现代建筑：国际主义风格展（Modern Architecture: International Exhibition）](../../../04-knowledge/units/events/international-style-exhibition.md) · Modern Architecture: International Exhibition — 王受之 · 1 关系
+- [现代艺术周（Semana de Arte Moderna, 1922）](../../../04-knowledge/units/events/semana-de-arte-moderna.md) · Semana de Arte Moderna — 马格林 · 1 关系
+- [班图迁徙（Bantu Migration）](../../../04-knowledge/units/events/bantu-migration.md) · Bantu Migration — 马格林 · 1 关系
+- [的黎波里贸易博览会（Tripoli Trade Fair）](../../../04-knowledge/units/events/tripoli-trade-fair.md) · Tripoli Trade Fair — 马格林 · 2 关系
+- [立体主义与抽象艺术展（Cubism and Abstract Art）](../../../04-knowledge/units/events/cubism-and-abstract-art-exhibition.md) · Cubism and Abstract Art — 王受之 · 1 关系
+- [第一国际达达展（First International Dada Fair）](../../../04-knowledge/units/events/erste-internationale-dada-messe.md) · First International Dada Fair — 马格林 · 2 关系
+- [第一届俄国新艺术展览（First Russian Art Exhibition）](../../../04-knowledge/units/events/russian-new-art-exhibition-1922.md) · First Russian Art Exhibition — 王受之 · 1 关系
+- [第一次世界大战（World War I）](../../../04-knowledge/units/events/world-war-i.md) · World War I — 马格林 · 10 关系
+- [第八届维也纳分离派展览（8th Vienna Secession Exhibition, 1900）](../../../04-knowledge/units/events/eighth-vienna-secession-1900.md) · 8th Vienna Secession Exhibition — 马格林 · 3 关系
+- [纽约水晶宫博览会（New York Crystal Palace）](../../../04-knowledge/units/events/new-york-crystal-palace.md) · New York Crystal Palace Exhibition — 马格林 · 2 关系
+- [纽黑文铁路视觉设计系统项目（New Haven Railroad Design Program）](../../../04-knowledge/units/events/new-haven-railroad-design-program.md) · New Haven Railroad Design Program — 王受之 · 3 关系
+- [维也纳音乐与戏剧节（Musik- und Theaterfest, 1924）](../../../04-knowledge/units/events/vienna-music-and-theatre-festival-1924.md) · Vienna Music and Theatre Festival — 王受之 · 2 关系
+- [维苏威火山爆发（Eruption of Vesuvius, 79）](../../../04-knowledge/units/events/eruption-of-vesuvius-79.md) · Eruption of Vesuvius — 马格林 · 2 关系
+- [联邦一号项目（Federal Project Number One）](../../../04-knowledge/units/events/federal-project-number-one.md) · Federal Project Number One — 王受之 · 0 关系
+- [艺术与手工艺展览协会成立（Arts and Crafts Exhibition Society Founded, 1886）](../../../04-knowledge/units/events/arts-and-crafts-exhibition-society-founded-1886.md) · Arts and Crafts Exhibition Society Founded — 马格林 · 1 关系
+- [艺术工作者协会成立（Art Workers' Guild Founded, 1884）](../../../04-knowledge/units/events/art-workers-guild-founded-1884.md) · Art Workers' Guild Founded — 马格林 · 1 关系
+- [苏莱曼大帝统治（Suleiman's Reign, 1520–1566）](../../../04-knowledge/units/events/1520-1566-suleiman-reign.md) · Suleiman's Reign — 马格林 · 3 关系
+- [英国王室对印度的统治（British Crown Rule in India, 1858）](../../../04-knowledge/units/events/british-crown-rule-india-1858.md) · British Crown Rule in India — 马格林 · 2 关系
+- [莫里斯设计事务所成立（Morris & Co. Founded, 1864）](../../../04-knowledge/units/events/morris-and-co-founded-1864.md) · Morris & Co. Founded — 王受之 · 2 关系
+- [萨拉热窝刺杀事件（Assassination of Archduke Franz Ferdinand）](../../../04-knowledge/units/events/assassination-of-archduke-franz-ferdinand.md) · Assassination of Archduke Franz Ferdinand — 马格林 · 3 关系
+- [蒙地卡罗汽车大赛（Monte Carlo Rally）](../../../04-knowledge/units/events/monte-carlo-rally.md) · Monte Carlo Rally — 王受之 · 1 关系
+- [血腥周日（Bloody Sunday, 1905）](../../../04-knowledge/units/events/bloody-sunday.md) · Bloody Sunday — 马格林 · 1 关系
+- [西罗马帝国灭亡（Fall of Rome, 476）](../../../04-knowledge/units/events/fall-of-rome-476.md) · Fall of Rome — 马格林 · 3 关系
+- [走出非洲迁徙（Out of Africa Migration）](../../../04-knowledge/units/events/out-of-africa-migration.md) · Out of Africa Migration — 马格林 · 1 关系
+- [辛亥革命（Xinhai Revolution, 1911）](../../../04-knowledge/units/events/xinhai-revolution-1911.md) · Xinhai Revolution — 马格林 · 2 关系
+- [道威斯计划（Dawes Plan, 1924）](../../../04-knowledge/units/events/dawes-plan-1924.md) · Dawes Plan — 马格林 · 0 关系
+- [青年土耳其革命（Young Turk Revolution）](../../../04-knowledge/units/events/young-turk-revolution-1908.md) · Young Turk Revolution — 马格林 · 1 关系
+- [非洲瓜分（Partition of Africa, 1870–1900）](../../../04-knowledge/units/events/partition-of-africa.md) · Partition of Africa — 马格林 · 1 关系
+- [首所设计学校开办（Founding of the First Design School, 1837）](../../../04-knowledge/units/events/design-school-founding-1837.md) · Founding of the First Design School — 马格林 · 1 关系
+- [香港第一届工业艺术展（Hong Kong Industrial Art Exhibition, 1906）](../../../04-knowledge/units/events/hong-kong-industrial-art-exhibition-1906.md) · Hong Kong Industrial Art Exhibition — 马格林 · 2 关系
+- [魏森霍夫国际建筑展（Weissenhof Exhibition 1927）](../../../04-knowledge/units/events/1927-weissenhof-exhibition.md) · Weissenhof Exhibition 1927 — 马格林 · 3 关系
+- [黎凡特博览会（Levant Fair）](../../../04-knowledge/units/events/levant-fair.md) · Levant Fair — 马格林 · 2 关系

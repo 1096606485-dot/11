@@ -1,0 +1,610 @@
+[
+ {
+  "slug": "aspen-design-conference",
+  "type": "event",
+  "title": "国际设计研讨年会（International Design Conference in Aspen）",
+  "name_en": "International Design Conference in Aspen",
+  "lines": "L338–L338",
+  "desc": "1951年皮普克在科罗拉多州阿斯彭创办的国际设计研讨年会，每年七月举行，连接企业界与平面、产品、建筑设计界。"
+ },
+ {
+  "slug": "brussels-world-fair-1958",
+  "type": "event",
+  "title": "1958年布鲁塞尔世界博览会（Brussels World Fair 1958）",
+  "name_en": "Brussels World Fair 1958",
+  "lines": "L1091–L1091",
+  "desc": "1958年在布鲁塞尔举办的世界博览会，切尔马耶夫-盖斯玛事务所设计美国馆建筑与总体展览规划，获广泛好评。"
+ },
+ {
+  "slug": "federal-project-number-one",
+  "type": "event",
+  "title": "联邦一号项目（Federal Project Number One）",
+  "name_en": "Federal Project Number One",
+  "lines": "L186–L186",
+  "desc": "WPA下属的专业化服务项目，细分为联邦艺术、音乐、戏剧、作家与历史记录调查五个单元。"
+ },
+ {
+  "slug": "new-deal",
+  "type": "event",
+  "title": "新政（New Deal）",
+  "name_en": "New Deal",
+  "lines": "L168–L168",
+  "desc": "1933年罗斯福就任后推行的经济与社会政策调整，建立凯恩斯主义经济结构、社会保障与联邦税收体系，并催生WPA等设计项目。"
+ },
+ {
+  "slug": "paperboard-goes-to-war",
+  "type": "event",
+  "title": "“纸板参战”广告活动（Paperboard Goes to War）",
+  "name_en": "Paperboard Goes to War",
+  "lines": "L510–L510",
+  "desc": "美国集装箱公司在二战期间宣传其新型纸板包装支援战争的广告活动，聘拜耶、卡卢、马特与雅各布森以照片拼贴设计系列海报。"
+ },
+ {
+  "slug": "art-directors-club",
+  "type": "institution",
+  "title": "纽约艺术指导俱乐部（Art Directors' Club）",
+  "name_en": "Art Directors' Club",
+  "lines": "L23–L23",
+  "desc": "1920年在纽约成立的专业组织，推动美国艺术指导职业化，后设名人堂与年度展览。"
+ },
+ {
+  "slug": "columbia-records",
+  "type": "institution",
+  "title": "哥伦比亚唱片公司（Columbia Records）",
+  "name_en": "Columbia Records",
+  "lines": "L964–L964",
+  "desc": "美国大型唱片公司，1938年设首任艺术总监，由斯坦维斯开创唱片封套设计。"
+ },
+ {
+  "slug": "federal-works-agency",
+  "type": "institution",
+  "title": "美国联邦工程署（Federal Works Agency）",
+  "name_en": "Federal Works Agency",
+  "lines": "L831–L831",
+  "desc": "美国联邦机构，1939年纽约世界博览会委托伯丁为其设计展场，要求以二维与三维结合的方式展示科学内容。"
+ },
+ {
+  "slug": "golden-eagle-press",
+  "type": "institution",
+  "title": "金鹰出版社（Golden Eagle Press）",
+  "name_en": "Golden Eagle Press",
+  "lines": "L45–L45",
+  "desc": "美国出版社，与多形体出版社一样因雅各布斯的书籍设计而在1920—1930年代崭露头角。"
+ },
+ {
+  "slug": "index-of-american-design",
+  "type": "institution",
+  "title": "美国设计索引（Index of American Design）",
+  "name_en": "Index of American Design",
+  "lines": "L243–L243",
+  "desc": "联邦艺术项目下设立的研究机构，研究、搜集、整理美国现代设计作品，即当时所称的美国“物质文化”。"
+ },
+ {
+  "slug": "mobil-oil",
+  "type": "institution",
+  "title": "美孚石油公司（Mobil）",
+  "name_en": "Mobil Oil",
+  "lines": "L350–L350",
+  "desc": "美国大型石油公司，20世纪70年代发起“美国，第三世纪”海报活动纪念建国200周年，13位艺术家参与，限量印刷并捐作慈善。"
+ },
+ {
+  "slug": "new-directions",
+  "type": "institution",
+  "title": "新方向出版社（New Directions）",
+  "name_en": "New Directions",
+  "lines": "L946–L946",
+  "desc": "纽约出版社，1945年起由勒斯蒂格设计书籍封面与版面，成为其个人设计探索的重要试验场地。"
+ },
+ {
+  "slug": "ohrbach-s",
+  "type": "institution",
+  "title": "奥赫巴赫百货公司（Ohrbach's）",
+  "name_en": "Ohrbach's",
+  "lines": "L900–L900",
+  "desc": "美国百货公司，兰德与伯恩巴克在温特劳布广告公司期间为其设计系列促销广告，达到当时同类设计最高水平。"
+ },
+ {
+  "slug": "parsons-school-of-design",
+  "type": "institution",
+  "title": "帕森设计学院（Parsons School of Design）",
+  "name_en": "Parsons School of Design",
+  "lines": "L85–L85",
+  "desc": "纽约设计院校，伯丁曾在此任教，兰德、斯坦维斯等人曾在此学习。"
+ },
+ {
+  "slug": "polytype-press",
+  "type": "institution",
+  "title": "多形体出版社（Polytype Press）",
+  "name_en": "Polytype Press",
+  "lines": "L45–L45",
+  "desc": "美国出版社，因雅各布斯的书籍设计而在1920—1930年代美国出版业崭露头角。"
+ },
+ {
+  "slug": "pratt-institute",
+  "type": "institution",
+  "title": "普拉特学院（Pratt Institute）",
+  "name_en": "Pratt Institute",
+  "lines": "L85–L85",
+  "desc": "纽约设计院校，伯丁曾在此任教，也是兰德、皮涅丽丝、斯坦维斯等人学习设计的地方。"
+ },
+ {
+  "slug": "war-advertising-council",
+  "type": "institution",
+  "title": "战时广告委员会（War Advertising Council）",
+  "name_en": "War Advertising Council",
+  "lines": "L508–L508",
+  "desc": "1942年成立的美国广告行业组织，组织红十字会专题海报与战时讯息保密专题海报等活动。"
+ },
+ {
+  "slug": "weintraub-advertising",
+  "type": "institution",
+  "title": "温特劳布广告公司（Weintraub Advertising Agency）",
+  "name_en": "Weintraub Advertising Agency",
+  "lines": "L900–L900",
+  "desc": "美国广告公司，1941—1954年兰德在此任设计，与文案伯恩巴克合作开创设计师与文案协同的广告模式。"
+ },
+ {
+  "slug": "abby-rockefeller",
+  "type": "person",
+  "title": "阿比·洛克菲勒（Abby Aldrich Rockefeller）",
+  "name_en": "Abby Aldrich Rockefeller",
+  "lines": "L354–L354",
+  "desc": "美国艺术赞助人，与两位朋友发起创办纽约现代艺术博物馆，推动现代主义被美国社会认识与接受。"
+ },
+ {
+  "slug": "alexander-steinweiss",
+  "type": "person",
+  "title": "亚历山大·斯坦维斯（Alexander Steinweiss）",
+  "name_en": "Alexander Steinweiss",
+  "lines": "L964–L964",
+  "desc": "美国唱片封套设计师，1938年任哥伦比亚唱片公司首任艺术总监，以图形与音乐内容吻合的封套影响美国唱片设计。"
+ },
+ {
+  "slug": "alvin-lustig",
+  "type": "person",
+  "title": "阿尔文·勒斯蒂格（Alvin Lustig）",
+  "name_en": "Alvin Lustig",
+  "lines": "L930–L930",
+  "desc": "美国平面设计师，纽约平面设计派代表人物，重视理性几何结构又善用生动图形，为新方向出版社设计大量书籍封面。"
+ },
+ {
+  "slug": "andre-kertesz",
+  "type": "person",
+  "title": "安德烈·柯特兹（André Kertész）",
+  "name_en": "André Kertész",
+  "lines": "L640–L640",
+  "desc": "匈牙利出生的摄影师，受皮涅丽丝聘用为《十七岁》杂志提供摄影作品，把高水平摄影带入青少年杂志。"
+ },
+ {
+  "slug": "art-kane",
+  "type": "person",
+  "title": "阿特·凯恩（Art Kane）",
+  "name_en": "Art Kane",
+  "lines": "L625–L625",
+  "desc": "美国摄影师，由布罗多维奇聘用并培养，属美国20世纪下半叶摄影与平面设计的重要代表人物。"
+ },
+ {
+  "slug": "ben-cunningham",
+  "type": "person",
+  "title": "本·库宁汉姆（Ben Cunningham）",
+  "name_en": "Ben Cunningham",
+  "lines": "L325–L325",
+  "desc": "美国艺术家，1949年为美国集装箱公司“美国系列”海报设计《内华达州》。"
+ },
+ {
+  "slug": "ben-shahn",
+  "type": "person",
+  "title": "本·沙恩（Ben Shahn）",
+  "name_en": "Ben Shahn",
+  "lines": "L336–L336",
+  "desc": "美国艺术家，参与“西方人的伟大理念”海报创作，是受邀的157位国际艺术家与设计师之一。"
+ },
+ {
+  "slug": "bill-bernbach",
+  "type": "person",
+  "title": "比尔·伯恩巴克（Bill Bernbach）",
+  "name_en": "Bill Bernbach",
+  "lines": "L900–L900",
+  "desc": "美国广告文案专家，在温特劳布广告公司与兰德合作，开创广告公司中平面设计师与文案人员协同设计的先例。"
+ },
+ {
+  "slug": "bradbury-thompson",
+  "type": "person",
+  "title": "布拉德伯里·汤普森（Bradbury Thompson）",
+  "name_en": "Bradbury Thompson",
+  "lines": "L1001–L1001",
+  "desc": "美国战后重要平面设计师，1939—1961年主持《威斯特瓦科的启示》设计，以四色印刷、借用字体与自由版面进行大量试验，后主持《史密索尼亚》《艺术新闻》并设计《瓦什本大学圣经》。"
+ },
+ {
+  "slug": "e-e-cummings",
+  "type": "person",
+  "title": "爱德华·埃斯特林·卡明斯（Edward Estlin Cummings）",
+  "name_en": "Edward Estlin Cummings",
+  "lines": "L45–L45",
+  "desc": "美国诗人，与雅各布斯长期合作，几乎把自己的全部诗集交由雅各布斯设计与出版，是书籍设计师与作家深度合作的例子。"
+ },
+ {
+  "slug": "edgar-franklin-wittmack",
+  "type": "person",
+  "title": "埃德加·F.威特马克（Edgar Franklin Wittmack）",
+  "name_en": "Edgar Franklin Wittmack",
+  "lines": "L741–L741",
+  "desc": "美国插画家，与N.C.韦思等为早期廉价杂志绘制封面，以提升杂志艺术品位。"
+ },
+ {
+  "slug": "franklin-d-roosevelt",
+  "type": "person",
+  "title": "富兰克林·D.罗斯福（Franklin Delano Roosevelt）",
+  "name_en": "Franklin Delano Roosevelt",
+  "lines": "L168–L168",
+  "desc": "美国第32任总统，1933年就任后推行新政，建立凯恩斯主义经济结构与社会保障体系，为WPA等联邦设计项目提供政治基础。"
+ },
+ {
+  "slug": "gyorgy-kepes",
+  "type": "person",
+  "title": "吉奥基·基伯斯（György Kepes）",
+  "name_en": "György Kepes",
+  "lines": "L1038–L1038",
+  "desc": "匈牙利出生的设计师与教育家，在布鲁克林学院教授平面设计，巴斯曾随其学习。"
+ },
+ {
+  "slug": "henry-russell-hitchcock",
+  "type": "person",
+  "title": "亨利-罗索·希区柯克（Henry-Russell Hitchcock）",
+  "name_en": "Henry-Russell Hitchcock",
+  "lines": "L370–L370",
+  "desc": "美国建筑史家，与约翰逊共同策划1932年现代建筑展并合著《国际主义风格》，为欧洲现代建筑命名并系统介绍到美国。"
+ },
+ {
+  "slug": "henry-wolf",
+  "type": "person",
+  "title": "亨利·沃尔夫（Henry Wolf）",
+  "name_en": "Henry Wolf",
+  "lines": "L707–L707",
+  "desc": "奥地利出生的美国杂志艺术总监，随布罗多维奇学习，1952年任《绅士》艺术总监，1958年接任《哈珀斯·芭莎》设计总监。"
+ },
+ {
+  "slug": "herbert-maye",
+  "type": "person",
+  "title": "赫伯特·马耶（Herbert Maye）",
+  "name_en": "Herbert Maye",
+  "lines": "L671–L671",
+  "desc": "美国杂志编辑，《麦考尔》总编，20世纪50年代初聘斯托奇任设计总监以重振杂志。"
+ },
+ {
+  "slug": "herbert-morton-stoops",
+  "type": "person",
+  "title": "赫伯特·M.史杜普斯（Herbert Morton Stoops）",
+  "name_en": "Herbert Morton Stoops",
+  "lines": "L741–L741",
+  "desc": "美国插画家，为廉价杂志《蓝书》绘制封面，是行业兴盛后杂志专职画家的代表。"
+ },
+ {
+  "slug": "holger-cahill",
+  "type": "person",
+  "title": "霍格·卡希尔（Holger Cahill）",
+  "name_en": "Holger Cahill",
+  "lines": "L243–L243",
+  "desc": "美国艺术管理者，任联邦艺术项目全国总监，主持公共艺术、绘画雕塑与经济救援艺术三部分及美国设计索引。"
+ },
+ {
+  "slug": "hugh-aldersey-williams",
+  "type": "person",
+  "title": "修·阿德赛-威廉斯（Hugh Aldersey-Williams）",
+  "name_en": "Hugh Aldersey-Williams",
+  "lines": "L880–L880",
+  "desc": "英国设计史家与评论家，在《世界设计》中讨论设计中的民族主义与全球主义，以美国路牌例子说明美国平面设计的生动趣味。"
+ },
+ {
+  "slug": "hugo-gernsback",
+  "type": "person",
+  "title": "雨果·根斯巴克（Hugo Gernsback）",
+  "name_en": "Hugo Gernsback",
+  "lines": "L761–L761",
+  "desc": "美国出版人，1914年招揽保罗为《电气实验者》绘制封面，1926年创办美国第一份科幻杂志《惊异故事》。"
+ },
+ {
+  "slug": "irving-penn",
+  "type": "person",
+  "title": "欧文·佩恩（Irving Penn）",
+  "name_en": "Irving Penn",
+  "lines": "L625–L625",
+  "desc": "美国摄影师，由布罗多维奇聘用并培养，以时装与肖像摄影影响美国杂志视觉。"
+ },
+ {
+  "slug": "james-laughlin",
+  "type": "person",
+  "title": "詹姆斯·劳夫林（James Laughlin）",
+  "name_en": "James Laughlin",
+  "lines": "L946–L946",
+  "desc": "美国出版人，新方向出版社负责人，1945年邀请勒斯蒂格为出版社设计书籍封面与版面，提供长期试验场地。"
+ },
+ {
+  "slug": "john-atherton",
+  "type": "person",
+  "title": "约翰·亚瑟顿（John Atherton）",
+  "name_en": "John Atherton",
+  "lines": "L599–L599",
+  "desc": "美国平面设计师，1941年以《买一份美国股票》获MoMA国防海报竞赛一等奖，作品调动照片剪贴、三色与无饰线字体等现代主义元素。"
+ },
+ {
+  "slug": "knud-lonberg-holm",
+  "type": "person",
+  "title": "克努德·朗德堡-霍尔姆（Knud Lønberg-Holm）",
+  "name_en": "Knud Lønberg-Holm",
+  "lines": "L819–L819",
+  "desc": "斯维特目录服务公司信息研究部主任，与苏特纳合著《目录设计》《目录设计程序》，系统阐述工业与科技资讯设计方法。"
+ },
+ {
+  "slug": "leo-lionni",
+  "type": "person",
+  "title": "李欧·李奥尼（Leo Lionni）",
+  "name_en": "Leo Lionni",
+  "lines": "L53–L53",
+  "desc": "意大利出生的平面设计师，移民美国后受科伊纳聘用，为《财富》等杂志设计，并以构成主义手法创作《让它轰鸣》系列战时海报。"
+ },
+ {
+  "slug": "lillie-bliss",
+  "type": "person",
+  "title": "莉莉·P.布利斯（Lillie P. Bliss）",
+  "name_en": "Lillie P. Bliss",
+  "lines": "L354–L354",
+  "desc": "美国艺术收藏家，与洛克菲勒等人共同发起创办纽约现代艺术博物馆。"
+ },
+ {
+  "slug": "louis-danziger",
+  "type": "person",
+  "title": "路易斯·丹齐格（Louis Danziger）",
+  "name_en": "Louis Danziger",
+  "lines": "L946–L946",
+  "desc": "美国平面设计师，勒斯蒂格在洛杉矶设计艺术中心学院培养的学生，属美国杰出平面设计师。"
+ },
+ {
+  "slug": "louis-hirshman",
+  "type": "person",
+  "title": "路易斯·赫什曼（Louis Hirshman）",
+  "name_en": "Louis Hirshman",
+  "lines": "L195–L195",
+  "desc": "美国海报设计师，1942年为工作发展管理局设计告诫民众不要随地扔火柴头的防火海报。"
+ },
+ {
+  "slug": "mary-quinn-sullivan",
+  "type": "person",
+  "title": "玛丽·Q.苏利文（Mary Q. Sullivan）",
+  "name_en": "Mary Q. Sullivan",
+  "lines": "L354–L354",
+  "desc": "美国艺术赞助人，洛克菲勒的朋友，参与发起创办纽约现代艺术博物馆。"
+ },
+ {
+  "slug": "mcclelland-barclay",
+  "type": "person",
+  "title": "麦克兰德·巴克莱（McClelland Barclay）",
+  "name_en": "McClelland Barclay",
+  "lines": "L563–L563",
+  "desc": "美国插图画家与海报设计师，一战海军征兵海报《填满炮口》获奖，二战为海军创作多幅征兵海报，1943年随舰出海阵亡。"
+ },
+ {
+  "slug": "mortimer-adler",
+  "type": "person",
+  "title": "莫蒂默·阿德勒（Mortimer Jerome Adler）",
+  "name_en": "Mortimer Jerome Adler",
+  "lines": "L336–L336",
+  "desc": "美国哲学家、教育家，与哈钦斯主持名著计划，负责为“西方人的伟大理念”海报挑选历史名人语录。"
+ },
+ {
+  "slug": "n-c-wyeth",
+  "type": "person",
+  "title": "N.C.韦思（N.C. Wyeth）",
+  "name_en": "N.C. Wyeth",
+  "lines": "L741–L741",
+  "desc": "美国画家与插画家，早期廉价杂志常邀其为封面作画以提升艺术品位。"
+ },
+ {
+  "slug": "otto-preminger",
+  "type": "person",
+  "title": "奥托·普雷明格（Otto Preminger）",
+  "name_en": "Otto Preminger",
+  "lines": "L1038–L1038",
+  "desc": "奥地利出生的美国电影导演、制片人，与巴斯长期合作，聘其设计《金臂人》《大逃亡》等影片海报与片头。"
+ },
+ {
+  "slug": "richard-avedon",
+  "type": "person",
+  "title": "理查德·阿维顿（Richard Avedon）",
+  "name_en": "Richard Avedon",
+  "lines": "L625–L625",
+  "desc": "美国时装与肖像摄影师，由布罗多维奇聘用并培养，是20世纪下半叶美国摄影与平面设计的重要代表人物。"
+ },
+ {
+  "slug": "richard-lindner",
+  "type": "person",
+  "title": "理查德·林德纳（Richard Lindner）",
+  "name_en": "Richard Lindner",
+  "lines": "L640–L640",
+  "desc": "德国出生的美国艺术家，受皮涅丽丝聘用为《十七岁》杂志创作，属她为青少年杂志延揽的优秀人才之一。"
+ },
+ {
+  "slug": "robert-hutchins",
+  "type": "person",
+  "title": "罗伯特·哈钦斯（Robert Maynard Hutchins）",
+  "name_en": "Robert Maynard Hutchins",
+  "lines": "L336–L336",
+  "desc": "美国教育家，与阿德勒共同主持“世界名著”编辑出版计划，为“西方人的伟大理念”海报活动提供文本框架。"
+ },
+ {
+  "slug": "samuel-jacobs",
+  "type": "person",
+  "title": "塞缪尔·A.雅各布斯（Samuel Aiwaz Jacobs）",
+  "name_en": "Samuel Aiwaz Jacobs",
+  "lines": "L39–L45",
+  "desc": "美国书籍设计师，20世纪20年代受欧洲现代设计影响，以无饰线体、非对称编排、留白与象征手法为美国书籍与文学营造现代面貌。"
+ },
+ {
+  "slug": "amazing-stories",
+  "type": "publication",
+  "title": "《惊异故事》（Amazing Stories）",
+  "name_en": "Amazing Stories",
+  "lines": "L739–L739",
+  "desc": "根斯巴克1926年创办的美国第一份科幻杂志，最初三年封面与插图全由弗兰克·R.保罗创作。"
+ },
+ {
+  "slug": "argosy-magazine",
+  "type": "publication",
+  "title": "《阿戈茜》（Argosy）",
+  "name_en": "Argosy",
+  "lines": "L739–L739",
+  "desc": "1896年出版的最早廉价杂志，最初只有文字、封面无插画，以廉价纸、印刷与作者组合取得成功，发行量突破50万本。"
+ },
+ {
+  "slug": "catalog-design-progress",
+  "type": "publication",
+  "title": "《目录设计程序》（Catalog Design Progress）",
+  "name_en": "Catalog Design Progress",
+  "lines": "L819–L819",
+  "desc": "苏特纳与朗德堡-霍尔姆1950年合著的目录设计著作，完整介绍其设计系统与运用，至今仍是工业与科技资讯设计重要读物。"
+ },
+ {
+  "slug": "catalog-design",
+  "type": "publication",
+  "title": "《目录设计》（Catalog Design）",
+  "name_en": "Catalog Design",
+  "lines": "L819–L819",
+  "desc": "苏特纳与朗德堡-霍尔姆1944年合著的目录设计著作，系统介绍其设计系统与具体运用。"
+ },
+ {
+  "slug": "esquire-magazine",
+  "type": "publication",
+  "title": "《绅士》（Esquire）",
+  "name_en": "Esquire",
+  "lines": "L707–L707",
+  "desc": "美国重要杂志，1952年沃尔夫任艺术总监，改变其平面设计风格，把欧洲现代设计与美国幽默趣味结合。"
+ },
+ {
+  "slug": "life-magazine",
+  "type": "publication",
+  "title": "《生活》（Life）",
+  "name_en": "Life",
+  "lines": "L612–L612",
+  "desc": "1936年问世的美国图片杂志，是美国杂志业20年代起进入发展高峰期的主流刊物之一。"
+ },
+ {
+  "slug": "mccall-s-magazine",
+  "type": "publication",
+  "title": "《麦考尔》（McCall）",
+  "name_en": "McCall",
+  "lines": "L671–L671",
+  "desc": "美国重要妇女杂志，50年代初发行出现问题，总编马耶聘斯托奇任设计总监，发行量后超过600万份。"
+ },
+ {
+  "slug": "portfolio-magazine",
+  "type": "publication",
+  "title": "《宗卷》（Portfolio）",
+  "name_en": "Portfolio",
+  "lines": "L633–L633",
+  "desc": "布罗多维奇50年代初创办的现代艺术与设计杂志，封面极简、内页强烈对比，存在时间不长但影响深远。"
+ },
+ {
+  "slug": "show-magazine",
+  "type": "publication",
+  "title": "《展示》（Show）",
+  "name_en": "Show",
+  "lines": "L709–L709",
+  "desc": "1961年沃尔夫参与设计的新杂志，存在时间很短，但他在杂志平面设计方面仍做出不少新探索。"
+ },
+ {
+  "slug": "time-magazine",
+  "type": "publication",
+  "title": "《时代周刊》（Time）",
+  "name_en": "Time",
+  "lines": "L612–L612",
+  "desc": "1923年创刊的美国新闻杂志，是美国杂志业进入发展高峰期的主流刊物之一。"
+ },
+ {
+  "slug": "weird-tales",
+  "type": "publication",
+  "title": "《古怪传说》（Weird Tales）",
+  "name_en": "Weird Tales",
+  "lines": "L739–L739",
+  "desc": "美国廉价杂志，以灵异、恐怖与奇幻故事为主，属20世纪30年代廉价杂志细分化的代表刊物。"
+ },
+ {
+  "slug": "westvaco-inspirations",
+  "type": "publication",
+  "title": "《威斯特瓦科的启示》（Westvaco Inspirations）",
+  "name_en": "Westvaco Inspirations",
+  "lines": "L1009–L1009",
+  "desc": "美国纸业公司刊物，1939—1961年由汤普森主持设计，以四色印刷、借用字体与自由版面成为试验性设计刊物。"
+ },
+ {
+  "slug": "american-alphabets",
+  "type": "work",
+  "title": "《美国字母》（American Alphabets）",
+  "name_en": "American Alphabets",
+  "lines": "L13–L13",
+  "desc": "德威金斯1920年设计的书籍封面，是图版所示其早期字体与书籍设计作品。"
+ },
+ {
+  "slug": "berlin-alexanderplatz-cover",
+  "type": "work",
+  "title": "《柏林亚历山大广场》封面（Berlin Alexanderplatz）",
+  "name_en": "Berlin Alexanderplatz",
+  "lines": "L103–L103",
+  "desc": "萨尔特1931年设计的书籍封面，体现其封套设计风格。"
+ },
+ {
+  "slug": "blue-eagle-emblem",
+  "type": "work",
+  "title": "蓝鹰标志（Blue Eagle）",
+  "name_en": "Blue Eagle",
+  "lines": "L49–L49",
+  "desc": "科伊纳1933年为美国《国家复兴法》设计的蓝鹰标志及系列海报，色彩单纯、诉求清晰、视觉强烈。"
+ },
+ {
+  "slug": "buy-a-share-in-america",
+  "type": "work",
+  "title": "《买一份美国股票》（Buy a Share in America）",
+  "name_en": "Buy a Share in America",
+  "lines": "L599–L599",
+  "desc": "亚瑟顿1941年为促销美国国防储蓄券与邮票设计的海报，获MoMA国防海报竞赛一等奖，以握手照片剪贴、红白蓝三色与几何工场剪影构成强烈诉求。"
+ },
+ {
+  "slug": "fill-the-breach",
+  "type": "work",
+  "title": "《填满炮口》（Fill the Breach）",
+  "name_en": "Fill the Breach",
+  "lines": "L565–L565",
+  "desc": "巴克莱1918年一战期间为美国海军绘制的征兵海报，赢得国防委员会奖金。"
+ },
+ {
+  "slug": "in-motion-marionette",
+  "type": "work",
+  "title": "《运动中的木偶》（In Motion Marionette）",
+  "name_en": "In Motion Marionette",
+  "lines": "L15–L15",
+  "desc": "德威金斯1939年设计的书籍封面，图版所示其后期书籍设计作品。"
+ },
+ {
+  "slug": "steinweiss-scrawl",
+  "type": "work",
+  "title": "斯坦维斯涂鸦体（Steinweiss Scrawl）",
+  "name_en": "Steinweiss Scrawl",
+  "lines": "L986–L986",
+  "desc": "斯坦维斯1939年设计的带有游戏趣味的涂鸦式字体，配合其唱片封套俏皮、幽默、乐天的风格。"
+ },
+ {
+  "slug": "the-fall-of-paris-cover",
+  "type": "work",
+  "title": "《巴黎的陨落》封面（The Fall of Paris）",
+  "name_en": "The Fall of Paris",
+  "lines": "L100–L100",
+  "desc": "萨尔特1943年设计的书籍封面，图版所示其移民美国后的书籍设计作品。"
+ },
+ {
+  "slug": "world-geo-graphic-atlas",
+  "type": "work",
+  "title": "《世界地理地图》（The World Geo-Graphic Atlas）",
+  "name_en": "The World Geo-Graphic Atlas",
+  "lines": "L861–L861",
+  "desc": "美国集装箱公司1953年出版、拜耶主持设计的地图集，368页，含120页全页地图与1200个图表符号，前瞻性提出保护地球资源议题。"
+ }
+]

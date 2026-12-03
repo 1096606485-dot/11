@@ -1,0 +1,402 @@
+[
+ {
+  "slug": "circulo-de-bellas-artes-venezuela",
+  "type": "institution",
+  "title": "委内瑞拉美术圈（Círculo de Bellas Artes, Venezuela）",
+  "name_en": "Círculo de Bellas Artes (Venezuela)",
+  "lines": "L389–L389",
+  "desc": "1912 年由马丁内斯等艺术家与作家创立于加拉加斯，反对美术学院保守政策，探索欧洲艺术趋势。"
+ },
+ {
+  "slug": "coltabaco",
+  "type": "institution",
+  "title": "柯塔巴科（Coltabaco）",
+  "name_en": "Coltabaco",
+  "lines": "L333–L333",
+  "desc": "麦德林烟草公司，机械化程度较高；1924 年设立广告部，聘波萨达·埃切维里任艺术总监。"
+ },
+ {
+  "slug": "editorial-claridad",
+  "type": "institution",
+  "title": "明晰出版社（Editorial Claridad）",
+  "name_en": "Editorial Claridad",
+  "lines": "L271–L271",
+  "desc": "1922 年由西班牙移民萨莫拉创办的布宜诺斯艾利斯出版社，出版《思想家》平价丛书，1926 年创办《明晰》杂志。"
+ },
+ {
+  "slug": "editorial-elite",
+  "type": "institution",
+  "title": "编辑精英出版社（Editorial Elite）",
+  "name_en": "Editorial Elite",
+  "lines": "L383–L383",
+  "desc": "瓦加斯活版印刷集团下属出版社，出版《精英》杂志及文学书籍，里奥罗·奥拉马斯为其设计多部封面。"
+ },
+ {
+  "slug": "editorial-losada",
+  "type": "institution",
+  "title": "洛萨达出版社（Editorial Losada）",
+  "name_en": "Editorial Losada",
+  "lines": "L275–L275",
+  "desc": "1938 年成立的阿根廷出版社，意大利平面设计师罗西任艺术总监，提升大规模生产书籍的设计质量。"
+ },
+ {
+  "slug": "federacion-obrera-de-chile",
+  "type": "institution",
+  "title": "智利工人联合会（Federación Obrera de Chile, FOCh）",
+  "name_en": "Federación Obrera de Chile",
+  "lines": "L9–L9",
+  "desc": "1909 年成立的智利第一个全国性劳动组织，以硝酸盐矿工为基础。"
+ },
+ {
+  "slug": "hogar-obrero-cooperativa",
+  "type": "institution",
+  "title": "工人住房合作社（Hogar Obrero Cooperativa）",
+  "name_en": "Hogar Obrero Cooperativa",
+  "lines": "L213–L213",
+  "desc": "1905 年由阿根廷社会党成员创立的工人住房合作社，建造数千套廉价住房，并建立“超级合作”超市网络。"
+ },
+ {
+  "slug": "partido-obrero-socialista",
+  "type": "institution",
+  "title": "社会主义工人党（Partido Obrero Socialista, POS）",
+  "name_en": "Partido Obrero Socialista",
+  "lines": "L9–L9",
+  "desc": "1912 年由雷卡瓦伦创办的智利工人政党，1922 年转为智利共产党。"
+ },
+ {
+  "slug": "tipografia-vargas",
+  "type": "institution",
+  "title": "瓦加斯活版印刷（Tipografía Vargas）",
+  "name_en": "Tipografía Vargas",
+  "lines": "L381–L381",
+  "desc": "古鲁萨加 1919 年创办的加拉加斯印刷出版集团，含印刷厂、编辑精英出版社及《精英》《世界》《现在》等报刊。"
+ },
+ {
+  "slug": "achille-mauzan-argentina",
+  "type": "person",
+  "title": "阿喀琉斯·马泽西（Achille Mauzan）",
+  "name_en": "Achille Mauzan",
+  "lines": "L253–L253",
+  "desc": "法国海报艺术家，曾在意大利工作；1927—1932 年居布宜诺斯艾利斯，创办马泽西海报出版社，为国际与阿根廷品牌设计海报。"
+ },
+ {
+  "slug": "alejandro-bustillo",
+  "type": "person",
+  "title": "亚历杭德罗·布斯蒂略（Alejandro Bustillo）",
+  "name_en": "Alejandro Bustillo",
+  "lines": "L203–L203",
+  "desc": "阿根廷建筑师，1939 年设计李奥-李奥宾馆，兼擅现代主义住宅与法国新古典风格，并为酒店、银行设计家具。"
+ },
+ {
+  "slug": "alejandro-faure",
+  "type": "person",
+  "title": "亚历山大·弗雷（Alejandro Fauré）",
+  "name_en": "Alejandro Fauré",
+  "lines": "L101–L101",
+  "desc": "智利商业艺术家与绘图师，为多家主流插图杂志绘制封面，并任《智利歌剧》《图文新闻》艺术总监。"
+ },
+ {
+  "slug": "alejandro-sirio",
+  "type": "person",
+  "title": "亚历杭德罗·西里奥（Alejandro Sirio）",
+  "name_en": "Alejandro Sirio",
+  "lines": "L234–L234",
+  "desc": "西班牙移民艺术家，可能是阿根廷第一位全能商业艺术家；为《唐拉米罗的荣耀》所作插画被视为其代表作，风格常被比作比亚兹莱。"
+ },
+ {
+  "slug": "alfredo-mario-ferreiro",
+  "type": "person",
+  "title": "阿尔弗雷多·马里奥·费雷罗（Alfredo Mario Ferreiro）",
+  "name_en": "Alfredo Mario Ferreiro",
+  "lines": "L469–L469",
+  "desc": "乌拉圭极端主义诗人，1927 年出版诗集《吃巴士的人》，封面由梅登德·马格里诺斯设计，体现乌拉圭与前卫运动的距离。"
+ },
+ {
+  "slug": "andres-de-santa-maria",
+  "type": "person",
+  "title": "安德烈斯·德·圣塔·马利亚（Andrés de Santa María）",
+  "name_en": "Andrés de Santa María",
+  "lines": "L325–L325",
+  "desc": "哥伦比亚画家，1904 年创办波哥大装饰工业艺术专业学校并任首任校长，深受印象派影响，1911 年返欧。"
+ },
+ {
+  "slug": "arturo-alessandri",
+  "type": "person",
+  "title": "阿图罗·亚历山德里（Arturo Alessandri）",
+  "name_en": "Arturo Alessandri",
+  "lines": "L15–L15",
+  "desc": "智利总统，1920 年代初及 1932 年两度执政，推动工业与政府项目，但忽视工人社会需求并组织准军事力量压制左派。"
+ },
+ {
+  "slug": "eustaquio-pellicer",
+  "type": "person",
+  "title": "欧斯塔基奥·佩利塞尔（Eustaquio Pellicer）",
+  "name_en": "Eustaquio Pellicer",
+  "lines": "L228–L228",
+  "desc": "西班牙人，1890 年在蒙得维的亚创办《面孔与面具》，1898 年与梅奥尔在布宜诺斯艾利斯以周刊形式重新推出。"
+ },
+ {
+  "slug": "jean-michel-frank",
+  "type": "person",
+  "title": "让-米歇尔·弗兰克（Jean-Michel Frank）",
+  "name_en": "Jean-Michel Frank",
+  "lines": "L207–L207",
+  "desc": "法国著名家具与室内设计师，1939 年暂留阿根廷期间加入孔德小组，为李奥-李奥宾馆休息室设计体积宽大的“大象椅”。"
+ },
+ {
+  "slug": "joaquin-torres-garcia",
+  "type": "person",
+  "title": "华金·托雷斯-加西亚（Joaquín Torres-García）",
+  "name_en": "Joaquín Torres-García",
+  "lines": "L471–L471",
+  "desc": "乌拉圭艺术家，巴黎“圆和方”团体创始人之一；1934 年回蒙得维的亚，创立建筑艺术协会，自行设计书籍与字体并创办《瑞莫乌多》。"
+ },
+ {
+  "slug": "jorge-gonzalez-von-marees",
+  "type": "person",
+  "title": "豪尔赫·冈萨雷斯·冯·马雷斯（Jorge González von Marées）",
+  "name_en": "Jorge González von Marées",
+  "lines": "L19–L19",
+  "desc": "智利律师，1932 年与卡洛斯·凯勒共同发起智利国家社会主义运动（MNS），该组织借鉴德国纳粹与意大利法西斯并加入本土主张。"
+ },
+ {
+  "slug": "jose-delano",
+  "type": "person",
+  "title": "何塞·迪兰（José Delano）",
+  "name_en": "José Delano",
+  "lines": "L112–L112",
+  "desc": "智利漫画家，笔名“可乐”（Coke），1931 年创办《黄玉》周刊，塑造农民胡安·维德约等角色。"
+ },
+ {
+  "slug": "jose-maria-cao",
+  "type": "person",
+  "title": "何塞·马利亚·曹（José María Cao）",
+  "name_en": "José María Cao",
+  "lines": "L232–L232",
+  "desc": "西班牙加利西亚移民漫画家，擅长政治漫画，为《面孔与面具》最突出的设计者之一，曾因画政治领袖被短期监禁。"
+ },
+ {
+  "slug": "jose-posada-echeverri",
+  "type": "person",
+  "title": "何塞·波萨达·埃切维里（José Posada Echeverri）",
+  "name_en": "José Posada Echeverri",
+  "lines": "L333–L333",
+  "desc": "哥伦比亚画家、插画家与漫画家，1924 年起任柯塔巴科广告部艺术总监四十余年，风格接近法国时尚插画并带象征主义元素。"
+ },
+ {
+  "slug": "juan-b-justo",
+  "type": "person",
+  "title": "胡安·B. 胡斯托（Juan B. Justo）",
+  "name_en": "Juan B. Justo",
+  "lines": "L213–L213",
+  "desc": "阿根廷社会党成员，1905 年参与创立工人住房合作社，为工人阶级建造廉价住房。"
+ },
+ {
+  "slug": "juan-de-guruceaga",
+  "type": "person",
+  "title": "胡安·德·古鲁萨加（Juan de Guruceaga）",
+  "name_en": "Juan de Guruceaga",
+  "lines": "L381–L381",
+  "desc": "委内瑞拉出版家，1919 年创办瓦加斯活版印刷，形成含印刷厂、编辑精英出版社与多家报刊的集团。"
+ },
+ {
+  "slug": "juan-etchegaray",
+  "type": "person",
+  "title": "胡埃·埃切加莱（Juan Etchegaray）",
+  "name_en": "Juan Etchegaray",
+  "lines": "L187–L187",
+  "desc": "西班牙巴斯克移民企业家，1883 年与苏格兰合伙人弗雷泽创立阿尔帕戈塔斯鞋业公司，生产帆布面、黄麻或麻线底的廉价鞋。"
+ },
+ {
+  "slug": "leoncio-martinez",
+  "type": "person",
+  "title": "莱昂西奥·马丁内斯（Leoncio Martínez）",
+  "name_en": "Leoncio Martínez",
+  "lines": "L387–L387",
+  "desc": "委内瑞拉商业艺术家、漫画家与记者，笔名“莱昂”（Leo）；1912 年参与创立美术圈，1923 年参与创办《面具》。"
+ },
+ {
+  "slug": "luis-emilio-recabarren",
+  "type": "person",
+  "title": "路易斯·埃米利奥·雷卡瓦伦（Luis Emilio Recabarren）",
+  "name_en": "Luis Emilio Recabarren",
+  "lines": "L9–L9",
+  "desc": "智利排字工人、政治活动家，1912 年创办社会主义工人党，1922 年将其转为智利共产党。"
+ },
+ {
+  "slug": "mariano-sanz-de-santamaria",
+  "type": "person",
+  "title": "马里亚诺·桑斯（Mariano Sanz de Santamaría）",
+  "name_en": "Mariano Sanz de Santamaría",
+  "lines": "L309–L309",
+  "desc": "哥伦比亚建筑师，1910 年百年博览会工业馆首席建筑师，并设计波哥大市政剧院。"
+ },
+ {
+  "slug": "mauricio-amster",
+  "type": "person",
+  "title": "毛里西奥·阿姆斯特（Mauricio Amster）",
+  "name_en": "Mauricio Amster",
+  "lines": "L128–L128",
+  "desc": "波兰移民书籍设计师，曾在西班牙从事书籍设计与反法西斯海报；1940 年任蜿蜒出版社艺术总监，合伙创办南十字架出版社与《巴贝尔》。"
+ },
+ {
+  "slug": "rafael-rivero-oramas",
+  "type": "person",
+  "title": "拉斐尔·里奥罗·奥拉马斯（Rafael Rivero Oramas）",
+  "name_en": "Rafael Rivero Oramas",
+  "lines": "L387–L387",
+  "desc": "委内瑞拉艺术家、艺术总监与插画家，为《精英》及编辑精英书籍设计封面，包括《芭芭拉夫人》；被克鲁兹-迭斯称为委内瑞拉第一位平面设计师。"
+ },
+ {
+  "slug": "raul-santana",
+  "type": "person",
+  "title": "劳尔·桑塔纳（Raúl Santana）",
+  "name_en": "Raúl Santana",
+  "lines": "L403–L403",
+  "desc": "委内瑞拉画家，1921 年开设该国第一家广告工作室，提升广告设计水平；1930 年代以“桑蒂科”笔名发表漫画。"
+ },
+ {
+  "slug": "sergio-trujillo-magnenat",
+  "type": "person",
+  "title": "塞尔吉奥·特鲁希略·马格纳特（Sergio Trujillo Magnenat）",
+  "name_en": "Sergio Trujillo Magnenat",
+  "lines": "L345–L345",
+  "desc": "哥伦比亚平面设计师先驱，1938 年玻利瓦尔运动会与波哥大建城四百周年纪念海报作者；任《印度杂志》《铃铃》艺术总监。"
+ },
+ {
+  "slug": "wladimiro-acosta",
+  "type": "person",
+  "title": "瓦拉迪米若·阿科斯塔（Wladimiro Acosta）",
+  "name_en": "Wladimiro Acosta",
+  "lines": "L209–L209",
+  "desc": "俄裔建筑师，1929 年抵阿根廷，受德国、瑞士理性主义规划影响，设计悬臂式钢管椅并影响建筑教育。"
+ },
+ {
+  "slug": "bogota",
+  "type": "place",
+  "title": "波哥大（Bogotá）",
+  "name_en": "Bogotá",
+  "lines": "L285–L285",
+  "desc": "哥伦比亚首都，美术学院、报纸与画报出版中心；1910 年独立百年博览会与 1938 年玻利瓦尔运动会在此举行。"
+ },
+ {
+  "slug": "valparaiso",
+  "type": "place",
+  "title": "瓦尔帕莱索（Valparaíso）",
+  "name_en": "Valparaíso",
+  "lines": "L31–L31",
+  "desc": "智利主要港口城市，金属加工、印刷与画报出版中心之一；宇宙印刷公司所在地。"
+ },
+ {
+  "slug": "anales-mundanos",
+  "type": "publication",
+  "title": "《世界年鉴》（Anales Mundanos）",
+  "name_en": "Anales Mundanos",
+  "lines": "L463–L463",
+  "desc": "1916 年创刊、面向乌拉圭富裕阶层的杂志，内容涵盖社会生活、艺术、文学与体育，图形质量出色，卡斯特拉诺斯设计标志。"
+ },
+ {
+  "slug": "caras-y-caretas-rioplatense",
+  "type": "publication",
+  "title": "《面孔与面具》（Caras y Caretas）",
+  "name_en": "Caras y Caretas",
+  "lines": "L228–L228",
+  "desc": "1890 年创办于蒙得维的亚、1898 年在布宜诺斯艾利斯以周刊重启的插图杂志，融合幽默与严肃新闻，刊载阿根廷连环画雏形。"
+ },
+ {
+  "slug": "claridad-magazine",
+  "type": "publication",
+  "title": "《明晰》（Claridad）",
+  "name_en": "Claridad",
+  "lines": "L273–L273",
+  "desc": "1926 年由明晰出版社推出的杂志，成为左翼作家喉舌；封面配大幅图片，报头仿法国《Clarté》。"
+ },
+ {
+  "slug": "cromos",
+  "type": "publication",
+  "title": "《科洛莫斯》（Cromos）",
+  "name_en": "Cromos",
+  "lines": "L331–L331",
+  "desc": "1916 年创办的哥伦比亚插图杂志，常复制哥伦比亚与欧洲艺术家作品作封面，斯堪多洛格里克等为其插图。"
+ },
+ {
+  "slug": "el-cojo-ilustrado",
+  "type": "publication",
+  "title": "《插图跛子》（El Cojo Ilustrado）",
+  "name_en": "El Cojo Ilustrado",
+  "lines": "L377–L377",
+  "desc": "1892—1915 年在加拉加斯出版的委内瑞拉领军插图杂志，实为跛脚烟草厂的促销刊物，三栏排版、印刷质量高。"
+ },
+ {
+  "slug": "el-grafico",
+  "type": "publication",
+  "title": "《图形》（El Gráfico）",
+  "name_en": "El Gráfico",
+  "lines": "L331–L331",
+  "desc": "1910 年在波哥大发行的周刊，目的之一是促进广告应用；伦多、墨西亚等为其供稿。"
+ },
+ {
+  "slug": "elite-magazine",
+  "type": "publication",
+  "title": "《精英》（Elite）",
+  "name_en": "Elite",
+  "lines": "L383–L383",
+  "desc": "1925 年由古鲁萨加推出的加拉加斯插图周刊，成为当时主要文化杂志，以作家、插画家与摄影为特色。"
+ },
+ {
+  "slug": "fantoches",
+  "type": "publication",
+  "title": "《面具》（Fantoches）",
+  "name_en": "Fantoches",
+  "lines": "L391–L391",
+  "desc": "1923 年马丁内斯与皮门特尔共同创办的加拉加斯讽刺周刊，马丁内斯负责编辑、封面与内页插图，批评戈麦斯与洛佩斯·孔特雷拉斯政权。"
+ },
+ {
+  "slug": "fray-mocho",
+  "type": "publication",
+  "title": "《弗莱·莫克》（Fray Mocho）",
+  "name_en": "Fray Mocho",
+  "lines": "L239–L239",
+  "desc": "《面孔与面具》的直接竞争对手，刊名取自《面孔与面具》第一任编辑的外号。"
+ },
+ {
+  "slug": "mundo-uruguay",
+  "type": "publication",
+  "title": "《乌拉圭世界》（Mundo Uruguay）",
+  "name_en": "Mundo Uruguay",
+  "lines": "L465–L465",
+  "desc": "1919 年创刊的乌拉圭插图杂志，模仿布宜诺斯艾利斯《阿根廷的世界》，以摄影为特色，由卡普若广告公司出版。"
+ },
+ {
+  "slug": "dibujos-indigenas-de-chile",
+  "type": "work",
+  "title": "《智利土著绘画》（Dibujos Indígenas de Chile）",
+  "name_en": "Dibujos Indígenas de Chile",
+  "lines": "L75–L75",
+  "desc": "古铁雷斯 1931 年出版的图案集，从土著陶器提取装饰母题，附学生设计的地毯、彩色玻璃与建筑细节案例，封底为灵感字母表（图 30.01）。"
+ },
+ {
+  "slug": "llao-llao-hotel",
+  "type": "work",
+  "title": "李奥-李奥宾馆（Llao-Llao Hotel）",
+  "name_en": "Llao-Llao Hotel",
+  "lines": "L203–L203",
+  "desc": "布斯蒂略 1939 年设计于圣卡洛斯-德巴里洛切的宾馆，木结构建成当年焚毁、次年以混凝土重建；室内采用简化路易十六风格与阿根廷家具元素。"
+ },
+ {
+  "slug": "pielroja-package",
+  "type": "work",
+  "title": "“北美印第安人”卷烟包装（Pielroja Package）",
+  "name_en": "Pielroja Package",
+  "lines": "L335–L335",
+  "desc": "伦多 1925 年为柯塔巴科新卷烟品牌设计的包装，绘戴羽毛头饰的北美印第安人形象，后被其他产品广泛借用。"
+ },
+ {
+  "slug": "santa-carolina-trademark",
+  "type": "work",
+  "title": "圣卡洛琳娜葡萄园商标（Viña Santa Carolina Trademark）",
+  "name_en": "Viña Santa Carolina Trademark",
+  "lines": "L138–L138",
+  "desc": "漫画家埃德蒙多·塞尔设计的葡萄酒商标：一名服务员一手托盛酒瓶的托盘、一手托三只玻璃杯，沿用多年。"
+ }
+]

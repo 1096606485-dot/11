@@ -1,0 +1,410 @@
+[
+ {
+  "slug": "german-art-industry-exhibition-1876",
+  "type": "event",
+  "title": "1876 年德国艺术与工业博览会（German Art and Industry Exhibition, 1876）",
+  "name_en": "German Art and Industry Exhibition",
+  "lines": "L103–L103",
+  "desc": "以历史板块收集大量德国旧物，评估其与民族风格创造的关系；部分观察者依森佩尔理论认为文艺复兴提供了良好基础。"
+ },
+ {
+  "slug": "greek-war-of-independence",
+  "type": "event",
+  "title": "希腊独立战争（Greek War of Independence, 1821–1832）",
+  "name_en": "Greek War of Independence",
+  "lines": "L312–L314",
+  "desc": "1821 年由“友谊社”策动的反奥斯曼独立战争，1822/1827 年制定宪法，1832 年希腊成为主权国家。"
+ },
+ {
+  "slug": "olympia-exhibitions",
+  "type": "event",
+  "title": "奥林匹亚国家展览（Olympia Exhibitions, 1859–1888）",
+  "name_en": "Olympia Exhibitions",
+  "lines": "L334–L334",
+  "desc": "受水晶宫影响组织的希腊国家工业、农业与畜牧业产品展览，首届 1859 年雅典，至 1888 年另办四届。"
+ },
+ {
+  "slug": "paris-exposition-1878",
+  "type": "event",
+  "title": "1878 年巴黎世界博览会（Exposition Universelle, 1878）",
+  "name_en": "Exposition Universelle de 1878",
+  "lines": "L32–L32",
+  "desc": "第三共和国为恢复民族自豪而举办，展出建筑、装饰艺术与美术，并有铁玻璃机械馆与首个水力电梯。"
+ },
+ {
+  "slug": "vienna-world-exhibition-1873",
+  "type": "event",
+  "title": "1873 年维也纳世界博览会（Vienna World's Fair, 1873）",
+  "name_en": "Vienna World's Fair",
+  "lines": "L166–L168",
+  "desc": "奥地利为与工业化欧洲竞争并联络亚洲而举办，设工业、机械、美术、农业等独立场馆，近东、中东与亚洲国家广泛参与。"
+ },
+ {
+  "slug": "bayerischer-kunstgewerbeverein",
+  "type": "institution",
+  "title": "巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）",
+  "name_en": "Bayerischer Kunstgewerbeverein",
+  "lines": "L103–L103",
+  "desc": "1876 年组织“德国艺术与工业博览会”的巴伐利亚协会。"
+ },
+ {
+  "slug": "bon-marche",
+  "type": "institution",
+  "title": "蓬马歇百货（Le Bon Marché）",
+  "name_en": "Le Bon Marché",
+  "lines": "L26–L26",
+  "desc": "巴黎早期现代百货商店之一，钢铁与玻璃室内由布洛瓦与埃菲尔合作设计，以音乐会与展览吸引中产阶级消费者。"
+ },
+ {
+  "slug": "borsig-locomotive-factory",
+  "type": "institution",
+  "title": "博西格机车厂（Borsig Locomotive Works）",
+  "name_en": "Borsig Locomotive Works",
+  "lines": "L99–L99",
+  "desc": "19 世纪德国最成功的企业之一，19 世纪 50 年代已累计生产 1,000 辆机车。"
+ },
+ {
+  "slug": "deutsche-kunstgewerbeverein",
+  "type": "institution",
+  "title": "德国应用艺术协会（Deutsche Kunstgewerbeverein）",
+  "name_en": "Deutsche Kunstgewerbeverein",
+  "lines": "L105–L105",
+  "desc": "1886 年成立的全国性应用艺术协会联盟，拥有 41 个成员协会。"
+ },
+ {
+  "slug": "fiskars",
+  "type": "institution",
+  "title": "菲斯卡厂（Fiskars）",
+  "name_en": "Fiskars",
+  "lines": "L275–L275",
+  "desc": "芬兰铁器企业，最初生产钉子、刀具、锄头与铁轮；1832 年建芬兰第一家餐具厂，1837 年造出芬兰第一台蒸汽机，犁具工作室生产超过一百万副犁。"
+ },
+ {
+  "slug": "ganz-company",
+  "type": "institution",
+  "title": "岗茨公司（Ganz & Company）",
+  "name_en": "Ganz & Company",
+  "lines": "L187–L191",
+  "desc": "匈牙利电气企业，在齐博洛夫斯基领导下成为交流电行业开拓者，生产电熨斗、电扇、电钻、照明系统、变压器与电力机车。"
+ },
+ {
+  "slug": "german-customs-union",
+  "type": "institution",
+  "title": "德意志关税同盟（German Customs Union）",
+  "name_en": "German Customs Union",
+  "lines": "L99–L99",
+  "desc": "1834 年除奥地利等少数州外多数德意志联邦成员组成的经济合作同盟，未追求政治统一。"
+ },
+ {
+  "slug": "iittala",
+  "type": "institution",
+  "title": "李塔拉玻璃厂（Iittala）",
+  "name_en": "Iittala",
+  "lines": "L271–L271",
+  "desc": "1881 年成立的芬兰玻璃公司，19 世纪后期建立强大声誉并延续至今。"
+ },
+ {
+  "slug": "j-l-lobmeyr",
+  "type": "institution",
+  "title": "J. & L. 罗伯麦公司（J. & L. Lobmeyr）",
+  "name_en": "J. & L. Lobmeyr",
+  "lines": "L172–L174",
+  "desc": "1823 年由约瑟夫·罗伯麦创立于维也纳的玻璃制造厂，为皇室生产餐桌与加冕宴会玻璃器，并出口枝形吊灯与雕花玻璃。"
+ },
+ {
+  "slug": "kosta-glassworks",
+  "type": "institution",
+  "title": "科斯塔玻璃厂（Kosta Glassworks）",
+  "name_en": "Kosta Glassworks",
+  "lines": "L271–L271",
+  "desc": "1838 年开始生产刻花玻璃的瑞典玻璃公司，有数百名雇员，刻花玻璃器型到世纪末仍占主流。"
+ },
+ {
+  "slug": "pirelli",
+  "type": "institution",
+  "title": "倍特力公司（Pirelli）",
+  "name_en": "Pirelli",
+  "lines": "L227–L227",
+  "desc": "1872 年成立的意大利橡胶产品企业，与美国固特异公司相似。"
+ },
+ {
+  "slug": "skoda-works",
+  "type": "institution",
+  "title": "斯柯达厂（Škoda Works）",
+  "name_en": "Škoda Works",
+  "lines": "L195–L195",
+  "desc": "比尔森的机器与军备企业，1899 年由埃米尔·斯柯达整合机器厂、锻造厂与模具店组成，一战二战期间为主要武器生产商。"
+ },
+ {
+  "slug": "achille-beltrame",
+  "type": "person",
+  "title": "阿奇·贝尔特拉姆（Achille Beltrame）",
+  "name_en": "Achille Beltrame",
+  "lines": "L243–L243",
+  "desc": "意大利插图画家，为《星期天邮报》绘制戏剧性封面插图四十余年。"
+ },
+ {
+  "slug": "alphonse-mucha",
+  "type": "person",
+  "title": "阿方斯·穆查（Alphonse Mucha）",
+  "name_en": "Alphonse Mucha",
+  "lines": "L84–L90",
+  "desc": "与法国新艺术运动关系紧密的海报艺术家，以装饰性女性形象著称。"
+ },
+ {
+  "slug": "angelo-salmoiraghi",
+  "type": "person",
+  "title": "安吉拉·萨马拉奇（Angelo Salmoiraghi）",
+  "name_en": "Angelo Salmoiraghi",
+  "lines": "L227–L227",
+  "desc": "伊格纳西奥·保罗的学生，1870 年接管光学工坊并改名奥菲那·萨马拉奇，发展为光学与精密仪器主要生产商。"
+ },
+ {
+  "slug": "august-borsig",
+  "type": "person",
+  "title": "奥古斯都·博西格（August Borsig）",
+  "name_en": "August Borsig",
+  "lines": "L99–L99",
+  "desc": "德国机车厂创办人，其企业到 1858 年已生产 1,000 辆蒸汽机车。"
+ },
+ {
+  "slug": "edouard-charton",
+  "type": "person",
+  "title": "艾多德·查顿（Édouard Charton）",
+  "name_en": "Édouard Charton",
+  "lines": "L58–L60",
+  "desc": "法国出版人、编辑，创办《如画杂志》与《世界旅行》，推动带教育目标的插图期刊。"
+ },
+ {
+  "slug": "emil-skoda",
+  "type": "person",
+  "title": "艾米·瑞特·凡·斯柯达（Emil Ritter von Škoda）",
+  "name_en": "Emil Ritter von Škoda",
+  "lines": "L195–L195",
+  "desc": "德国工程师与工业家，把比尔森的小机器厂发展为奥地利陆军机枪等军备的主要生产企业。"
+ },
+ {
+  "slug": "emilio-treves",
+  "type": "person",
+  "title": "艾米利·特乌斯（Emilio Treves）",
+  "name_en": "Emilio Treves",
+  "lines": "L237–L239",
+  "desc": "意大利出版人、编辑与记者，1863 年成立出版公司，创办并主编《意大利图画》。"
+ },
+ {
+  "slug": "eugenio-cassina",
+  "type": "person",
+  "title": "尤金诺·卡西诺（Eugenio Cassina）",
+  "name_en": "Eugenio Cassina",
+  "lines": "L229–L229",
+  "desc": "意大利家具制造商，先从事有轨车厢家具设计，后将公司发展为家庭与办公室家具生产企业。"
+ },
+ {
+  "slug": "georges-eugene-haussmann",
+  "type": "person",
+  "title": "乔治-欧仁·奥斯曼（Georges-Eugène Haussmann）",
+  "name_en": "Georges-Eugène Haussmann",
+  "lines": "L24–L24",
+  "desc": "第二帝国巴黎改造负责人，以林荫大道、社会阶层分区与加尼叶歌剧院为标志建立现代都市。"
+ },
+ {
+  "slug": "gustave-eiffel",
+  "type": "person",
+  "title": "古斯塔夫·埃菲尔（Gustave Eiffel）",
+  "name_en": "Gustave Eiffel",
+  "lines": "L26–L34",
+  "desc": "法国工程师，参与蓬马歇钢铁玻璃室内设计，并设计 1889 年博览会埃菲尔铁塔。"
+ },
+ {
+  "slug": "hans-ledwinka",
+  "type": "person",
+  "title": "汉斯·路德维卡（Hans Ledwinka）",
+  "name_en": "Hans Ledwinka",
+  "lines": "L203–L203",
+  "desc": "奥地利汽车设计师，参与“总裁”修正版，后成为泰脱拉 77 等车型首席设计师。"
+ },
+ {
+  "slug": "johann-poppe",
+  "type": "person",
+  "title": "约翰·波佩（Johann Poppe）",
+  "name_en": "Johann Poppe",
+  "lines": "L131–L133",
+  "desc": "德国建筑师，北部德国劳埃德远洋客轮首席室内设计师，创造“不莱梅的巴洛克”风格，把一等餐厅置于船体中心并以天窗采光。"
+ },
+ {
+  "slug": "jozsef-eotvos",
+  "type": "person",
+  "title": "约塞夫·巴郎·爱奥特沃斯（József Eötvös）",
+  "name_en": "József Eötvös",
+  "lines": "L185–L185",
+  "desc": "匈牙利作家与政治家，主张模仿英法先例改革艺术教育，并推动匈牙利应用艺术协会与《工业中的艺术》杂志。"
+ },
+ {
+  "slug": "karoly-zipernowsky",
+  "type": "person",
+  "title": "卡洛里·齐博洛夫斯基（Károly Zipernowsky）",
+  "name_en": "Károly Zipernowsky",
+  "lines": "L187–L191",
+  "desc": "匈牙利电气工程师，1878 年加入岗茨并开创电力部门，1885 年与戴瑞、布莱希发明长距离配电变压器。"
+ },
+ {
+  "slug": "malling-hansen",
+  "type": "person",
+  "title": "马林·汉森（H. J. R. Malling-Hansen）",
+  "name_en": "H. J. R. Malling-Hansen",
+  "lines": "L257–L257",
+  "desc": "丹麦牧师，开发“写作球”打字机，最初为失聪失明者设计，后作为办公室机器广泛出口。"
+ },
+ {
+  "slug": "martin-nyrop",
+  "type": "person",
+  "title": "马丁·厄若普（Martin Nyrop）",
+  "name_en": "Martin Nyrop",
+  "lines": "L255–L255",
+  "desc": "丹麦建筑师，设计 1888 年哥本哈根博览会主场馆，把铁玻璃等现代元素与老北欧风格融合。"
+ },
+ {
+  "slug": "napoleon-iii",
+  "type": "person",
+  "title": "拿破仑三世（Napoleon III）",
+  "name_en": "Napoleon III",
+  "lines": "L13–L15",
+  "desc": "法兰西第二帝国皇帝（1852–1870），以独裁政权结合私营企业推动公共建设、铁路与巴黎重建，并支持 1855 年法国首届世界博览会。"
+ },
+ {
+  "slug": "otto-of-greece",
+  "type": "person",
+  "title": "奥托国王（King Otto of Greece）",
+  "name_en": "King Otto of Greece",
+  "lines": "L314–L314",
+  "desc": "巴伐利亚国王路德维希之子，1832 年被列强任命为希腊统治者，称奥森国王，其“巴伐利亚统治”引入欧洲统治与教育模式。"
+ },
+ {
+  "slug": "theophile-alexandre-steinlen",
+  "type": "person",
+  "title": "泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinlen）",
+  "name_en": "Théophile-Alexandre Steinlen",
+  "lines": "L90–L90",
+  "desc": "瑞士出生、定居巴黎的社会主义海报艺术家，以社会现实主义描绘巴黎各阶层，常以女儿柯莱特与猫为模特。"
+ },
+ {
+  "slug": "tony-johannot",
+  "type": "person",
+  "title": "托尼·约翰诺（Tony Johannot）",
+  "name_en": "Tony Johannot",
+  "lines": "L62–L64",
+  "desc": "法国最受欢迎的插图师之一，为 1836 年《堂吉诃德》绘制近 800 幅插图，推动木刻插图传统复兴。"
+ },
+ {
+  "slug": "austro-hungarian-empire",
+  "type": "place",
+  "title": "奥匈帝国（Austro-Hungarian Empire）",
+  "name_en": "Austro-Hungarian Empire",
+  "lines": "L137–L139",
+  "desc": "1867 年奥地利与匈牙利组成的双元帝国，民族多样、工业活动有限，农业为经济支柱。"
+ },
+ {
+  "slug": "la-domenica-del-corriere",
+  "type": "publication",
+  "title": "《星期天邮报》（La Domenica del Corriere）",
+  "name_en": "La Domenica del Corriere",
+  "lines": "L243–L243",
+  "desc": "1899 年创刊的《夜晚邮报》周日副刊，以戏剧性封面插图著称，发行 90 年，插图主要由贝尔特拉姆绘制。"
+ },
+ {
+  "slug": "magasin-pittoresque",
+  "type": "publication",
+  "title": "《如画杂志》（Magasin Pittoresque）",
+  "name_en": "Magasin Pittoresque",
+  "lines": "L58–L58",
+  "desc": "法国最早的月刊画报，19 世纪 30 年代初由查顿创办，最初插图译自伦敦杂志，后与法国艺术家合作。"
+ },
+ {
+  "slug": "muveszi-ipar",
+  "type": "publication",
+  "title": "《工业中的艺术》（Művészi Ipar）",
+  "name_en": "Művészi Ipar",
+  "lines": "L185–L185",
+  "desc": "1885 年匈牙利应用艺术协会创办的杂志，推动艺术在工业中的应用，并试图把应用艺术与匈牙利本土手工艺结合。"
+ },
+ {
+  "slug": "grunderzeit",
+  "type": "term",
+  "title": "创建期（Gründerzeit）",
+  "name_en": "Gründerzeit",
+  "lines": "L103–L103",
+  "desc": "1870–1871 年普法战争胜利后德国经济繁荣、大量新公司成立的时期。"
+ },
+ {
+  "slug": "kunstgewerbe",
+  "type": "term",
+  "title": "实用艺术（Kunstgewerbe）",
+  "name_en": "Kunstgewerbe",
+  "lines": "L101–L101",
+  "desc": "19 世纪 60 年代德国关于如何在世界市场竞争的讨论中广泛使用的术语，指应用艺术/装饰艺术。"
+ },
+ {
+  "slug": "megali-idea",
+  "type": "term",
+  "title": "伟大理想（Megali Idea）",
+  "name_en": "Megali Idea",
+  "lines": "L316–L316",
+  "desc": "总理科勒提斯提出的民族主义纲领，主张把奥斯曼统治下的希腊人合并到希腊国家，结合军事手段与文化宣传。"
+ },
+ {
+  "slug": "don-quichotte-1836",
+  "type": "work",
+  "title": "《堂吉诃德》插图本（Don Quichotte, 1836）",
+  "name_en": "Don Quichotte",
+  "lines": "L62–L64",
+  "desc": "1836 年出版，托尼·约翰诺绘制近 800 幅插图，销量良好，成为插图刻工与海报促销的范本。"
+ },
+ {
+  "slug": "galerie-des-machines-1889",
+  "type": "work",
+  "title": "机械馆（Galerie des Machines, 1889）",
+  "name_en": "Galerie des Machines",
+  "lines": "L34–L34",
+  "desc": "1889 年巴黎博览会由建筑师杜特与工程师康泰明合作设计的巨大铁与玻璃展厅。"
+ },
+ {
+  "slug": "gil-blaz-illustrated",
+  "type": "work",
+  "title": "《吉尔·布拉斯》插图本（Gil Blas, illustrated）",
+  "name_en": "Gil Blas",
+  "lines": "L62–L62",
+  "desc": "让·吉吉斯绘制约 600 幅插图的小说，其木版画推动插图出版并启发了 1836 年《堂吉诃德》插图本。"
+ },
+ {
+  "slug": "gillette-milk-poster",
+  "type": "work",
+  "title": "吉略特消毒牛奶海报（Gillette Sterilized Milk Poster）",
+  "name_en": "Gillette Sterilized Milk Poster",
+  "lines": "L90–L90",
+  "desc": "斯泰因勒 1894 年为吉略特兄弟公司消毒牛奶所作海报，以女儿柯莱特与三只乞奶的猫为形象。"
+ },
+ {
+  "slug": "kaiser-wilhelm-der-grosse",
+  "type": "work",
+  "title": "威廉大王号（Kaiser Wilhelm der Grosse）",
+  "name_en": "Kaiser Wilhelm der Grosse",
+  "lines": "L129–L131",
+  "desc": "1897 年下水的德国远洋客轮，当时世界最大最长船舶，以四个大烟囱与波佩的室内设计著称。"
+ },
+ {
+  "slug": "president-car-1898",
+  "type": "work",
+  "title": "“总裁”汽车（Präsident, 1898）",
+  "name_en": "Präsident",
+  "lines": "L201–L201",
+  "desc": "中欧生产的第一辆汽车，由苏斯塔拉公司制造，受本茨辉腾启发，木制车体与马车轮系延续马车制造经验。"
+ },
+ {
+  "slug": "writing-ball",
+  "type": "work",
+  "title": "写作球（Writing Ball / Skrivekugle）",
+  "name_en": "Writing Ball",
+  "lines": "L257–L257",
+  "desc": "通常被认为是最早的打字机，黄铜制造，含凸起字体的机械插入杆，1870 年最早版本，1910 年前仍在部分欧洲办公室使用。"
+ }
+]

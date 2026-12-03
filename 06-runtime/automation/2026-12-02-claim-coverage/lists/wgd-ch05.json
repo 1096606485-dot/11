@@ -1,0 +1,482 @@
+[
+ {
+  "slug": "city-and-guilds-art-school",
+  "type": "institution",
+  "title": "市立行会艺术学校（City and Guilds Art School）",
+  "name_en": "City and Guilds Art School",
+  "lines": "L374–L374",
+  "desc": "伦敦的艺术与工艺学校；里基茨1882年在此学习木刻印刷与木刻版画，课程强调木刻印刷与版画的实际训练。"
+ },
+ {
+  "slug": "g-peignot-typefoundry",
+  "type": "institution",
+  "title": "皮格诺·弗列尔铸字公司（G. Peignot et Fils Typefoundry）",
+  "name_en": "G. Peignot et Fils Typefoundry",
+  "lines": "L194–L194",
+  "desc": "法国铸字公司；1900年委托格拉谢特设计一系列新艺术风格字体，是格拉谢特最后的字体设计工作，体现新艺术在字体设计上的延伸。"
+ },
+ {
+  "slug": "klingspor-foundry",
+  "type": "institution",
+  "title": "克林斯波字体铸造厂（Klingspor Foundry）",
+  "name_en": "Klingspor Foundry",
+  "lines": "L438–L438",
+  "desc": "德国重要字体铸造厂；1900年委托艾克曼设计“艾克曼体”，是19世纪德国唯一委托艺术家设计字体的工厂。"
+ },
+ {
+  "slug": "la-maison-moderne",
+  "type": "institution",
+  "title": "现代之家（La Maison Moderne）",
+  "name_en": "La Maison Moderne",
+  "lines": "L127–L127",
+  "desc": "巴黎“现代之家”艺术品商店与设计事务所，与宾的“新艺术之家”、六人集团并列为巴黎新艺术设计中心。"
+ },
+ {
+  "slug": "rand-mcnally",
+  "type": "institution",
+  "title": "兰德·麦克奈利出版公司（Rand McNally）",
+  "name_en": "Rand McNally",
+  "lines": "L543–L543",
+  "desc": "芝加哥大型出版与印刷公司；布莱德利17岁时在此当学徒，学习刻字与插图刻版，该公司是当时芝加哥规模较大的出版印刷机构。"
+ },
+ {
+  "slug": "royal-academy",
+  "type": "institution",
+  "title": "英国皇家学会（Royal Academy）",
+  "name_en": "Royal Academy",
+  "lines": "L396–L396",
+  "desc": "英国皇家艺术机构；里基茨因平面设计与书籍设计贡献于1928年当选其成员，这一荣誉反映其在书籍与插图设计上的成就。"
+ },
+ {
+  "slug": "vale-press",
+  "type": "institution",
+  "title": "瓦尔出版公司（Vale Press）",
+  "name_en": "Vale Press",
+  "lines": "L387–L387",
+  "desc": "里基茨1896年在英国开设的出版公司，实为设计事务所；他在此全神贯注设计书籍，出版《丘比特和普赛克的婚礼》等精美书籍。"
+ },
+ {
+  "slug": "wayside-press",
+  "type": "institution",
+  "title": "维塞特出版社（Wayside Press）",
+  "name_en": "Wayside Press",
+  "lines": "L571–L571",
+  "desc": "布莱德利1894年在马萨诸塞州斯普林菲尔德开设的出版公司，出版书籍与期刊，1896年售予大学出版社，是其早期风格实验的基地。"
+ },
+ {
+  "slug": "alfred-de-musset",
+  "type": "person",
+  "title": "阿尔弗雷德·德·缪塞（Alfred de Musset）",
+  "name_en": "Alfred de Musset",
+  "lines": "L28–L28",
+  "desc": "法国作家；1836年《一个世纪之子的忏悔》批评维多利亚风格室内堆砌，是反对矫饰风格的早期声音，其批评被后来设计改革者反复引用。"
+ },
+ {
+  "slug": "aristide-bruant",
+  "type": "person",
+  "title": "阿里斯提德·布莱恩特（Aristide Bruant）",
+  "name_en": "Aristide Bruant",
+  "lines": "L224–L224",
+  "desc": "法国歌舞明星；图卢兹-罗特列克为其在巴黎“大使”夜总会的演出绘制海报，其演出海报成为图卢兹夜总会题材的代表。"
+ },
+ {
+  "slug": "charles-ricketts",
+  "type": "person",
+  "title": "查尔斯·里基茨（Charles Ricketts）",
+  "name_en": "Charles Ricketts",
+  "lines": "L374–L374",
+  "desc": "英国插图画家、设计师，生于日内瓦；1894年为王尔德《斯芬克斯》插图，1896年创办瓦尔出版公司，1928年当选皇家学会成员。"
+ },
+ {
+  "slug": "charles-verneau",
+  "type": "person",
+  "title": "夏尔·维努尔（Charles Verneau）",
+  "name_en": "Charles Verneau",
+  "lines": "L258–L258",
+  "desc": "法国印刷商；斯坦兰1896年为其印刷公司绘制大型海报《街道》，表现巴黎街头人群，该印刷公司因此与斯坦兰的代表作联系在一起。"
+ },
+ {
+  "slug": "claude-debussy",
+  "type": "person",
+  "title": "克劳德·德彪西（Claude Debussy）",
+  "name_en": "Claude Debussy",
+  "lines": "L98–L98",
+  "desc": "法国作曲家；交响诗《海》受浮世绘启发而创作，是浮世绘影响印象派音乐的例证，说明其影响已越出美术领域。"
+ },
+ {
+  "slug": "claude-joseph-drioux",
+  "type": "person",
+  "title": "德里奥克斯（Claude-Joseph Drioux）",
+  "name_en": "Claude-Joseph Drioux",
+  "lines": "L180–L180",
+  "desc": "法国神甫、作家；著有《基督教的节日》，格拉谢特早年为其著作作设计，该书是格拉谢特早期书籍设计的委托来源之一。"
+ },
+ {
+  "slug": "edgar-degas",
+  "type": "person",
+  "title": "埃德加·德加（Edgar Degas）",
+  "name_en": "Edgar Degas",
+  "lines": "L94–L94",
+  "desc": "法国画家；作品受浮世绘影响，其构图与视角被认为吸收了浮世绘的截取方式，是印象派接受日本版画语汇的代表人物之一。"
+ },
+ {
+  "slug": "edouard-manet",
+  "type": "person",
+  "title": "爱德华·马奈（Édouard Manet）",
+  "name_en": "Édouard Manet",
+  "lines": "L94–L94",
+  "desc": "法国画家；对浮世绘情有独钟，作品受其影响或对浮世绘进行直接借鉴，其画面中的平面化处理可见日本版画的痕迹。"
+ },
+ {
+  "slug": "emmanuel-orazi",
+  "type": "person",
+  "title": "伊曼努尔·奥拉兹（Emmanuel Orazi）",
+  "name_en": "Emmanuel Orazi",
+  "lines": "L306–L306",
+  "desc": "法国平面设计师；为“现代之家”艺术品商店设计海报，是法国新艺术平面设计代表人物之一，其海报以装饰线描和优雅女性形象见长。"
+ },
+ {
+  "slug": "ernest-meissonier",
+  "type": "person",
+  "title": "梅索尼埃（Ernest Meissonier）",
+  "name_en": "Ernest Meissonier",
+  "lines": "L85–L85",
+  "desc": "法国画家；布拉克蒙1865年向其介绍“北斋漫画”的印象派友人之一，其对北斋漫画的反应是浮世绘进入法国画坛的早期例证。"
+ },
+ {
+  "slug": "friedrich-nietzsche",
+  "type": "person",
+  "title": "弗里德里希·尼采（Friedrich Nietzsche）",
+  "name_en": "Friedrich Nietzsche",
+  "lines": "L508–L508",
+  "desc": "德国哲学家；威尔德1908年为其讲演集设计封面和封底，该封面体现威尔德把哲学文本纳入整体设计的能力。"
+ },
+ {
+  "slug": "georges-de-feure",
+  "type": "person",
+  "title": "乔治·德·弗尔（Georges de Feure）",
+  "name_en": "Georges de Feure",
+  "lines": "L306–L306",
+  "desc": "法国设计师；为巴黎年鉴设计封面，是法国新艺术平面设计代表人物之一，其设计兼跨海报、书籍与装饰艺术。"
+ },
+ {
+  "slug": "gustave-moreau",
+  "type": "person",
+  "title": "古斯塔夫·莫罗（Gustave Moreau）",
+  "name_en": "Gustave Moreau",
+  "lines": "L94–L94",
+  "desc": "法国画家；布拉克蒙介绍浮世绘的对象之一，其神秘华丽的画面带有象征主义色彩，与世纪末的象征主义趣味相通。"
+ },
+ {
+  "slug": "hishikawa-moronobu",
+  "type": "person",
+  "title": "菱川师宣（Hishikawa Moronobu）",
+  "name_en": "Hishikawa Moronobu",
+  "lines": "L57–L57",
+  "desc": "日本江户前期浮世绘画师，被称为“浮世绘之祖”，创作大量反映日常生活的绘本与美人画，代表作《回眸美人图》。"
+ },
+ {
+  "slug": "ihara-saikaku",
+  "type": "person",
+  "title": "井原西鹤（Ihara Saikaku）",
+  "name_en": "Ihara Saikaku",
+  "lines": "L57–L57",
+  "desc": "日本江户前期作家；1682年《好色一代男》中关于浮世绘的描述，是现存最早出现“浮世绘”一词的文献，使该词获得最早出处。"
+ },
+ {
+  "slug": "jacques-offenbach",
+  "type": "person",
+  "title": "雅克·奥芬巴赫（Jacques Offenbach）",
+  "name_en": "Jacques Offenbach",
+  "lines": "L143–L143",
+  "desc": "法国轻音乐作曲家；谢雷特22岁时为其轻歌剧《天国与地狱》设计海报，成为其首个设计工作，该海报是谢雷特早期代表作之一。"
+ },
+ {
+  "slug": "jean-baptiste-camille-corot",
+  "type": "person",
+  "title": "柯罗（Jean-Baptiste Camille Corot）",
+  "name_en": "Jean-Baptiste Camille Corot",
+  "lines": "L94–L94",
+  "desc": "法国画家；布拉克蒙介绍浮世绘的印象派友人之一，对日本版画产生兴趣，体现当时法国画坛对异域视觉材料的广泛好奇。"
+ },
+ {
+  "slug": "jean-honore-fragonard",
+  "type": "person",
+  "title": "让-奥诺雷·弗拉戈纳尔（Jean-Honoré Fragonard）",
+  "name_en": "Jean-Honoré Fragonard",
+  "lines": "L163–L163",
+  "desc": "法国洛可可画家；与华托共同影响谢雷特自由流畅的笔触，其轻快笔触与感性题材影响了谢雷特海报的画面气质。"
+ },
+ {
+  "slug": "kate-douglas-wiggin",
+  "type": "person",
+  "title": "凯特·道格拉斯·维金（Kate Douglas Wiggin）",
+  "name_en": "Kate Douglas Wiggin",
+  "lines": "L653–L653",
+  "desc": "美国作家；与诺拉·A·史密斯合编《阿拉伯之夜》，该书由马克斯菲尔德·帕里什绘制插图，是帕里什插图的重要出版物之一。"
+ },
+ {
+  "slug": "katsukawa-shunsho",
+  "type": "person",
+  "title": "胜川春章（Katsukawa Shunshō）",
+  "name_en": "Katsukawa Shunshō",
+  "lines": "L69–L69",
+  "desc": "日本浮世绘画师；将写实风格用于歌舞伎“役者绘”，强调演员的面部特征与写实神态，门生有葛饰北斋。"
+ },
+ {
+  "slug": "keisai-eisen",
+  "type": "person",
+  "title": "溪斋英泉（Keisai Eisen）",
+  "name_en": "Keisai Eisen",
+  "lines": "L73–L73",
+  "desc": "日本浮世绘画师；喜多川歌磨之后美人画转向色情画时期的代表性艺术家，其作品反映幕府审查下浮世绘趣味的转变。"
+ },
+ {
+  "slug": "kitagawa-utamaro",
+  "type": "person",
+  "title": "喜多川歌磨（Kitagawa Utamaro）",
+  "name_en": "Kitagawa Utamaro",
+  "lines": "L69–L69",
+  "desc": "日本浮世绘画师；以纤细高雅的笔触绘制大量以人物头部为主的美人画，是浮世绘美人画的代表。"
+ },
+ {
+  "slug": "kitao-shigemasa",
+  "type": "person",
+  "title": "北尾重政（Kitao Shigemasa）",
+  "name_en": "Kitao Shigemasa",
+  "lines": "L69–L69",
+  "desc": "日本浮世绘画师；安永年间以写实风格的美人画大受欢迎，推动人物画由虚幻转向写实，其写实倾向影响此后美人画的发展。"
+ },
+ {
+  "slug": "laurence-housman",
+  "type": "person",
+  "title": "劳伦斯·豪斯曼（Laurence Housman）",
+  "name_en": "Laurence Housman",
+  "lines": "L398–L398",
+  "desc": "英国作家、插图画家；设计《快乐之家》扉页，是英国新艺术插图与书籍设计的代表之一，其扉页设计体现英国新艺术书籍设计的细腻趣味。"
+ },
+ {
+  "slug": "maxfield-parrish",
+  "type": "person",
+  "title": "马克斯菲尔德·帕里什（Maxfield Parrish）",
+  "name_en": "Maxfield Parrish",
+  "lines": "L600–L600",
+  "desc": "美国设计师、插图画家；随派尔学画，设计大量书籍、插图与海报，在平面设计界工作三十年，其晚期虽转向风景画，仍影响美国插图与书籍设计。"
+ },
+ {
+  "slug": "nora-a-smith",
+  "type": "person",
+  "title": "诺拉·A·史密斯（Nora A. Smith）",
+  "name_en": "Nora A. Smith",
+  "lines": "L654–L654",
+  "desc": "美国作家；与凯特·道格拉斯·维金合编《阿拉伯之夜》英译本，由帕里什绘制插图，其合作编选使该书进入美国儿童读物。"
+ },
+ {
+  "slug": "odilon-redon",
+  "type": "person",
+  "title": "奥迪隆·雷东（Odilon Redon）",
+  "name_en": "Odilon Redon",
+  "lines": "L491–L491",
+  "desc": "法国象征主义画家；作品参加比利时“二十人小组”展览，使比利时人接触前卫艺术，其梦幻形象与象征主义文学关系密切。"
+ },
+ {
+  "slug": "paul-berthon",
+  "type": "person",
+  "title": "保罗·伯顿（Paul Berthon）",
+  "name_en": "Paul Berthon",
+  "lines": "L306–L306",
+  "desc": "法国海报设计师；与奥拉兹、德·弗尔共同推动法国新艺术平面设计的发展，其作品延续了法国新艺术海报的装饰传统。"
+ },
+ {
+  "slug": "rodolphe-salis",
+  "type": "person",
+  "title": "鲁道夫·萨里斯（Rodolphe Salis）",
+  "name_en": "Rodolphe Salis",
+  "lines": "L196–L196",
+  "desc": "巴黎“黑猫”夜总会经营者；格拉谢特等艺术家在此工作聚会，青年艺术家由此接触新艺术风格，其夜总会是巴黎艺术家社交网络的核心。"
+ },
+ {
+  "slug": "suzuki-harunobu",
+  "type": "person",
+  "title": "铃木春信（Suzuki Harunobu）",
+  "name_en": "Suzuki Harunobu",
+  "lines": "L65–L65",
+  "desc": "日本浮世绘画师；明和年间以多色印刷法创制“东锦绘”，推动浮世绘进入鼎盛期，其作品以纤细微妙的多色套印著称。"
+ },
+ {
+  "slug": "thomas-malory",
+  "type": "person",
+  "title": "托马斯·马洛里（Thomas Malory）",
+  "name_en": "Thomas Malory",
+  "lines": "L337–L337",
+  "desc": "中世纪英国作家；《亚瑟王之死》的作者，比亚兹莱1893年为其书设计插图，其文本成为19世纪英国插图与书籍设计的常见题材。"
+ },
+ {
+  "slug": "torii-kiyonobu",
+  "type": "person",
+  "title": "鸟居清信（Torii Kiyonobu）",
+  "name_en": "Torii Kiyonobu",
+  "lines": "L57–L57",
+  "desc": "日本浮世绘画师；其时代开始出现以红等两三色绘制的“红折绘”，是浮世绘由黑白走向彩色的关键人物。"
+ },
+ {
+  "slug": "utagawa-hiroshige",
+  "type": "person",
+  "title": "歌川广重（Utagawa Hiroshige）",
+  "name_en": "Utagawa Hiroshige",
+  "lines": "L79–L79",
+  "desc": "日本浮世绘画师；受北斋启发创作《东海道五十三次》《富士三十六景》，其风景画以旅途视角和季节变化见长，确立“名所绘”风格。"
+ },
+ {
+  "slug": "utagawa-kuniyoshi",
+  "type": "person",
+  "title": "歌川国芳（Utagawa Kuniyoshi）",
+  "name_en": "Utagawa Kuniyoshi",
+  "lines": "L81–L81",
+  "desc": "日本浮世绘画师；创作武者绘与《水浒传》系列，以夸张动势和丰富细节吸引市民，作品全国风行，是武者绘的代表人物。"
+ },
+ {
+  "slug": "utagawa-toyokuni",
+  "type": "person",
+  "title": "歌川丰国（Utagawa Toyokuni）",
+  "name_en": "Utagawa Toyokuni",
+  "lines": "L71–L71",
+  "desc": "日本浮世绘画师；在改印制度下创作端庄的歌舞伎系列《役者舞台之姿绘》，其弟子形成最大画派“歌川派”。"
+ },
+ {
+  "slug": "william-carqueville",
+  "type": "person",
+  "title": "威廉·卡奎维尔（William Carqueville）",
+  "name_en": "William Carqueville",
+  "lines": "L587–L587",
+  "desc": "美国设计师；创办《利平科特》杂志，封面与插图带有明显的新艺术特征，其杂志设计扩大了新艺术在美国大众出版中的影响。"
+ },
+ {
+  "slug": "der-bunte-vogel",
+  "type": "publication",
+  "title": "《彩色鸟》（Der Bunte Vogel）",
+  "name_en": "Der Bunte Vogel",
+  "lines": "L469–L469",
+  "desc": "德国杂志；贝伦斯为其设计插图和版面，与《岛》同为贝伦斯青年风格时期的重要刊物实践，其封面与版面延续青年风格的曲线装饰。"
+ },
+ {
+  "slug": "die-insel",
+  "type": "publication",
+  "title": "《岛》（Die Insel）",
+  "name_en": "Die Insel",
+  "lines": "L469–L469",
+  "desc": "德国文学杂志；贝伦斯为其设计插图和版面，并由此为岛出版公司设计以浪中帆船为母题的帆船企业标志。"
+ },
+ {
+  "slug": "lippincott-magazine",
+  "type": "publication",
+  "title": "《利平科特》杂志（Lippincott's Magazine）",
+  "name_en": "Lippincott's Magazine",
+  "lines": "L587–L587",
+  "desc": "美国杂志，由威廉·卡奎维尔创办；内容与封面插图均模仿《哈珀杂志》，带有明显新艺术特征，卡奎维尔因此成为美国新艺术杂志设计代表之一。"
+ },
+ {
+  "slug": "the-collier",
+  "type": "publication",
+  "title": "《科里尔》（Collier's）",
+  "name_en": "Collier's",
+  "lines": "L575–L575",
+  "desc": "美国重要杂志；1907年布莱德利担任其艺术编辑，通过杂志设计传达自己的设计理念，该刊成为其理念传播的重要渠道。"
+ },
+ {
+  "slug": "the-inland-printer",
+  "type": "publication",
+  "title": "《内陆印刷》（The Inland Printer）",
+  "name_en": "The Inland Printer",
+  "lines": "L556–L556",
+  "desc": "美国印刷业杂志；1894年刊载布莱德利的插图，被视为美国新艺术运动在平面设计与插图上的开端之一。"
+ },
+ {
+  "slug": "the-savoy",
+  "type": "publication",
+  "title": "《萨沃》（The Savoy）",
+  "name_en": "The Savoy",
+  "lines": "L366–L366",
+  "desc": "比亚兹莱1895年退出《黄书》后接手编辑与设计的刊物，共出版八期，设计与插图精良，被认为是他最杰出的代表作。"
+ },
+ {
+  "slug": "la-belle-epoque",
+  "type": "term",
+  "title": "美好时代（La Belle Époque）",
+  "name_en": "La Belle Époque",
+  "lines": "L210–L210",
+  "desc": "指图卢兹-罗特列克所沉浸的巴黎奢华斑斓的时代，约当19世纪末；他在这段“美好时代”的夜生活中创作海报。"
+ },
+ {
+  "slug": "don-quixote-poster",
+  "type": "work",
+  "title": "《堂吉诃德》歌剧海报（Don Quixote Poster, 1896）",
+  "name_en": "Don Quixote Poster, 1896",
+  "lines": "L398–L398",
+  "desc": "伯格斯塔夫兄弟1896年以两层剪纸设计的歌剧海报，深色为风车磨坊、浅色为骑瘦马的堂吉诃德，是英国新艺术经典。"
+ },
+ {
+  "slug": "fifty-three-stations-of-the-tokaido",
+  "type": "work",
+  "title": "《东海道五十三次》（Fifty-Three Stations of the Tōkaidō）",
+  "name_en": "Fifty-Three Stations of the Tōkaidō",
+  "lines": "L79–L79",
+  "desc": "歌川广重受北斋启发创作的风景版画系列，描绘东海道驿站的旅途景象与行人，与《富岳三十六景》共同确立“名所绘”风格。"
+ },
+ {
+  "slug": "les-quatre-fils-aymon",
+  "type": "work",
+  "title": "《阿芒四个儿子的历史》（Les Quatre Fils Aymon）",
+  "name_en": "Les Quatre Fils Aymon",
+  "lines": "L180–L180",
+  "desc": "格拉谢特1885年为中世纪故事集《阿芒四个儿子的历史》所作装帧与插图，以精细黑白线条加淡彩，成为书籍设计典范。"
+ },
+ {
+  "slug": "marriage-cupid-psyche",
+  "type": "work",
+  "title": "《丘比特和普赛克的婚礼》（The Marriage of Cupid and Psyche）",
+  "name_en": "The Marriage of Cupid and Psyche",
+  "lines": "L389–L389",
+  "desc": "里基茨1897年由瓦尔出版公司出版的书籍，设计与插图均出自其手，书中插图以卷草纹样与装饰性线条统一版面，是其代表作品。"
+ },
+ {
+  "slug": "mikaeri-bijin",
+  "type": "work",
+  "title": "《回眸美人图》（Mikaeri Bijin）",
+  "name_en": "Mikaeri Bijin",
+  "lines": "L61–L61",
+  "desc": "菱川师宣的美人画代表作，描绘回眸的女子，其回首姿态成为浮世绘美人画的经典图式，被视为美人画形成期的重要作品。"
+ },
+ {
+  "slug": "salome-illustrations",
+  "type": "work",
+  "title": "《莎乐美》插图（Salomé Illustrations）",
+  "name_en": "Salomé Illustrations",
+  "lines": "L364–L364",
+  "desc": "比亚兹莱1894年为王尔德《莎乐美》所作的版面和插图，因大胆表现性心理而在英国被禁，却在欧洲广泛流传。"
+ },
+ {
+  "slug": "suikoden-series",
+  "type": "work",
+  "title": "《水浒传》系列（Suikoden Series）",
+  "name_en": "Suikoden Series",
+  "lines": "L81–L81",
+  "desc": "歌川国芳创作的《水浒传》武者绘系列，以夸张的武士姿态和强烈动势描绘人物，在全国风行，是武者绘的代表。"
+ },
+ {
+  "slug": "the-sphinx-1894",
+  "type": "work",
+  "title": "《斯芬克斯》插图（The Sphinx, 1894）",
+  "name_en": "The Sphinx, 1894",
+  "lines": "L385–L385",
+  "desc": "里基茨1894年为王尔德《斯芬克斯》所作插图，是其最杰出的代表作之一，画面强调线条结构而非大面积黑白对比。"
+ },
+ {
+  "slug": "thirty-six-views-of-mount-fuji",
+  "type": "work",
+  "title": "《富岳三十六景》（Thirty-Six Views of Mount Fuji）",
+  "name_en": "Thirty-Six Views of Mount Fuji",
+  "lines": "L79–L79",
+  "desc": "葛饰北斋的风景版画系列，迎合江户民众旅行热潮，反复描绘富士山的不同视角与季节，成为浮世绘“名所绘”的经典代表作。"
+ }
+]

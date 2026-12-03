@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "artel",
+  "type": "institution",
+  "title": "艾泰尔（Artěl）",
+  "name_en": "Artěl",
+  "lines": "L25–L33",
+  "desc": "1908 年由年轻画家、应用艺术家与建筑师组成的捷克艺术家合作社，生产玻璃、木料、金属与陶瓷物件，出版《小型艺术》，1934 年破产。"
+ },
+ {
+  "slug": "devetsil",
+  "type": "institution",
+  "title": "德夫采勒（Devětsil）",
+  "name_en": "Devětsil",
+  "lines": "L56–L62",
+  "desc": "1920 年成立的捷克先锋艺术家团体，以宣言、图片诗与杂志传播美学理论，1931 年解散。"
+ },
+ {
+  "slug": "haus-und-garten",
+  "type": "institution",
+  "title": "房子和花园工作室（Haus & Garten）",
+  "name_en": "Haus & Garten",
+  "lines": "L468–L468",
+  "desc": "弗兰克与乌拉奇 1925–1933 年经营的维也纳家具与室内设计工作室，提供椅子、桌子、床、地毯与灯具。"
+ },
+ {
+  "slug": "muhely-school",
+  "type": "institution",
+  "title": "慕黑学校（Műhely）",
+  "name_en": "Műhely",
+  "lines": "L552–L552",
+  "desc": "波特尼克 1928 年创办的私立设计学校，以包豪斯理念教授平面设计、广告与构成主义，持续约十年。"
+ },
+ {
+  "slug": "penkala-moster",
+  "type": "institution",
+  "title": "盆卡拉-莫斯特公司（Penkala-Moster）",
+  "name_en": "Penkala-Moster",
+  "lines": "L614–L621",
+  "desc": "爱德华·盆卡拉 1906 年发明机械铅笔后与助手创建的公司，生产自动铅笔与钢笔，以发明家漫画为商标。"
+ },
+ {
+  "slug": "praesens-group",
+  "type": "institution",
+  "title": "《现在》协会（Praesens）",
+  "name_en": "Praesens",
+  "lines": "L317–L319",
+  "desc": "1926 年由建筑师与画家组成的华沙协会及同名杂志，关注最小住宅、城镇规划与欧洲现代主义讨论。"
+ },
+ {
+  "slug": "tatra-works",
+  "type": "institution",
+  "title": "塔特拉（Tatra）",
+  "name_en": "Tatra",
+  "lines": "L126–L131",
+  "desc": "1919 年由内瑟尔斯铎车辆厂更名的捷克汽车制造商，以莱德温卡的管状骨架与后置风冷发动机车型闻名。"
+ },
+ {
+  "slug": "up-industrial-art-factory",
+  "type": "institution",
+  "title": "工业化艺术工厂 UP（UP）",
+  "name_en": "UP",
+  "lines": "L77–L77",
+  "desc": "瓦涅克 1924 年组建的家族制造公司联盟，以可变单元生产标准化家具套装，强调最大灵活性。"
+ },
+ {
+  "slug": "adam-poltawski",
+  "type": "person",
+  "title": "阿达姆·耶瑟·博达夫斯基（Adam Jerzy Półtawski）",
+  "name_en": "Adam Jerzy Półtawski",
+  "lines": "L369–L369",
+  "desc": "波兰字体设计师，1928 年设计博达夫斯基古体，并设计波兰独立后的第一张钞票。"
+ },
+ {
+  "slug": "bela-uitz",
+  "type": "person",
+  "title": "贝拉·乌兹（Béla Uitz）",
+  "name_en": "Béla Uitz",
+  "lines": "L584–L584",
+  "desc": "匈牙利画家，《今天》圈艺术家，1919 年绘制《红军士兵，前进！》等共产主义宣传海报。"
+ },
+ {
+  "slug": "dagobert-peche",
+  "type": "person",
+  "title": "达戈贝特·贝奇（Dagobert Peche）",
+  "name_en": "Dagobert Peche",
+  "lines": "L462–L466",
+  "desc": "奥地利装饰艺术家，霍夫曼 1915 年聘入维也纳工坊，以巴洛克/洛可可式华丽装饰塑造战后产品风格，1923 年早逝。"
+ },
+ {
+  "slug": "edward-penkala",
+  "type": "person",
+  "title": "爱德华·盆卡拉（Eduard Penkala）",
+  "name_en": "Eduard Penkala",
+  "lines": "L614–L614",
+  "desc": "克罗地亚发明家与工业家，1906 年发明第一台机械铅笔，次年发明固体墨水笔，并创建盆卡拉-莫斯特公司。"
+ },
+ {
+  "slug": "henryk-berlewi",
+  "type": "person",
+  "title": "亨利克·贝勒维（Henryk Berlewi）",
+  "name_en": "Henryk Berlewi",
+  "lines": "L381–L391",
+  "desc": "波兰画家与平面设计师，创造 Mechano-Faktur，并把构成主义绘画的视觉质量转用于现代广告与商业宣传册。"
+ },
+ {
+  "slug": "jan-vanek",
+  "type": "person",
+  "title": "杨·瓦涅克（Jan Vaněk）",
+  "name_en": "Jan Vaněk",
+  "lines": "L77–L77",
+  "desc": "捷克家具企业家与设计师，1924 年建立标准化家具连续生产体系并组建 UP，出版《房屋文化》推广功能主义家居。"
+ },
+ {
+  "slug": "jindrich-styrsky",
+  "type": "person",
+  "title": "因杰克·施德斯基（Jindřich Štyrský）",
+  "name_en": "Jindřich Štyrský",
+  "lines": "L196–L203",
+  "desc": "捷克画家、摄影师与书籍设计师，德夫采勒成员，与托恩共同提出人工主义，后参与布拉格超现实主义团体。"
+ },
+ {
+  "slug": "josef-binder",
+  "type": "person",
+  "title": "约瑟夫·宾德尔（Josef Binder）",
+  "name_en": "Josef Binder",
+  "lines": "L520–L524",
+  "desc": "奥地利商业艺术家与海报设计师，1922 年开设工作室，率先以喷枪制作广告图，1924 年麦尔咖啡海报成为品牌标志。"
+ },
+ {
+  "slug": "josef-capek",
+  "type": "person",
+  "title": "约瑟夫·恰佩克（Josef Čapek）",
+  "name_en": "Josef Čapek",
+  "lines": "L163–L163",
+  "desc": "捷克画家、书籍插画师、封面设计师与作家，1918 年为《六月》设计以报童头手与建筑局部构成的立体主义海报。"
+ },
+ {
+  "slug": "josef-frank",
+  "type": "person",
+  "title": "约瑟夫·弗兰克（Josef Frank）",
+  "name_en": "Josef Frank",
+  "lines": "L468–L480",
+  "desc": "奥地利建筑师与设计师，房子和花园工作室主要设计师，以“温柔的现代主义”、自然纹样织物与高质量木家具著称。"
+ },
+ {
+  "slug": "joze-plecnik",
+  "type": "person",
+  "title": "乔泽·普尔克尼克（Jože Plečnik）",
+  "name_en": "Jože Plečnik",
+  "lines": "L48–L631",
+  "desc": "斯洛文尼亚建筑师，1920–1935 年主持布拉格城堡修复，并以古典语汇与地方材料设计卢布尔雅那大学图书馆和城市家具。"
+ },
+ {
+  "slug": "julius-klinger",
+  "type": "person",
+  "title": "朱利叶斯·克林格尔（Julius Klinger）",
+  "name_en": "Julius Klinger",
+  "lines": "L498–L510",
+  "desc": "奥地利海报设计师与商业艺术家，海报风格（Sachplakat）支持者，一战后在维也纳开设商业艺术工作室并创立维也纳集团。"
+ },
+ {
+  "slug": "katarzyna-kobro",
+  "type": "person",
+  "title": "卡达热娜·卡波洛（Katarzyna Kobro）",
+  "name_en": "Katarzyna Kobro",
+  "lines": "L304–L313",
+  "desc": "出生于俄国的波兰雕塑家，与歇米斯基共同参与维尔纽斯展览与波兰构成主义运动，研究空间构成。"
+ },
+ {
+  "slug": "oldrich-menhart",
+  "type": "person",
+  "title": "奥尔德里奇·门哈特（Oldřich Menhart）",
+  "name_en": "Oldřich Menhart",
+  "lines": "L171–L173",
+  "desc": "捷克字体设计师与书法家，1932 年为鲍尔铸造公司设计门哈特古体与花体，以变音符号处理解决捷克语排版问题。"
+ },
+ {
+  "slug": "otto-antonini",
+  "type": "person",
+  "title": "奥托·安东尼尼（Otto Antonini）",
+  "name_en": "Otto Antonini",
+  "lines": "L637–L641",
+  "desc": "萨格勒布商业艺术家，《世界》杂志编辑与封面设计师，连续七年绘制时尚与休闲生活图像并负责全刊版式。"
+ },
+ {
+  "slug": "sandor-bortnyik",
+  "type": "person",
+  "title": "桑德·波特尼克（Sándor Bortnyik）",
+  "name_en": "Sándor Bortnyik",
+  "lines": "L552–L552",
+  "desc": "匈牙利画家与平面设计师，曾在魏玛包豪斯学习，1928 年创办慕黑学校，传播构成主义平面设计与广告理念。"
+ },
+ {
+  "slug": "szymon-syrkus",
+  "type": "person",
+  "title": "斯奇蒙·西库斯（Szymon Syrkus）",
+  "name_en": "Szymon Syrkus",
+  "lines": "L317–L323",
+  "desc": "波兰现代主义建筑师，《现在》发起人，设计最小住宅展室内与定制钢管家具，并联络 CIAM 讨论。"
+ },
+ {
+  "slug": "tadeusz-gronowski",
+  "type": "person",
+  "title": "塔迪乌斯·格诺夫斯基（Tadeusz Gronowski）",
+  "name_en": "Tadeusz Gronowski",
+  "lines": "L347–L353",
+  "desc": "波兰海报设计师，1923 年参与创立首个广告工作室“海报”，以简化的概念性图像与喷枪技术推动现代广告。"
+ },
+ {
+  "slug": "toyen",
+  "type": "person",
+  "title": "托恩（Toyen / Marie Čermínová）",
+  "name_en": "Toyen",
+  "lines": "L196–L203",
+  "desc": "捷克画家与插画师，本名玛丽·切米诺娃，德夫采勒成员，与施德斯基共同提出人工主义并参与超现实主义。"
+ },
+ {
+  "slug": "victor-brauner",
+  "type": "person",
+  "title": "维克多·布劳纳（Victor Brauner）",
+  "name_en": "Victor Brauner",
+  "lines": "L674–L674",
+  "desc": "罗马尼亚画家与诗人，与沃罗卡创办《75 HP》杂志（75 HP Magazine），其单期封面以抽象形式和大写字母构成强烈视觉争议。"
+ },
+ {
+  "slug": "voitech-preissig",
+  "type": "person",
+  "title": "沃杰克·派西（Vojtěch Preissig）",
+  "name_en": "Vojtěch Preissig",
+  "lines": "L137–L147",
+  "desc": "捷克字体设计师、插画师与书籍设计师，美丽图书运动领导者，以粗糙边角与手工触感设计派西古字体。"
+ },
+ {
+  "slug": "75-hp-magazine",
+  "type": "publication",
+  "title": "《75 HP》杂志（75 HP Magazine）",
+  "name_en": "75 HP",
+  "lines": "L674–L674",
+  "desc": "1924 年沃罗卡与布劳纳创办的单期先锋杂志，封面以大写字母、数字与抽象形式构成，包含 Aviogram 等宣言。"
+ },
+ {
+  "slug": "contimporanul",
+  "type": "publication",
+  "title": "《现代》（Contimporanul）",
+  "name_en": "Contimporanul",
+  "lines": "L672–L672",
+  "desc": "马塞尔·詹科 1922 年创办的罗马尼亚先锋杂志，封面印刷格式多变，持续约十年。"
+ },
+ {
+  "slug": "nejmensi-byt",
+  "type": "publication",
+  "title": "《最小住宅》（Nejmenší byt, 1932）",
+  "name_en": "Nejmenší byt",
+  "lines": "L66–L66",
+  "desc": "泰格 1932 年出版的住宅理论著作，主张废除私有厨房、发展集体住宅与钢管家具。"
+ },
+ {
+  "slug": "revue-devetsil",
+  "type": "publication",
+  "title": "《德夫采勒评论》（Revue Devětsil）",
+  "name_en": "Revue Devětsil",
+  "lines": "L62–L62",
+  "desc": "泰格 1927 年创办的杂志，封面以独立图像元素、强烈色块与宣言性字母构成，1931 年停刊。"
+ },
+ {
+  "slug": "stavba-magazine",
+  "type": "publication",
+  "title": "《建筑》（Stavba）",
+  "name_en": "Stavba",
+  "lines": "L60–L60",
+  "desc": "泰格 1923 年起编辑的建筑杂志，刊登格罗皮乌斯、密斯等海外建筑师文章，宣传纯粹主义与构成主义建筑。"
+ },
+ {
+  "slug": "zivot-magazine",
+  "type": "publication",
+  "title": "《生活》（Život）",
+  "name_en": "Život",
+  "lines": "L58–L58",
+  "desc": "1922 年泰格参与出版的捷克先锋杂志，封面并列多立克立柱与汽车车轮，介绍柯布西耶、曼·雷与俄国构成主义。"
+ },
+ {
+  "slug": "artificialism",
+  "type": "term",
+  "title": "人工主义（Artificialism）",
+  "name_en": "Artificialism",
+  "lines": "L196–L196",
+  "desc": "施德斯基与托恩 1925 年赴巴黎后提出的美学理论，保留诗学主义的诗意部分，但放弃构成主义基础以解放绘画。"
+ },
+ {
+  "slug": "mechano-faktur",
+  "type": "term",
+  "title": "机械构成（Mechano-Faktur）",
+  "name_en": "Mechano-Faktur",
+  "lines": "L381–L381",
+  "desc": "贝勒维在柏林创造的非客观艺术方法，以平面上各种几何形状的排列组合构成画面与广告。"
+ },
+ {
+  "slug": "menhart-antiqua",
+  "type": "work",
+  "title": "门哈特古体（Menhart Antiqua, 1932）",
+  "name_en": "Menhart Antiqua",
+  "lines": "L171–L171",
+  "desc": "门哈特 1932 年为德国鲍尔铸造公司设计的字体，从书法与古版式取材，并为捷克语变音符号调整字形。"
+ },
+ {
+  "slug": "pm36-locomotive",
+  "type": "work",
+  "title": "Pm36 流线型蒸汽机车（Pm36, 1937）",
+  "name_en": "Pm36 Locomotive",
+  "lines": "L331–L331",
+  "desc": "为波兰国家铁路设计的流线型蒸汽机车，壳体由泽布鲁斯基团队完成，覆盖除三个驱动轮外的机械，速度超过每小时 100 英里。"
+ },
+ {
+  "slug": "prague-castle",
+  "type": "work",
+  "title": "布拉格城堡（Prague Castle）",
+  "name_en": "Prague Castle",
+  "lines": "L48–L48",
+  "desc": "捷克国家象征与总统府；普尔克尼克 1920–1935 年去除多余装饰、整修花园、楼梯与大门，并设计木制家具。"
+ },
+ {
+  "slug": "preissig-antikva",
+  "type": "work",
+  "title": "派西古字体（Preissig Antikva, 1925）",
+  "name_en": "Preissig Antikva",
+  "lines": "L147–L147",
+  "desc": "派西约 1914 年设计、1925 年由捷克国家印刷局发布的书用字体，以粗糙边角与手工触感成为捷克字体设计里程碑。"
+ },
+ {
+  "slug": "slovanska-epopej",
+  "type": "work",
+  "title": "斯拉夫史诗（Slav Epic）",
+  "name_en": "Slav Epic",
+  "lines": "L161–L161",
+  "desc": "慕夏 1910 年归国后创作的 20 幅大型油画组画，描绘斯拉夫神话与历史，1928 年公开展出。"
+ },
+ {
+  "slug": "sutnar-tea-service",
+  "type": "work",
+  "title": "苏特纳尔玻璃茶具（Sutnar Glass Tea Service, 1931）",
+  "name_en": "Sutnar Glass Tea Service",
+  "lines": "L93–L93",
+  "desc": "苏特纳尔 1931 年设计的几何形式玻璃茶具，与波希米亚工厂的切割、雕刻、彩绘玻璃形成对比。"
+ },
+ {
+  "slug": "tatra-77",
+  "type": "work",
+  "title": "塔特拉 77（Tatra 77, 1933）",
+  "name_en": "Tatra 77",
+  "lines": "L131–L131",
+  "desc": "莱德温卡设计、杰瑞设计车身的流线型豪华轿车，后置风冷发动机与外露散热片成为空气动力学汽车先驱。"
+ },
+ {
+  "slug": "villa-tugendhat",
+  "type": "work",
+  "title": "图根哈特别墅（Villa Tugendhat, 1930）",
+  "name_en": "Villa Tugendhat",
+  "lines": "L89–L89",
+  "desc": "密斯·凡·德·罗 1930 年在布尔诺设计的住宅，钢条支撑皮革座面的悬臂餐椅延续巴塞罗那展馆先例。"
+ }
+]

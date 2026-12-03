@@ -37,6 +37,17 @@ relations:
   confidence: medium
   relation_source: explicit
   review_status: evidence_backed_relation
+- relation_type: merged_into
+  target: ../publications/caras-y-caretas-rioplatense.md
+  target_type: publication
+  note: 与 caras-y-caretas-rioplatense 为同一实体的重复卡片；内容保留，引用统一到 caras-y-caretas-rioplatense。
+  evidence_ref:
+    doc_id: 2015-margolin-world-history-design-ch15
+    source_file: 02-sources/2015-margolin-world-history-design-ch15/original.md
+    source_span: —
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
 created: '2026-11-29'
 updated: '2026-11-29'
 confidence: medium
@@ -46,7 +57,10 @@ source_count: 1
 last_verified: '2026-11-29'
 review_due: '2027-05-28'
 version: 1
+status: superseded
 ---
+
+
 
 ## 描述
 

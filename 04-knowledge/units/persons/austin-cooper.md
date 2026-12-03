@@ -37,7 +37,7 @@ relations:
   relation_source: explicit
   review_status: evidence_backed_relation
 - relation_type: associated_institution
-  target: ../institutions/lner.md
+  target: ../institutions/london-and-north-eastern-railway.md
   target_type: institution
   note: 库珀为伦敦东北铁路公司创作宣传海报。
   evidence_ref:
@@ -93,7 +93,7 @@ version: 1
 ## 相关知识元
 
 - [图画现代主义（Pictorial Modernism）](../terms/pictorial-modernism.md)（关联人物：库珀是英国图画现代主义重要设计师。）
-- [伦敦与东北地区铁路公司（LNER）](../institutions/lner.md)（关联机构：库珀为伦敦东北铁路公司创作宣传海报。）
+- [伦敦与东北地区铁路公司（LNER）](../institutions/london-and-north-eastern-railway.md)（关联机构：库珀为伦敦东北铁路公司创作宣传海报。）
 - [伦敦旅客委员会（London Passenger Transport Board）](../institutions/london-passenger-transport-board.md)（关联机构：库珀1924年为伦敦地铁设计海报。）
 
 ## 验证状态
