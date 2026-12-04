@@ -35,7 +35,6 @@ sources:
     source_file: 02-sources/wang-shouzhi-world-graphic-design-ch05/original.md
     chapter_id: ch05
     chunk_id: null
-hierarchy_scope_note: 章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
 relations:
 - relation_type: associated_work
   target: ../publications/harpers-bazar.md
@@ -60,14 +59,14 @@ relations:
   relation_source: explicit
   review_status: evidence_backed_relation
 created: '2026-11-30'
-updated: 2026-12-03
+updated: 2026-12-04
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
 source_count: 1
 last_verified: '2026-11-30'
 review_due: '2027-05-28'
-version: 2
+version: 3
 ---
 
 ## 描述

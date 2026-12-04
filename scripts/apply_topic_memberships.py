@@ -53,6 +53,7 @@ ALLOWED_ROLES = {
     "supporting_source",
     "contested_claim",
 }
+PLACEHOLDER_SCOPE_NOTE_MARKER = "层级未挂载"
 DEFAULT_ROLE_BY_TYPE = {
     "person": "key_person",
     "institution": "key_institution",
@@ -88,6 +89,11 @@ class PlannedChange:
     relative_path: str
     before: str
     after: str
+
+
+def is_placeholder_scope_note(value: object) -> bool:
+    """A note left by an unmounted unit is not a hierarchy decision."""
+    return PLACEHOLDER_SCOPE_NOTE_MARKER in str(value or "")
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -386,8 +392,10 @@ def mutate_frontmatter(
 
     frontmatter = match.group(1)
     lines = frontmatter.splitlines()
-    if present:
-        lines = strip_hierarchy_fields(lines)
+    # Always strip governed keys, not only when an assignment key is present:
+    # a lone placeholder hierarchy_scope_note is not a hierarchy assignment, but
+    # leaving it in place would duplicate the key the rendered block also writes.
+    lines = strip_hierarchy_fields(lines)
     insert_at = next((index + 1 for index, line in enumerate(lines) if re.match(r"^(?:type|node_type):", line)), None)
     if insert_at is None:
         raise PlanError(f"目标缺少 type 字段：{path}")
@@ -569,9 +577,12 @@ def build_changes(plan_path: Path, root: Path = ROOT) -> tuple[list[PlannedChang
             membership["primary"] = membership["topic"] == primary_topic
             membership.pop("theme", None)
 
+        existing_scope_note = str(data.get("hierarchy_scope_note") or "").strip()
+        if is_placeholder_scope_note(existing_scope_note):
+            existing_scope_note = ""
         scope_note = str(
             override.get("hierarchy_scope_note")
-            or data.get("hierarchy_scope_note")
+            or existing_scope_note
             or "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
         ).strip()
         primary_domain = str(data.get("primary_domain") or "").strip()
