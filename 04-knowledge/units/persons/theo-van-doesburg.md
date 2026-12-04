@@ -4,6 +4,18 @@ name_en: Theo van Doesburg
 name_original: Theo van Doesburg
 language_original: nl
 type: person
+primary_domain: history-of-design
+secondary_domains: []
+primary_dimension: V
+secondary_dimensions: []
+primary_theme: V.1
+secondary_themes: []
+role_in_theme: key_person
+topic_memberships:
+  - topic: topics/constructivist-and-new-typography.md
+    role: key_person
+    primary: true
+hierarchy_scope_note: "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
 doc_id: 2017-margolin-world-history-design-ch21
 sub_type: artist-architect
 tags:
@@ -24,7 +36,6 @@ sources:
     source_file: 02-sources/2017-margolin-world-history-design-ch21/original.md
     chapter_id: ch21
     chunk_id: null
-hierarchy_scope_note: 章节标签 vol2-ch21；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
 relations:
 - relation_type: located_at
   target: ../places/netherlands.md
@@ -49,14 +60,14 @@ relations:
   relation_source: explicit
   review_status: evidence_backed_relation
 created: '2026-11-29'
-updated: '2026-11-29'
+updated: 2026-12-04
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
 source_count: 1
 last_verified: '2026-11-29'
 review_due: '2027-05-28'
-version: 1
+version: 2
 ---
 
 ## 描述

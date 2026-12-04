@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T23:14:43",
+  "timestamp": "2026-12-04T16:49:16",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -29,13 +29,13 @@
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
     "total_units": 4516,
-    "complete_assignments": 26,
-    "units_missing_any_assignment": 4490,
+    "complete_assignments": 55,
+    "units_missing_any_assignment": 4461,
     "field_coverage": {
-      "primary_domain": "26/4516",
-      "primary_dimension": "26/4516",
-      "primary_theme": "26/4516",
-      "topic_memberships": "26/4516"
+      "primary_domain": "55/4516",
+      "primary_dimension": "55/4516",
+      "primary_theme": "55/4516",
+      "topic_memberships": "55/4516"
     }
   },
   "counts_by_type": {
@@ -650,7 +650,7 @@
     ]
   },
   "rule_drift": {
-    "findings": 67,
+    "findings": 66,
     "details": [
       {
         "issue": "script_not_in_settings",
@@ -915,18 +915,6 @@
         "path": "05-outputs/knowledge-graph-2d-manifest.json"
       },
       {
-        "issue": "runtime_index_snapshot_stale",
-        "file": "06-runtime/automation/index.md",
-        "declared": {
-          "directories": 4,
-          "files": 309
-        },
-        "actual": {
-          "directories": 5,
-          "files": 315
-        }
-      },
-      {
         "issue": "output_navigation_snapshot_input_missing",
         "file": "05-outputs/index/index.md"
       },
@@ -1022,12 +1010,12 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 315,
-    "r1_provenance": 209,
+    "files": 321,
+    "r1_provenance": 215,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 106,
-    "duplicate_capacity_signal": 28908,
+    "duplicate_capacity_signal": 73251,
     "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
   },
   "structural_health": {
@@ -1121,7 +1109,7 @@
       "tentative_units": 4516,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 4490
+      "units_missing_hierarchy_assignment": 4461
     }
   },
   "content_quality": {

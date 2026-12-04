@@ -4,6 +4,18 @@ name_en: Constructivist Principles
 name_original: tecnomics, texture, construction
 language_original: ru
 type: term
+primary_domain: history-of-design
+secondary_domains: []
+primary_dimension: V
+secondary_dimensions: []
+primary_theme: V.1
+secondary_themes: []
+role_in_theme: term_anchor
+topic_memberships:
+  - topic: topics/constructivist-and-new-typography.md
+    role: term_anchor
+    primary: true
+hierarchy_scope_note: "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
 doc_id: wang-shouzhi-world-graphic-design-ch09
 sub_type: design-principle
 tags:
@@ -23,16 +35,15 @@ sources:
     source_file: 02-sources/wang-shouzhi-world-graphic-design-ch09/original.md
     chapter_id: ch09
     chunk_id: null
-hierarchy_scope_note: 章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。
 created: '2026-11-30'
-updated: '2026-11-30'
+updated: 2026-12-04
 confidence: medium
 consensus: tentative
 evidence_status: source_backed
 source_count: 1
 last_verified: '2026-11-30'
 review_due: '2027-05-28'
-version: 1
+version: 2
 ---
 
 ## 描述

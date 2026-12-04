@@ -1,0 +1,73 @@
+schema_version: topic-membership-plan-v1
+existing_hierarchy_policy: merge
+base_commit: 865f0356daba4bf1f2e19ea1751aee89460c267f
+reviewed_by: Claude Code
+reviewed_at: '2026-12-04'
+topics:
+- topic: 04-knowledge/structure/topics/constructivist-and-new-typography.md
+  sha256: AE6C9CBDAED083280A792F09C3EE88351AAA24E6FA3345CB31370A6E5F997F7C
+  approve_explicit_links: true
+  role_overrides:
+    events/international-constructivist-congress-1922.md: historical_context
+    events/russian-new-art-exhibition-1922.md: historical_context
+hierarchy_overrides:
+  events/international-constructivist-congress-1922.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+    role_in_theme: historical_context
+  events/russian-new-art-exhibition-1922.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+    role_in_theme: historical_context
+  persons/alexander-rodchenko.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  persons/el-lissitzky.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  persons/georgy-stenberg.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  persons/herbert-bayer.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  persons/joost-schmidt.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  persons/laszlo-moholy-nagy.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  persons/theo-van-doesburg.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  persons/vilmos-huszar.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  procedures/typographic-grid.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  publications/isms-of-art-1924.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  terms/constructivist-principles.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  terms/neo-plasticism.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  terms/style-less.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/architype-van-doesburg-1919.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/batavier-line-poster.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/bauhausbucher-5-cover-1925.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/bayer-type-1933.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/beat-the-whites-with-the-red-wedge-1920.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/classical-modern-baroque-cover-1923.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/dobrolet-poster-1923.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/european-handicrafts-exhibition-poster-1927.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/i10-book-design-1928.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/man-with-a-movie-camera-poster-1929.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/potemkin-battleship-poster-1926.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/praesens-cover-1930.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/scarecrow-1925.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。
+  works/zeo-faktur-cover-1923.md:
+    hierarchy_scope_note: V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。

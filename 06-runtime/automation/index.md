@@ -5,18 +5,18 @@
 
 ## Snapshot
 
-- Batch directories: `5`
-- Files: `315`
-- Size: `13080059` bytes
+- Batch directories: `6`
+- Files: `321`
+- Size: `13194178` bytes
 
 ## Retention Signals
 
 - Large files (>= 524288 bytes): `0`
-- Exact duplicate groups: `1`
-- Exact duplicate files beyond the first copy: `1`
-- Potential duplicate bytes: `28908`
+- Exact duplicate groups: `2`
+- Exact duplicate files beyond the first copy: `2`
+- Potential duplicate bytes: `73251`
 - Ephemeral residue: `106`
-- R1 provenance: `209` files
+- R1 provenance: `215` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
 - R3 ephemeral residue: `106` files
@@ -32,7 +32,7 @@
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 0 | - |
-| `other` | 4 | [summary](2026-11-29-margolin-fullbook-pilot/summary.md) |
+| `other` | 5 | [summary](2026-11-29-margolin-fullbook-pilot/summary.md) |
 
 ## Recent Batches (15)
 

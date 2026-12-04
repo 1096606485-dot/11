@@ -3202,14 +3202,19 @@
       "evidence_status": "source_backed",
       "description": "1922年包豪斯在杜塞多夫举办的国际构成主义和达达主义研讨会，利西茨基与杜斯伯格参会，形成国际构成主义观念。",
       "path": "events/international-constructivist-congress-1922.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "historical_context",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "historical_context"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "events:international-style-exhibition",
@@ -4522,14 +4527,19 @@
       "evidence_status": "source_backed",
       "description": "1922年俄国文化部在柏林举办的第一届俄国新艺术展览，由卢那察尔斯基组织，使西方系统了解俄国构成主义。",
       "path": "events/russian-new-art-exhibition-1922.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "historical_context",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "historical_context"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "events:salon-des-independants",
@@ -12448,7 +12458,7 @@
           "role": "key_institution"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "institutions:ganz-company",
@@ -15717,7 +15727,7 @@
           "role": "key_institution"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "institutions:la-maison-moderne",
@@ -15752,7 +15762,7 @@
           "role": "key_institution"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "institutions:la-maitrise",
@@ -15907,7 +15917,7 @@
           "role": "key_institution"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "institutions:leerdam",
@@ -27504,14 +27514,19 @@
       "evidence_status": "source_backed",
       "description": "苏联构成主义核心艺术家与设计师，涉足海报、广告、书籍封面、家具、展览与摄影，主持 Vkhutemas 金工系。",
       "path": "persons/alexander-rodchenko.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 vol2-ch20；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:alexander-saroukhan",
@@ -37363,14 +37378,19 @@
       "evidence_status": "source_backed",
       "description": "苏联艺术家、建筑师与出版设计师，创造 Proun，设计《红色的楔子打击白色》《两个正方形的故事》与展览。",
       "path": "persons/el-lissitzky.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 vol2-ch20；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:eladio-rivadulla",
@@ -38095,7 +38115,7 @@
           "role": "key_person"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:emmy-hennings",
@@ -38820,7 +38840,7 @@
           "role": "key_person"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:ettore-bugatti",
@@ -42480,7 +42500,7 @@
           "role": "key_person"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:georges-desbarats",
@@ -42623,14 +42643,19 @@
       "evidence_status": "source_backed",
       "description": "俄国构成主义平面设计师，1900—1933年，与兄长弗拉基米尔合作，以照片绘画结合构成版面设计电影海报。",
       "path": "persons/georgy-stenberg.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:gerald-summers",
@@ -44615,7 +44640,7 @@
           "role": "key_person"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:hans-holbein-the-younger",
@@ -46168,14 +46193,19 @@
       "evidence_status": "source_backed",
       "description": "包豪斯学生与教员，将绘画工作室转为广告、展示与印刷工作室，设计 1923 年展览图册封面与纯小写“通用”字母表。",
       "path": "persons/herbert-bayer.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 vol2-ch21；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:herbert-hoover",
@@ -51947,14 +51977,19 @@
       "evidence_status": "source_backed",
       "description": "德国平面设计师，1893—1948年，包豪斯首批硕士生之一，1928年继拜耶主持印刷工场，发展网格版面体系。",
       "path": "persons/joost-schmidt.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:jorge-gonzalez-von-marees",
@@ -55812,14 +55847,19 @@
       "evidence_status": "source_backed",
       "description": "匈牙利艺术家，1923 年接替伊顿主持基础课与金属工作室，是包豪斯第一位真正关注工业设计的教员，并倡导新版式与摄影。",
       "path": "persons/laszlo-moholy-nagy.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 vol2-ch21；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:laurence-housman",
@@ -57712,7 +57752,7 @@
           "role": "key_person"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:louis-simonneau",
@@ -63892,7 +63932,7 @@
           "role": "key_person"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:paul-cezanne",
@@ -71344,14 +71384,19 @@
       "evidence_status": "source_backed",
       "description": "荷兰风格派创始人、《风格》杂志创办者，也是德国构成派核心成员，1922–1923 年出版四期《机械》。",
       "path": "persons/theo-van-doesburg.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 vol2-ch21；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:theodore-devinne",
@@ -73590,14 +73635,19 @@
       "evidence_status": "source_backed",
       "description": "荷兰艺术家与平面设计师，1884—1960年，风格派创始成员之一，设计《风格》杂志封面与香烟包装。",
       "path": "persons/vilmos-huszar.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:vincent-figgins",
@@ -75580,7 +75630,7 @@
           "role": "key_person"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "persons:william-caslon-iv",
@@ -87926,14 +87976,19 @@
       "evidence_status": "source_backed",
       "description": "施密特在1928年后发展的版面设计方法，利用方格在工整网格上排列文字与图形，推动设计的次序化与严格化。",
       "path": "procedures/typographic-grid.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "procedure",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "procedure"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "procedures:tyrian-purple",
@@ -90690,7 +90745,7 @@
           "role": "source_publication"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "publications:description-de-l-egypte",
@@ -92928,14 +92983,19 @@
       "evidence_status": "source_backed",
       "description": "利西茨基与阿尔普1924年共同设计出版的书籍，其理性化三栏版面为现代版面设计系统奠定基础。",
       "path": "publications/isms-of-art-1924.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "publications:jikji-1377",
@@ -93778,7 +93838,7 @@
           "role": "source_publication"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "publications:literature-monthly",
@@ -96985,7 +97045,7 @@
           "role": "source_publication"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "publications:the-collier",
@@ -97350,7 +97410,7 @@
           "role": "source_publication"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "publications:the-lion-and-the-bull",
@@ -97565,7 +97625,7 @@
           "role": "source_publication"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "publications:the-song-of-songs",
@@ -97780,7 +97840,7 @@
           "role": "source_publication"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "publications:theater-of-machines",
@@ -101452,14 +101512,19 @@
       "evidence_status": "source_backed",
       "description": "甘在1922年《构成主义》宣言中提出的技术性、肌理、结构三原则，概括了构成主义设计的内容特征。",
       "path": "terms/constructivist-principles.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:corporate-identity-system",
@@ -102784,7 +102849,7 @@
           "role": "term_anchor"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:ferroconcrete-poetry",
@@ -104407,7 +104472,7 @@
           "role": "term_anchor"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:hittites",
@@ -105340,7 +105405,7 @@
           "role": "term_anchor"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:jazz-modernism",
@@ -105914,7 +105979,7 @@
           "role": "historical_context"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:la-tene-culture",
@@ -106009,7 +106074,7 @@
           "role": "term_anchor"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:learn-from-nature",
@@ -107468,14 +107533,19 @@
       "evidence_status": "source_backed",
       "description": "源于蒙德里安绘画的抽象造型原则，以纵横直线、矩形与原色构成画面，是风格派的核心视觉语言。",
       "path": "terms/neo-plasticism.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:neolithic",
@@ -111042,7 +111112,7 @@
           "role": "term_anchor"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:stirrup",
@@ -111155,14 +111225,19 @@
       "evidence_status": "source_backed",
       "description": "杜斯伯格在20年代末主张的去装饰、中性化风格，试图以更简单的几何结构建立国际风格基础。",
       "path": "terms/style-less.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:sumerian-city-state",
@@ -111407,7 +111482,7 @@
           "role": "term_anchor"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "terms:synthetic-cubism",
@@ -114518,14 +114593,19 @@
       "evidence_status": "source_backed",
       "description": "杜斯伯格1919年以几何构成形式设计的一套字体，字母由方块与直线组成，体现风格派的理性造型原则。",
       "path": "works/architype-van-doesburg-1919.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:arcos-1924",
@@ -115172,14 +115252,19 @@
       "evidence_status": "source_backed",
       "description": "凡·德·列克为巴塔维尔轮船公司鹿特丹至伦敦航线设计的海报，以风格派几何语言处理航运主题。",
       "path": "works/batavier-line-poster.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:bauhaus-building-dessau-1926",
@@ -115352,14 +115437,19 @@
       "evidence_status": "source_backed",
       "description": "莫霍利-纳吉1925年为《包豪斯丛书之五：皮特·蒙德里安与新造型主义》设计的封面，体现理性化版面。",
       "path": "works/bauhausbucher-5-cover-1925.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:bayer-type-1933",
@@ -115382,14 +115472,19 @@
       "evidence_status": "source_backed",
       "description": "拜耶1933年为德国伯特霍尔德特字体铸造厂设计的无饰线字体，是其在通用体之后更简练的字体改革成果。",
       "path": "works/bayer-type-1933.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:beat-the-whites-1920",
@@ -115442,14 +115537,19 @@
       "evidence_status": "source_backed",
       "description": "利西茨基1920年的政治宣传海报，以红色楔形代表布尔什维克、白黑方格代表反动势力，把至上主义形式用于革命宣传。",
       "path": "works/beat-the-whites-with-the-red-wedge-1920.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:becky-sharp",
@@ -117902,14 +118002,19 @@
       "evidence_status": "source_backed",
       "description": "杜斯伯格1923年设计的书籍封面，采用其自创的几何构成字体，是风格派书籍设计的典型。",
       "path": "works/classical-modern-baroque-cover-1923.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:clermont-1807",
@@ -118862,14 +118967,19 @@
       "evidence_status": "source_backed",
       "description": "罗钦科1923年为「Добролет」航空公司设计的海报，体现其粗壮字体、几何线条与强烈黑白对比的风格。",
       "path": "works/dobrolet-poster-1923.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:dominion-howe-grain-unloader",
@@ -118964,7 +119074,7 @@
           "role": "representative_work"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:dot-pictograms",
@@ -120037,14 +120147,19 @@
       "evidence_status": "source_backed",
       "description": "拜耶1927年为欧洲手工艺展设计的海报，采用简单字体与非对称版面，体现其理性化平面设计风格。",
       "path": "works/european-handicrafts-exhibition-poster-1927.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:eva-chair-1934",
@@ -121429,7 +121544,7 @@
           "role": "representative_work"
         }
       ],
-      "hierarchy_scope_note": "章节标签 wgd-ch05；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "hierarchy_scope_note": "V.2 主导航：本单元经逐对象语义审查，支持“新艺术运动海报与商业图像”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:giso-lamp-1926",
@@ -122948,14 +123063,19 @@
       "evidence_status": "source_backed",
       "description": "莫霍利-纳吉1928年为莱宁著作《i10》所作的书籍设计，把俄国构成主义与荷兰风格派的特点融为一体。",
       "path": "works/i10-book-design-1928.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:ibm-logo",
@@ -125736,14 +125856,19 @@
       "evidence_status": "source_backed",
       "description": "斯坦伯格兄弟为维尔托夫电影《带着电影摄影机的人》设计的海报，延续照片绘画与构成主义版面结合的手法。",
       "path": "works/man-with-a-movie-camera-poster-1929.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:manfred-1903",
@@ -128520,14 +128645,19 @@
       "evidence_status": "source_backed",
       "description": "斯坦伯格兄弟为爱森斯坦电影《战舰波将金号》设计的海报，以照片绘画放大结合构成主义版面编排。",
       "path": "works/potemkin-battleship-poster-1926.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:praesens-cover-1930",
@@ -128550,14 +128680,19 @@
       "evidence_status": "source_backed",
       "description": "波兰前卫设计师斯特勒敏斯基1930年为华沙出版的《当代》杂志第二期设计的封面，采用构成主义版面与几何化字体。",
       "path": "works/praesens-cover-1930.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:prague-castle",
@@ -130406,14 +130541,19 @@
       "evidence_status": "source_backed",
       "description": "杜斯伯格与施威特斯、斯婷妮兹合作设计和出版的童话故事书之一，1925年出版，采用风格派版面。",
       "path": "works/scarecrow-1925.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:schroeder-house-1924",
@@ -135226,14 +135366,19 @@
       "evidence_status": "source_backed",
       "description": "伯利维1923年为《Zeo-Faktur》杂志第23期设计封面的手稿，以几何构造体现麦查诺-法克图拉原则。",
       "path": "works/zeo-faktur-cover-1923.md",
-      "primary_domain": "",
+      "primary_domain": "history-of-design",
       "secondary_domains": [],
-      "primary_dimension": "",
-      "primary_theme": "",
+      "primary_dimension": "V",
+      "primary_theme": "V.1",
       "secondary_themes": [],
-      "role_in_theme": "",
-      "topic_memberships": [],
-      "hierarchy_scope_note": "章节标签 wgd-ch09；层级未挂载：domain/dimension/theme/topic 尚未物化，不伪造 A–E/Theme 归属；待 hierarchy materialization 后按证据回填。"
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/constructivist-and-new-typography.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "V.1 主导航：本单元经逐对象语义审查，支持“构成主义与‘新版面’实验”；层级挂载不改变其置信度、共识或验证状态。"
     },
     {
       "id": "works:zeppelin-airship",
@@ -245707,7 +245852,7 @@
         "primary_dimension": "V",
         "parent_theme": "V.1",
         "secondary_themes": [],
-        "summary": "关注版面与字体的形式实验；政治宣传的社会功能归 D.2，教育制度归 O.1。",
+        "summary": "关注字体与版面的形式决策；印刷工艺归 P.1，教育制度归 O.1，纯建筑与纯绘画材料不纳入。电影海报与书籍封面只在版面编排与字体实验构成其核心贡献时纳入。",
         "path": "topics/constructivist-and-new-typography.md"
       },
       {
@@ -245858,10 +246003,10 @@
       "event": 181
     },
     "hierarchy": {
-      "domain_assigned": 26,
-      "dimension_assigned": 26,
-      "theme_assigned": 26,
-      "topic_assigned": 26
+      "domain_assigned": 55,
+      "dimension_assigned": 55,
+      "theme_assigned": 55,
+      "topic_assigned": 55
     },
     "structure_nodes": {
       "domains": 1,

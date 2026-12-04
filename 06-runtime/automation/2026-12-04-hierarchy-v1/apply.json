@@ -1,0 +1,168 @@
+{
+  "schema_version": "topic-membership-result-v1",
+  "plan": "06-runtime/automation/2026-12-04-hierarchy-v1/plan.yml",
+  "plan_sha256": "432AE099E79BB6BCA791B14796630DD53B48425088C51379788C4F2FC80AFD27",
+  "base_commit": "865f0356daba4bf1f2e19ea1751aee89460c267f",
+  "reviewed_by": "Claude Code",
+  "reviewed_at": "2026-12-04",
+  "existing_hierarchy_policy": "merge",
+  "topics_reviewed": 1,
+  "explicit_link_candidates": 29,
+  "memberships_approved": 29,
+  "memberships_rejected": 0,
+  "memberships_added": 29,
+  "memberships_updated": 0,
+  "units_planned": 29,
+  "units_no_delta": 0,
+  "rejected": [],
+  "targets": [
+    {
+      "unit": "04-knowledge/units/events/international-constructivist-congress-1922.md",
+      "before_sha256": "A244190B6345246898DAB51EE85D9B4A243D6C6189E17063B0827D07C2822705",
+      "after_sha256": "9FCC5DB289891CCDE85E85FC5E764CC2EE0A5183E49FBA9AFA9CA4F76F31461D"
+    },
+    {
+      "unit": "04-knowledge/units/events/russian-new-art-exhibition-1922.md",
+      "before_sha256": "ECE10A7522C47B4B2A2784BADA6439587C174CDA68452BE09AD0E7C1A56D6131",
+      "after_sha256": "CEED9BDA2AA0C10540F46929EBCC0F8DF6E6E6F9987616F2D22B35F5C6BC7923"
+    },
+    {
+      "unit": "04-knowledge/units/persons/alexander-rodchenko.md",
+      "before_sha256": "71E714750B2138F22AA3E2F8EBA587830CE6C10FA31F6967C42F30CFF9B7DC46",
+      "after_sha256": "E0E272D6031B8012F76F5ECB23638ECB07C93D853CBA3E7C002C80D8E768CF4D"
+    },
+    {
+      "unit": "04-knowledge/units/persons/el-lissitzky.md",
+      "before_sha256": "7D9802B60A5D5F85B21CDD6B5309F2E9CA418E5CE46B6D514DB5D26F216A4B07",
+      "after_sha256": "1F887DE377ACC1AB2A2D3FD870AFCBCA29F451BCD8E7C99B6C06FEDCE0CF811B"
+    },
+    {
+      "unit": "04-knowledge/units/persons/georgy-stenberg.md",
+      "before_sha256": "E709BD59D4C5778099445754F7387C481C1D11E88284C3908C08DC098E269DB5",
+      "after_sha256": "695B7D4206401A2A3466C0E5A8E0018FCA6EB87B38A1EC784ED7BDE2A85D43FF"
+    },
+    {
+      "unit": "04-knowledge/units/persons/herbert-bayer.md",
+      "before_sha256": "B96C4220D325BB447BE3EDAD9F4B846E6B7A6A8CD781FCBFE77C9A9CE9B5087E",
+      "after_sha256": "0F4EA931AF8EC1033E4839D34B70EC25DF8809EB02EEF07E7C3D9240DFA4E8C2"
+    },
+    {
+      "unit": "04-knowledge/units/persons/joost-schmidt.md",
+      "before_sha256": "4045EE1A1AE26FE078BEC523B89C6CDA58C8D2180F205CDD957FD8F4C2F68A43",
+      "after_sha256": "8DE8A8525AD026B7E620E5B95F1AA89CE51C5D6259BFFD31FFA702F875F99A6A"
+    },
+    {
+      "unit": "04-knowledge/units/persons/laszlo-moholy-nagy.md",
+      "before_sha256": "17B3DD32BC41E8252532B5BA7F90B2D53A2B6D509D5C94804EDF0A1388D504A9",
+      "after_sha256": "A8B168E5B0776F50214D0F0DC6D43FF4C8A63BE6DADA1C163258AD3F842F89A5"
+    },
+    {
+      "unit": "04-knowledge/units/persons/theo-van-doesburg.md",
+      "before_sha256": "3014FBA17AF79021CA1860AC0017614BD988B86132424CA97BF0FC4360BF14F2",
+      "after_sha256": "3F1792F360A0875332F24D6D6FB9BE21FFC3856B8955533FB83AD4E64D4AB446"
+    },
+    {
+      "unit": "04-knowledge/units/persons/vilmos-huszar.md",
+      "before_sha256": "BAB19C4CEA7CADBD5CD4AAD3A9DF526012CC51CE887009F0289EF2A8A6740214",
+      "after_sha256": "18922F48454DC19DFEB1415911C605110C8B6AEF50EBE3D54F12F45402A77E2E"
+    },
+    {
+      "unit": "04-knowledge/units/procedures/typographic-grid.md",
+      "before_sha256": "19DE8E3EF1FA77C9105A616306E0844D096406524B0373C396829F2EBB198719",
+      "after_sha256": "029C211C2CC48A1C20A3A17873558DDD8952D2AC1224530CAA7976D5E3725489"
+    },
+    {
+      "unit": "04-knowledge/units/publications/isms-of-art-1924.md",
+      "before_sha256": "8F070CB9C07DCBD209BF8D7F4D3609D5DB2D08DD4C49960A9D7D0198E9A104B7",
+      "after_sha256": "7CF6DE2AA0380CAFA414314978AB643A7EB15113DD686CE9CCD9A6D2B1CE079C"
+    },
+    {
+      "unit": "04-knowledge/units/terms/constructivist-principles.md",
+      "before_sha256": "24160A5A5AFB5AA2203EA1FBD320315A3E02FAA5BE6A7EFC3B3AE71849F9EE07",
+      "after_sha256": "8ACA31C8D7EBE93CBE88F61EDAF85E50AC21EEC32258EB29CD77FF3D3F83E9F8"
+    },
+    {
+      "unit": "04-knowledge/units/terms/neo-plasticism.md",
+      "before_sha256": "3C2B44D1FA29E2D25B6F4F68A9A416688980F48FACCC8032854261BE97713B8C",
+      "after_sha256": "BC558EF42E681184CAA7BCF53E9DCE0E8B60116845D05157807EB446A1794431"
+    },
+    {
+      "unit": "04-knowledge/units/terms/style-less.md",
+      "before_sha256": "7BD67BBDF0F81536429983BABA7D6100865F891DEA0763432A23B60120720A57",
+      "after_sha256": "3F2C2B16EB3E21084CFFE1D4A5CA577AEBCED5DE650ABBE4C4D8352E1936FAF3"
+    },
+    {
+      "unit": "04-knowledge/units/works/architype-van-doesburg-1919.md",
+      "before_sha256": "624877ACA4E9772ABF2CFA29BF41A04C916261A9839DAC59BE69B5362996E6DB",
+      "after_sha256": "AC578EE1CE582F759EFA3D0109DB65605690141925155E6BF113299FC9C4F19D"
+    },
+    {
+      "unit": "04-knowledge/units/works/batavier-line-poster.md",
+      "before_sha256": "F905B9D5C0BBE3FCC5FA17A8EE61D5A5C4B392A36D7B7829E3F7CD6705369231",
+      "after_sha256": "31B7E1F3EC610993FB821F0BABF142B992D15D2B674FAED76C0A6F22800CB365"
+    },
+    {
+      "unit": "04-knowledge/units/works/bauhausbucher-5-cover-1925.md",
+      "before_sha256": "8F9A0B823253CBBF9EAD620A8DDE8A998EDC1C13DD24459539DF2EBF09B0E638",
+      "after_sha256": "0D92EC116D34107026579B6AED269D482B0690B143BB7129EC517E21DD172945"
+    },
+    {
+      "unit": "04-knowledge/units/works/bayer-type-1933.md",
+      "before_sha256": "8A392C1C905C5C9378AF8742FB5EE7E2D6036B151FEAC10BA8E0E2029347AF3B",
+      "after_sha256": "1DD14EEB52CEE4E326A5766950B3740DB728FE602D0B4C99E2E5A939A844B1C4"
+    },
+    {
+      "unit": "04-knowledge/units/works/beat-the-whites-with-the-red-wedge-1920.md",
+      "before_sha256": "33894A421DFC966F2FB569BD06447DE3E94C97B5E6F80F7EFBF224BA98D417B9",
+      "after_sha256": "DC0325A64EB588C565CF202D91C73A6772C0838265898F42352F94231DB21794"
+    },
+    {
+      "unit": "04-knowledge/units/works/classical-modern-baroque-cover-1923.md",
+      "before_sha256": "F296B46B6904974F32565735378B2A2E2D7EEAF1C65FB584953AD5136F61745F",
+      "after_sha256": "711D580B2364FE77267A18F65C34A6B8CE03D771644C3B0F3BD392B91E6A632F"
+    },
+    {
+      "unit": "04-knowledge/units/works/dobrolet-poster-1923.md",
+      "before_sha256": "1E62845755DB7F13D369F4CA1D6AA4E2721C0F8D0533EA06D51E814CE4DAD14A",
+      "after_sha256": "09D0C4FC5A47FBA583D8EFA32B37F57C634B8068AEEF5A60FE80273F0A6E8BAF"
+    },
+    {
+      "unit": "04-knowledge/units/works/european-handicrafts-exhibition-poster-1927.md",
+      "before_sha256": "D90B308D7710CDEA75FB08A9BB3B11C8D5270AB42F2D03E5CC0ED71735282749",
+      "after_sha256": "0159BCA2CC6F0256D79CBF5C134CC82A4EF235D7CEF4E0DB60E21483E7F25FA9"
+    },
+    {
+      "unit": "04-knowledge/units/works/i10-book-design-1928.md",
+      "before_sha256": "76A0C7490126C0BC7069CCBF7FCA819915921809F78C57B91B1FD633EB302FCD",
+      "after_sha256": "5CE6664B7C4682A67B7C05FB5E25B9B14432035577F2C4568177A78CBEEEB0E7"
+    },
+    {
+      "unit": "04-knowledge/units/works/man-with-a-movie-camera-poster-1929.md",
+      "before_sha256": "C691B155AB18CBE2DE1984D834E2F704A5227ABAA85080053B26FDCAB6EF0448",
+      "after_sha256": "7340B4D9F2790005DA6D935942261EEF8C65CEA23FECBA15FBFC01939FF6C05B"
+    },
+    {
+      "unit": "04-knowledge/units/works/potemkin-battleship-poster-1926.md",
+      "before_sha256": "B21D144CA1D0C077898FC781B56F8F1B546B0EE4ED8680DB1CFFA14211B82431",
+      "after_sha256": "9250E8755899FF137F6213DFAC8106DE08BA9EB44DADB1CE351460372F16ADAA"
+    },
+    {
+      "unit": "04-knowledge/units/works/praesens-cover-1930.md",
+      "before_sha256": "058B7BD880DE4DD49DE6F198892C731F916A53ECD235E96970C58E8F43ED5F75",
+      "after_sha256": "8FAE25799DBAAA784AF90FF51A2119F38023DF6F264599EFED09D55231318406"
+    },
+    {
+      "unit": "04-knowledge/units/works/scarecrow-1925.md",
+      "before_sha256": "4385D726F29F3C1C3F39E865CDB5F2EC75D5D1700435D07AFC099B8D44CEBFEA",
+      "after_sha256": "7167115D56937D8C548D5BCF9BA8D3D3605A13A0AF3DC6B03698F24B785B6D87"
+    },
+    {
+      "unit": "04-knowledge/units/works/zeo-faktur-cover-1923.md",
+      "before_sha256": "9C3D79EE599CFDE8D7E520DFE2FAB069D8ED0D7F7B255BED5A1D81F5601D9808",
+      "after_sha256": "846E11470A317388CAC638473BA5853DD6AE9BD0E6F0C11438A7CF6394303956"
+    }
+  ],
+  "outcome": "applied",
+  "diff": "06-runtime/automation/2026-12-04-hierarchy-v1/apply.diff",
+  "diff_sha256": "2EC14D3FE9190AB42472E15C60BE81EB54CAF50934CDD88BB0529D6C1F8CB87C"
+}

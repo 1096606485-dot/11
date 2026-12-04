@@ -1,7 +1,7 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-03 23:14
+> Snapshot: 2026-12-04 16:49
 > Structural health: 123/130
 > Knowledge units: 4516
 > Maturity metrics: unscored_semantic_maturity
@@ -10,7 +10,7 @@
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P0-RULE-DRIFT | active rules differ from repository facts | 67 findings | open |
+| P0-RULE-DRIFT | active rules differ from repository facts | 66 findings | open |
 
 ## System defects - P1
 
@@ -30,7 +30,7 @@
 |---|---|---|---|
 | RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 4516 | research_debt |
 | RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 4516 | research_debt |
-| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 4490 | research_debt |
+| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 4461 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
@@ -42,7 +42,7 @@
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| C-FM | required frontmatter coverage complete | 2026-12-03 | completed |
-| C-VERIFY | verification state conflicts absent | 2026-12-03 | completed |
-| C-SCHEMA | deprecated type drift absent | 2026-12-03 | completed |
-| C-CONTENT | mechanical content findings absent | 2026-12-03 | completed |
+| C-FM | required frontmatter coverage complete | 2026-12-04 | completed |
+| C-VERIFY | verification state conflicts absent | 2026-12-04 | completed |
+| C-SCHEMA | deprecated type drift absent | 2026-12-04 | completed |
+| C-CONTENT | mechanical content findings absent | 2026-12-04 | completed |

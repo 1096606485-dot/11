@@ -47,3 +47,13 @@
 - 工具修复：`apply_topic_memberships.py` 不再把单独的 `hierarchy_scope_note` 占位说明视为既有层级块；新增回归测试。
 - 真实性边界：只新增层级字段与 Topic 成员链接；未修改描述、claim、证据或关系；`git diff` 仅涉及 26 个目标单元。
 - 校验：`hierarchy_stress_test` complete_assignments=26；`audit_repo` 26/4516；内容审计 0；图谱 hierarchy 计数 26。
+
+## 层级挂载：V.1 构成主义与“新版面”实验（2026-12-04）
+
+- 经逐对象语义审查，将 29 个 KU 挂载到 Topic `topics/constructivist-and-new-typography.md`（主 Theme V.1）。
+- 材料来源：王受之《世界平面设计史》第 9 章 24 个单元；马格林《世界设计史》第 20–21 章 5 个核心人物单元（利西茨基、罗德琴科、杜斯伯格、莫霍利-纳吉、拜耳）。
+- 角色分布：representative_work 14、key_person 8、term_anchor 3、historical_context 2、source_publication 1、procedure 1。
+- 完成五级挂载：55 / 4516（V.1 29 + V.2 26）；其余 4461 个单元仍待逐对象审查。
+- 修复 V.2 试点 26 个单元的重复 `hierarchy_scope_note`：执行器始终清理受管层级键，占位说明不再沿用；新增回归测试。
+- 真实性边界：只新增层级字段与 Topic 成员链接；未修改描述、claim、证据或关系；纯建筑、纯绘画与教育制度材料未纳入本批。
+- 已知研究债：`beat-the-whites` 存在王受之与马格林两个来源单元，本批只挂载王受之单元，跨来源去重另行判决。
